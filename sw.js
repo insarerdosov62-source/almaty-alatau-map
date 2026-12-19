@@ -1,91 +1,102 @@
-/* Alatau Atlas — офлайн-оболочка. Все данные карты встроены в index.html. */
-// При обновлении файлов приложения увеличьте версию: map-v2, map-v3 ...
-const CACHE_NAME = "map-v13";
-const AVALANCHE_CACHE = "avalanche-v1";
-const AVALANCHE_URL = new URL("./data/avalanche-zones.geojson", self.location.href).href;
-const APP_SHELL = [
-  "./",
-  "./index.html",
-  "./manifest.json",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./data/avalanche-zones.geojson"
-];
-
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches
-      .open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
-  );
-});
-
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches
-      .keys()
-      .then((keys) =>
-        Promise.all(keys.filter((key) => key !== CACHE_NAME && key !== AVALANCHE_CACHE).map((key) => caches.delete(key)))
-      )
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener("fetch", (event) => {
-  const request = event.request;
-  if (request.method !== "GET") return;
-
-  const url = new URL(request.url);
-  // Погодное API и другие внешние ресурсы не кэшируем.
-  if (url.origin !== self.location.origin) return;
-
-  // Лавинные данные: network-first в отдельном маленьком кэше, до generic cache-first.
-  if (url.href.split("?")[0] === AVALANCHE_URL) {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response.ok && response.type === "basic") {
-            const copy = response.clone();
-            caches.open(AVALANCHE_CACHE).then((cache) => cache.put(AVALANCHE_URL, copy));
-          }
-          return response;
-        })
-        .catch(async () => {
-          const cache = await caches.open(AVALANCHE_CACHE);
-          const cached = (await cache.match(AVALANCHE_URL)) || (await caches.match(AVALANCHE_URL));
-          if (cached) return cached;
-          // Нет сети и нет кэша: отдаём пустой корректный GeoJSON, чтобы не было ошибок в консоли.
-          return new Response(JSON.stringify({
-            schemaVersion: 1,
-            scale: "EAWS-1-5",
-            status: "no-data",
-            issuedAt: null,
-            validTo: null,
-            source: "Alatau Atlas, неофициальный обзор по открытым данным",
-            sourceUrl: "",
-            features: []
-          }), { headers: { "Content-Type": "application/json; charset=utf-8" } });
-        })
-    );
-    return;
-  }
-
-  event.respondWith(
-    caches.match(request, { ignoreSearch: true }).then((cached) => {
-      if (cached) return cached;
-
-      return fetch(request).then((response) => {
-        if (response.ok && response.type === "basic") {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-        }
-        return response;
-      }).catch(() => {
-        // Навигация в авиарежиме всегда открывает сохранённую карту.
-        if (request.mode === "navigate") return caches.match("./index.html");
-        return Response.error();
-      });
-    })
-  );
-});
+const BUILD = "23";const ASSETS_PATH_PREFIX=new URL("./assets/",self.location.href).pathname;const CACHE_SHELL="atlas-shell-v"+BUILD;const CACHE_SHELL_STAGE="atlas-shell-stage-v"+BUILD;const CACHE_ASSETS_PREFIX="atlas-assets-v"+BUILD;const CACHE_STAGE=CACHE_ASSETS_PREFIX+"-stage";const C2_PREFIX="atlas-c2-v1-";const C2_STAGE=C2_PREFIX+"stage";const C2_META_CACHE=C2_PREFIX+"meta";const C2_POINTER_URL=new URL("./c2-pointer.json",self.location.href).href;const C2_READY_URL=new URL("./c2-ready.json",self.location.href).href;const C2_CURRENT_URL=new URL("./data/cartographia/current.json",self.location.href).href;const C2_PATH_PREFIX=new URL("./data/cartographia/",self.location.href).pathname;const PF_PREFIX="atlas-pf-v1-";const PF_STAGE=PF_PREFIX+"stage";const PF_META_CACHE=PF_PREFIX+"meta";const PF_POINTER_URL=new URL("./pf-pointer.json",self.location.href).href;const PF_READY_URL=new URL("./pf-ready.json",self.location.href).href;const PF_CURRENT_URL=new URL("./data/pathfinder/current.json",self.location.href).href;const PF_PATH_PREFIX=new URL("./data/pathfinder/",self.location.href).pathname;const MANIFEST_URL=new URL("./assets-manifest.json?v="+BUILD,self.location.href).href;const STATE_URL=new URL("./offline-state?v="+BUILD,self.location.href).href;const READY_URL=new URL("./offline-ready?v="+BUILD,self.location.href).href;const INDEX_URL=new URL("./index.html?v="+BUILD,self.location.href).href;const ROOT_URL=new URL("./",self.location.href).href;const SHELL_TIMEOUT_MS=10000;const NETWORK_TIMEOUT_MS=15000;const RETRY_DELAY_MS=15000;const MAX_RETRIES=3;const MAX_MANIFEST_BYTES=512*1024;const MAX_CORE_FILES=500;const MAX_CORE_FILE_BYTES=32*1024*1024;const MAX_CORE_TOTAL_BYTES=96*1024*1024;const MAX_C2_META_BYTES=256*1024;const MAX_C2_FILES=12;const DEFAULT_C2_TOTAL_BYTES=24*1024*1024;const HARD_C2_TOTAL_BYTES=64*1024*1024;const MIN_BODY_BYTES_PER_SEC=32*1024;const FIRST_ASSETS_CACHE=CACHE_ASSETS_PREFIX+"-g1";const APP_SHELL=[ROOT_URL,INDEX_URL,new URL("./manifest.json",self.location.href).href,new URL("./icon-192.png",self.location.href).href,new URL("./icon-512.png",self.location.href).href,new URL("./css/main.css?v="+BUILD,self.location.href).href,new URL("./js/app.js?v="+BUILD,self.location.href).href,new URL("./js/cartographia.js?v="+BUILD,self.location.href).href,new URL("./js/cartographia-worker.js?v="+BUILD,self.location.href).href,new URL("./js/pathfinder.js?v="+BUILD,self.location.href).href,new URL("./js/pathfinder-worker.js?v="+BUILD,self.location.href).href,new URL("./js/support.js?v="+BUILD,self.location.href).href,new URL("./js/install.js?v="+BUILD,self.location.href).href,new URL("./js/i18n.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/renderer-interface.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/gpu-resources.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/elevation-service.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/asset-loader.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/terrain-core.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/sky-atmosphere.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/terrain-materials.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/camera-controller.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/route-gpu.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/carto-gpu.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/quality-manager.js?v="+BUILD,self.location.href).href,new URL("./js/renderer/gl2-renderer.js?v="+BUILD,self.location.href).href,new URL("./data/reconciliation/atlas-reconciliation.json?v="+BUILD,self.location.href).href,new URL("./assets/ui/brand.svg?v="+BUILD,self.location.href).href,new URL("./assets/fonts/inter-latin.woff2?v="+BUILD,self.location.href).href,new URL("./assets/fonts/inter-cyrillic.woff2?v="+BUILD,self.location.href).href,new URL("./assets/ui/stage-backdrop.png?v="+BUILD,self.location.href).href];let packPromise=null;let packTimer=0;let retryTimer=0;let retryCount=0;let activeCacheName=FIRST_ASSETS_CACHE;function describeError(error){return String(error&&error.message?error.message:error);}
+function notify(message){self.clients.matchAll({includeUncontrolled:true,type:"window"}).then((clients)=>{for(const client of clients)client.postMessage(message);}).catch(()=>{});}
+function fetchWithTimeout(input,init={},timeoutMs=NETWORK_TIMEOUT_MS){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);return fetch(input,{...init,signal:controller.signal}).finally(()=>clearTimeout(timer));}
+function bodyDeadlineMs(bytes){return Math.max(NETWORK_TIMEOUT_MS,Math.ceil(bytes/MIN_BODY_BYTES_PER_SEC)*1000);}
+async function fetchBounded(input,{maxBytes,timeoutMs=NETWORK_TIMEOUT_MS,requireBasic=false,label="resource"}){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const response=await fetch(input,{signal:controller.signal});if(!response.ok)throw new Error(label+": HTTP "+response.status);if(requireBasic&&response.type!=="basic")throw new Error(label+": unexpected response type");const declared=Number(response.headers.get("Content-Length"));if(Number.isFinite(declared)&&declared>maxBytes){controller.abort();throw new Error(label+": exceeds size budget");}
+if(!response.body||typeof response.body.getReader!=="function"){const whole=await response.arrayBuffer();if(whole.byteLength>maxBytes)throw new Error(label+": exceeds size budget");return{response,bytes:whole};}
+const reader=response.body.getReader();const chunks=[];let received=0;for(;;){const{done,value}=await reader.read();if(done)break;received+=value.byteLength;if(received>maxBytes){controller.abort();await reader.cancel().catch(()=>{});throw new Error(label+": exceeds size budget");}
+chunks.push(value);}
+const out=new Uint8Array(received);let offset=0;for(const chunk of chunks){out.set(chunk,offset);offset+=chunk.byteLength;}
+return{response,bytes:out.buffer};}finally{clearTimeout(timer);}}
+function toHex(buffer){return Array.from(new Uint8Array(buffer)).map((byte)=>byte.toString(16).padStart(2,"0")).join("");}
+async function verifiedBytes(response,file){return verifyBuffer(await response.arrayBuffer(),response.headers,file);}
+async function verifyBuffer(bytes,headers,file){if(bytes.byteLength!==file.bytes)
+throw new Error("Неверный размер ресурса: "+file.path);const contentType=(headers.get("Content-Type")||"").split(";")[0].trim().toLowerCase();const gzCompat=file.path.endsWith(".gz")&&(contentType==="application/gzip"||contentType==="application/x-gzip"||contentType==="application/octet-stream");if(file.mime&&contentType&&contentType!==file.mime.toLowerCase()&&!gzCompat)
+throw new Error("Неверный тип ресурса: "+file.path);const digest=await crypto.subtle.digest("SHA-256",bytes);if(toHex(digest)!==String(file.sha256).toLowerCase())
+throw new Error("SHA-256 не совпадает: "+file.path);return bytes;}
+function versioned(path){const clean=path.replace(/^\.\//,"").replace(/[?].*$/,"");return new URL("./"+clean+"?v="+BUILD,self.location.href).href;}
+async function readState(){const cache=await caches.open(CACHE_SHELL);const response=await cache.match(STATE_URL);if(!response)return null;try{return await response.json();}catch{return null;}}
+async function writeState(state){if(state.activeCache)activeCacheName=state.activeCache;const cache=await caches.open(CACHE_SHELL);await cache.put(STATE_URL,new Response(JSON.stringify(state),{headers:{"Content-Type":"application/json"}}));}
+async function refreshActiveCache(){const state=await readState();if(state&&state.activeCache){activeCacheName=state.activeCache;return;}
+const legacy=await caches.open(CACHE_ASSETS_PREFIX);if(await legacy.match(READY_URL))activeCacheName=CACHE_ASSETS_PREFIX;}
+async function offlineStatus(){const state=await readState();if(state&&state.activeCache)activeCacheName=state.activeCache;const cache=await caches.open(activeCacheName);const marker=await cache.match(READY_URL);const ready=state?!!(state.ready&&marker&&state.build===BUILD):!!marker;return{type:"atlas:offline-status",status:state?state.status:marker?"legacy":"not-started",ready,build:BUILD,files:state&&state.files?state.files:null,verifiedAt:state?state.verifiedAt||null:null,activeCache:activeCacheName,error:state?state.error||null:null,retryCount,retryInMs:retryTimer?RETRY_DELAY_MS:0};}
+async function loadManifest(){const{bytes}=await fetchBounded(new Request(MANIFEST_URL,{cache:"reload"}),{maxBytes:MAX_MANIFEST_BYTES,requireBasic:true,label:"Манифест офлайн-пакета"});const manifest=JSON.parse(new TextDecoder().decode(bytes));if(!manifest||manifest.build!==BUILD||!Array.isArray(manifest.files)||!manifest.files.length)
+throw new Error("Несовместимая версия офлайн-пакета");if(manifest.files.length>MAX_CORE_FILES)throw new Error("Слишком много файлов в манифесте");const seenPaths=new Set();let declaredTotal=0;for(const file of manifest.files){if(!file||typeof file.path!=="string"||!file.path||file.path.startsWith("/")||/(^|\/)\.\.(\/|$)/.test(file.path)||!Number.isInteger(file.bytes)||file.bytes<0||typeof file.sha256!=="string"||!/^[a-f0-9]{64}$/i.test(file.sha256))
+throw new Error("Некорректная запись манифеста: "+(file&&file.path));if(file.bytes>MAX_CORE_FILE_BYTES||seenPaths.has(file.path))
+throw new Error("Запись манифеста вне бюджета: "+file.path);seenPaths.add(file.path);declaredTotal+=file.bytes;}
+if(declaredTotal>MAX_CORE_TOTAL_BYTES)throw new Error("Суммарный размер офлайн-пакета вне бюджета");return manifest;}
+async function clearCache(cache){for(const request of await cache.keys())await cache.delete(request);}
+async function buildOfflinePack(force=false){const manifest=await loadManifest();const stage=await caches.open(CACHE_STAGE);const shell=!force?await caches.open(CACHE_SHELL):null;if(!force)await refreshActiveCache();const currentAssets=!force?await caches.open(activeCacheName):null;for(const file of manifest.files){const url=versioned(file.path);const staged=await stage.match(url);if(staged){try{await verifiedBytes(staged.clone(),file);continue;}catch{await stage.delete(url);}}
+const reused=!force?((await shell.match(url))||(await currentAssets.match(url))):null;if(reused){try{const bytes=await verifiedBytes(reused.clone(),file);const headers=new Headers(reused.headers);if(!headers.has("Content-Type")&&file.mime)headers.set("Content-Type",file.mime);await stage.put(url,new Response(bytes,{status:200,statusText:"OK",headers}));continue;}catch{}}
+const{response,bytes:received}=await fetchBounded(new Request(url,{cache:"reload"}),{maxBytes:file.bytes,timeoutMs:bodyDeadlineMs(file.bytes),requireBasic:true,label:"Не загружен ресурс: "+file.path});const bytes=await verifyBuffer(received,response.headers,file);const headers=new Headers(response.headers);if(!headers.has("Content-Type")&&file.mime)headers.set("Content-Type",file.mime);await stage.put(url,new Response(bytes,{status:200,statusText:"OK",headers}));}
+const state=await readState();const previous=state&&state.activeCache?state.activeCache:activeCacheName;const generation=Number((/-g(\d+)$/.exec(previous)||[])[1]||0);const nextCache=CACHE_ASSETS_PREFIX+"-g"+(generation+1);const target=await caches.open(nextCache);await clearCache(target);for(const file of manifest.files){const staged=await stage.match(versioned(file.path));if(!staged)throw new Error("Пропущен ресурс при установке: "+file.path);await target.put(versioned(file.path),staged.clone());}
+const verifiedAt=Date.now();await target.put(READY_URL,new Response(JSON.stringify({build:BUILD,files:manifest.files.length,verifiedAt,integrity:"sha256"}),{headers:{"Content-Type":"application/json"}}));await writeState({status:"ready",ready:true,build:BUILD,files:manifest.files.length,activeCache:nextCache,verifiedAt,error:null,retryCount:0});const keep=new Set([CACHE_SHELL,nextCache]);const keys=await caches.keys();await Promise.all(keys.filter((key)=>!keep.has(key)&&!key.startsWith(C2_PREFIX)&&!key.startsWith(PF_PREFIX)&&(key===CACHE_STAGE||key===CACHE_SHELL_STAGE||
+/^atlas-shell-v\d+$/.test(key)||
+/^atlas-assets-v\d+(?:-g\d+)?$/.test(key)||key==="avalanche-v1"||key==="map-v13")).map((key)=>caches.delete(key)));return offlineStatus();}
+function scheduleRetry(){if(retryTimer||retryCount>=MAX_RETRIES)return;retryTimer=setTimeout(()=>{retryTimer=0;retryCount+=1;startOfflinePack(true).catch(()=>{});},RETRY_DELAY_MS*(retryCount+1));}
+async function startOfflinePack(force=false){if(packPromise)return packPromise;clearTimeout(packTimer);packTimer=0;const current=await offlineStatus();if(!force&&current.ready&&current.status==="ready"){notify(current);return current;}
+const rebuilding=current.ready;await writeState({status:rebuilding?"rebuilding":"loading",ready:rebuilding,build:BUILD,files:current.files,activeCache:current.activeCache,verifiedAt:current.verifiedAt,startedAt:Date.now(),error:null});packPromise=(async()=>{const result=await buildOfflinePack(force);clearTimeout(retryTimer);retryTimer=0;retryCount=0;notify(result);return result;})().catch(async(error)=>{const latest=await offlineStatus();await writeState({status:"error",ready:latest.ready,build:BUILD,files:latest.files,activeCache:latest.activeCache,verifiedAt:latest.verifiedAt,error:describeError(error)});const report=await offlineStatus();notify(report);scheduleRetry();return report;}).finally(()=>{packPromise=null;});packPromise.catch(()=>{});return packPromise;}
+async function installShell(){const stage=await caches.open(CACHE_SHELL_STAGE);await clearCache(stage);for(const url of APP_SHELL){const response=await fetchWithTimeout(new Request(url,{cache:"reload"}),{},SHELL_TIMEOUT_MS);if(!response.ok||response.type!=="basic")
+throw new Error("Не загружен элемент оболочки: "+url);if(url===ROOT_URL||url===INDEX_URL){const htmlText=await response.clone().text();if(!isHtmlBuildCompatible(htmlText)){throw new Error("Несовместимая версия HTML оболочки (ожидается Build "+BUILD+")");}
+await stage.put(url,new Response(htmlText,{status:response.status,statusText:response.statusText,headers:response.headers}));}else{await stage.put(url,response);}}
+const shell=await caches.open(CACHE_SHELL);const keepShell=new Set([...APP_SHELL,STATE_URL]);for(const existing of await shell.keys()){if(!keepShell.has(existing.url))await shell.delete(existing);}
+for(const request of await stage.keys()){const response=await stage.match(request);if(response)await shell.put(request,response);}
+await caches.delete(CACHE_SHELL_STAGE);}
+self.addEventListener("install",(event)=>{event.waitUntil((async()=>{await installShell();await self.skipWaiting();})());});self.addEventListener("activate",(event)=>{event.waitUntil((async()=>{await self.clients.claim();await refreshActiveCache();notify({type:"atlas:sw-activated",build:BUILD});})());setTimeout(()=>{startOfflinePack();},20000);});self.addEventListener("message",(event)=>{const data=event.data||{};const reply=(status)=>{if(!event.source||!status)return;event.source.postMessage(data.requestId?{...status,requestId:data.requestId}:status);};if(data.type==="atlas:offline-status"){event.waitUntil(offlineStatus().then(reply).catch(()=>{}));}else if(data.type==="atlas:c2-status"){event.waitUntil(c2Status().then(reply).catch(()=>{}));}else if(data.type==="atlas:c2-download"){event.waitUntil(c2Download().then(reply).catch((error)=>reply({type:"atlas:c2-status",status:"error",packId:null,ready:false,bytes:0,verifiedAt:null,error:describeError(error)})));}else if(data.type==="atlas:c2-delete"){event.waitUntil(c2Delete().then(reply).catch(()=>{}));}else if(data.type==="atlas:pf-status"){event.waitUntil(pfStatus().then(reply).catch(()=>{}));}else if(data.type==="atlas:pf-download"){event.waitUntil(pfDownload().then(reply).catch((error)=>reply({type:"atlas:pf-status",status:"error",packId:null,ready:false,bytes:0,verifiedAt:null,error:describeError(error)})));}else if(data.type==="atlas:pf-delete"){event.waitUntil(pfDelete().then(reply).catch(()=>{}));}else if(data.type==="atlas:prepare-offline"||data.type==="atlas:map-ready"){event.waitUntil(startOfflinePack());}else if(data.type==="atlas:retry-offline"||data.type==="atlas:verify-offline"){event.waitUntil(startOfflinePack(true).then(reply).catch((error)=>reply({type:"atlas:offline-status",status:"error",ready:false,build:BUILD,files:null,verifiedAt:null,activeCache:activeCacheName,error:describeError(error),retryCount,retryInMs:retryTimer?RETRY_DELAY_MS:0})).catch(()=>{}));}});const ROOT_PATH=new URL("./",self.location.href).pathname;const INDEX_PATH=new URL("./index.html",self.location.href).pathname;const RUNTIME_DIRS=["assets/","js/","css/"].map((d)=>new URL("./"+d,self.location.href).pathname);const RUNTIME_EXT=/\.(js|css|json|webp|png|jpg|jpeg|svg|woff2|bin|gz|ico|txt)$/i;function isHtmlBuildCompatible(htmlText){const metaMatch=htmlText.match(/<meta\s+name=["']atlas-build["']\s+content=["']([^"']+)["']/i);if(metaMatch&&metaMatch[1]!==BUILD)return false;const assetVers=[...htmlText.matchAll(/(?:\.\/|\.\.\/)(?:js|css)\/[^"'\s)]*?\?v=([0-9]+)/g)].map((m)=>m[1]);if(assetVers.some((v)=>v!==BUILD))return false;return true;}
+function isCanonicalShellResponse(request,response){if(!response.ok||response.type!=="basic")return false;const reqUrl=new URL(request.url);if((reqUrl.pathname!==ROOT_PATH&&reqUrl.pathname!==INDEX_PATH)||reqUrl.search)return false;const finalUrl=new URL(response.url||request.url);if(finalUrl.origin!==self.location.origin||(finalUrl.pathname!==ROOT_PATH&&finalUrl.pathname!==INDEX_PATH))return false;return(response.headers.get("Content-Type")||"").split(";")[0].trim().toLowerCase()==="text/html";}
+function isCacheableRuntime(url){if(!RUNTIME_DIRS.some((dir)=>url.pathname.startsWith(dir)))return false;if(url.pathname.includes("..")||!RUNTIME_EXT.test(url.pathname))return false;return url.search===""||url.search==="?v="+BUILD;}
+async function matchPriorVerifiedAsset(url){if(!url.pathname.startsWith(ASSETS_PATH_PREFIX))return null;if(url.search!==""&&url.search!=="?v="+BUILD)return null;const keys=await caches.keys();const assetCaches=keys.filter((k)=>/^atlas-assets-v\d+(?:-g\d+)?$/.test(k)&&k!==activeCacheName).reverse();const bareUrl=url.origin+url.pathname;for(const cacheName of assetCaches){const cache=await caches.open(cacheName);const verMatch=/^atlas-assets-v(\d+)/.exec(cacheName);if(verMatch){const ver=verMatch[1];const ready=await cache.match(new URL("./offline-ready?v="+ver,self.location.href).href);if(!ready)continue;const hit=(await cache.match(bareUrl+"?v="+ver))||(await cache.match(bareUrl));if(hit)return hit;}}
+return null;}
+self.addEventListener("fetch",(event)=>{const request=event.request;if(request.method!=="GET")return;const url=new URL(request.url);if(url.origin!==self.location.origin)return;if(url.pathname.startsWith(C2_PATH_PREFIX)){event.respondWith(handleC2Fetch(request,url));return;}
+if(url.pathname.startsWith(PF_PATH_PREFIX)){event.respondWith(handlePfFetch(request,url));return;}
+if(request.mode==="navigate"){event.respondWith((async()=>{const shell=await caches.open(CACHE_SHELL);try{const response=await fetchWithTimeout(request,{},3500);if(isCanonicalShellResponse(request,response)){const text=await response.clone().text();if(isHtmlBuildCompatible(text)){const safeRes=new Response(text,{status:response.status,statusText:response.statusText,headers:response.headers});await shell.put(INDEX_URL,safeRes.clone());return safeRes;}
+const cachedCompat=(await shell.match(INDEX_URL))||(await shell.match(ROOT_URL));if(cachedCompat)return cachedCompat;return new Response(text,{status:response.status,statusText:response.statusText,headers:response.headers});}
+if(response.ok)return response;}catch{}
+const cached=(await shell.match(INDEX_URL))||(await shell.match(ROOT_URL));if(cached)return cached;return Response.error();})());return;}
+event.respondWith((async()=>{const shell=await caches.open(CACHE_SHELL);const assets=await caches.open(activeCacheName);const cached=(await shell.match(request))||(await assets.match(request));if(cached)return cached;try{const response=await fetchWithTimeout(request);if(response.ok&&response.type==="basic"&&isCacheableRuntime(url)){const target=request.url.indexOf("?v="+BUILD)>=0&&/\.(js|css)$/.test(url.pathname)?shell:assets;await target.put(request,response.clone());}
+return response;}catch{const priorAsset=await matchPriorVerifiedAsset(url);if(priorAsset)return priorAsset;return Response.error();}})());});function c2Mime(name){if(name.endsWith(".pmtiles"))return"application/vnd.pmtiles";if(name.endsWith(".json"))return"application/json; charset=utf-8";if(name.endsWith(".txt"))return"text/plain; charset=utf-8";return"application/octet-stream";}
+async function readC2Pointer(){const meta=await caches.open(C2_META_CACHE);const res=await meta.match(C2_POINTER_URL);if(!res)return null;try{return await res.json();}catch{return null;}}
+function c2CacheNameOf(ptr){return typeof ptr.cache==="string"&&ptr.cache.startsWith(C2_PREFIX)?ptr.cache:C2_PREFIX+ptr.packId;}
+async function c2Status(){const ptr=await readC2Pointer();if(!ptr||!ptr.packId){return{type:"atlas:c2-status",status:"not-installed",packId:null,ready:false,bytes:0,verifiedAt:null,error:null};}
+const cacheName=c2CacheNameOf(ptr);const cache=await caches.open(cacheName);const readyMarker=await cache.match(C2_READY_URL);const pmtilesUrl=new URL(`./data/cartographia/packs/${encodeURIComponent(ptr.packId)}/base.pmtiles`,self.location.href).href;const pmtilesCached=await cache.match(pmtilesUrl);if(!readyMarker||!pmtilesCached){return{type:"atlas:c2-status",status:"evicted",packId:ptr.packId,ready:false,bytes:0,verifiedAt:null,error:null};}
+return{type:"atlas:c2-status",status:"ready",packId:ptr.packId,ready:true,bytes:Number(ptr.bytes||0),verifiedAt:ptr.verifiedAt||null,error:null};}
+let c2Chain=Promise.resolve();let c2DownloadRun=null;function c2Exclusive(task){const run=c2Chain.then(task);c2Chain=run.catch(()=>{});return run;}
+function c2Download(){if(!c2DownloadRun)c2DownloadRun=c2Exclusive(c2DownloadOnce).finally(()=>{c2DownloadRun=null;});return c2DownloadRun;}
+function c2Delete(){return c2Exclusive(c2DeleteOnce);}
+async function c2DownloadOnce(){const{response:curRes,bytes:curBytes}=await fetchBounded(new Request(C2_CURRENT_URL,{cache:"no-cache"}),{maxBytes:4096,label:"current.json"});const current=JSON.parse(new TextDecoder().decode(curBytes));if(!current||typeof current.packId!=="string"||!/^[a-z0-9-]+$/i.test(current.packId)){throw new Error("Invalid Cartographia current.json");}
+if(typeof current.manifestSha256!=="string"||!/^[a-f0-9]{64}$/i.test(current.manifestSha256)){throw new Error("current.json has no valid manifestSha256");}
+const packId=current.packId;const packBase=`./data/cartographia/packs/${encodeURIComponent(packId)}/`;const manUrl=new URL(packBase+"manifest.json",self.location.href).href;const{bytes:manBytes}=await fetchBounded(new Request(manUrl,{cache:"no-cache"}),{maxBytes:MAX_C2_META_BYTES,label:"manifest.json"});const manHash=toHex(await crypto.subtle.digest("SHA-256",manBytes));if(manHash!==current.manifestSha256.toLowerCase())throw new Error("manifest.json SHA-256 mismatch");const manifest=JSON.parse(new TextDecoder().decode(manBytes));if(!manifest||manifest.packId!==packId||!manifest.files||typeof manifest.files!=="object"||Array.isArray(manifest.files)){throw new Error("Invalid Cartographia manifest.json");}
+const entries=Object.entries(manifest.files);const capTotal=Number(manifest.caps&&manifest.caps.totalPackMaxBytes);const totalBudget=Math.min(Number.isInteger(capTotal)&&capTotal>0?capTotal:DEFAULT_C2_TOTAL_BYTES,HARD_C2_TOTAL_BYTES);if(!entries.length||entries.length>MAX_C2_FILES)throw new Error("Pack file count out of budget");let declaredTotal=0;for(const[name,meta]of entries){if(!name||name.includes("/")||name.includes(".."))throw new Error("Invalid file name: "+name);if(!meta||!Number.isInteger(meta.bytes)||meta.bytes<0||typeof meta.sha256!=="string"||!/^[a-f0-9]{64}$/i.test(meta.sha256))
+throw new Error("Invalid manifest entry: "+name);declaredTotal+=meta.bytes;}
+if(declaredTotal>totalBudget)throw new Error("Pack size out of budget");const previous=await readC2Pointer();const baseName=C2_PREFIX+packId;const nextName=previous&&c2CacheNameOf(previous)===baseName?baseName+"-r"+Date.now().toString(36):baseName;const stage=await caches.open(C2_STAGE);await clearCache(stage);let totalBytes=0;let targetOpened=false;try{await stage.put(C2_CURRENT_URL,new Response(curBytes,{status:200,headers:{"Content-Type":"application/json; charset=utf-8"}}));await stage.put(manUrl,new Response(manBytes,{status:200,headers:{"Content-Type":"application/json; charset=utf-8"}}));for(const[name,meta]of entries){const fileUrl=new URL(packBase+name,self.location.href).href;const{bytes:buf}=await fetchBounded(new Request(fileUrl,{cache:"no-cache"}),{maxBytes:meta.bytes,timeoutMs:bodyDeadlineMs(meta.bytes),label:"Fetch failed for "+name});if(buf.byteLength!==meta.bytes)throw new Error("Size mismatch for "+name);const digest=toHex(await crypto.subtle.digest("SHA-256",buf));if(digest!==String(meta.sha256).toLowerCase())throw new Error("SHA-256 mismatch for "+name);totalBytes+=buf.byteLength;await stage.put(fileUrl,new Response(buf,{status:200,headers:{"Content-Type":c2Mime(name)}}));}
+targetOpened=true;const target=await caches.open(nextName);await clearCache(target);for(const req of await stage.keys()){const val=await stage.match(req);if(val)await target.put(req,val);}
+for(const[name]of entries){if(!(await target.match(new URL(packBase+name,self.location.href).href)))throw new Error("Pack incomplete after copy: "+name);}
+const verifiedAt=Date.now();await target.put(C2_READY_URL,new Response(JSON.stringify({packId,verifiedAt,bytes:totalBytes}),{headers:{"Content-Type":"application/json"}}));const meta=await caches.open(C2_META_CACHE);await meta.put(C2_POINTER_URL,new Response(JSON.stringify({packId,cache:nextName,bytes:totalBytes,verifiedAt}),{headers:{"Content-Type":"application/json"}}));const keys=await caches.keys();await Promise.all(keys.filter((k)=>k.startsWith(C2_PREFIX)&&k!==nextName&&k!==C2_META_CACHE).map((k)=>caches.delete(k)));return c2Status();}catch(err){await caches.delete(C2_STAGE).catch(()=>{});if(targetOpened&&!(previous&&c2CacheNameOf(previous)===nextName))await caches.delete(nextName).catch(()=>{});return{type:"atlas:c2-status",status:"error",packId,ready:false,bytes:0,verifiedAt:null,error:describeError(err)};}}
+async function c2DeleteOnce(){const keys=await caches.keys();await Promise.all(keys.filter((k)=>k.startsWith(C2_PREFIX)).map((k)=>caches.delete(k)));return c2Status();}
+function parseSingleRange(header){const m=/^bytes=(\d+)-(\d*)$/.exec(header);if(!m)return null;const start=Number(m[1]);const end=m[2]===""?null:Number(m[2]);if(!Number.isSafeInteger(start)||(end!==null&&(!Number.isSafeInteger(end)||end<start)))return null;return{start,end};}
+async function serveRangeFromCached(request,cached,fallbackType){const rangeHeader=request.headers.get("Range");if(!rangeHeader)return cached;const range=parseSingleRange(rangeHeader);if(!range)return new Response(null,{status:416});const blob=await cached.blob();const total=blob.size;if(range.start>=total){return new Response(null,{status:416,headers:{"Content-Range":`bytes */${total}`}});
+}
+const end=range.end===null?total-1:Math.min(range.end,total-1);const slice=blob.slice(range.start,end+1);return new Response(slice,{status:206,statusText:"Partial Content",headers:{"Content-Type":cached.headers.get("Content-Type")||fallbackType,"Accept-Ranges":"bytes","Content-Range":`bytes ${range.start}-${end}/${total}`,"Content-Length":String(slice.size)}});}
+async function handleC2Fetch(request,url){const cleanUrl=url.origin+url.pathname;if(cleanUrl===C2_CURRENT_URL){try{const live=await fetchWithTimeout(request,{},3500);if(live&&live.ok)return live;}catch{}}
+const status=await c2Status();if(status.ready&&status.packId){const ptr=await readC2Pointer();const cache=await caches.open(c2CacheNameOf(ptr));const cached=await cache.match(cleanUrl);if(cached){return serveRangeFromCached(request,cached,c2Mime(url.pathname));}}
+try{return await fetchWithTimeout(request);}catch{return Response.error();}}
+async function readPfPointer(){const meta=await caches.open(PF_META_CACHE);const res=await meta.match(PF_POINTER_URL);if(!res)return null;try{return await res.json();}catch{return null;}}
+function pfCacheNameOf(ptr){return typeof ptr.cache==="string"&&ptr.cache.startsWith(PF_PREFIX)?ptr.cache:PF_PREFIX+ptr.packId;}
+async function pfStatus(){const ptr=await readPfPointer();if(!ptr||!ptr.packId){return{type:"atlas:pf-status",status:"not-installed",packId:null,ready:false,bytes:0,verifiedAt:null,error:null};}
+const cache=await caches.open(pfCacheNameOf(ptr));const readyMarker=await cache.match(PF_READY_URL);const geomUrl=new URL(`./data/pathfinder/packs/${encodeURIComponent(ptr.packId)}/routes-geom.pf1`,self.location.href).href;const geomCached=await cache.match(geomUrl);if(!readyMarker||!geomCached){return{type:"atlas:pf-status",status:"evicted",packId:ptr.packId,ready:false,bytes:0,verifiedAt:null,error:null};}
+return{type:"atlas:pf-status",status:"ready",packId:ptr.packId,ready:true,bytes:Number(ptr.bytes||0),verifiedAt:ptr.verifiedAt||null,error:null};}
+let pfChain=Promise.resolve();let pfDownloadRun=null;function pfExclusive(task){const run=pfChain.then(task);pfChain=run.catch(()=>{});return run;}
+function pfDownload(){if(!pfDownloadRun)pfDownloadRun=pfExclusive(pfDownloadOnce).finally(()=>{pfDownloadRun=null;});return pfDownloadRun;}
+function pfDelete(){return pfExclusive(pfDeleteOnce);}
+async function pfDownloadOnce(){const{bytes:curBytes}=await fetchBounded(new Request(PF_CURRENT_URL,{cache:"no-cache"}),{maxBytes:4096,label:"pathfinder current.json"});const current=JSON.parse(new TextDecoder().decode(curBytes));if(!current||typeof current.packId!=="string"||!/^[a-z0-9-]+$/i.test(current.packId)){throw new Error("Invalid Pathfinder current.json");}
+if(typeof current.manifestSha256!=="string"||!/^[a-f0-9]{64}$/i.test(current.manifestSha256)){throw new Error("Pathfinder current.json missing manifestSha256");}
+const packId=current.packId;const packBase=`./data/pathfinder/packs/${encodeURIComponent(packId)}/`;const manUrl=new URL(packBase+"manifest.json",self.location.href).href;const{bytes:manBytes}=await fetchBounded(new Request(manUrl,{cache:"no-cache"}),{maxBytes:MAX_C2_META_BYTES,label:"pathfinder manifest.json"});const manHash=toHex(await crypto.subtle.digest("SHA-256",manBytes));if(manHash!==current.manifestSha256.toLowerCase())throw new Error("Pathfinder manifest.json SHA-256 mismatch");const manifest=JSON.parse(new TextDecoder().decode(manBytes));if(!manifest||manifest.packId!==packId||!manifest.files||typeof manifest.files!=="object"){throw new Error("Invalid Pathfinder manifest.json");}
+const entries=Object.entries(manifest.files);const totalBudget=Math.min(Number(manifest.caps?.totalPackMaxBytes)||16*1024*1024,HARD_C2_TOTAL_BYTES);if(!entries.length||entries.length>MAX_C2_FILES)throw new Error("Pathfinder pack file count out of budget");let declaredTotal=0;for(const[name,meta]of entries){if(!name||name.includes("/")||name.includes(".."))throw new Error("Invalid file name: "+name);if(!meta||!Number.isInteger(meta.bytes)||meta.bytes<0||typeof meta.sha256!=="string"||!/^[a-f0-9]{64}$/i.test(meta.sha256)){throw new Error("Invalid manifest entry: "+name);}
+declaredTotal+=meta.bytes;}
+if(declaredTotal>totalBudget)throw new Error("Pathfinder pack size out of budget");const previous=await readPfPointer();const baseName=PF_PREFIX+packId;const nextName=previous&&pfCacheNameOf(previous)===baseName?baseName+"-r"+Date.now().toString(36):baseName;const stage=await caches.open(PF_STAGE);await clearCache(stage);let totalBytes=0;let targetOpened=false;try{await stage.put(PF_CURRENT_URL,new Response(curBytes,{status:200,headers:{"Content-Type":"application/json; charset=utf-8"}}));await stage.put(manUrl,new Response(manBytes,{status:200,headers:{"Content-Type":"application/json; charset=utf-8"}}));for(const[name,meta]of entries){const fileUrl=new URL(packBase+name,self.location.href).href;const{bytes:buf}=await fetchBounded(new Request(fileUrl,{cache:"no-cache"}),{maxBytes:meta.bytes,timeoutMs:bodyDeadlineMs(meta.bytes),label:"Fetch failed for "+name});if(buf.byteLength!==meta.bytes)throw new Error("Size mismatch for "+name);const digest=toHex(await crypto.subtle.digest("SHA-256",buf));if(digest!==String(meta.sha256).toLowerCase())throw new Error("SHA-256 mismatch for "+name);totalBytes+=buf.byteLength;await stage.put(fileUrl,new Response(buf,{status:200,headers:{"Content-Type":c2Mime(name)}}));}
+targetOpened=true;const target=await caches.open(nextName);await clearCache(target);for(const req of await stage.keys()){const val=await stage.match(req);if(val)await target.put(req,val);}
+const verifiedAt=Date.now();await target.put(PF_READY_URL,new Response(JSON.stringify({packId,verifiedAt,bytes:totalBytes}),{headers:{"Content-Type":"application/json"}}));const meta=await caches.open(PF_META_CACHE);await meta.put(PF_POINTER_URL,new Response(JSON.stringify({packId,cache:nextName,bytes:totalBytes,verifiedAt}),{headers:{"Content-Type":"application/json"}}));const keys=await caches.keys();await Promise.all(keys.filter((k)=>k.startsWith(PF_PREFIX)&&k!==nextName&&k!==PF_META_CACHE).map((k)=>caches.delete(k)));return pfStatus();}catch(err){await caches.delete(PF_STAGE).catch(()=>{});if(targetOpened&&!(previous&&pfCacheNameOf(previous)===nextName))await caches.delete(nextName).catch(()=>{});return{type:"atlas:pf-status",status:"error",packId,ready:false,bytes:0,verifiedAt:null,error:describeError(err)};}}
+async function pfDeleteOnce(){const keys=await caches.keys();await Promise.all(keys.filter((k)=>k.startsWith(PF_PREFIX)).map((k)=>caches.delete(k)));return pfStatus();}
+async function handlePfFetch(request,url){const cleanUrl=url.origin+url.pathname;if(cleanUrl===PF_CURRENT_URL){try{const live=await fetchWithTimeout(request,{},3500);if(live&&live.ok)return live;}catch{}}
+const status=await pfStatus();if(status.ready&&status.packId){const ptr=await readPfPointer();const cache=await caches.open(pfCacheNameOf(ptr));const cached=await cache.match(cleanUrl);if(cached){return serveRangeFromCached(request,cached,c2Mime(url.pathname));}}
+try{return await fetchWithTimeout(request);}catch{return Response.error();}}

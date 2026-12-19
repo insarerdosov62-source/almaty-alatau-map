@@ -1,0 +1,45 @@
+{
+  "file": "heights.bin",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 76.75,
+  "east": 77.4,
+  "south": 42.92,
+  "north": 43.3,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.0005078125000000045,
+    "latitude": 0.00037109374999999556
+  },
+  "geometry": "Equal-angular geographic grid. Approximate horizontal node spacing 41 m in both directions.",
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 702,
+  "maximum": 4961,
+  "maxGridPoint": {
+    "lon": 77.340078125,
+    "lat": 43.11853515625
+  },
+  "sources": [
+    "https://s3.eu-central-1.amazonaws.com/copernicus-dem-30m/Copernicus_DSM_COG_10_N42_00_E076_00_DEM/Copernicus_DSM_COG_10_N42_00_E076_00_DEM.tif",
+    "https://s3.eu-central-1.amazonaws.com/copernicus-dem-30m/Copernicus_DSM_COG_10_N42_00_E077_00_DEM/Copernicus_DSM_COG_10_N42_00_E077_00_DEM.tif",
+    "https://s3.eu-central-1.amazonaws.com/copernicus-dem-30m/Copernicus_DSM_COG_10_N43_00_E076_00_DEM/Copernicus_DSM_COG_10_N43_00_E076_00_DEM.tif",
+    "https://s3.eu-central-1.amazonaws.com/copernicus-dem-30m/Copernicus_DSM_COG_10_N43_00_E077_00_DEM/Copernicus_DSM_COG_10_N43_00_E077_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public. AWS 2021 release. The input files use a 1 arc-second source grid at this latitude. Cropped, bilinearly downsampled and rounded to metre units.",
+  "datasetUrl": "https://doi.org/10.5270/ESA-c5d3d65",
+  "registryUrl": "https://registry.opendata.aws/copernicus-dem/",
+  "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+  "attribution": "produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.",
+  "dateAccessed": "2026-11-21",
+  "sha256": "3f0f34fc75bc031255387e6ee5463897e8fab0b230191fdb9aabf4895a83d1a4",
+  "interpolatedGridSamplesMetres": {
+    "Almaty, Republic Square": 878,
+    "Big Almaty Lake, centre": 2508,
+    "Big Almaty Peak": 3649,
+    "Pik Sovetov": 4252,
+    "Talgar Peak": 4949
+  }
+}

@@ -1,0 +1,226 @@
+/* Deterministic Service Worker harness: runs the real sw.js in Node VM with an
+   in-memory CacheStorage and controllable HTTP responses. No production deps. */
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import crypto from "node:crypto";
+import { setTimeout as delay } from "node:timers/promises";
+
+const ROOT = path.resolve(import.meta.dirname, "..");
+const RESULTS_DIR = process.env.SW_NODE_RESULTS_DIR ? path.resolve(process.env.SW_NODE_RESULTS_DIR) : null;
+const ORIGIN = "http://127.0.0.1:4173";
+const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "assets-manifest.json"), "utf8"));
+const BUILD = (/const\s+BUILD\s*=\s*"([^"]+)"/.exec(fs.readFileSync(path.join(ROOT, "sw.js"), "utf8")) || [])[1] || manifest.build;
+const results = { environment: { node: process.version, origin: ORIGIN }, checks: [] };
+let failPath = null;
+let corruptPath = null;
+let hangPath = null;
+let failOnce = false;
+
+const MIME = {
+  ".json": "application/json", ".webp": "image/webp", ".png": "image/png",
+  ".gif": "image/gif", ".woff2": "font/woff2", ".bin": "application/octet-stream",
+  ".gz": "application/gzip", ".txt": "text/plain",
+  ".js": "text/javascript", ".css": "text/css", ".html": "text/html; charset=utf-8",
+  ".svg": "image/svg+xml", ".geojson": "application/geo+json"
+};
+function urlOf(input) {
+  return typeof input === "string" ? new URL(input, ORIGIN).href : input.url;
+}
+function contentType(file) {
+  const clean = file.split("?")[0];
+  return MIME[path.extname(clean).toLowerCase()] || "application/octet-stream";
+}
+function basic(body, init) {
+  const response = new Response(body, init);
+  Object.defineProperty(response, "type", { value: "basic" });
+  return response;
+}
+function fileBody(url) {
+  const parsed = new URL(urlOf(url), ORIGIN);
+  const clean = decodeURIComponent(parsed.pathname).replace(/^\//, "");
+  return fs.readFileSync(path.join(ROOT, clean || "index.html"));
+}
+function fakeFetch(input, init = {}) {
+  const url = urlOf(input);
+  const parsed = new URL(url, ORIGIN);
+  if (hangPath && parsed.pathname.includes(hangPath)) {
+    return new Promise((_, reject) => {
+      if (init.signal) init.signal.addEventListener("abort", () => reject(new Error("aborted")), { once: true });
+    });
+  }
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      if (init.signal) init.signal.addEventListener("abort", () => reject(new Error("aborted")), { once: true });
+      const body = fileBody(url);
+      const isAsset = parsed.pathname.includes("/assets/");
+      if (isAsset && failPath && parsed.pathname.includes(failPath) && failOnce) {
+        failOnce = false;
+        reject(new Error("injected network failure: " + failPath));
+        return;
+      }
+      if (isAsset && corruptPath && parsed.pathname.includes(corruptPath)) {
+        resolve(basic(new Uint8Array([1, 2, 3]), {
+          status: 200, headers: { "Content-Type": contentType(parsed.pathname) }
+        }));
+        return;
+      }
+      resolve(basic(body, { status: 200, headers: { "Content-Type": contentType(parsed.pathname) } }));
+    }, 0);
+    if (init.signal) init.signal.addEventListener("abort", () => { clearTimeout(timer); reject(new Error("aborted")); }, { once: true });
+  });
+}
+
+class MemoryCache {
+  constructor(name) { this.name = name; this.entries = new Map(); }
+  async match(request) {
+    const found = this.entries.get(urlOf(request));
+    return found ? found.clone() : undefined;
+  }
+  async put(request, response) { this.entries.set(urlOf(request), response.clone()); }
+  async delete(request) { return this.entries.delete(urlOf(request)); }
+  async keys() { return [...this.entries.keys()].map((url) => new Request(url)); }
+}
+class MemoryCaches {
+  constructor() { this.map = new Map(); }
+  async open(name) {
+    if (!this.map.has(name)) this.map.set(name, new MemoryCache(name));
+    return this.map.get(name);
+  }
+  async keys() { return [...this.map.keys()]; }
+  async delete(name) { return this.map.delete(name); }
+}
+const caches = new MemoryCaches();
+const clients = { matchAll: async () => [] };
+const pending = [];
+const messages = [];
+const sandbox = {
+  self: {
+    location: { href: ORIGIN + "/sw.js" },
+    addEventListener(type, handler) { (this.listeners[type] ||= []).push(handler); },
+    listeners: {},
+    skipWaiting: async () => {},
+    clients
+  },
+  caches, fetch: fakeFetch, crypto: { subtle: crypto.webcrypto.subtle },
+  Request, Response, Headers, AbortController, URL, TextDecoder, TextEncoder,
+  setTimeout, clearTimeout, console, Error, JSON, Date, Number, String, Array, Set, Object, Promise
+};
+vm.createContext(sandbox);
+vm.runInContext(fs.readFileSync(path.join(ROOT, "sw.js"), "utf8"), sandbox, { filename: "sw.js" });
+
+async function dispatch(type, data = {}) {
+  const handlers = sandbox.self.listeners[type] || [];
+  for (const handler of handlers) {
+    const event = {
+      data,
+      request: data.request,
+      source: { postMessage: (message) => messages.push(message) },
+      waitUntil(promise) { pending.push(promise); },
+      respondWith(promise) { pending.push(promise); }
+    };
+    handler(event);
+  }
+  await drain();
+}
+async function drain() {
+  for (let i = 0; i < 12; i++) {
+    const batch = pending.splice(0);
+    if (!batch.length) return;
+    await Promise.allSettled(batch);
+    await delay(0);
+  }
+}
+async function waitFor(predicate, timeout = 8000) {
+  const started = Date.now();
+  while (Date.now() - started < timeout) {
+    await dispatch("message", { type: "atlas:offline-status" });
+    const status = messages.filter((m) => m && m.type === "atlas:offline-status").at(-1);
+    if (status && predicate(status)) return status;
+    await delay(50);
+  }
+  throw new Error("timeout waiting for offline status: " + JSON.stringify(statusOf()));
+}
+function record(name, pass, detail) {
+  results.checks.push({ name, pass, detail });
+}
+function statusOf() {
+  return messages.filter((m) => m && m.type === "atlas:offline-status").at(-1);
+}
+
+// Seed an old cache generation as if a legacy browser profile were upgraded.
+const old = await caches.open("map-v13");
+await old.put(ORIGIN + "/index.html", new Response("legacy"));
+const prevBuild = String(Math.max(14, Number(BUILD) - 1));
+const legacy = await caches.open("atlas-assets-v" + prevBuild);
+await legacy.put(new URL("./offline-ready?v=" + prevBuild, ORIGIN).href, new Response("{}"));
+
+await dispatch("install");
+const shellNames = await caches.keys();
+record("install populates shell without leaving stage", shellNames.includes("atlas-shell-v" + BUILD) && !shellNames.includes("atlas-shell-stage-v" + BUILD), { build: BUILD, cacheKeys: shellNames });
+
+failPath = "assets/peaks/koktobe.webp";
+failOnce = true;
+await dispatch("message", { type: "atlas:prepare-offline" });
+const failed = await waitFor((s) => s.status === "error");
+record("interrupted pack reports error and keeps old generation", failed.status === "error" && failed.ready === false && (await caches.keys()).includes("map-v13"), {
+  status: failed.status, ready: failed.ready, error: failed.error,
+  cacheKeys: await caches.keys()
+});
+
+failPath = null;
+await dispatch("message", { type: "atlas:retry-offline" });
+const ready = await waitFor((s) => s.status === "ready" && s.ready === true);
+const activeCache = await caches.open(ready.activeCache);
+record("retry verifies all files and removes old generations", ready.ready && ready.files === manifest.files.length &&
+  (await activeCache.keys()).length === manifest.files.length + 1 &&
+  !(await caches.keys()).includes("map-v13") && !(await caches.keys()).includes("atlas-assets-v" + prevBuild), {
+    ready: ready.ready, files: ready.files, activeCache: ready.activeCache, cacheKeys: await caches.keys()
+  });
+
+// A failed rebuild must not contradict an already verified cache.
+failPath = "assets/peaks/koktobe.webp";
+failOnce = true;
+await dispatch("message", { type: "atlas:verify-offline" });
+const stillReady = await waitFor((s) => s.status === "error");
+record("failed rebuild preserves ready=true", stillReady.ready === true && stillReady.status === "error", {
+  status: stillReady.status, ready: stillReady.ready, error: stillReady.error
+});
+
+// Corrupt bytes served with HTTP 200 must be rejected by SHA-256 verification.
+failPath = null;
+failOnce = false;
+corruptPath = "assets/peaks/kz-46.webp";
+await dispatch("message", { type: "atlas:retry-offline" });
+const corrupt = await waitFor((s) => s.status === "error");
+record("corrupt HTTP 200 asset is rejected", corrupt.status === "error" &&
+  (/SHA-256|Неверный размер/.test(String(corrupt.error))), {
+  error: corrupt.error
+});
+corruptPath = null;
+await dispatch("message", { type: "atlas:retry-offline" });
+await waitFor((s) => s.status === "ready" && s.ready === true);
+
+// A hung request is bounded by the worker timeout; previous cache remains ready.
+hangPath = "assets-manifest.json";
+const timeoutStart = Date.now();
+await dispatch("message", { type: "atlas:verify-offline" });
+const timedOut = await waitFor((s) => s.status === "error", 20000);
+record("hung manifest is bounded by timeout", timedOut.status === "error" && timedOut.ready === true &&
+  Date.now() - timeoutStart >= 14000 && Date.now() - timeoutStart < 20000, {
+    elapsedMs: Date.now() - timeoutStart, error: timedOut.error
+  });
+hangPath = null;
+
+results.summary = {
+  total: results.checks.length,
+  passed: results.checks.filter((check) => check.pass).length,
+  allPassed: results.checks.every((check) => check.pass)
+};
+if (RESULTS_DIR) {
+  fs.mkdirSync(RESULTS_DIR, { recursive: true });
+  fs.writeFileSync(path.join(RESULTS_DIR, "sw-node-raw.json"), JSON.stringify(results, null, 2) + "\n");
+}
+console.log(JSON.stringify(results.summary));
+for (const check of results.checks) console.log((check.pass ? "PASS " : "FAIL ") + check.name);
+if (!results.summary.allPassed) process.exitCode = 1;

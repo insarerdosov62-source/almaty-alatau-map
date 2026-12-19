@@ -1,0 +1,3099 @@
+{
+  "schema": "alatau-reconciliation/2",
+  "packId": "mf-a5e15a505fc2",
+  "generatedFrom": {
+    "atlasCount": 149,
+    "osmCatalogCount": 1168,
+    "nonSuppressedOsmCount": 1031,
+    "totalUnifiedCount": 1180,
+    "packManifestSha256": "c1eca49fe63d1cef7730aa7374d320b7709d8c3009518cd7dc488748615bc373",
+    "bucketCounts": {
+      "G": 6,
+      "A": 48,
+      "B": 60,
+      "D": 5,
+      "H": 6,
+      "C": 11,
+      "E": 2,
+      "F": 1,
+      "I": 10
+    },
+    "stats": {
+      "sourceElevationCount": 274,
+      "demEstimatedCount": 906,
+      "missingElevationCount": 0,
+      "summitLocationsExistingCount": 48,
+      "adoptedOsmCoordsCount": 79,
+      "unresolvedDiscrepancyCount": 7,
+      "suppressedOsmDuplicatesCount": 137
+    }
+  },
+  "links": [
+    {
+      "atlasId": "talgar",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/3644612994",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 155.3,
+      "uncertainty": null,
+      "coord": {
+        "lat": 43.1186324,
+        "lon": 77.339875
+      },
+      "referenceCoord": {
+        "lat": 43.11778,
+        "lon": 77.34139,
+        "source": "atlas"
+      },
+      "evidence": "Global Alatau DEM max (4961m) is 19m from OSM node (4957m) vs 136m from legacy Atlas coords (4949m)."
+    },
+    {
+      "atlasId": "nursultan",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226818",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "big-almaty",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740533443",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "furmanov",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3718134916",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "pioneer",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683135",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "partisan",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960827",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0530708,
+        "lon": 77.1127427
+      },
+      "referenceCoord": {
+        "lat": 43.053181,
+        "lon": 77.112849,
+        "source": "atlas"
+      },
+      "distM": 15,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "manshuk",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226771",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "bao",
+      "bucket": "D",
+      "osmFeatureId": "osm:relation/3427772",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 207.2,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "lake6",
+      "bucket": "D",
+      "osmFeatureId": "osm:way/229195776",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 81.2,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "falls",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1843570839",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1723059,
+        "lon": 77.1140067
+      },
+      "referenceCoord": {
+        "lat": 43.17187,
+        "lon": 77.11351,
+        "source": "atlas"
+      },
+      "distM": 63.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-72",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683137",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-73",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740532560",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0830625,
+        "lon": 77.102151
+      },
+      "referenceCoord": {
+        "lat": 43.083004,
+        "lon": 77.102394,
+        "source": "atlas"
+      },
+      "distM": 20.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-75",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3218551692",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-76",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740532589",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0810293,
+        "lon": 77.1078503
+      },
+      "referenceCoord": {
+        "lat": 43.081644,
+        "lon": 77.107694,
+        "source": "atlas"
+      },
+      "distM": 69.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-77",
+      "bucket": "H",
+      "osmFeatureId": "osm:node/1740532426",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0806696,
+        "lon": 77.1098731
+      },
+      "referenceCoord": {
+        "lat": 43.079932,
+        "lon": 77.112804,
+        "source": "atlas"
+      },
+      "distM": 251.8,
+      "evidence": "Atlas pin sat at 4099m on peak ridge; OSM pass 1740532426 sits in saddle at 3959m matching 4000m pass.",
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-78",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683133",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-79",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3218548192",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-80",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740532502",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0828106,
+        "lon": 77.1202446
+      },
+      "referenceCoord": {
+        "lat": 43.08281,
+        "lon": 77.11948,
+        "source": "atlas"
+      },
+      "distM": 62.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-82",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226840",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0901756,
+        "lon": 77.1187033
+      },
+      "referenceCoord": {
+        "lat": 43.089809,
+        "lon": 77.118761,
+        "source": "atlas"
+      },
+      "distM": 41,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-83",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/13068274736",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-84",
+      "bucket": "H",
+      "osmFeatureId": "osm:node/1740226828",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0865566,
+        "lon": 77.1233744
+      },
+      "referenceCoord": {
+        "lat": 43.089699,
+        "lon": 77.131641,
+        "source": "atlas"
+      },
+      "distM": 756.8,
+      "evidence": "Atlas pin sat at 3844m near Lastochkino Gnezdo; OSM pass 1740226828 sits on ridge saddle at 4131m matching 4250m pass.",
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-85",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960825",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0797175,
+        "lon": 77.1268789
+      },
+      "referenceCoord": {
+        "lat": 43.07965,
+        "lon": 77.126789,
+        "source": "atlas"
+      },
+      "distM": 10.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-86",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/1740226787",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 212.6,
+      "uncertainty": "position_discrepancy"
+    },
+    {
+      "atlasId": "kz-87",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960824",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.078338,
+        "lon": 77.1148376
+      },
+      "referenceCoord": {
+        "lat": 43.077738,
+        "lon": 77.114939,
+        "source": "atlas"
+      },
+      "distM": 67.2,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-92",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/5578960828",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-93",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740532510",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0670318,
+        "lon": 77.1101113
+      },
+      "referenceCoord": {
+        "lat": 43.067079,
+        "lon": 77.109939,
+        "source": "atlas"
+      },
+      "distM": 15,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-94",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/7074246000",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-96",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226674",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-97",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/2378193266",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0542561,
+        "lon": 77.1122772
+      },
+      "referenceCoord": {
+        "lat": 43.05429,
+        "lon": 77.112289,
+        "source": "atlas"
+      },
+      "distM": 3.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-45",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/12201345915",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1130942,
+        "lon": 77.1112227
+      },
+      "referenceCoord": {
+        "lat": 43.113602,
+        "lon": 77.11116,
+        "source": "atlas"
+      },
+      "distM": 56.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-46",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226659",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-50",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226770",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-54",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740227003",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-55",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3716650402",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-57",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/3932239733",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1815368,
+        "lon": 77.114018
+      },
+      "referenceCoord": {
+        "lat": 43.181603,
+        "lon": 77.114212,
+        "source": "atlas"
+      },
+      "distM": 17.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-61",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/2491877191",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1564207,
+        "lon": 77.1307953
+      },
+      "referenceCoord": {
+        "lat": 43.156391,
+        "lon": 77.129999,
+        "source": "atlas"
+      },
+      "distM": 64.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-63",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683190",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-65",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683177",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-105",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1012904497",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.026557,
+        "lon": 77.0846591
+      },
+      "referenceCoord": {
+        "lat": 43.026581,
+        "lon": 77.08467,
+        "source": "atlas"
+      },
+      "distM": 2.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-108",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226607",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-113",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226746",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0711056,
+        "lon": 77.2380262
+      },
+      "referenceCoord": {
+        "lat": 43.070939,
+        "lon": 77.238709,
+        "source": "atlas"
+      },
+      "distM": 58.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-124",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/2386065724",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1126809,
+        "lon": 77.2393797
+      },
+      "referenceCoord": {
+        "lat": 43.112497,
+        "lon": 77.239122,
+        "source": "atlas"
+      },
+      "distM": 29.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-125",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/5578960832",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1288704,
+        "lon": 77.2667077
+      },
+      "referenceCoord": {
+        "lat": 43.128277,
+        "lon": 77.26685,
+        "source": "atlas"
+      },
+      "distM": 66.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-127",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/12139294969",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0675827,
+        "lon": 77.2829492
+      },
+      "referenceCoord": {
+        "lat": 43.067665,
+        "lon": 77.283325,
+        "source": "atlas"
+      },
+      "distM": 32,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-130",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/5578960855",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1274045,
+        "lon": 77.3425702
+      },
+      "referenceCoord": {
+        "lat": 43.127471,
+        "lon": 77.344249,
+        "source": "atlas"
+      },
+      "distM": 136.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-133",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960869",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0998813,
+        "lon": 77.3189653
+      },
+      "referenceCoord": {
+        "lat": 43.10055,
+        "lon": 77.318639,
+        "source": "atlas"
+      },
+      "distM": 78.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-141",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960590",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0582516,
+        "lon": 77.3265227
+      },
+      "referenceCoord": {
+        "lat": 43.0576,
+        "lon": 77.326391,
+        "source": "atlas"
+      },
+      "distM": 73.2,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-146",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960587",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0379207,
+        "lon": 77.2532071
+      },
+      "referenceCoord": {
+        "lat": 43.037866,
+        "lon": 77.253188,
+        "source": "atlas"
+      },
+      "distM": 6.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-147",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226514",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0239152,
+        "lon": 77.2209636
+      },
+      "referenceCoord": {
+        "lat": 43.024102,
+        "lon": 77.220755,
+        "source": "atlas"
+      },
+      "distM": 26.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-149",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/1740226422",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 157.9,
+      "uncertainty": "position_discrepancy"
+    },
+    {
+      "atlasId": "kz-151",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226389",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.995577,
+        "lon": 77.2068127
+      },
+      "referenceCoord": {
+        "lat": 42.996181,
+        "lon": 77.206579,
+        "source": "atlas"
+      },
+      "distM": 69.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-156",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/3659917475",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 195.5,
+      "uncertainty": "position_discrepancy"
+    },
+    {
+      "atlasId": "kz-157",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/1740532526",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 252.9,
+      "uncertainty": null,
+      "coord": {
+        "lat": 42.966651,
+        "lon": 77.0143157
+      },
+      "referenceCoord": {
+        "lat": 42.964965,
+        "lon": 77.012229,
+        "source": "atlas"
+      },
+      "evidence": "OSM pass node sits on cross-border pass saddle (DEM 3507m vs stated 3520m)."
+    },
+    {
+      "atlasId": "kz-158",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/1740532433",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9835054,
+        "lon": 77.0845439
+      },
+      "referenceCoord": {
+        "lat": 42.984189,
+        "lon": 77.085346,
+        "source": "atlas"
+      },
+      "distM": 100.2,
+      "uncertainty": null,
+      "extraAliases": [
+        "Городецкого",
+        "Перевал Городецкого"
+      ]
+    },
+    {
+      "atlasId": "kz-160",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226467",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-162",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740532414",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0019822,
+        "lon": 76.9450561
+      },
+      "referenceCoord": {
+        "lat": 43.001234,
+        "lon": 76.946247,
+        "source": "atlas"
+      },
+      "distM": 127.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-163",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740533250",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-166",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/1740532438",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0416577,
+        "lon": 76.9443038
+      },
+      "referenceCoord": {
+        "lat": 43.041459,
+        "lon": 76.944501,
+        "source": "atlas"
+      },
+      "distM": 27.3,
+      "uncertainty": null,
+      "extraAliases": [
+        "Жосалыкезен",
+        "Жосалы-Кезень"
+      ]
+    },
+    {
+      "atlasId": "kz-167",
+      "bucket": "G",
+      "osmFeatureId": "osm:node/3152613310",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 254.8,
+      "uncertainty": null,
+      "coord": {
+        "lat": 43.0194777,
+        "lon": 76.876153
+      },
+      "referenceCoord": {
+        "lat": 43.017199,
+        "lon": 76.876488,
+        "source": "atlas"
+      },
+      "evidence": "OSM pass DEM (3824m) matches stated 3830m within 6m vs 3861m at Atlas coords."
+    },
+    {
+      "atlasId": "kz-168",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960864",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9669207,
+        "lon": 76.9153806
+      },
+      "referenceCoord": {
+        "lat": 42.967006,
+        "lon": 76.916034,
+        "source": "atlas"
+      },
+      "distM": 54.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-171",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/3634724219",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0038652,
+        "lon": 76.8396786
+      },
+      "referenceCoord": {
+        "lat": 43.003855,
+        "lon": 76.840814,
+        "source": "atlas"
+      },
+      "distM": 92.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-173",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/2147913001",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9684267,
+        "lon": 76.8348347
+      },
+      "referenceCoord": {
+        "lat": 42.969118,
+        "lon": 76.835375,
+        "source": "atlas"
+      },
+      "distM": 88.6,
+      "uncertainty": null,
+      "extraAliases": [
+        "Лунина Южный"
+      ]
+    },
+    {
+      "atlasId": "kz-174",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/3634724220",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9951084,
+        "lon": 76.8171203
+      },
+      "referenceCoord": {
+        "lat": 42.994494,
+        "lon": 76.817619,
+        "source": "atlas"
+      },
+      "distM": 79.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-177",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/5578960857",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9399544,
+        "lon": 76.7518042
+      },
+      "referenceCoord": {
+        "lat": 42.940151,
+        "lon": 76.752087,
+        "source": "atlas"
+      },
+      "distM": 31.8,
+      "uncertainty": null,
+      "extraAliases": [
+        "Коккельбель"
+      ]
+    },
+    {
+      "atlasId": "kz-179",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960601",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1498333,
+        "lon": 77.3544
+      },
+      "referenceCoord": {
+        "lat": 43.14983,
+        "lon": 77.354404,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kz-181",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/5578960597",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1638599,
+        "lon": 77.354624
+      },
+      "referenceCoord": {
+        "lat": 43.163941,
+        "lon": 77.354897,
+        "source": "atlas"
+      },
+      "distM": 24,
+      "uncertainty": null,
+      "extraAliases": [
+        "Тыс"
+      ]
+    },
+    {
+      "atlasId": "kz-182",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960600",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1857713,
+        "lon": 77.3323564
+      },
+      "referenceCoord": {
+        "lat": 43.185771,
+        "lon": 77.332731,
+        "source": "atlas"
+      },
+      "distM": 30.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "koktobe",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/12985379969",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "bou",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/6639901689",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kar",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/4419252074",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kam",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3600642403",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "karn",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740533123",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "sov",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1012904503",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "khr",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/6603539880",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "kask",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/4419252075",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "volchya",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/4419252073",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "mokh",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3721026502",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "pogreb",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226575",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "frunze",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3644612933",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "titovlake",
+      "bucket": "D",
+      "osmFeatureId": "osm:relation/17217831",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 228.2,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "13bis",
+      "bucket": "D",
+      "osmFeatureId": "osm:way/1064801874",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 33.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-1517992",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/3218517961",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-1518150",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1012904491",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0797564,
+        "lon": 77.0572131
+      },
+      "referenceCoord": {
+        "lat": 43.07976,
+        "lon": 77.05721,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-1518173",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1012904499",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1026764,
+        "lon": 77.2284072
+      },
+      "referenceCoord": {
+        "lat": 43.10268,
+        "lon": 77.22841,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-1526968",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/2111166636",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-8238756",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226196",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.947315,
+        "lon": 77.034193
+      },
+      "referenceCoord": {
+        "lat": 42.94732,
+        "lon": 77.03419,
+        "source": "atlas"
+      },
+      "distM": 0.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163946",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960873",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 42.9963046,
+        "lon": 77.2117639
+      },
+      "referenceCoord": {
+        "lat": 42.9963,
+        "lon": 77.21176,
+        "source": "atlas"
+      },
+      "distM": 0.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163952",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740256957",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0533142,
+        "lon": 77.3465781
+      },
+      "referenceCoord": {
+        "lat": 43.05331,
+        "lon": 77.34658,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163953",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/7707491587",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0936911,
+        "lon": 77.3537795
+      },
+      "referenceCoord": {
+        "lat": 43.09369,
+        "lon": 77.35378,
+        "source": "atlas"
+      },
+      "distM": 0.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163955",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226974",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163956",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11592048851",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1491906,
+        "lon": 77.2537633
+      },
+      "referenceCoord": {
+        "lat": 43.14894,
+        "lon": 77.25405,
+        "source": "atlas"
+      },
+      "distM": 36.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163984",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226508",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.023964,
+        "lon": 77.1925462
+      },
+      "referenceCoord": {
+        "lat": 43.02396,
+        "lon": 77.19255,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163986",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960846",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1108056,
+        "lon": 77.3324561
+      },
+      "referenceCoord": {
+        "lat": 43.11081,
+        "lon": 77.33246,
+        "source": "atlas"
+      },
+      "distM": 0.6,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-12163987",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226445",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608981",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740257175",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0872687,
+        "lon": 77.3305372
+      },
+      "referenceCoord": {
+        "lat": 43.08727,
+        "lon": 77.33054,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608982",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960607",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.096773,
+        "lon": 77.3123609
+      },
+      "referenceCoord": {
+        "lat": 43.09677,
+        "lon": 77.31236,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608986",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/5578960608",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608987",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740256972",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608989",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740257035",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0668834,
+        "lon": 77.3529952
+      },
+      "referenceCoord": {
+        "lat": 43.06688,
+        "lon": 77.353,
+        "source": "atlas"
+      },
+      "distM": 0.5,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13608990",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/5578960862",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1290517,
+        "lon": 77.3844432
+      },
+      "referenceCoord": {
+        "lat": 43.12905,
+        "lon": 77.38444,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609011",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683182",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609141",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226458",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0107663,
+        "lon": 77.2348815
+      },
+      "referenceCoord": {
+        "lat": 43.01077,
+        "lon": 77.23488,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609144",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740226595",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0370625,
+        "lon": 77.0882817
+      },
+      "referenceCoord": {
+        "lat": 43.03706,
+        "lon": 77.08828,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609220",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/3644613040",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1707782,
+        "lon": 77.3502839
+      },
+      "referenceCoord": {
+        "lat": 43.17078,
+        "lon": 77.35028,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609223",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/3644613018",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.153579,
+        "lon": 77.3537431
+      },
+      "referenceCoord": {
+        "lat": 43.15358,
+        "lon": 77.35374,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609224",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/8934455301",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1434634,
+        "lon": 77.3349775
+      },
+      "referenceCoord": {
+        "lat": 43.14346,
+        "lon": 77.33498,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609233",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/7653467459",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.105728,
+        "lon": 77.2972654
+      },
+      "referenceCoord": {
+        "lat": 43.10573,
+        "lon": 77.29727,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609235",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11591936697",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0719023,
+        "lon": 77.2739329
+      },
+      "referenceCoord": {
+        "lat": 43.0719,
+        "lon": 77.27393,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609243",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226720",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609247",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226909",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609248",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11592007117",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0960862,
+        "lon": 77.2559015
+      },
+      "referenceCoord": {
+        "lat": 43.09609,
+        "lon": 77.2559,
+        "source": "atlas"
+      },
+      "distM": 0.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609249",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/2386065538",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609252",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740227029",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1223354,
+        "lon": 77.2605451
+      },
+      "referenceCoord": {
+        "lat": 43.12234,
+        "lon": 77.26055,
+        "source": "atlas"
+      },
+      "distM": 0.7,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "gn-13609255",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/1740227223",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1661277,
+        "lon": 77.2499615
+      },
+      "referenceCoord": {
+        "lat": 43.16613,
+        "lon": 77.24996,
+        "source": "atlas"
+      },
+      "distM": 0.3,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "ozerny-peak",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/2147913196",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "shkolnik",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1738683153",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-0",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/11247553596",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0611487,
+        "lon": 77.0828794
+      },
+      "referenceCoord": {
+        "lat": 43.0611667,
+        "lon": 77.0824917,
+        "source": "atlas"
+      },
+      "distM": 31.7,
+      "uncertainty": null,
+      "extraAliases": [
+        "Хижина Туйыксу",
+        "Туйыксу"
+      ]
+    },
+    {
+      "atlasId": "refuge-1",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/9892863378",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0912752,
+        "lon": 77.0489395
+      },
+      "referenceCoord": {
+        "lat": 43.0913361,
+        "lon": 77.0494444,
+        "source": "atlas"
+      },
+      "distM": 41.7,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-2",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/10016051515",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0129911,
+        "lon": 76.9128964
+      },
+      "referenceCoord": {
+        "lat": 43.0130139,
+        "lon": 76.9127889,
+        "source": "atlas"
+      },
+      "distM": 9.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-3",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/11149348771",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0670535,
+        "lon": 77.0011621
+      },
+      "referenceCoord": {
+        "lat": 43.0669389,
+        "lon": 77.0012528,
+        "source": "atlas"
+      },
+      "distM": 14.7,
+      "uncertainty": null,
+      "extraAliases": [
+        "Хижина Шукыр",
+        "Шукыр"
+      ]
+    },
+    {
+      "atlasId": "refuge-4",
+      "bucket": "E",
+      "osmFeatureId": "osm:node/10016058824",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 270.4,
+      "uncertainty": null,
+      "coord": {
+        "lat": 43.0405726,
+        "lon": 77.1559602
+      },
+      "referenceCoord": {
+        "lat": 43.0424611,
+        "lon": 77.1580556,
+        "source": "mchs"
+      },
+      "evidence": "Curated track endpoint in summit-tracks.json matches OSM hut within 0m vs 270m MCHS list pin."
+    },
+    {
+      "atlasId": "refuge-5",
+      "bucket": "E",
+      "osmFeatureId": "osm:node/10016063867",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 313.1,
+      "uncertainty": null,
+      "coord": {
+        "lat": 43.002898,
+        "lon": 77.0187505
+      },
+      "referenceCoord": {
+        "lat": 43.0018167,
+        "lon": 77.0223056,
+        "source": "mchs"
+      },
+      "evidence": "Curated track endpoint in summit-tracks.json matches OSM hut within 55m vs 280m MCHS list pin."
+    },
+    {
+      "atlasId": "refuge-6",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11533425027",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1200036,
+        "lon": 77.2852771
+      },
+      "referenceCoord": {
+        "lat": 43.1199833,
+        "lon": 77.2853028,
+        "source": "atlas"
+      },
+      "distM": 3.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-7",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/9860370617",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1471722,
+        "lon": 77.1178356
+      },
+      "referenceCoord": {
+        "lat": 43.1471194,
+        "lon": 77.1178778,
+        "source": "atlas"
+      },
+      "distM": 6.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-8",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11471968130",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.082694,
+        "lon": 77.1644176
+      },
+      "referenceCoord": {
+        "lat": 43.0828361,
+        "lon": 77.1644472,
+        "source": "atlas"
+      },
+      "distM": 16,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-9",
+      "bucket": "C",
+      "osmFeatureId": "osm:node/12771600707",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0455409,
+        "lon": 76.9135357
+      },
+      "referenceCoord": {
+        "lat": 43.04558,
+        "lon": 76.913426,
+        "source": "atlas"
+      },
+      "distM": 9.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-10",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/11180468840",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1711719,
+        "lon": 77.1324299
+      },
+      "referenceCoord": {
+        "lat": 43.171251,
+        "lon": 77.132373,
+        "source": "atlas"
+      },
+      "distM": 9.9,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "refuge-11",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/10951183195",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1159756,
+        "lon": 77.0328766
+      },
+      "referenceCoord": {
+        "lat": 43.115967,
+        "lon": 77.033066,
+        "source": "atlas"
+      },
+      "distM": 15.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "camp-3",
+      "bucket": "B",
+      "osmFeatureId": "osm:way/1389747247",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1258677,
+        "lon": 76.9714117
+      },
+      "referenceCoord": {
+        "lat": 43.1257639,
+        "lon": 76.9714167,
+        "source": "atlas"
+      },
+      "distM": 61.8,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "camp-5",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/6638561785",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.0673679,
+        "lon": 76.9996297
+      },
+      "referenceCoord": {
+        "lat": 43.0667528,
+        "lon": 76.999675,
+        "source": "atlas"
+      },
+      "distM": 68.4,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "lake-scotland",
+      "bucket": "D",
+      "osmFeatureId": "osm:way/1064801873",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 3.1,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "turan",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740533211",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "triangle",
+      "bucket": "A",
+      "osmFeatureId": "osm:node/1740226491",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "summit_location_preserved",
+      "distM": 0,
+      "uncertainty": null
+    },
+    {
+      "atlasId": "enbek",
+      "bucket": "F",
+      "osmFeatureId": "osm:node/1740533642",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "distM": 601,
+      "uncertainty": null,
+      "coord": {
+        "lat": 43.1365752,
+        "lon": 76.9267347
+      },
+      "referenceCoord": {
+        "lat": 43.137194,
+        "lon": 76.934093,
+        "source": "2gis"
+      },
+      "evidence": "Copernicus DEM summit 1913m at 16m from OSM node (1911.7m); matches tourist 1907m vs 1842m at 2GIS pin."
+    },
+    {
+      "atlasId": "tuyuksu-black-falls",
+      "bucket": "B",
+      "osmFeatureId": "osm:node/4541761389",
+      "status": "confirmed",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "osm_verified",
+      "coord": {
+        "lat": 43.1049841,
+        "lon": 77.0694259
+      },
+      "referenceCoord": {
+        "lat": 43.10496,
+        "lon": 77.06878,
+        "source": "atlas"
+      },
+      "distM": 52.7,
+      "uncertainty": null
+    }
+  ],
+  "uncertain": [
+    {
+      "atlasId": "kz-95",
+      "bucket": "H",
+      "osmFeatureId": "osm:node/1740226696",
+      "candidateOsmFeatureId": null,
+      "status": "uncertain",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 304.3,
+      "uncertainty": "position_discrepancy",
+      "note": "G3 candidate pointed to summit kz-94; linked to OSM pass 1740226696 with Atlas coordinates preserved (DEM 3951m vs OSM 4100m)."
+    },
+    {
+      "atlasId": "kz-53",
+      "bucket": "H",
+      "osmFeatureId": null,
+      "candidateOsmFeatureId": "osm:node/11533298326",
+      "status": "uncertain",
+      "suppressOsmDuplicate": false,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 67.7,
+      "uncertainty": "identity_unverified",
+      "note": "Pre-existing routeAudit identity flag (Трапеция vs Трапеция Высокий)."
+    },
+    {
+      "atlasId": "kz-135",
+      "bucket": "H",
+      "osmFeatureId": "osm:node/5578960849",
+      "candidateOsmFeatureId": null,
+      "status": "uncertain",
+      "suppressOsmDuplicate": true,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 425.9,
+      "uncertainty": "position_discrepancy",
+      "note": "OSM pass Суровый 425.9m from Atlas coordinates; Atlas coordinates preserved."
+    },
+    {
+      "atlasId": "kz-153",
+      "bucket": "H",
+      "osmFeatureId": null,
+      "candidateOsmFeatureId": "osm:node/1740226333",
+      "status": "uncertain",
+      "suppressOsmDuplicate": false,
+      "coordinatePolicy": "atlas_preserved",
+      "distM": 891.5,
+      "uncertainty": "identity_unverified",
+      "note": "Pre-existing routeAudit identity flag; G3 candidate is pass Конституции (891.5m)."
+    }
+  ],
+  "atlasOnly": [
+    "ayusai",
+    "aksai",
+    "medeu",
+    "yunnat",
+    "camp-0",
+    "camp-1",
+    "camp-2",
+    "camp-4",
+    "camp-6",
+    "camp-7"
+  ],
+  "atlasDemElevations": {
+    "lake6": 3613,
+    "falls": 2192,
+    "ayusai": 1660,
+    "aksai": 2432,
+    "koktobe": 1114,
+    "medeu": 1710,
+    "titovlake": 3361,
+    "13bis": 3539,
+    "yunnat": 1231,
+    "ozerny-peak": 4115,
+    "refuge-0": 3415,
+    "refuge-1": 3314,
+    "refuge-2": 3071,
+    "refuge-3": 2397,
+    "refuge-4": 2966,
+    "refuge-5": 3092,
+    "refuge-6": 3015,
+    "refuge-7": 3077,
+    "refuge-8": 2643,
+    "refuge-9": 2647,
+    "refuge-10": 2743,
+    "refuge-11": 3152,
+    "camp-0": 1525,
+    "camp-1": 1858,
+    "camp-2": 1970,
+    "camp-3": 1878,
+    "camp-4": 3024,
+    "camp-5": 2388,
+    "camp-6": 2223,
+    "camp-7": 1679,
+    "lake-scotland": 3448,
+    "tuyuksu-black-falls": 2709
+  },
+  "osmDemElevations": {
+    "osm:node/11511301891": 2750,
+    "osm:node/11659583428": 3048,
+    "osm:node/12138527421": 1433,
+    "osm:node/12172686657": 2115,
+    "osm:node/12199154039": 3679,
+    "osm:node/12804560090": 3413,
+    "osm:node/12804585273": 3630,
+    "osm:node/12804607166": 3495,
+    "osm:node/12864197219": 1989,
+    "osm:node/14039010508": 3460,
+    "osm:node/14121738849": 1922,
+    "osm:node/4259268789": 1472,
+    "osm:node/6638544392": 2234,
+    "osm:node/6717722180": 2637,
+    "osm:node/7895724785": 1466,
+    "osm:node/9888790178": 2769,
+    "osm:way/1158696089": 1215,
+    "osm:way/1323202652": 2432,
+    "osm:way/1323202653": 2433,
+    "osm:way/1338001028": 1628,
+    "osm:way/1435044806": 2358,
+    "osm:way/1435069996": 2979,
+    "osm:way/1447915202": 2648,
+    "osm:way/1553910650": 3419,
+    "osm:way/255904837": 2445,
+    "osm:node/10713558763": 3346,
+    "osm:node/11515763210": 3421,
+    "osm:node/12736456817": 3425,
+    "osm:node/14321886381": 3458,
+    "osm:node/14321886399": 3472,
+    "osm:relation/17382227": 1377,
+    "osm:relation/18504506": 3020,
+    "osm:relation/19338914": 1575,
+    "osm:relation/20311611": 1391,
+    "osm:way/1083465927": 1285,
+    "osm:way/1086391884": 1187,
+    "osm:way/1093057710": 737,
+    "osm:way/255190123": 1892,
+    "osm:relation/14710761": 3885,
+    "osm:relation/14973039": 3915,
+    "osm:relation/14973040": 4106,
+    "osm:relation/14973705": 3852,
+    "osm:relation/15478242": 3993,
+    "osm:relation/15478243": 4233,
+    "osm:relation/15517603": 3749,
+    "osm:relation/16886107": 3892,
+    "osm:relation/16948812": 3799,
+    "osm:relation/16948813": 3754,
+    "osm:relation/16948814": 3839,
+    "osm:relation/16948815": 3846,
+    "osm:relation/16948817": 3744,
+    "osm:relation/16948818": 4089,
+    "osm:relation/16949038": 3860,
+    "osm:relation/16949039": 3875,
+    "osm:relation/17000955": 3819,
+    "osm:relation/17000956": 3834,
+    "osm:relation/17001058": 4095,
+    "osm:relation/17001059": 4088,
+    "osm:relation/17001061": 3748,
+    "osm:relation/17001062": 3778,
+    "osm:relation/17001132": 3879,
+    "osm:relation/17003594": 3983,
+    "osm:relation/17004810": 3838,
+    "osm:relation/17013176": 3961,
+    "osm:relation/17013178": 3661,
+    "osm:relation/17013179": 3632,
+    "osm:relation/17013339": 3777,
+    "osm:relation/17013518": 3818,
+    "osm:relation/17079249": 4101,
+    "osm:relation/17091116": 3959,
+    "osm:relation/17131423": 3877,
+    "osm:relation/17132010": 4045,
+    "osm:relation/17133432": 4088,
+    "osm:relation/17133449": 4298,
+    "osm:relation/17133503": 4144,
+    "osm:relation/17133581": 3942,
+    "osm:relation/17133615": 4203,
+    "osm:relation/17133764": 4081,
+    "osm:relation/17133765": 3985,
+    "osm:relation/17162551": 4195,
+    "osm:relation/17171638": 4149,
+    "osm:relation/17171664": 3849,
+    "osm:relation/17171673": 4021,
+    "osm:relation/17171744": 4266,
+    "osm:relation/17190167": 4134,
+    "osm:relation/17193770": 4125,
+    "osm:relation/17205297": 4276,
+    "osm:relation/17205338": 4101,
+    "osm:relation/17206483": 3837,
+    "osm:relation/17206490": 3933,
+    "osm:relation/17206497": 3886,
+    "osm:relation/17269699": 4130,
+    "osm:relation/17405824": 3724,
+    "osm:relation/17464342": 3777,
+    "osm:relation/18051645": 3859,
+    "osm:relation/18110961": 3897,
+    "osm:relation/18146561": 3711,
+    "osm:relation/18155010": 3846,
+    "osm:relation/18157532": 3795,
+    "osm:relation/18256850": 4269,
+    "osm:relation/19126443": 3737,
+    "osm:relation/19236556": 3832,
+    "osm:relation/19347161": 3682,
+    "osm:relation/19347174": 3984,
+    "osm:relation/19347175": 3881,
+    "osm:relation/19347230": 4043,
+    "osm:relation/19351242": 3957,
+    "osm:relation/19351279": 4326,
+    "osm:relation/19351293": 4093,
+    "osm:relation/19351329": 4270,
+    "osm:relation/19351358": 4279,
+    "osm:relation/19359230": 4240,
+    "osm:relation/19362028": 3929,
+    "osm:relation/19456109": 3807,
+    "osm:relation/19456195": 3715,
+    "osm:relation/19459828": 3767,
+    "osm:relation/19861906": 3747,
+    "osm:relation/19861935": 3742,
+    "osm:relation/19963301": 4051,
+    "osm:relation/19963780": 4300,
+    "osm:relation/19963929": 4642,
+    "osm:relation/19968219": 4081,
+    "osm:relation/19970838": 4026,
+    "osm:relation/19983178": 4032,
+    "osm:relation/19995681": 4282,
+    "osm:relation/20003903": 4318,
+    "osm:relation/20020612": 3879,
+    "osm:relation/20088135": 3770,
+    "osm:relation/20812013": 3707,
+    "osm:relation/21121430": 3879,
+    "osm:way/1014250198": 3926,
+    "osm:way/1014250201": 3879,
+    "osm:way/1014250203": 3906,
+    "osm:way/1014250204": 3921,
+    "osm:way/1014250208": 3815,
+    "osm:way/1014250209": 3710,
+    "osm:way/1014250212": 3875,
+    "osm:way/1015192583": 3817,
+    "osm:way/1015192586": 3936,
+    "osm:way/1015192587": 3821,
+    "osm:way/1015192591": 3981,
+    "osm:way/1015192592": 4122,
+    "osm:way/1015192593": 3957,
+    "osm:way/1015192599": 3962,
+    "osm:way/1062993470": 3709,
+    "osm:way/1103888621": 3903,
+    "osm:way/1103888627": 3944,
+    "osm:way/1105151256": 3909,
+    "osm:way/1105221015": 3875,
+    "osm:way/1105229439": 4097,
+    "osm:way/1108111516": 3837,
+    "osm:way/1108111519": 3953,
+    "osm:way/1111561783": 3931,
+    "osm:way/1166376746": 4102,
+    "osm:way/1167187309": 3763,
+    "osm:way/1234557862": 3817,
+    "osm:way/1234557863": 4155,
+    "osm:way/1234557864": 3943,
+    "osm:way/1234557865": 3968,
+    "osm:way/1234557867": 3815,
+    "osm:way/1236239375": 3836,
+    "osm:way/1236239376": 3788,
+    "osm:way/1237480108": 3622,
+    "osm:way/1238064838": 3745,
+    "osm:way/1238064839": 3683,
+    "osm:way/1238064840": 4009,
+    "osm:way/1238070988": 4179,
+    "osm:way/1238070989": 4067,
+    "osm:way/1238070993": 4042,
+    "osm:way/1238070994": 3917,
+    "osm:way/1238070998": 3848,
+    "osm:way/1238071000": 3975,
+    "osm:way/1238075837": 3642,
+    "osm:way/1238075838": 3778,
+    "osm:way/1238075839": 3513,
+    "osm:way/1238075840": 3553,
+    "osm:way/1238075841": 3740,
+    "osm:way/1238075843": 4030,
+    "osm:way/1238228170": 4055,
+    "osm:way/1238312904": 3801,
+    "osm:way/1238828342": 3692,
+    "osm:way/1238828343": 3638,
+    "osm:way/1238855711": 4106,
+    "osm:way/1238855715": 3774,
+    "osm:way/1238855716": 3918,
+    "osm:way/1238857346": 3977,
+    "osm:way/1238857347": 3996,
+    "osm:way/1238857348": 3988,
+    "osm:way/1244943792": 4083,
+    "osm:way/1244944356": 4490,
+    "osm:way/1244959008": 4306,
+    "osm:way/1244959010": 4451,
+    "osm:way/1244966194": 4333,
+    "osm:way/1244967286": 4141,
+    "osm:way/1244967291": 4165,
+    "osm:way/1244970848": 4354,
+    "osm:way/1323591658": 3873,
+    "osm:way/1414284076": 4189,
+    "osm:way/229195772": 3982,
+    "osm:way/229195774": 4121,
+    "osm:way/229250488": 3687,
+    "osm:way/229250490": 3910,
+    "osm:way/229970718": 4095,
+    "osm:way/229970720": 3785,
+    "osm:way/229970722": 3955,
+    "osm:way/230078065": 3970,
+    "osm:way/230079572": 3710,
+    "osm:way/230079577": 3849,
+    "osm:way/230623876": 3656,
+    "osm:way/230624229": 3821,
+    "osm:way/230624230": 3930,
+    "osm:way/309929054": 3820,
+    "osm:way/353840793": 3856,
+    "osm:way/354332346": 3762,
+    "osm:way/362936821": 4031,
+    "osm:way/362936823": 4026,
+    "osm:way/397772926": 3667,
+    "osm:way/397773912": 4109,
+    "osm:way/397773913": 4019,
+    "osm:way/397780040": 3841,
+    "osm:way/397780042": 3737,
+    "osm:way/397780044": 3876,
+    "osm:way/397780050": 3960,
+    "osm:way/397780052": 3693,
+    "osm:way/397780054": 3754,
+    "osm:way/819555445": 3873,
+    "osm:way/964668420": 3900,
+    "osm:way/964668421": 3859,
+    "osm:way/964668422": 3993,
+    "osm:way/964668423": 3956,
+    "osm:way/964668430": 3799,
+    "osm:way/964843260": 3781,
+    "osm:way/964843263": 3911,
+    "osm:way/964843264": 3842,
+    "osm:way/964843265": 3842,
+    "osm:way/964843270": 3882,
+    "osm:way/964843274": 4088,
+    "osm:way/964843277": 3910,
+    "osm:way/964843278": 3986,
+    "osm:way/964843280": 4164,
+    "osm:way/964843281": 3939,
+    "osm:way/964843284": 3927,
+    "osm:node/8396543025": 738,
+    "osm:way/1239563809": 1816,
+    "osm:way/1239564555": 1905,
+    "osm:node/10016062231": 3572,
+    "osm:node/12942273789": 3504,
+    "osm:node/13357181317": 2471,
+    "osm:node/14409877701": 2928,
+    "osm:node/3153996993": 3101,
+    "osm:way/1251187447": 3400,
+    "osm:way/1342073243": 2934,
+    "osm:way/1064801872": 3658,
+    "osm:way/1064846059": 3585,
+    "osm:way/1081389140": 3717,
+    "osm:way/1081389141": 3721,
+    "osm:way/1086496066": 3087,
+    "osm:way/1092016933": 3349,
+    "osm:way/1234310014": 3778,
+    "osm:way/1263183342": 3442,
+    "osm:way/1305769258": 2152,
+    "osm:way/1328188170": 2250,
+    "osm:way/1389756013": 2100,
+    "osm:way/208488825": 774,
+    "osm:way/218877634": 715,
+    "osm:way/229970713": 3469,
+    "osm:way/230623875": 3503,
+    "osm:way/23650852": 738,
+    "osm:way/339423133": 3444,
+    "osm:way/369992548": 3394,
+    "osm:way/369992553": 3722,
+    "osm:way/392307474": 3520,
+    "osm:way/925497868": 3520,
+    "osm:node/1738489019": 4428,
+    "osm:node/10033153302": 3377,
+    "osm:node/10050315905": 3058,
+    "osm:node/10116984161": 3363,
+    "osm:node/1012904493": 3219,
+    "osm:node/1012904500": 3703,
+    "osm:node/10139570212": 4029,
+    "osm:node/11179397937": 3606,
+    "osm:node/11215487990": 4136,
+    "osm:node/11445879165": 3427,
+    "osm:node/11459211895": 3682,
+    "osm:node/11459254138": 4352,
+    "osm:node/11502489736": 4017,
+    "osm:node/11502785043": 4178,
+    "osm:node/11509001207": 4068,
+    "osm:node/11509016649": 4274,
+    "osm:node/11533298326": 3276,
+    "osm:node/11549261923": 3942,
+    "osm:node/11607964627": 4244,
+    "osm:node/11652441007": 3999,
+    "osm:node/11659592110": 2501,
+    "osm:node/12142212342": 4085,
+    "osm:node/12245853914": 4131,
+    "osm:node/12247787691": 3997,
+    "osm:node/12281474863": 3284,
+    "osm:node/12299611025": 3606,
+    "osm:node/12833852226": 3583,
+    "osm:node/12942439601": 4216,
+    "osm:node/13011654098": 3737,
+    "osm:node/13479042082": 4479,
+    "osm:node/13479514204": 3912,
+    "osm:node/13545730159": 4323,
+    "osm:node/13953948829": 3787,
+    "osm:node/1729377189": 4277,
+    "osm:node/1738683138": 3875,
+    "osm:node/1738683147": 3553,
+    "osm:node/1740226122": 4083,
+    "osm:node/1740226169": 4130,
+    "osm:node/1740226178": 4160,
+    "osm:node/1740226276": 4075,
+    "osm:node/1740226283": 4240,
+    "osm:node/1740226285": 4235,
+    "osm:node/1740226306": 4297,
+    "osm:node/1740226316": 4181,
+    "osm:node/1740226327": 4136,
+    "osm:node/1740226333": 4404,
+    "osm:node/1740226339": 4252,
+    "osm:node/1740226367": 4087,
+    "osm:node/1740226369": 4190,
+    "osm:node/1740226424": 4043,
+    "osm:node/1740226451": 4295,
+    "osm:node/1740226463": 4131,
+    "osm:node/1740226488": 3611,
+    "osm:node/1740226496": 4203,
+    "osm:node/1740226548": 3904,
+    "osm:node/1740226580": 4058,
+    "osm:node/1740226592": 4075,
+    "osm:node/1740226625": 4116,
+    "osm:node/1740226626": 4003,
+    "osm:node/1740226637": 4120,
+    "osm:node/1740226644": 4024,
+    "osm:node/1740226739": 4026,
+    "osm:node/1740226757": 4080,
+    "osm:node/1740226773": 4407,
+    "osm:node/1740226816": 4125,
+    "osm:node/1740226944": 3135,
+    "osm:node/1740227053": 2738,
+    "osm:node/1740257022": 4435,
+    "osm:node/1740257066": 4466,
+    "osm:node/1740257126": 4439,
+    "osm:node/1740257154": 4455,
+    "osm:node/1740532447": 4438,
+    "osm:node/1740532454": 4427,
+    "osm:node/1740532459": 4127,
+    "osm:node/1740532467": 4217,
+    "osm:node/1740532514": 3809,
+    "osm:node/1740532516": 4090,
+    "osm:node/1740532521": 4164,
+    "osm:node/1740532534": 4337,
+    "osm:node/1740532565": 4263,
+    "osm:node/1740532572": 4157,
+    "osm:node/1740532578": 4043,
+    "osm:node/1740532583": 4084,
+    "osm:node/1740532587": 4292,
+    "osm:node/1740532590": 4288,
+    "osm:node/1740532603": 3847,
+    "osm:node/1740532608": 3874,
+    "osm:node/1740532613": 4031,
+    "osm:node/1740533862": 3889,
+    "osm:node/2147912695": 4031,
+    "osm:node/2147912866": 4017,
+    "osm:node/2147912868": 3976,
+    "osm:node/2147913045": 3595,
+    "osm:node/3172609693": 3569,
+    "osm:node/3172609694": 4037,
+    "osm:node/3634473424": 4054,
+    "osm:node/3644612893": 4209,
+    "osm:node/3657887942": 4065,
+    "osm:node/3660079911": 4329,
+    "osm:node/3666529956": 3458,
+    "osm:node/3666529982": 2518,
+    "osm:node/3666531163": 3823,
+    "osm:node/3666531165": 3898,
+    "osm:node/3904902255": 2058,
+    "osm:node/3949882053": 2892,
+    "osm:node/4419252072": 2136,
+    "osm:node/4419252076": 2578,
+    "osm:node/5578960560": 4454,
+    "osm:node/5578960561": 4323,
+    "osm:node/5578960586": 4151,
+    "osm:node/5578960588": 4433,
+    "osm:node/5578960589": 4530,
+    "osm:node/5578960595": 3421,
+    "osm:node/5578960599": 4102,
+    "osm:node/5578960602": 3909,
+    "osm:node/5578960603": 3845,
+    "osm:node/5578960605": 3785,
+    "osm:node/5578960821": 2757,
+    "osm:node/5578960823": 3743,
+    "osm:node/5578960831": 3711,
+    "osm:node/5578960833": 3587,
+    "osm:node/5578960834": 3797,
+    "osm:node/5578960835": 3834,
+    "osm:node/5578960836": 4206,
+    "osm:node/5578960837": 3760,
+    "osm:node/5578960840": 3935,
+    "osm:node/5578960842": 3894,
+    "osm:node/5578960843": 4024,
+    "osm:node/5578960845": 4342,
+    "osm:node/5578960847": 4913,
+    "osm:node/5578960848": 4913,
+    "osm:node/5578960850": 4393,
+    "osm:node/5578960852": 4236,
+    "osm:node/5578960853": 4114,
+    "osm:node/5578960854": 4504,
+    "osm:node/5578960856": 4352,
+    "osm:node/5578960858": 4341,
+    "osm:node/5578960859": 4370,
+    "osm:node/5578960860": 4499,
+    "osm:node/5578960861": 4518,
+    "osm:node/5578960863": 4264,
+    "osm:node/5578960867": 4374,
+    "osm:node/7074246030": 3400,
+    "osm:node/7896517785": 2311,
+    "osm:node/8283952007": 2254,
+    "osm:node/8283952117": 2055,
+    "osm:node/8932389789": 3457,
+    "osm:node/9778892433": 2782,
+    "osm:node/9778892434": 4029,
+    "osm:node/9778892435": 3922,
+    "osm:node/9778892437": 4075,
+    "osm:node/9778892438": 4048,
+    "osm:node/9778892439": 4048,
+    "osm:node/9778892440": 3865,
+    "osm:node/9846046436": 3474,
+    "osm:node/9864191277": 2334,
+    "osm:relation/17950167": 3273,
+    "osm:relation/20688891": 3787,
+    "osm:relation/21255164": 1883,
+    "osm:node/13690578478": 2391,
+    "osm:node/13690633205": 1722,
+    "osm:relation/18227205": 757,
+    "osm:way/1160988852": 1087,
+    "osm:way/1295602120": 875,
+    "osm:way/1582342335": 942,
+    "osm:node/10117897318": 2123,
+    "osm:node/10185067717": 2956,
+    "osm:node/10754133525": 1676,
+    "osm:node/11149348767": 2388,
+    "osm:node/11149348768": 2390,
+    "osm:node/11149348770": 2446,
+    "osm:node/11200414716": 3333,
+    "osm:node/11200425469": 3406,
+    "osm:node/11215700366": 3031,
+    "osm:node/11215700367": 3028,
+    "osm:node/11215700371": 3027,
+    "osm:node/11221521092": 2238,
+    "osm:node/11497372645": 2267,
+    "osm:node/11618693004": 1492,
+    "osm:node/11618693005": 1490,
+    "osm:node/11618693006": 1487,
+    "osm:node/11794957247": 1946,
+    "osm:node/11794957249": 1931,
+    "osm:node/11794957250": 1873,
+    "osm:node/11869389644": 1879,
+    "osm:node/11950387601": 1420,
+    "osm:node/11982869802": 1971,
+    "osm:node/12131760145": 2796,
+    "osm:node/12139615724": 2719,
+    "osm:node/12155622161": 2253,
+    "osm:node/12155622162": 2266,
+    "osm:node/12172804834": 1868,
+    "osm:node/12172824790": 2402,
+    "osm:node/12172984855": 2682,
+    "osm:node/12196452578": 1654,
+    "osm:node/12206923964": 1600,
+    "osm:node/12281423941": 1884,
+    "osm:node/12357668439": 1488,
+    "osm:node/12357668441": 1491,
+    "osm:node/12357668452": 2234,
+    "osm:node/12357668457": 2243,
+    "osm:node/12357682766": 1493,
+    "osm:node/12475297706": 3393,
+    "osm:node/12675637641": 1669,
+    "osm:node/12771946801": 1776,
+    "osm:node/12775633440": 3330,
+    "osm:node/12775633441": 3337,
+    "osm:node/12791915305": 2604,
+    "osm:node/12791915309": 2608,
+    "osm:node/12791915310": 2610,
+    "osm:node/12791915311": 2610,
+    "osm:node/12802758117": 1711,
+    "osm:node/12817704960": 2142,
+    "osm:node/12817704962": 2223,
+    "osm:node/12861886631": 1984,
+    "osm:node/12861886632": 2026,
+    "osm:node/12861886636": 1936,
+    "osm:node/12861886650": 1906,
+    "osm:node/12864210140": 1884,
+    "osm:node/12864210141": 1878,
+    "osm:node/12864210143": 1863,
+    "osm:node/12883234135": 1701,
+    "osm:node/12986768281": 2386,
+    "osm:node/13099930015": 2572,
+    "osm:node/13099958119": 2572,
+    "osm:node/13099974192": 2579,
+    "osm:node/13190313387": 2364,
+    "osm:node/13190313392": 2351,
+    "osm:node/13190516759": 2979,
+    "osm:node/13190516760": 2978,
+    "osm:node/13190516761": 2980,
+    "osm:node/13190516762": 2982,
+    "osm:node/13190516763": 2981,
+    "osm:node/13284790657": 2647,
+    "osm:node/13284790658": 2647,
+    "osm:node/13284790659": 2648,
+    "osm:node/13284790660": 2649,
+    "osm:node/13284790661": 2648,
+    "osm:node/13763599211": 1934,
+    "osm:node/13872369068": 1757,
+    "osm:node/13957426638": 3066,
+    "osm:node/13957426639": 3066,
+    "osm:node/13957426640": 3066,
+    "osm:node/13957426641": 3066,
+    "osm:node/13957426642": 3066,
+    "osm:node/13957445360": 2730,
+    "osm:node/14113974699": 2363,
+    "osm:node/14113974700": 2362,
+    "osm:node/14137659434": 3419,
+    "osm:node/14137659435": 3418,
+    "osm:node/14137659436": 3417,
+    "osm:node/14137659437": 3418,
+    "osm:node/14137659438": 3419,
+    "osm:node/8977803547": 1914,
+    "osm:node/8977807547": 2047,
+    "osm:node/8977827840": 2114,
+    "osm:node/8977827847": 2176,
+    "osm:node/8977835213": 2174,
+    "osm:node/9706438709": 1809,
+    "osm:node/9922615798": 1982,
+    "osm:node/9924570078": 1682,
+    "osm:node/9924570079": 2300,
+    "osm:way/1092016922": 1683,
+    "osm:way/1379286929": 1892,
+    "osm:way/1379887302": 3716,
+    "osm:way/1384574903": 2459,
+    "osm:way/1414575677": 1550,
+    "osm:way/1427116097": 3020,
+    "osm:way/1523612884": 1457,
+    "osm:way/1523612885": 1456,
+    "osm:way/1523612886": 1455,
+    "osm:way/1523612887": 1450,
+    "osm:way/1523612888": 1449,
+    "osm:way/1525811348": 3011,
+    "osm:way/1531057413": 2025,
+    "osm:way/1574008250": 1546,
+    "osm:way/391735469": 3021,
+    "osm:node/2436806554": 1430,
+    "osm:node/2491877193": 2730,
+    "osm:node/8977682849": 2621,
+    "osm:node/9924581790": 1621,
+    "osm:node/10018233524": 4040,
+    "osm:node/10018233540": 3841,
+    "osm:node/10018233563": 3935,
+    "osm:node/10018233582": 4055,
+    "osm:node/10033153296": 3314,
+    "osm:node/10033156226": 3909,
+    "osm:node/10114175656": 4514,
+    "osm:node/11025318749": 4019,
+    "osm:node/11215487985": 4202,
+    "osm:node/11477712544": 4291,
+    "osm:node/11477712556": 4196,
+    "osm:node/11477712560": 4301,
+    "osm:node/11477712567": 4241,
+    "osm:node/11478312581": 4057,
+    "osm:node/11478632475": 4220,
+    "osm:node/11493771058": 2606,
+    "osm:node/11497313771": 2822,
+    "osm:node/11502627782": 4357,
+    "osm:node/11502627789": 4268,
+    "osm:node/11503027530": 4232,
+    "osm:node/11536253776": 4312,
+    "osm:node/11559989183": 2321,
+    "osm:node/11573282031": 4462,
+    "osm:node/11591861965": 4229,
+    "osm:node/11591884838": 3372,
+    "osm:node/11591914575": 4005,
+    "osm:node/11591914584": 3725,
+    "osm:node/11591936698": 4268,
+    "osm:node/11591956701": 4459,
+    "osm:node/11591956704": 4367,
+    "osm:node/11591987894": 3993,
+    "osm:node/11592215912": 4004,
+    "osm:node/11598293975": 2232,
+    "osm:node/11659592117": 2844,
+    "osm:node/11659621269": 1814,
+    "osm:node/11693906279": 4128,
+    "osm:node/11693906280": 4069,
+    "osm:node/11736390716": 3914,
+    "osm:node/11950558242": 2231,
+    "osm:node/12003520231": 2989,
+    "osm:node/12084912576": 1587,
+    "osm:node/12202274692": 3440,
+    "osm:node/12247757741": 4148,
+    "osm:node/12295850617": 4366,
+    "osm:node/12750116349": 2160,
+    "osm:node/12996059666": 3833,
+    "osm:node/12996063133": 4263,
+    "osm:node/12996086547": 4181,
+    "osm:node/12996086564": 3812,
+    "osm:node/12998846261": 4485,
+    "osm:node/13006993542": 4404,
+    "osm:node/13008977259": 4262,
+    "osm:node/13011865718": 4221,
+    "osm:node/13011865722": 4201,
+    "osm:node/13584975071": 1666,
+    "osm:node/13597417972": 4471,
+    "osm:node/13597422726": 4443,
+    "osm:node/13597461529": 4292,
+    "osm:node/13597495225": 3982,
+    "osm:node/13598692659": 4430,
+    "osm:node/14175042495": 4523,
+    "osm:node/14202525535": 2209,
+    "osm:node/14369121363": 1748,
+    "osm:node/14426556301": 2115,
+    "osm:node/1738683154": 3594,
+    "osm:node/1738683197": 3127,
+    "osm:node/1738683212": 3031,
+    "osm:node/1740226083": 4101,
+    "osm:node/1740226162": 4322,
+    "osm:node/1740226171": 4188,
+    "osm:node/1740226314": 4302,
+    "osm:node/1740226321": 4435,
+    "osm:node/1740226337": 4497,
+    "osm:node/1740226338": 4360,
+    "osm:node/1740226399": 4178,
+    "osm:node/1740226442": 4529,
+    "osm:node/1740226444": 4396,
+    "osm:node/1740226475": 4345,
+    "osm:node/1740226477": 4361,
+    "osm:node/1740226498": 3998,
+    "osm:node/1740226513": 4330,
+    "osm:node/1740226516": 4366,
+    "osm:node/1740226518": 4238,
+    "osm:node/1740226524": 4231,
+    "osm:node/1740226560": 4153,
+    "osm:node/1740226598": 4559,
+    "osm:node/1740226624": 4541,
+    "osm:node/1740226632": 4546,
+    "osm:node/1740226635": 4052,
+    "osm:node/1740226648": 4548,
+    "osm:node/1740226663": 3985,
+    "osm:node/1740226666": 3426,
+    "osm:node/1740226672": 4475,
+    "osm:node/1740226700": 3839,
+    "osm:node/1740226755": 4262,
+    "osm:node/1740226800": 4236,
+    "osm:node/1740226812": 3622,
+    "osm:node/1740226822": 4118,
+    "osm:node/1740226831": 3408,
+    "osm:node/1740226835": 3893,
+    "osm:node/1740226856": 3599,
+    "osm:node/1740226866": 3497,
+    "osm:node/1740226876": 3262,
+    "osm:node/1740226915": 3360,
+    "osm:node/1740226928": 3806,
+    "osm:node/1740226959": 3247,
+    "osm:node/1740227070": 4003,
+    "osm:node/1740227119": 2469,
+    "osm:node/1740227127": 3883,
+    "osm:node/1740227219": 3321,
+    "osm:node/1740227235": 2198,
+    "osm:node/1740227259": 2160,
+    "osm:node/1740256848": 4408,
+    "osm:node/1740256905": 4201,
+    "osm:node/1740256993": 4382,
+    "osm:node/1740257090": 4492,
+    "osm:node/1740257128": 4234,
+    "osm:node/1740257142": 4512,
+    "osm:node/1740257147": 4497,
+    "osm:node/1740532678": 4083,
+    "osm:node/1740532879": 4155,
+    "osm:node/1740532911": 4111,
+    "osm:node/1740532925": 4210,
+    "osm:node/1740533104": 3951,
+    "osm:node/1740533246": 3700,
+    "osm:node/1740533346": 3197,
+    "osm:node/1740533396": 3501,
+    "osm:node/2147912636": 4470,
+    "osm:node/2147912888": 4099,
+    "osm:node/2147912905": 4265,
+    "osm:node/2147912949": 4048,
+    "osm:node/2147912962": 4169,
+    "osm:node/2147913007": 4459,
+    "osm:node/2147913211": 4155,
+    "osm:node/2386065733": 3942,
+    "osm:node/2386081990": 4436,
+    "osm:node/2386082359": 4568,
+    "osm:node/2386082442": 3968,
+    "osm:node/2504441257": 4100,
+    "osm:node/3152568615": 2777,
+    "osm:node/3152613314": 4127,
+    "osm:node/3152613317": 4089,
+    "osm:node/3152613323": 4013,
+    "osm:node/3152613331": 3955,
+    "osm:node/3152613346": 3968,
+    "osm:node/3156592544": 3567,
+    "osm:node/3172598596": 4211,
+    "osm:node/3218544040": 4029,
+    "osm:node/3218568944": 4445,
+    "osm:node/3595112403": 3901,
+    "osm:node/3595112426": 3895,
+    "osm:node/3595112441": 3933,
+    "osm:node/3595112461": 3628,
+    "osm:node/3595112462": 3258,
+    "osm:node/3595200948": 4084,
+    "osm:node/3595200991": 3947,
+    "osm:node/3596386590": 4072,
+    "osm:node/3600287563": 3933,
+    "osm:node/3600642397": 3812,
+    "osm:node/3600642402": 3502,
+    "osm:node/3600642405": 3563,
+    "osm:node/3600642418": 2900,
+    "osm:node/3600642420": 2880,
+    "osm:node/3644612967": 4720,
+    "osm:node/3644612980": 4680,
+    "osm:node/3644613021": 4010,
+    "osm:node/3644613023": 4127,
+    "osm:node/3644613025": 4022,
+    "osm:node/3644613036": 3668,
+    "osm:node/3660079882": 4536,
+    "osm:node/3660079885": 4594,
+    "osm:node/3660079905": 4182,
+    "osm:node/3666530014": 2097,
+    "osm:node/3772970128": 2350,
+    "osm:node/3949882217": 3375,
+    "osm:node/4419252071": 3327,
+    "osm:node/4419252077": 3760,
+    "osm:node/4597358935": 3413,
+    "osm:node/4597378575": 3217,
+    "osm:node/5308277249": 3317,
+    "osm:node/5308277250": 4108,
+    "osm:node/5578958593": 4249,
+    "osm:node/5578960826": 3817,
+    "osm:node/5578960829": 4148,
+    "osm:node/5578960830": 4110,
+    "osm:node/6517898485": 3591,
+    "osm:node/6517903385": 3643,
+    "osm:node/6798548286": 4094,
+    "osm:node/7074246032": 3430,
+    "osm:node/7653441174": 3937,
+    "osm:node/7653467385": 4578,
+    "osm:node/7653467396": 4595,
+    "osm:node/7653467458": 4263,
+    "osm:node/7653467460": 4071,
+    "osm:node/7655485818": 4813,
+    "osm:node/7705281626": 4053,
+    "osm:node/8282341617": 1619,
+    "osm:node/8911023546": 3847,
+    "osm:node/8911023547": 3843,
+    "osm:node/8923092421": 4107,
+    "osm:node/8925535283": 3998,
+    "osm:node/8934455314": 4502,
+    "osm:node/8946815499": 3445,
+    "osm:node/9364978159": 4392,
+    "osm:node/9424963981": 4103,
+    "osm:node/9424963982": 4167,
+    "osm:node/9424963983": 4072,
+    "osm:node/9424963984": 4120,
+    "osm:node/9424963985": 4182,
+    "osm:node/9424963986": 4008,
+    "osm:node/9424963987": 4165,
+    "osm:node/9424963988": 4169,
+    "osm:node/9605400066": 3954,
+    "osm:node/9605400067": 3747,
+    "osm:node/9605400068": 4054,
+    "osm:node/9605441059": 4001,
+    "osm:node/9605441060": 4036,
+    "osm:node/9605441061": 4085,
+    "osm:node/9673493457": 3744,
+    "osm:node/9673533907": 3847,
+    "osm:node/9674056107": 3241,
+    "osm:node/9776574614": 2598,
+    "osm:node/9776580790": 2759,
+    "osm:node/9776611732": 3904,
+    "osm:node/9793352584": 3541,
+    "osm:node/9846046447": 3915,
+    "osm:node/9864191278": 2478,
+    "osm:node/9911548911": 4312,
+    "osm:node/9911548912": 4443,
+    "osm:node/9911553486": 4271,
+    "osm:node/9911553487": 4110,
+    "osm:node/9911553498": 4117,
+    "osm:node/9913683661": 4083,
+    "osm:node/9920796738": 4010,
+    "osm:way/1236103513": 2483,
+    "osm:way/1236186561": 2398,
+    "osm:way/1236186562": 1885,
+    "osm:way/1236186563": 2508,
+    "osm:way/1236186564": 1951,
+    "osm:way/1236186565": 2194,
+    "osm:way/1236265445": 2840,
+    "osm:way/1236265446": 3033,
+    "osm:way/1236265447": 2659,
+    "osm:way/1236265448": 2575,
+    "osm:way/1236265449": 2642,
+    "osm:way/1236265450": 1937,
+    "osm:way/1236265451": 1610,
+    "osm:way/1236611252": 3074,
+    "osm:way/1237246486": 3417,
+    "osm:way/1237246487": 3207,
+    "osm:way/1237246488": 3144,
+    "osm:way/1237246489": 2053,
+    "osm:way/1238245099": 3516,
+    "osm:way/1243635983": 3103,
+    "osm:way/1243636071": 2910,
+    "osm:way/1243636386": 1739,
+    "osm:way/1243988522": 2357,
+    "osm:way/1243988616": 2954,
+    "osm:way/1254268217": 2385,
+    "osm:way/1254303893": 2028,
+    "osm:way/1254310089": 3096,
+    "osm:way/1257831743": 3393,
+    "osm:way/1263183349": 3010,
+    "osm:way/1274670977": 2009,
+    "osm:way/1274670978": 1940,
+    "osm:way/1303273869": 1792,
+    "osm:way/1305390856": 2744,
+    "osm:way/1305392872": 2593,
+    "osm:way/1305393465": 1922,
+    "osm:way/1305394048": 2114,
+    "osm:way/1305394589": 1954,
+    "osm:way/1305395349": 1880,
+    "osm:way/1324646639": 3610,
+    "osm:way/1324646912": 3320,
+    "osm:way/1324647087": 3553,
+    "osm:way/1330832354": 1956,
+    "osm:way/1330832691": 2218,
+    "osm:way/1331986714": 1924,
+    "osm:way/1331987141": 1895,
+    "osm:way/1334972410": 2899,
+    "osm:way/1334972888": 2614,
+    "osm:way/1460735552": 3295,
+    "osm:way/1463674281": 3173,
+    "osm:way/1463674282": 3678,
+    "osm:node/10116984145": 3546,
+    "osm:node/10720373599": 1015,
+    "osm:node/11507951754": 1910,
+    "osm:node/11915762083": 898,
+    "osm:node/12003508464": 3466,
+    "osm:node/12218108374": 3188,
+    "osm:node/12270428501": 1748,
+    "osm:node/12346458361": 1679,
+    "osm:node/14321846703": 3200,
+    "osm:node/1740227090": 2639,
+    "osm:node/3884829216": 2543,
+    "osm:node/4424603789": 832,
+    "osm:node/6638561786": 3614,
+    "osm:node/6717683321": 1234,
+    "osm:node/6717703617": 1474,
+    "osm:node/6717715623": 1313,
+    "osm:node/6717721898": 1380,
+    "osm:node/7159864685": 2664,
+    "osm:node/7564563836": 1228,
+    "osm:node/8044447818": 1188,
+    "osm:node/9843242168": 3378,
+    "osm:node/13764164758": 1850,
+    "osm:node/10951332884": 2530,
+    "osm:node/10963583505": 2142,
+    "osm:node/11985152042": 2330,
+    "osm:node/12138034522": 2612,
+    "osm:node/1826532293": 1840,
+    "osm:node/1843664605": 2101,
+    "osm:node/2436578672": 2663,
+    "osm:node/2491876922": 2345,
+    "osm:node/4339984191": 2484,
+    "osm:node/4999671223": 2287,
+    "osm:node/5061298381": 1777,
+    "osm:node/9044108817": 2049,
+    "osm:node/9739879536": 1798,
+    "osm:node/9889534511": 2454
+  }
+}

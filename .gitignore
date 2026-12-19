@@ -1,3 +1,34 @@
 .DS_Store
 *.log
 node_modules/
+
+# Generated public build (scripts/build-public.mjs)
+/dist/
+/dist.build-public.json
+/dist.tmp-*/
+/dist.old-*/
+
+# Python bytecode (experiments/scripts)
+__pycache__/
+*.pyc
+
+# Heavy internal archives, evidence, lab data & media (keep local copies only)
+docs/operations/
+docs/references/
+experiments/
+promo/
+.terraform-local/
+tests/results/
+*.mp4
+*.mov
+*.bundle
+
+# Legacy root operational/audit reports (keep README.md, AGENTS.md & docs/*.md)
+/ARCHITECTURE.md
+/FINAL_HOTFIX_REPORT.md
+/FOUNDATION_ARCHIVE_CORRECTION_REPORT.md
+/FOUNDATION_FINAL_REFINEMENT_REPORT.md
+/FOUNDATION_IMPLEMENTATION_REPORT.md
+/PERFORMANCE_REPORT.md
+/PROGRESS.md
+/VERIFICATION_REPORT.md

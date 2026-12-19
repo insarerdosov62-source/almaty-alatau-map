@@ -1,0 +1,123 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "demGrid": {
+    "nx": 2341,
+    "ny": 1369,
+    "offsetM": 600,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 223,
+    "ny": 457,
+    "offsetM": 600,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2C_43TFH_20250723_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N42_E076.tif": {
+      "bytes": 31819522,
+      "sha256": "0f53ec7f9c9927910ff98bebc308c34ccf59d66cc19774d5e01044e7065cccd1"
+    },
+    "copdem/N42_E077.tif": {
+      "bytes": 22565249,
+      "sha256": "75cec1cd3b0023c1c75cdbb562f01ffaaff2a8d5a51c478516c260ae4b8d4973"
+    },
+    "copdem/N43_E076.tif": {
+      "bytes": 38676536,
+      "sha256": "c47372b585614a6e8dfaa511ff519ee9b8d1792aa1e448aaa71803a62c7507bc"
+    },
+    "copdem/N43_E077.tif": {
+      "bytes": 34514537,
+      "sha256": "49c94ce53770236ff35f31c2394e67a58a7dbdb6370cae06540831d32a725bb3"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N42E075_Map.tif": {
+      "bytes": 54019129,
+      "sha256": "20b4cce2bf30345381a45128fb7e0418007e4652db5cf1e11ec3c2a95319de59"
+    },
+    "rgi7/rgi2000-v7.0-g-13_central_asia.zip": {
+      "bytes": 82272186,
+      "sha256": "3522624376a428ffafcee75c625b4021a9b0132d26318db7cbd525d79f61381c"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "6e990d30e06ee9d92d1494cf5acb768207ae742940a64b66c5820d253d75b2a2"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "cba12039cdbc693ddf96d8125bb10c0cadb684ad030b815e1bf7c79a7210e70d"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "ff22dcc65720c74a6ed9139880812424b1ace899a40f51fc06a9bef09873a85d"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "fca12b5a345b9c3aeccbb48e8ec479f024c3de9adb06beb154f50b53a9d10bbc"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "0c94c73775e5a2b51e521bf6cec412927c6e05ec818b69843742e9de62384441"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1013,
+      "sha256": "7f621def665f4174e1e0d096d1d3db3aa02b42f0d1fbe0c05d860e86712f1d62"
+    },
+    "ao-shadow.png": {
+      "bytes": 2544959,
+      "sha256": "ebc505cf51d07cbb51763df2ce0e9cda60c90140b23e9701d687a8ede9c19bc4"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1443896,
+      "sha256": "3f216872652a075bd749cab1e10d0c20a665bf8478f8abe595c34b2ebe89e7a3"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 3454969,
+      "sha256": "7c13dbf0721fc25a1518430ed64f477a80d2d3468f89e2634518f53d2bd5724b"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 129867,
+      "sha256": "d5a8c526e0a0fcb1a9ef90087881318d7ed1c3094bc876d8f3ce9a7b4f4bdfe1"
+    },
+    "satellite-4k.webp": {
+      "bytes": 3166316,
+      "sha256": "d313b7d8595623a04a565b319ace999ed631fda4fa9b1da9f7d45bf0beb39e16"
+    },
+    "surface-masks.png": {
+      "bytes": 336470,
+      "sha256": "c7928bb1984f53a7fb5cd569cf3ef0a4ff9979deafe0d18316125358fec5258d"
+    }
+  }
+}
