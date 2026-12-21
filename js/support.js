@@ -251,7 +251,7 @@
   syncSupportText();
 
   const visitCount=incrementVisitCount();
-  if(visitCount>0&&visitCount%3===0){
+  if(visitCount>0&&visitCount%2===1){
     scheduleNudgeAfterWelcome();
   }
 
