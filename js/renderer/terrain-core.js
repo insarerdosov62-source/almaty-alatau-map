@@ -8,7 +8,7 @@ import {
   FLOOR,
   EARTH_CURV_K,
   clamp,
-} from "./elevation-service.js?v=54";
+} from "./elevation-service.js?v=55";
 
 export const PATCH_N = 16;
 export const MAX_QUAD_DEPTH = 7;
