@@ -1,4 +1,4 @@
-import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=42";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=42";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=42";const TERRAIN_PBR_FS=`#version 300 es
+import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=43";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=43";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=43";const TERRAIN_PBR_FS=`#version 300 es
 precision highp float;
 precision highp int;
 precision highp sampler2DArray;
