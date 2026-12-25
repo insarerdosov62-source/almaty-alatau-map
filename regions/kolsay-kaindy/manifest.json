@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "kolsay-kaindy",
-  "build": "52",
+  "build": "53",
   "generated": "2026-12-24T08:46:29.444Z",
   "bounds": {
     "west": 78.1,
@@ -16,7 +16,7 @@
     "nx1s": 1561,
     "ny1s": 841
   },
-  "totalBytes": 11529835,
+  "totalBytes": 12000171,
   "files": [
     {
       "path": "regions/kolsay-kaindy/data/cartographia/current.json",
@@ -182,8 +182,8 @@
     },
     {
       "path": "regions/kolsay-kaindy/satellite-source.json",
-      "bytes": 1245,
-      "sha256": "d795c1e164fdf3840e080ec84aadc18c8608e4c400c1d9ce2107ffc095efdc0a",
+      "bytes": 827,
+      "sha256": "8d87c654329f568c22a03bd0cc2cf56c6a0e8351961a2e78d46807f512a9d527",
       "mime": "application/json"
     },
     {
@@ -248,8 +248,8 @@
     },
     {
       "path": "regions/kolsay-kaindy/terraform/satellite-4k.webp",
-      "bytes": 2714426,
-      "sha256": "ac09f33360b38e63a3a6d26ab84667a452aa3e2aed4d0996dbcdb5c2b29aaf21",
+      "bytes": 3185180,
+      "sha256": "e718deb1248fc0d4ab09693e868ba7834715e2267289d89ecae760b67c74120b",
       "mime": "image/webp"
     },
     {

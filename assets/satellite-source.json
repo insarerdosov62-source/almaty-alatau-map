@@ -1,28 +1,20 @@
 {
   "file": "terraform/satellite-4k.webp",
+  "regionId": "almaty-main",
   "width": 4096,
   "height": 3272,
   "crs": "EPSG:4326",
   "bounds_edges": {
     "west": 76.5,
     "east": 77.6,
-    "north": 43.35,
-    "south": 42.75
+    "south": 42.75,
+    "north": 43.35
   },
   "orientation": "north-up, west at left",
-  "source": "Copernicus Sentinel-2C MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
-  "processing": "Resampled from 10 m resolution to a north-up 4096×3272 geographic grid (76.50–77.60° E × 42.75–43.35° N), tone-mapped for relief and encoded as WebP.",
-  "item_id": "S2C_43TFH_20250723_0_L2A",
-  "time_utc": "2025-07-23T05:57:29.498000Z",
-  "sun_azimuth_deg": 145.731808975579,
-  "sun_elevation_deg": 63.7684340643207,
-  "full_tile_cloud_percent": 0.129771,
-  "attribution": "Contains modified Copernicus Sentinel data 2025",
-  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
-  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_43TFH_20250723_0_L2A",
-  "assets": {
-    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/T/FH/2025/7/S2C_43TFH_20250723_0_L2A/B04.tif",
-    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/T/FH/2025/7/S2C_43TFH_20250723_0_L2A/B03.tif",
-    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/T/FH/2025/7/S2C_43TFH_20250723_0_L2A/B02.tif"
-  }
+  "source": "Sentinel-2 cloudless 2025 (EOX IT Services GmbH, WMTS s2cloudless-2025_3857 z=13)",
+  "processing": "Single-season summer cloudless Sentinel-2 mosaic reprojected from Web Mercator (EPSG:3857) z=13 to north-up 4096x3272 EPSG:4326 WebP.",
+  "attribution": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "bytes": 5333072,
+  "sha256": "7be163c0493a6287c79ef3fea7740f3183fc0c16fc0a21072718e81234d86d2f"
 }

@@ -6,7 +6,7 @@
   const REGION_ID_RE = /^[a-z0-9-]+$/i;
 
   const DEFAULT_TILE_TEMPLATE =
-    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}";
+    "https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}";
 
   function makePlaceholderPaths(id) {
     const base = "./regions/" + id + "/";
@@ -37,10 +37,10 @@
     return Object.freeze({
       enabled: true,
       urlTemplate: DEFAULT_TILE_TEMPLATE,
-      minZoom: 12,
-      maxZoom: 15,
+      minZoom: 13,
+      maxZoom: 17,
       maxTiles: 128,
-      attribution: "Tiles © Esri — Esri, Maxar, Earthstar Geographics",
+      attribution: "Tiles © Esri — World Imagery (Clarity), Maxar, Earthstar Geographics",
       attributionUrl: "https://www.esri.com/",
       ...(overrides || {}),
     });

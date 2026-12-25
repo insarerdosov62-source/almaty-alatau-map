@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=52";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=52";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=52";
+} from "./elevation-service.js?v=53";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=53";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=53";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -17,16 +17,16 @@ const EST_TILE_BYTES = Math.round(256 * 256 * 4 * 1.333);
 export const DEFAULT_TILE_CONFIG = Object.freeze({
   enabled: true,
   urlTemplate:
-    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-  minZoom: 12,
-  maxZoom: 15,
+    "https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+  minZoom: 13,
+  maxZoom: 17,
   maxTiles: 128,
-  maxInFlight: 10,
+  maxInFlight: 12,
   maxVisibleTiles: 64,
-  fadeMs: 220,
+  fadeMs: 240,
   errorCooldownMs: 30000,
   tileSize: 256,
-  attribution: "Tiles © Esri — Esri, Maxar, Earthstar Geographics",
+  attribution: "Tiles © Esri — World Imagery (Clarity), Maxar, Earthstar Geographics",
   attributionUrl: "https://www.esri.com/",
 });
 
@@ -80,34 +80,34 @@ export function buildTileUrl(template, z, x, y) {
 }
 
 export function desiredTileZoomForDistance(distKm, camera, dpr = 1, cfg = DEFAULT_TILE_CONFIG, region = REGION) {
-  const minZ = cfg.minZoom ?? 12;
-  const maxZ = cfg.maxZoom ?? 15;
+  const minZ = cfg.minZoom ?? 13;
+  const maxZ = cfg.maxZoom ?? 17;
   if (!camera) return minZ;
   const midLat = ((region.north + region.south) * 0.5 * Math.PI) / 180;
   const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
-  const effDpr = clamp(Number(dpr) || 1, 1, 1.5);
+  const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
   const cssPxPerKm =
     camera.cameraProjection === "realistic"
       ? (camera.focalPx || 900) / Math.max(0.5, distKm)
       : camera.orthoScalePxPerKm || camera.scale || 20;
   const pxPerKm = Math.max(1, cssPxPerKm * effDpr);
   const idealZ = Math.log2(eqKmPerPxZ0 * pxPerKm);
-  return clamp(Math.floor(idealZ + 0.35), minZ, maxZ);
+  return clamp(Math.floor(idealZ + 0.45), minZ, maxZ);
 }
 
 export function chooseTileZoom(camera, dpr = 1, cfg = DEFAULT_TILE_CONFIG, region = REGION) {
   if (!camera) return null;
-  const minZ = cfg.minZoom ?? 12;
+  const minZ = cfg.minZoom ?? 13;
   const midLat = ((region.north + region.south) * 0.5 * Math.PI) / 180;
   const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
-  const effDpr = clamp(Number(dpr) || 1, 1, 1.5);
+  const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
   const cssPxPerKm =
     camera.cameraProjection === "realistic"
       ? (camera.focalPx || 900) / Math.max(0.5, camera.orbitState?.distanceKm || 100)
       : camera.orthoScalePxPerKm || camera.scale || 20;
   const pxPerKm = Math.max(1, cssPxPerKm * effDpr);
   const idealZ = Math.log2(eqKmPerPxZ0 * pxPerKm);
-  if (idealZ < minZ - 0.35) return null;
+  if (idealZ < minZ - 0.25) return null;
   return desiredTileZoomForDistance(camera.orbitState?.distanceKm || 100, camera, dpr, cfg, region);
 }
 
@@ -118,11 +118,11 @@ function shouldActivateLod(closestDistKm, camera, dpr, cfg, region) {
   }
   const midLat = ((region.north + region.south) * 0.5 * Math.PI) / 180;
   const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
-  const effDpr = clamp(Number(dpr) || 1, 1, 1.5);
+  const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
   const pxPerKm = Math.max(1, ((camera.focalPx || 900) / Math.max(0.5, closestDistKm)) * effDpr);
-  // Activate when closest visible terrain benefits from at least ~z=12..13, keeping 107 km overview on local 4K Sentinel-2.
+  // Keep full-range overview on the seamless summer Sentinel-2 4K texture; activate Clarity tiles once zoomed closer.
   const idealZ = Math.log2(eqKmPerPxZ0 * pxPerKm);
-  return idealZ >= (cfg.minZoom ?? 12) + 0.15;
+  return idealZ >= (cfg.minZoom ?? 13) + 0.10;
 }
 
 const TILE_FS = `#version 300 es
@@ -131,6 +131,8 @@ precision highp int;
 
 uniform sampler2D uNormalAOShadow;
 uniform sampler2D uTileTex;
+uniform sampler2D uSatelliteTex;
+uniform int uHasBaseSat;
 uniform vec3 uEyePos;
 uniform vec3 uSunDir;
 uniform float uHazeStrength;
@@ -180,7 +182,25 @@ void main() {
   mediump vec3 nShade = normalize(vec3(nx, ny, nz));
   mediump float ao = naos.b;
 
-  mediump vec3 albedoLin = texture(uTileTex, tUV).rgb;
+  mediump vec3 tileLin = texture(uTileTex, tUV).rgb;
+  // Subtle micro-contrast sharpening on high-res tiles (crisper trees, boulders, trails without haloing)
+  mediump vec3 tileBlur = textureLod(uTileTex, tUV, 1.15).rgb;
+  mediump vec3 sharpLin = max(vec3(0.0), tileLin + (tileLin - tileBlur) * 0.24);
+  mediump vec3 albedoLin = sharpLin;
+  if (uHasBaseSat == 1) {
+    // Harmonize coarse seasonal tint & exposure toward the seamless summer Sentinel-2 base while keeping 100% of z=13..17 detail
+    mediump vec3 tileLow = textureLod(uTileTex, tUV, 4.5).rgb;
+    mediump vec3 baseLow = textureLod(uSatelliteTex, vUV, 1.5).rgb;
+    mediump float tileLowLum = dot(tileLow, vec3(0.2126, 0.7152, 0.0722));
+    mediump float baseLowLum = dot(baseLow, vec3(0.2126, 0.7152, 0.0722));
+    mediump float tileLum = dot(sharpLin, vec3(0.2126, 0.7152, 0.0722));
+    mediump float lumScale = clamp((baseLowLum + 0.035) / (tileLowLum + 0.035), 0.72, 1.38);
+    mediump vec3 rawRatio = (baseLow + vec3(0.030)) / (tileLow + vec3(0.030));
+    mediump vec3 chromaRatio = clamp(rawRatio / max(lumScale, 0.001), 0.62, 1.52);
+    mediump vec3 harmLin = sharpLin * (chromaRatio * mix(1.0, lumScale, 0.58));
+    mediump float snowGuard = 1.0 - smoothstep(0.50, 0.88, max(tileLum, baseLowLum)) * 0.45;
+    albedoLin = mix(sharpLin, harmLin, 0.78 * snowGuard);
+  }
   const mediump vec3 kBaseDir = normalize(vec3(-0.55, 0.68, -0.48));
   mediump float baseNdl = clamp(dot(nShade, kBaseDir) * 0.5 + 0.5, 0.0, 1.0);
   mediump float baseHemi = 0.5 + 0.5 * nShade.y;
@@ -269,6 +289,8 @@ export class SatelliteTileLayer {
       "uUseRG8",
       "uNormalAOShadow",
       "uTileTex",
+      "uSatelliteTex",
+      "uHasBaseSat",
       "uSunDir",
       "uHazeStrength",
       "uSkyBlend",
@@ -433,6 +455,7 @@ export class SatelliteTileLayer {
           y,
           tex,
           estBytes,
+          aniso: this._lastAniso,
           loadedAt: typeof performance !== "undefined" ? performance.now() : Date.now(),
           geo,
           uv,
@@ -487,7 +510,7 @@ export class SatelliteTileLayer {
   }
 
   _findFallbackAncestor(z, x, y) {
-    const minZ = this.config.minZoom ?? 12;
+    const minZ = this.config.minZoom ?? 13;
     for (let pz = z - 1; pz >= minZ; pz--) {
       const shift = z - pz;
       const key = `${pz}/${x >> shift}/${y >> shift}`;
@@ -533,12 +556,12 @@ export class SatelliteTileLayer {
   }
 
   _collectLodTiles(camera, terrainCore, dpr) {
-    const minZ = this.config.minZoom ?? 12;
-    const maxZ = this.config.maxZoom ?? 15;
+    const minZ = this.config.minZoom ?? 13;
+    const maxZ = this.config.maxZoom ?? 17;
     const maxVisible = this.config.maxVisibleTiles || 64;
     const midLat = ((REGION.north + REGION.south) * 0.5 * Math.PI) / 180;
     const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
-    const effDpr = clamp(Number(dpr) || 1, 1, 1.5);
+    const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
     const isRealistic = camera.cameraProjection === "realistic";
     const xMin = lonToTileX(REGION.west, minZ);
     const xMax = lonToTileX(REGION.east, minZ);
@@ -566,8 +589,9 @@ export class SatelliteTileLayer {
       return Math.log2(eqKmPerPxZ0 * Math.max(1, cssPxPerKm * effDpr));
     };
 
-    // Start from every visible minZoom root (guaranteed <= maxVisible for almaty-main -> zero far holes).
-    const leaves = roots.map((r) => ({
+    // Start from every visible minZoom root (prioritize closest if roots exceed maxVisible).
+    roots.sort((a, b) => a.distKm - b.distKm);
+    const leaves = roots.slice(0, maxVisible).map((r) => ({
       key: `${r.z}/${r.x}/${r.y}`,
       z: r.z,
       x: r.x,
@@ -576,7 +600,7 @@ export class SatelliteTileLayer {
       deficit: idealZAt(r.distKm) - r.z,
     }));
 
-    const SPLIT_THRESHOLD = 0.65;
+    const SPLIT_THRESHOLD = 0.32;
     while (leaves.length < maxVisible) {
       let bestIdx = -1;
       let bestDeficit = SPLIT_THRESHOLD;
@@ -633,7 +657,7 @@ export class SatelliteTileLayer {
     }
 
     const dpr = typeof window !== "undefined" ? window.devicePixelRatio || 1 : 1;
-    const wanted = this._collectLodTiles(camera, terrainCore, Math.min(dpr, 1.5));
+    const wanted = this._collectLodTiles(camera, terrainCore, Math.min(dpr, 2.0));
     if (wanted.length === 0) {
       this.abortStale(null);
       return 0;
@@ -688,6 +712,11 @@ export class SatelliteTileLayer {
     gl.bindTexture(gl.TEXTURE_2D, materials.normalAoTex);
     gl.uniform1i(this.u.uNormalAOShadow, 1);
     gl.uniform1i(this.u.uTileTex, 2);
+    const hasBaseSat = Boolean(materials.hasSat && materials.satTex);
+    gl.activeTexture(gl.TEXTURE3);
+    gl.bindTexture(gl.TEXTURE_2D, materials.satTex || null);
+    gl.uniform1i(this.u.uSatelliteTex, 3);
+    gl.uniform1i(this.u.uHasBaseSat, hasBaseSat ? 1 : 0);
 
     gl.uniformMatrix4fv(this.u.uViewProj, false, camera.viewProj);
     gl.uniform2f(this.u.uWorldSize, WIDTH, DEPTH);
@@ -750,6 +779,14 @@ export class SatelliteTileLayer {
 
       gl.bufferSubData(gl.ARRAY_BUFFER, 0, matchBuf.subarray(0, matchCount * 8));
       gl.bindTexture(gl.TEXTURE_2D, entry.tex);
+      if (this.anisoExt && this.caps.maxAnisotropy > 1 && entry.aniso !== profileAniso) {
+        entry.aniso = profileAniso;
+        gl.texParameterf(
+          gl.TEXTURE_2D,
+          this.anisoExt.TEXTURE_MAX_ANISOTROPY_EXT,
+          Math.min(profileAniso, this.caps.maxAnisotropy)
+        );
+      }
       gl.uniform4f(this.u.uTileUvBounds, u0, v0, u1, v1);
       gl.uniform4f(this.u.uTileGeo, entry.geo.west, entry.geo.south, entry.geo.east, entry.geo.north);
       gl.uniform1f(this.u.uAlpha, alpha);

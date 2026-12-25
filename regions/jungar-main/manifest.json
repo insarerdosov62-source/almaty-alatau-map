@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "jungar-main",
-  "build": "52",
+  "build": "53",
   "generated": "2026-12-24T14:43:40.479Z",
   "bounds": {
     "west": 78.9,
@@ -16,7 +16,7 @@
     "nx1s": 2791,
     "ny1s": 1321
   },
-  "totalBytes": 17422711,
+  "totalBytes": 19844048,
   "files": [
     {
       "path": "regions/jungar-main/data/cartographia/current.json",
@@ -182,8 +182,8 @@
     },
     {
       "path": "regions/jungar-main/satellite-source.json",
-      "bytes": 1268,
-      "sha256": "541c334bfcd0e67f999d2bd4f9437c012cc68f89dc18127c8f572e6e10a92710",
+      "bytes": 825,
+      "sha256": "bf6776700204884dd22d7e3317aa42d6c3d85852bdcd8e6a387515190dd6b30e",
       "mime": "application/json"
     },
     {
@@ -248,8 +248,8 @@
     },
     {
       "path": "regions/jungar-main/terraform/satellite-4k.webp",
-      "bytes": 3159420,
-      "sha256": "bda43622253401c25deacca0cac7879a3e9b5b4507fc291711cdbb96048c1ad5",
+      "bytes": 5581200,
+      "sha256": "0d8cfa0d1ba65a004e9a9b172aa71e472e7e186b33bbfb4231814799e482c435",
       "mime": "image/webp"
     },
     {

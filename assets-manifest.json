@@ -1,5 +1,5 @@
 {
-  "build": "52",
+  "build": "53",
   "generated": "2026-12-23T17:56:49.942Z",
   "files": [
     {
@@ -406,8 +406,8 @@
     },
     {
       "path": "assets/satellite-source.json",
-      "bytes": 1398,
-      "sha256": "375182b048da4556686d820fe6a7bd7fde03973711b22981860ecf2df341cd09",
+      "bytes": 825,
+      "sha256": "6640c067a4d3e2d7da6e7d10b486e1f36b86aa16f10bcd115902dd1e4541847e",
       "mime": "application/json"
     },
     {
@@ -472,8 +472,8 @@
     },
     {
       "path": "assets/terraform/satellite-4k.webp",
-      "bytes": 3804516,
-      "sha256": "f38f1600a5fad829dbae313a980394c5b6c8b1ea0772412fe8fa455ead0ab747",
+      "bytes": 5333072,
+      "sha256": "7be163c0493a6287c79ef3fea7740f3183fc0c16fc0a21072718e81234d86d2f",
       "mime": "image/webp"
     },
     {
