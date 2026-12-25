@@ -1,4 +1,4 @@
-import{REGION,WIDTH,DEPTH,EARTH_CURV_K,arcMetres,toWorld}from"./elevation-service.js?v=50";import{createProgram}from"./terrain-core.js?v=50";const TEX_ROW_W=2048;
+import{REGION,WIDTH,DEPTH,EARTH_CURV_K,arcMetres,toWorld}from"./elevation-service.js?v=52";import{createProgram}from"./terrain-core.js?v=52";const TEX_ROW_W=2048;
 
 export const SLOPE_BANDS=Object.freeze([
   Object.freeze({maxDeg:10,hex:"#34d399",rgb:Object.freeze([0.204,0.827,0.600]),labelRu:"<10°",labelEn:"<10°",titleRu:"Полого",titleEn:"Gentle"}),

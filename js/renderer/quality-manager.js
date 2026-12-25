@@ -1,4 +1,4 @@
-import{QUALITY_MODES,QUALITY_PROFILES}from"./renderer-interface.js?v=50";export{QUALITY_PROFILES};const REFRESH_BUCKETS=[30,60,75,90,120,144];const WINDOW_SIZE=48;function percentile(arr,p){if(!arr.length)return 0;const sorted=arr.slice().sort((a,b)=>a-b);const idx=Math.min(sorted.length-1,Math.max(0,Math.ceil(sorted.length*p)-1));return sorted[idx];}
+import{QUALITY_MODES,QUALITY_PROFILES}from"./renderer-interface.js?v=52";export{QUALITY_PROFILES};const REFRESH_BUCKETS=[30,60,75,90,120,144];const WINDOW_SIZE=48;function percentile(arr,p){if(!arr.length)return 0;const sorted=arr.slice().sort((a,b)=>a-b);const idx=Math.min(sorted.length-1,Math.max(0,Math.ceil(sorted.length*p)-1));return sorted[idx];}
 function snapHz(dtMs){if(!(dtMs>0))return 60;const rawHz=1000/dtMs;let best=60;let bestDiff=Infinity;for(const b of REFRESH_BUCKETS){const d=Math.abs(rawHz-b);if(d<bestDiff){bestDiff=d;best=b;}}
 return best;}
 export function initialTierFromCaps(caps={}){if(caps.softwareRenderer)return"eco";if((caps.maxTextureSize||0)>=8192&&(caps.cores||4)>=4&&!caps.coarsePointer){return"high";}
