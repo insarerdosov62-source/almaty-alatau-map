@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "18b38f7098e48d2d7792a61ca9af5c80ac435d48b41d0c662b21c0f56bb551bb"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-d720c2f402c2",
+  "regionId": "almaty-east",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

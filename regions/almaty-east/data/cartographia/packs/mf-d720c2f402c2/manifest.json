@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 782500000,
+    "northE7": 433500000,
+    "southE7": 428000000,
+    "westE7": 776000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 2921863,
+      "sha256": "933c17e0714b02afd5f04a3822208d5ba2d6f2cecdf3ae2fa2a530c5d1089110"
+    },
+    "catalog.json": {
+      "bytes": 102410,
+      "sha256": "b5bce78d388aee45b4af900b80d2ca80b39419353f3c166f27b92f5888e1da1b"
+    },
+    "inventory.json": {
+      "bytes": 4373,
+      "sha256": "82f16c692f1870dfd88e05ba9ccf0adfa94270f6b80b77ece4a005a635414fd3"
+    },
+    "provenance.json": {
+      "bytes": 2089,
+      "sha256": "e462468fbc10bcead1f0dabe4811c3073c7c7273cafea9d214879dfba85721ff"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-d720c2f402c2",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "856cb8c770875d49e89f74fa0bca6d6be334ff473db6260fe37850044437ff06",
+  "territory": "alatau-region-almaty-east/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

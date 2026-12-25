@@ -1,0 +1,38 @@
+{
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+  "demSource": "Copernicus DEM GLO-30 (~41m grid, 5m hysteresis)",
+  "inputs": {
+    "g2bPbfSha256": "4b926730271c43044ed6974512b58b8df7d1410e6badd5fb4b666aa6e32e36d4",
+    "g3CanonicalSha256": "9277aad10060bd7dc72f52bc26b1de49c86b3905cb137b42787a2434768530f6",
+    "heightsBinSha256": "7a1fec4c467efcbe2db8e40385ac014e9852e26e5024adc654703362bd0a9225",
+    "legacyTracksSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "mfCatalogSha256": "8e2765e14c60f938f842a6fa2a7bcc184f668378df84e20e175638fde7ff2a71",
+    "reconciliationSha256": "fd00994829999bcb496a0bccdd372fb99330037e472a17d0801a17cb23972230"
+  },
+  "license": "ODbL-1.0",
+  "schema": "alatau.pathfinder.provenance/1",
+  "source": "OpenStreetMap (Geofabrik Kazakhstan snapshot 2026-11-30)",
+  "stats": {
+    "busOptionsPreserved": 1,
+    "contractedDirectedEdges": 1616,
+    "contractedNodes": 835,
+    "routeVariants": 4,
+    "routedBreakdown": {
+      "trail_accessible": 3
+    },
+    "routedObjects": 3,
+    "syntheticEdgesCount": 0,
+    "totalObjects": 509,
+    "unroutedBreakdown": {
+      "alpine_or_technical": 4,
+      "glacier_terrain": 26,
+      "no_mapped_trail": 465,
+      "trail_accessible": 11
+    },
+    "unroutedObjects": 506
+  },
+  "toolchain": {
+    "osmium": "osmium version 1.19.1",
+    "python": "3.13.13"
+  }
+}

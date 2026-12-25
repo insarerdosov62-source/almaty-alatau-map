@@ -107,7 +107,7 @@ try {
 try {
   const html = read("index.html").toString("utf8");
   const scripts = [...html.matchAll(/<script[^>]+src="([^"]+)"/g)].map((m) => m[1]);
-  const expected = `./js/app.js?v=${BUILD},./js/cartographia.js?v=${BUILD},./js/pathfinder.js?v=${BUILD},./js/support.js?v=${BUILD},./js/install.js?v=${BUILD},./js/i18n.js?v=${BUILD}`;
+  const expected = `./js/region-registry.js?v=${BUILD},./js/app.js?v=${BUILD},./js/cartographia.js?v=${BUILD},./js/pathfinder.js?v=${BUILD},./js/support.js?v=${BUILD},./js/install.js?v=${BUILD},./js/i18n.js?v=${BUILD}`;
   const hasAvSetting = /id="avalanche-setting"/.test(html);
   const hasOsmAttrib = /id="osm-attrib"/.test(html);
   const hasCartoLabels = /id="carto-labels"/.test(html);

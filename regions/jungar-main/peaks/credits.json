@@ -1,0 +1,207 @@
+{
+  "osm:node/2117714106": {
+    "title": "Пик Бесбакан",
+    "title_en": "Besbakan Peak",
+    "title_kk": "Бесбақан шыңы",
+    "aliases": ["Бесбакан", "Бесбақан", "Семёнова-Тянь-Шанского", "Семенов-Тян-Шанский", "Семёнов-Тянь-Шанский", "Урэгтурэге"],
+    "eleM": 4622,
+    "eleSource": "Wikipedia / справочники (в OSM без ele)",
+    "artist": "On The Hidden Mountain",
+    "alt": "Пик Бесбакан (Семёнова-Тянь-Шанского) в Джунгарском Алатау",
+    "alt_en": "Besbakan (Semyonov-Tyan-Shanskiy Peak) in the Jungar Alatau",
+    "alt_kk": "Жетісу Алатауындағы Бесбақан (Семёнов-Тянь-Шанский) шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semenov-Tyan-Shanskiy_peak_Dgungaria.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Semenov-Tyan-Shanskiy_peak_Dgungaria.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B0-%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE",
+    "summary": {
+      "ru": "Высшая точка Джунгарского (Жетысуского) Алатау (4 622 м; Copernicus DEM: 4 581 м), также известная как пик Семёнова-Тянь-Шанского. На старых картах встречается отметка 4 464 м. Расположен на границе Казахстана и Китая.",
+      "en": "Highest summit of the Jungar (Dzungarian / Zhetysu) Alatau (4,622 m; Copernicus DEM: 4,581 m), also known as Semyonov-Tyan-Shanskiy Peak. Older maps sometimes list 4,464 m. Straddles the Kazakhstan–China border.",
+      "kk": "Жетісу (Жоңғар) Алатауының ең биік нүктесі (4 622 м; Copernicus DEM: 4 581 м), Семёнов-Тянь-Шанский шыңы ретінде де белгілі. Ескі карталарда 4 464 м көрсетілетін. Қазақстан мен Қытай шекарасында орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "2Б",
+        "name": "Классический маршрут восхождения",
+        "name_en": "Classic ascent route",
+        "name_kk": "Классикалық өрлеу маршруты",
+        "detail": "Основной классифицированный маршрут на высшую точку Джунгарского Алатау оценивается категорией трудности 2Б.",
+        "detail_en": "The main classified route to the highest point of the Jungar Alatau is graded 2B.",
+        "detail_kk": "Жетісу Алатауының ең биік нүктесіне шығатын негізгі жіктелген маршрут 2Б санатымен бағаланады.",
+        "source": "https://adrenalinicsilence.kz/"
+      }
+    ]
+  },
+  "osm:node/2445583108": {
+    "title": "Бурхан-Булак",
+    "title_en": "Burkhan-Bulak Waterfall",
+    "title_kk": "Бұрхан-Бұлақ сарқырамасы",
+    "artist": "Yakov Fedorov",
+    "alt": "Каскадный водопад Бурхан-Булак в ущелье реки Кора",
+    "alt_en": "Burkhan-Bulak cascading waterfall in the Kora River Gorge",
+    "alt_kk": "Қора өзені шатқалындағы Бұрхан-Бұлақ сарқырамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burkhan-Bulak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Burkhan-Bulak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D1%85%D0%B0%D0%BD-%D0%91%D1%83%D0%BB%D0%B0%D0%BA",
+    "summary": {
+      "ru": "Самый высокий водопад Казахстана (суммарная высота четырёх каскадов около 168 м, видимой части — ~114 м). Расположен в ущелье реки Кора в Джунгарском Алатау (DEM: 2 315 м).",
+      "en": "Highest waterfall in Kazakhstan (~168 m total across four cascades, ~114 m visible drop), tucked inside the Kora River Gorge of the Jungar Alatau (DEM: 2,315 m).",
+      "kk": "Қазақстандағы ең биік сарқырама (төрт сатысының жалпы биіктігі шамамен 168 м, көрінетін бөлігі ~114 м). Жетісу Алатауындағы Қора өзені шатқалында орналасқан (DEM: 2 315 м)."
+    }
+  },
+  "osm:way/978788009": {
+    "title": "Жонгар-Алатауский нацпарк",
+    "title_en": "Zhongar-Alatau National Park",
+    "title_kk": "Жоңғар Алатауы ұлттық саябағы",
+    "artist": "Yakov Fedorov",
+    "alt": "Дикие яблони Сиверса в Жонгар-Алатауском национальном парке",
+    "alt_en": "Wild Sievers apple trees in Zhongar-Alatau State National Nature Park",
+    "alt_kk": "Жоңғар Алатауы ұлттық паркіндегі жабайы Сиверс алма ағаштары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Malus_sieversii_in_Zhongar-Alatau_NP-1.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Malus_sieversii_in_Zhongar-Alatau_NP-1.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Особо охраняемая природная территория в горах Жетысуского Алатау, созданная для сохранения реликтовых дикоплодовых лесов яблони Сиверса, горных экосистем и редких видов животных.",
+      "en": "Protected nature park in the Zhetysu Alatau preserving relict wild Sievers apple forests, alpine ecosystems, and rare mountain wildlife.",
+      "kk": "Жетісу Алатауындағы реликті Сиверс жабайы алма ормандарын, тау экожүйелерін және сирек жануарлар түрлерін қорғау үшін құрылған ұлттық табиғи парк."
+    }
+  },
+  "osm:node/5188619621": {
+    "title": "Джунгарский Алатау",
+    "title_en": "Jungar Alatau",
+    "title_kk": "Жетісу Алатауы",
+    "artist": "Fed",
+    "alt": "Рассвет над хребтами Джунгарского Алатау",
+    "alt_en": "Sunrise across the ridges of the Jungar Alatau range",
+    "alt_kk": "Жетісу Алатауы жоталарындағы таң",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82_%D0%B2_%D0%B3%D0%BE%D1%80%D0%B0%D1%85_%D0%94%D0%B6%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D0%B8%D0%B8.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82_%D0%B2_%D0%B3%D0%BE%D1%80%D0%B0%D1%85_%D0%94%D0%B6%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D0%B8%D0%B8.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public Domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82_%D0%B2_%D0%B3%D0%BE%D1%80%D0%B0%D1%85_%D0%94%D0%B6%D1%83%D0%BD%D0%B3%D0%B0%D1%80%D0%B8%D0%B8.jpg",
+    "summary": {
+      "ru": "Горная система на юго-востоке Казахстана и границе с Китаем, протянувшаяся примерно на 450 км. Высшая точка — пик Бесбакан (Семёнова-Тянь-Шанского, 4 622 м).",
+      "en": "Major mountain range in southeastern Kazakhstan along the Chinese border, stretching roughly 450 km. Highest peak: Besbakan (Semyonov-Tyan-Shanskiy, 4,622 m).",
+      "kk": "Қазақстанның оңтүстік-шығысы мен Қытай шекарасында ~450 км-ге созылған тау жүйесі. Ең биік нүктесі — Бесбақан (Семёнов-Тянь-Шанский, 4 622 м)."
+    }
+  },
+  "osm:way/1188909700": {
+    "title": "Озеро Басколь",
+    "summary": {
+      "ru": "Высокогорное ледниковое озеро в восточной части Джунгарского Алатау (DEM: 3 119 м).",
+      "en": "High-altitude glacial lake in the eastern Jungar Alatau (DEM: 3,119 m).",
+      "kk": "Жетісу Алатауының шығыс бөлігіндегі биік таулы мұздық көл (DEM: 3 119 м)."
+    }
+  },
+  "osm:way/895940519": {
+    "title": "Озеро Кокколь",
+    "summary": {
+      "ru": "Горное озеро в центральной части Джунгарского Алатау (DEM: 3 172 м).",
+      "en": "Alpine lake in the central Jungar Alatau (DEM: 3,172 m).",
+      "kk": "Жетісу Алатауының орталық бөлігіндегі тау көлі (DEM: 3 172 м)."
+    }
+  },
+  "osm:way/896071546": {
+    "title": "Озеро Майликоль",
+    "summary": {
+      "ru": "Высокогорное озеро Джунгарского Алатау (DEM: 3 332 м).",
+      "en": "High-altitude lake in the Jungar Alatau (DEM: 3,332 m).",
+      "kk": "Жетісу Алатауындағы биік таулы көл (DEM: 3 332 м)."
+    }
+  },
+  "osm:way/896073814": {
+    "title": "Озеро Улькен-Исы",
+    "summary": {
+      "ru": "Высокогорное озеро в южной части хребта (DEM: 3 221 м).",
+      "en": "High-altitude lake on the southern side of the range (DEM: 3,221 m).",
+      "kk": "Жотаның оңтүстік бөлігіндегі биік таулы көл (DEM: 3 221 м)."
+    }
+  },
+  "osm:node/11868171169": {
+    "title": "Джунгарский водопад",
+    "summary": {
+      "ru": "Водопад в западной части хребта Джунгарского Алатау (DEM: 1 669 м).",
+      "en": "Waterfall on the western flanks of the Jungar Alatau (DEM: 1,669 m).",
+      "kk": "Жетісу Алатауының батыс бөлігіндегі сарқырама (DEM: 1 669 м)."
+    }
+  },
+  "osm:node/5576896447": {
+    "title": "Пик Абая",
+    "summary": {
+      "ru": "Вторая по высоте вершина узла Бесбакан в Джунгарском Алатау (DEM: 4 414 м).",
+      "en": "High summit next to Besbakan in the eastern Jungar Alatau (DEM: 4,414 m).",
+      "kk": "Жетісу Алатауындағы Бесбақан торабындағы биік шың (DEM: 4 414 м)."
+    }
+  },
+  "osm:node/5576896431": {
+    "title": "Пик Кассина",
+    "summary": {
+      "ru": "Высокогорная вершина восточного узла Джунгарского Алатау (DEM: 4 397 м).",
+      "en": "High peak in the eastern massif of the Jungar Alatau (DEM: 4,397 m).",
+      "kk": "Жетісу Алатауының шығыс торабындағы биік шың (DEM: 4 397 м)."
+    }
+  },
+  "osm:node/5576896425": {
+    "title": "Пик Шумского",
+    "summary": {
+      "ru": "Оледенелая вершина в районе пика Бесбакан (DEM: 4 383 м).",
+      "en": "Glaciated summit in the Besbakan massif area (DEM: 4,383 m).",
+      "kk": "Бесбақан массиві маңындағы мұздықты шың (DEM: 4 383 м)."
+    }
+  },
+  "osm:node/5576896220": {
+    "title": "Пик Чубар",
+    "summary": {
+      "ru": "Четырёхтысячник центральной части Джунгарского Алатау (DEM: 4 375 м).",
+      "en": "Four-thousander in the central Jungar Alatau (DEM: 4,375 m).",
+      "kk": "Жетісу Алатауының орталық бөлігіндегі төртмыңдық (DEM: 4 375 м)."
+    }
+  },
+  "osm:node/5576895526": {
+    "title": "Пик Панфилова",
+    "summary": {
+      "ru": "Крупная вершина южного хребта Джунгарского Алатау (DEM: 4 326 м).",
+      "en": "Major summit along the southern crest of the Jungar Alatau (DEM: 4,326 m).",
+      "kk": "Жетісу Алатауының оңтүстік жотасындағы ірі шың (DEM: 4 326 м)."
+    }
+  },
+  "osm:node/5576896432": {
+    "title": "Пик КАЗГУ",
+    "summary": {
+      "ru": "Высокогорная вершина восточного узла Джунгарского Алатау (DEM: 4 307 м).",
+      "en": "High peak in the eastern Jungar Alatau massif (DEM: 4,307 m).",
+      "kk": "Жетісу Алатауының шығыс торабындағы биік шың (DEM: 4 307 м)."
+    }
+  },
+  "osm:node/5576896436": {
+    "title": "Пик Авсюка",
+    "summary": {
+      "ru": "Оледенелый пик на территории Жонгар-Алатауского нацпарка (DEM: 4 260 м).",
+      "en": "Glaciated peak within Zhongar-Alatau National Park (DEM: 4,260 m).",
+      "kk": "Жоңғар Алатауы ұлттық паркі аумағындағы мұздықты шың (DEM: 4 260 м)."
+    }
+  },
+  "osm:node/5576896445": {
+    "title": "Пик Бесбаскан",
+    "summary": {
+      "ru": "Вершина к западу от главного узла Бесбакан / Семёнова-Тянь-Шанского (DEM: 4 072 м).",
+      "en": "Peak west of the main Besbakan / Semyonov-Tyan-Shanskiy massif (DEM: 4,072 m).",
+      "kk": "Негізгі Бесбақан / Семёнов-Тянь-Шанский массивінен батыстағы шың (DEM: 4 072 м)."
+    }
+  },
+  "osm:node/5576896434": {
+    "title": "Пик Геологический",
+    "summary": {
+      "ru": "Четырёхтысячник в верховьях бассейна реки Кора (DEM: 4 047 м).",
+      "en": "Four-thousander in the upper Kora River basin (DEM: 4,047 m).",
+      "kk": "Қора өзенінің жоғарғы алабындағы төртмыңдық (DEM: 4 047 м)."
+    }
+  }
+}

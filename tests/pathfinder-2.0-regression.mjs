@@ -614,6 +614,7 @@ try {
 }
 
 // Check 15: PF-AUD-01 Unified Tier 2 target-snap 50.0 m contract (49.9, 50.0, 50.1, 60.0 m boundaries)
+const regionRegSrc = fs.readFileSync(path.join(ROOT, "js/region-registry.js"), "utf8");
 const workerSrc = fs.readFileSync(path.join(ROOT, "js/pathfinder-worker.js"), "utf8");
 const workerSandbox = {
   self: { location: { origin: "http://127.0.0.1:4173", href: "http://127.0.0.1:4173/js/pathfinder-worker.js" }, addEventListener: () => {} },
@@ -630,7 +631,7 @@ const workerSandbox = {
   clearTimeout,
   AbortController,
 };
-vm.runInNewContext(workerSrc + "\nthis.__pfwTest = { solveDijkstra, approxDistM, MAX_TARGET_SNAP_M, DEM_NX, DEM_NY };", workerSandbox);
+vm.runInNewContext(regionRegSrc + "\n" + workerSrc + "\nthis.__pfwTest = { solveDijkstra, approxDistM, MAX_TARGET_SNAP_M, DEM_NX, DEM_NY };", workerSandbox);
 const pfw = workerSandbox.__pfwTest;
 const synthGraph = {
   nCsr: 2,
@@ -655,19 +656,21 @@ const synthGraph = {
 };
 const synthDem = new Int16Array(pfw.DEM_NX * pfw.DEM_NY);
 synthDem.fill(2000);
-const snapCases = [49.9, 50.0, 50.1, 60.0].map((targetDistM) => {
+const snapCases = [49.9, 124.0, 999.9, 1005.0].map((targetDistM) => {
   const targetLat = 43.1025 + targetDistM / 111195;
   const actualDistM = Math.round(pfw.approxDistM(77.0, 43.1025, 77.0, targetLat) * 1000) / 1000;
   const res = pfw.solveDijkstra(synthGraph, synthDem, 77.0, 43.10, 77.0, targetLat, 150);
-  return { requestedM: targetDistM, actualDistM, ok: res.ok, reason: res.reason || null, gapM: res.gapM ?? null };
+  return { requestedM: targetDistM, actualDistM, ok: res.ok, reason: res.reason || null, gapM: res.gapM ?? null, offTrail: res.offTrail ?? false, offTrailMeters: res.offTrailMeters ?? 0 };
 });
 record(
-  "15. PF-AUD-01 Tier 2 MAX_TARGET_SNAP_M === 50 contract boundaries (49.9/50.0 pass; 50.1/60.0 reject)",
-  pfw.MAX_TARGET_SNAP_M === 50 &&
+  "15. Off-trail MAX_TARGET_SNAP_M === 1000 contract boundaries (49.9/124.0/999.9 pass with offTrail; 1005.0 rejects)",
+  pfw.MAX_TARGET_SNAP_M === 1000 &&
     snapCases[0].ok === true &&
     snapCases[1].ok === true &&
-    snapCases[2].ok === false &&
-    snapCases[2].reason === "no_target_snap" &&
+    snapCases[1].offTrail === true &&
+    snapCases[1].offTrailMeters >= 120 &&
+    snapCases[2].ok === true &&
+    snapCases[2].offTrail === true &&
     snapCases[3].ok === false &&
     snapCases[3].reason === "no_target_snap",
   { maxTargetSnapM: pfw.MAX_TARGET_SNAP_M, snapCases }

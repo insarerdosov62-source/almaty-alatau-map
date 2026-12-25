@@ -18,7 +18,7 @@ function git(args) {
 
 // Syntax.
 for (const file of [
-  "js/app.js", "js/cartographia.js", "js/cartographia-worker.js",
+  "js/region-registry.js", "js/app.js", "js/cartographia.js", "js/cartographia-worker.js",
   "js/pathfinder.js", "js/pathfinder-worker.js", "js/i18n.js",
   "js/support.js", "js/install.js", "sw.js",
   "tests/browser-harness.mjs", "tests/sw-node-harness.mjs", "tests/offline-commands-browser.mjs"
@@ -90,6 +90,7 @@ record("original HTML IDs preserved, no duplicates", missingIds.length === 0 && 
 // Deferred scripts remain in their exact contract order with matching ?v=BUILD.
 const scripts = [...currentHtml.matchAll(/<script[^>]+src="([^"]+)"/g)].map((match) => match[1]);
 const expectedScripts = [
+  `./js/region-registry.js?v=${swBuild}`,
   `./js/app.js?v=${swBuild}`,
   `./js/cartographia.js?v=${swBuild}`,
   `./js/pathfinder.js?v=${swBuild}`,

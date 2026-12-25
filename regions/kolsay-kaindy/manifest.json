@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "kolsay-kaindy",
+  "build": "42",
+  "generated": "2026-12-24T08:46:29.444Z",
+  "bounds": {
+    "west": 78.1,
+    "east": 78.75,
+    "south": 42.8,
+    "north": 43.15
+  },
+  "base": 1400,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1561,
+    "ny1s": 841
+  },
+  "totalBytes": 11529835,
+  "files": [
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/current.json",
+      "bytes": 261,
+      "sha256": "5e26cf964801f8a7beb90010f06af4471401c8534777455c9bfef3043506e0fc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/base.pmtiles",
+      "bytes": 1711956,
+      "sha256": "3303de0f16e38ca883cfe7f89c87a2272dff97c1a748d8e8e9110bc7166ffad2",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/catalog.json",
+      "bytes": 30802,
+      "sha256": "620ac22a6328231c943accff2898d35d726a251c9a624c3aa257701e9f71d42c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/current.json",
+      "bytes": 261,
+      "sha256": "5e26cf964801f8a7beb90010f06af4471401c8534777455c9bfef3043506e0fc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/inventory.json",
+      "bytes": 4299,
+      "sha256": "dfe664596d051a83fa3c6059b7db3d972a0bf23fb421d35c8bb1d24bdd95e66c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/manifest.json",
+      "bytes": 2354,
+      "sha256": "814df4d0a7ce54b7fb9ddc1e83e6f0cda32395d99ed1105e3ff5215d6ec2a309",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/provenance.json",
+      "bytes": 2091,
+      "sha256": "080a246ef65bc9e16453006f0840b0a43702e5a836f1b99574b9ba91cccfc74e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/cartographia/packs/mf-f3fadfc12eee/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/current.json",
+      "bytes": 267,
+      "sha256": "b33f4ea2b7339c6242a07a97c321716b8c0919222d667fe6fc0d66b1508ae943",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/current.json",
+      "bytes": 267,
+      "sha256": "b33f4ea2b7339c6242a07a97c321716b8c0919222d667fe6fc0d66b1508ae943",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/graph.pf1",
+      "bytes": 146669,
+      "sha256": "511db3930c4fa2ea1d429a9ebadc3f004e99fbf037ce76f31e5db60851cd8263",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/manifest.json",
+      "bytes": 1478,
+      "sha256": "a6a4be4a3dff66fca1301df3a3b75f0913687dcf5dfeb462a61b0cf81a84b540",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/provenance.json",
+      "bytes": 1420,
+      "sha256": "2ab80285d9f40b963d1ebe3ec1b7be271f8e050cb116151aeb881169bfee9fc7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/routes-geom.pf1",
+      "bytes": 11304,
+      "sha256": "5c1fb7e3127afa87a5f12936924b0aea6165e737f3a095f22de2c7da1f279919",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/routes-index.json",
+      "bytes": 9242,
+      "sha256": "a109d84f07a044a9c7ba2c703d7370946a524ab0c3428f97f4e5d30fe8480c9b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/routes-ways.json",
+      "bytes": 3182,
+      "sha256": "87b90c9cedf05f97c60be7dd4fb802b1e4e18040d76b137cf89af447cac4f1ca",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/pathfinder/packs/pf-fb97b9866f5f/trailheads.json",
+      "bytes": 2426,
+      "sha256": "bc8abad801a529c1b592a9b040cd10ad3535f25c99947db8c2ca62355a2d985c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 302,
+      "sha256": "db3c9f58f35510d6af49e4ca4fd189651ee0b7c7fb83047111d4335ee0bf2889",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/dem-source.json",
+      "bytes": 1398,
+      "sha256": "fde17afac2d978a4ff17332b71406da92154ae54672e2bc63b585e5671d5719e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/heights.bin",
+      "bytes": 2626050,
+      "sha256": "f94d9974ae7d18e41da0644e5a46ec21ca979d4ead3848fa6cced048a34e8d06",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kolsay-kaindy/peaks/credits.json",
+      "bytes": 22551,
+      "sha256": "484963522cd0de51feb994a8552d0b29ec74b359dae3d0c94365a88635857d48",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/satellite-source.json",
+      "bytes": 1245,
+      "sha256": "d795c1e164fdf3840e080ec84aadc18c8608e4c400c1d9ce2107ffc095efdc0a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/ao-shadow.png",
+      "bytes": 1113103,
+      "sha256": "37c487d32ac3beb955dcf2d23c999b346d485a0b6d7690633ca4fdd7a3cd9ad8",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/ATTRIBUTION.txt",
+      "bytes": 995,
+      "sha256": "3310e25ec47d7365d711861b85e7a8ed576db7401d1d627ca8560cae079a153a",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/biome-atlas.webp",
+      "bytes": 1251690,
+      "sha256": "8dc8390c20e24d2e1839fb98045e459866ecb5b02da09318dc0f6a0d72b0ce69",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1451820,
+      "sha256": "d841a3469eefb9b98a96e561b032a454061940b4656e51cdc557567d35f3ef81",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/horizon-east-15km.bin.gz",
+      "bytes": 71976,
+      "sha256": "861a986ea110db2542c4cada4a2471845850ad9d3a49abc38e564acc68e5b2fc",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/provenance.json",
+      "bytes": 3758,
+      "sha256": "286b8f68c031c25fb6da4d44e7fcbeccffaa22c01596b8be313f65719b7340f2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/satellite-4k.webp",
+      "bytes": 2714426,
+      "sha256": "ac09f33360b38e63a3a6d26ab84667a452aa3e2aed4d0996dbcdb5c2b29aaf21",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kolsay-kaindy/terraform/surface-masks.png",
+      "bytes": 97632,
+      "sha256": "a2e3742739fa8c4430024897694274bd3c2ff7d0bdfd0ab52e9eebe48c4e6c05",
+      "mime": "image/png"
+    }
+  ]
+}

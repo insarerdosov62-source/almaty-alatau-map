@@ -1,0 +1,18 @@
+Alatau Atlas — Operation TERRAFORM Terrain & Surface Data Attribution (almaty-east)
+
+1. Copernicus DEM GLO-30 (AOI + East Horizon Skirt):
+   © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+   provided under COPERNICUS by the European Union and ESA.
+
+2. ESA WorldCover 2021 v200 (10 m land cover):
+   © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)
+   processed by ESA WorldCover consortium — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+3. Randolph Glacier Inventory (RGI) 7.0 — Region 13 Central Asia:
+   RGI 7.0 Consortium (2023), NSIDC — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+4. Copernicus Sentinel-2 L2A (S2B_43TGH_20260928_0_L2A+S2A_43TGJ_20260918_1_L2A, 4096x3272):
+   Contains modified Copernicus Sentinel data, processed by ESA / Copernicus.
+
+5. Micro-detail normal/roughness maps (detail-{rock,scree,snow,forest}.webp):
+   Procedurally synthesized by Alatau Atlas build_stage_b_maps.c (original project work).

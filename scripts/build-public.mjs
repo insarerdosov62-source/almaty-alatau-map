@@ -47,6 +47,7 @@ export const PUBLIC_DIRS = Object.freeze(["css", "js", "assets", "data"]);
 // AEG-10: explicit code/style list. Adding a file here is a reviewed change to the public surface.
 export const PUBLIC_CODE_FILES = Object.freeze([
   "css/main.css",
+  "js/region-registry.js",
   "js/app.js",
   "js/cartographia.js",
   "js/cartographia-worker.js",
@@ -62,6 +63,7 @@ export const PUBLIC_CODE_FILES = Object.freeze([
   "js/renderer/terrain-core.js",
   "js/renderer/sky-atmosphere.js",
   "js/renderer/terrain-materials.js",
+  "js/renderer/satellite-tiles.js",
   "js/renderer/camera-controller.js",
   "js/renderer/route-gpu.js",
   "js/renderer/carto-gpu.js",
@@ -125,6 +127,7 @@ function assertInsideRoot(relative) {
 export function isAllowed(relative) {
   const rel = assertInsideRoot(relative);
   if (ROOT_FILES.includes(rel)) return true;
+  if (rel.startsWith("regions/")) return true;
   return PUBLIC_DIRS.some((dir) => rel.startsWith(dir + "/"));
 }
 
@@ -214,6 +217,87 @@ function walk(root, relativeDir, out) {
   }
 }
 
+function collectRegionFiles(root) {
+  const regionsRoot = path.join(root, "regions");
+  if (!fs.existsSync(regionsRoot)) return [];
+  const rootStat = fs.lstatSync(regionsRoot);
+  if (rootStat.isSymbolicLink()) fail("Символические ссылки запрещены: regions");
+  if (!rootStat.isDirectory()) fail("Ожидался каталог: regions");
+  const out = [];
+  for (const entry of fs.readdirSync(regionsRoot, { withFileTypes: true })) {
+    if (entry.name.startsWith(".")) continue;
+    const rid = entry.name;
+    if (!/^[a-z0-9-]+$/i.test(rid)) fail("Недопустимый каталог региона: regions/" + rid);
+    const rAbs = path.join(regionsRoot, rid);
+    const rStat = fs.lstatSync(rAbs);
+    if (rStat.isSymbolicLink()) fail("Символические ссылки запрещены: regions/" + rid);
+    if (!rStat.isDirectory()) continue;
+    const rFiles = [];
+    walk(root, "regions/" + rid, rFiles);
+    let activeCarto = null;
+    let activePf = null;
+    const cartoCur = path.join(rAbs, "data/cartographia/current.json");
+    if (fs.existsSync(cartoCur)) {
+      const c = JSON.parse(fs.readFileSync(cartoCur, "utf8"));
+      if (c && typeof c.packId === "string") activeCarto = c.packId;
+    }
+    const pfCur = path.join(rAbs, "data/pathfinder/current.json");
+    if (fs.existsSync(pfCur)) {
+      const c = JSON.parse(fs.readFileSync(pfCur, "utf8"));
+      if (c && typeof c.packId === "string") activePf = c.packId;
+    }
+    for (const rel of rFiles) {
+      if (EXCLUDED_PUBLIC_FILES.includes(rel)) continue;
+      const cm = /^regions\/[^/]+\/data\/cartographia\/packs\/([^/]+)\//.exec(rel);
+      if (cm && activeCarto && cm[1] !== activeCarto) continue;
+      const pm = /^regions\/[^/]+\/data\/pathfinder\/packs\/([^/]+)\//.exec(rel);
+      if (pm && activePf && pm[1] !== activePf) continue;
+      out.push(rel);
+    }
+  }
+  return out;
+}
+
+function assertRegionCartridges(root, files) {
+  const regionFiles = files.filter((rel) => rel.startsWith("regions/"));
+  if (!regionFiles.length) return [];
+  const byRegion = new Map();
+  for (const rel of regionFiles) {
+    const rid = rel.split("/")[1];
+    if (!byRegion.has(rid)) byRegion.set(rid, new Set());
+    byRegion.get(rid).add(rel);
+  }
+  const warnings = [];
+  for (const [rid, fileSet] of byRegion.entries()) {
+    const manRel = "regions/" + rid + "/manifest.json";
+    if (!fileSet.has(manRel)) {
+      warnings.push("Region cartridge regions/" + rid + " has no manifest.json");
+      continue;
+    }
+    const manifest = JSON.parse(readFile(root, manRel).toString("utf8"));
+    if (!manifest || !Array.isArray(manifest.files) || !manifest.files.length) {
+      fail("Некорректный manifest региона: " + manRel);
+    }
+    const listed = new Set();
+    for (const entry of manifest.files) {
+      if (!entry || typeof entry.path !== "string" || !entry.path.startsWith("regions/" + rid + "/")) {
+        fail("Недопустимый путь в manifest региона " + rid + ": " + (entry && entry.path));
+      }
+      if (!fileSet.has(entry.path)) fail("Файл региона отсутствует на диске: " + entry.path);
+      const buf = readFile(root, entry.path);
+      if (buf.length !== entry.bytes) fail("Размер файла региона не совпадает: " + entry.path);
+      if (sha256(buf) !== String(entry.sha256).toLowerCase()) fail("SHA-256 файла региона не совпадает: " + entry.path);
+      listed.add(entry.path);
+    }
+    for (const rel of fileSet) {
+      if (rel !== manRel && !listed.has(rel)) {
+        fail("Файл региона не указан в " + manRel + ": " + rel);
+      }
+    }
+  }
+  return warnings;
+}
+
 export function collectSourceFiles(root = DEFAULT_ROOT) {
   const files = [];
   for (const relative of ROOT_FILES) {
@@ -232,8 +316,15 @@ export function collectSourceFiles(root = DEFAULT_ROOT) {
     if (!stat.isDirectory()) fail("Ожидался каталог: " + dir);
     walk(root, dir, files);
   }
-  const filtered = files.filter((relative) => !EXCLUDED_PUBLIC_FILES.includes(relative));
+  files.push(...collectRegionFiles(root));
   const dataAllowed = publicDataFiles(root);
+  const filtered = files.filter((relative) => {
+    if (EXCLUDED_PUBLIC_FILES.includes(relative)) return false;
+    if (/^data\/(?:cartographia\/packs\/mf-[0-9a-f]{12}|pathfinder\/packs\/pf-[0-9a-f]{12})\//.test(relative) && !dataAllowed.has(relative)) {
+      return false;
+    }
+    return true;
+  });
   for (const relative of filtered) {
     if (!isAllowed(relative)) fail("Файл вне allowlist: " + relative);
     if (isForbidden(relative)) fail("Запрещённый файл в публичном дереве: " + relative);
@@ -487,6 +578,7 @@ export function validateSource(root = DEFAULT_ROOT) {
   const warnings = [
     ...assertCartographiaPack(root, files),
     ...assertPathfinderPack(root, files),
+    ...assertRegionCartridges(root, files),
   ];
   for (const excluded of EXCLUDED_PUBLIC_FILES) {
     if (files.includes(excluded)) fail("Исключённый файл попал в публичное дерево: " + excluded);
@@ -680,7 +772,7 @@ function makeFixture() {
   };
   writeFixture(root, "assets-manifest.json", JSON.stringify(manifest, null, 2));
   writeFixture(root, "index.html", "<!doctype html><meta name=\"atlas-build\" content=\"15\" /><link rel=stylesheet href=./css/main.css?v=15><script src=./js/app.js?v=15></script>");
-  writeFixture(root, "sw.js", "const BUILD = \"15\";\nconst APP_SHELL = [\"./index.html\", \"./css/main.css?v=15\", \"./js/app.js?v=15\", \"./js/cartographia.js?v=15\", \"./js/cartographia-worker.js?v=15\", \"./js/pathfinder.js?v=15\", \"./js/pathfinder-worker.js?v=15\", \"./assets/ui/brand.svg?v=15\"];\n");
+  writeFixture(root, "sw.js", "const BUILD = \"15\";\nconst APP_SHELL = [\"./index.html\", \"./css/main.css?v=15\", \"./js/region-registry.js?v=15\", \"./js/app.js?v=15\", \"./js/cartographia.js?v=15\", \"./js/cartographia-worker.js?v=15\", \"./js/pathfinder.js?v=15\", \"./js/pathfinder-worker.js?v=15\", \"./assets/ui/brand.svg?v=15\"];\n");
   writeFixture(root, "manifest.json", "{}");
   writeFixture(root, "_headers", "/index.html\n  Cache-Control: public, max-age=0\n");
   writeFixture(root, "robots.txt", "User-agent: *\nAllow: /\n");
@@ -689,6 +781,7 @@ function makeFixture() {
   writeFixture(root, "icon-192.png", "png192");
   writeFixture(root, "icon-512.png", "png512");
   writeFixture(root, "css/main.css", ":root { color-scheme: dark; }");
+  writeFixture(root, "js/region-registry.js", "// region registry\n");
   writeFixture(root, "js/app.js", "const ASSET_BUILD = \"15\";\n");
   writeFixture(root, "js/cartographia.js", "const BUILD = \"15\";\n");
   writeFixture(root, "js/cartographia-worker.js", "// worker\n");
@@ -700,7 +793,7 @@ function makeFixture() {
   writeFixture(root, "js/renderer/renderer-interface.js", "export const RENDERER_BUILD = \"15\";\n");
   for (const mod of [
     "gpu-resources.js", "elevation-service.js", "asset-loader.js", "terrain-core.js",
-    "sky-atmosphere.js", "terrain-materials.js", "camera-controller.js", "route-gpu.js",
+    "sky-atmosphere.js", "terrain-materials.js", "satellite-tiles.js", "camera-controller.js", "route-gpu.js",
     "carto-gpu.js", "quality-manager.js", "gl2-renderer.js"
   ]) {
     writeFixture(root, "js/renderer/" + mod, "// " + mod + "\n");
@@ -757,7 +850,7 @@ export function runSelfTest(log = console.log) {
   try {
     check("positive build copies allowlist and preserves bytes", () => {
       const summary = buildPublic({ root, out, log: () => {} });
-      if (summary.files !== 43) throw new Error("unexpected file count " + summary.files);
+      if (summary.files !== 45) throw new Error("unexpected file count " + summary.files);
       if (fs.existsSync(path.join(out, "data/avalanche-zones.geojson"))) {
         throw new Error("excluded avalanche file leaked into dist");
       }
@@ -769,7 +862,7 @@ export function runSelfTest(log = console.log) {
       writeFixture(out, "assets/stale.webp", "stale");
       const summary = buildPublic({ root, out, log: () => {} });
       if (fs.existsSync(path.join(out, "assets/stale.webp"))) throw new Error("stale file survived");
-      if (summary.files !== 43) throw new Error("unexpected file count " + summary.files);
+      if (summary.files !== 45) throw new Error("unexpected file count " + summary.files);
     });
 
     check("symlink in source is rejected", () => {

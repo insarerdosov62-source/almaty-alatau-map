@@ -1,0 +1,134 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "khan-tengri",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 79.6,
+    "east": 80.6,
+    "south": 41.9,
+    "north": 42.45
+  },
+  "demGrid": {
+    "nx": 2401,
+    "ny": 1321,
+    "offsetM": 1500,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 421,
+    "offsetM": 1500,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2B_44TMM_20260915_0_L2A+S2A_44TLM_20260727_0_L2A+S2B_44TLN_20260928_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N41_E079.tif": {
+      "bytes": 38523691,
+      "sha256": "345271fa5bf2a3b8f4587d1dad35429b735872b7c758096c4830fb88583071c1"
+    },
+    "copdem/N41_E080.tif": {
+      "bytes": 37394282,
+      "sha256": "ebb8bd88c666a18ac9c06a6d8e5780853dc3a891e6fe533017518469612d95c8"
+    },
+    "copdem/N42_E079.tif": {
+      "bytes": 39484836,
+      "sha256": "55e18319ea7444d46272bea9903c55ae29b74cdf908b9a03a3678f39ae9d79be"
+    },
+    "copdem/N42_E080.tif": {
+      "bytes": 39103742,
+      "sha256": "0be4a8111f3d9dcab0fa2065f3abe17c195e4d65853fed309d5280fdec94c49a"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N39E078_Map.tif": {
+      "bytes": 56458655,
+      "sha256": "5775be19be149445dff577e44b330dd3d3469778b7088d0f14af0cc9b7c730d9"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N42E078_Map.tif": {
+      "bytes": 83775928,
+      "sha256": "633072b310b3f953568a75e0c132f4bf087ca5194e8752c4ac054bc0ce80bbf0"
+    },
+    "rgi7/rgi2000-v7.0-g-13_central_asia.zip": {
+      "bytes": 82272186,
+      "sha256": "3522624376a428ffafcee75c625b4021a9b0132d26318db7cbd525d79f61381c"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "b80413d8dd65df528dd26a35526ac09f7963244cd937e371db4eba648b25e9b4"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "36585e4f1c12ac5291a2777a99c12fccf284638a8bef723d0cb45d737c9cb554"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "337b47912dd526d52c3ad823d0690a9824f74247ecf3deabdcfa27687fea27a6"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "d7599336e4c5e8b1068827c6cc2d6670a9247cae74c8da60d1c3ccd78f31cdcd"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "73d909f8b376ccff6eb2f920c06c6ca27d107bf08771765ef30a4c78b58dd5cb"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1043,
+      "sha256": "65c9069232dfc554a32b7f3d7d062c036867fff5ece5f93e76780dccaafb60d5"
+    },
+    "ao-shadow.png": {
+      "bytes": 2581370,
+      "sha256": "9db683ff247ea4cb79fe8b71aec7c28382ab1c6c6038d87ba3af6562b1200c33"
+    },
+    "biome-atlas.webp": {
+      "bytes": 795026,
+      "sha256": "94f675922df091785551e11a3642ed02b9b4e135cda6154bba5852161cd1e253"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 3635248,
+      "sha256": "165c1c1c39b7b4b5c1ff84873acb46a9d4cf7b55eafccb2f9aaef97094fac27b"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 120400,
+      "sha256": "0ae24c8facfedcffe4ceb9d19ae390b458ce5c53fa2ab403855a6ebef19e19dc"
+    },
+    "satellite-4k.webp": {
+      "bytes": 3258764,
+      "sha256": "0492edd781e539955d6db861b6e4a37da8c00c4ab9fb74136c60d7d4343fb4a1"
+    },
+    "surface-masks.png": {
+      "bytes": 395729,
+      "sha256": "3dbc4e8c7a12ed2ab93407ef7c83c21a7b4ad51daf1e98d997d9c9331812e853"
+    }
+  }
+}

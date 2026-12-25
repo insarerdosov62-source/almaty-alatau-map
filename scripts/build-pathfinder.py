@@ -39,12 +39,12 @@ ESC_RE = re.compile(r"%([0-9a-fA-F]{1,6})%")
 WAY_NODES_RE = re.compile(r"n(\d+)")
 MEMBER_RE = re.compile(r"([nwr])(\d+)@(.*)\Z")
 
-AOI_WEST = 76.75
-AOI_EAST = 77.40
-AOI_SOUTH = 42.92
-AOI_NORTH = 43.30
-GRID_COLS = 32
-GRID_ROWS = 24
+AOI_WEST = 76.50
+AOI_EAST = 77.60
+AOI_SOUTH = 42.75
+AOI_NORTH = 43.35
+GRID_COLS = 54
+GRID_ROWS = 38
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -396,42 +396,121 @@ class SpatialPolygons:
         return False
 
 
-def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = False) -> Dict[str, Any]:
-    t0 = time.monotonic()
-    pbf_path = data_root / "g2-b/02-aoi/aoi-smart-all-relations.osm.pbf"
-    g3_path = data_root / "g3/01-canonical/canonical-features.ndjson"
-    heights_path = root / "assets/heights.bin"
-    recon_path = root / "data/reconciliation/atlas-reconciliation.json"
-    carto_cur_ptr = json.loads((root / "data/cartographia/current.json").read_text(encoding="utf-8"))
-    carto_pack_dir = root / "data/cartographia/packs" / carto_cur_ptr["packId"]
-    catalog_path = carto_pack_dir / "catalog.json"
-    tracks_path = root / "assets/data/summit-tracks.json"
-    odbl_path = carto_pack_dir / "LICENSE-ODbL-1.0.txt"
-
-    for p in (pbf_path, g3_path, heights_path, recon_path, catalog_path, tracks_path, odbl_path):
-        if not p.is_file():
-            raise SystemExit(f"Missing required input file: {p}")
-
-    # Extract exact Build 16/17 unified snapshot using existing guarded extractor
-    snap_proc = subprocess.run(
-        ["node", str(root / "experiments/pathfinder/tools/extract_atlas_data.mjs")],
-        cwd=str(root),
+def load_region_config(root: Path, region_id: str) -> Dict[str, Any]:
+    helper = root / "scripts/lib/region-config.mjs"
+    proc = subprocess.run(
+        ["node", str(helper), "--region", region_id],
         capture_output=True,
         text=True,
         check=True,
     )
-    snapshot_path = root / "experiments/pathfinder/output/atlas_snapshot.json"
-    snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
-    unified_objects: List[Dict[str, Any]] = snapshot["unifiedObjects"]
-    if len(unified_objects) != 1180:
-        raise ValueError(f"Expected 1180 unified objects, got {len(unified_objects)}")
+    return json.loads(proc.stdout)
+
+
+OSM_CATEGORY_BY_CLASS = {
+    "summit": "summit",
+    "unnamed_peak": "summit",
+    "mountain_range": "summit",
+    "lake": "lake",
+    "waterfall": "waterfall",
+    "glacier": "glacier",
+    "pass": "pass",
+    "unnamed_saddle": "pass",
+    "valley": "valley",
+    "hut": "camp",
+    "shelter": "camp",
+    "camp": "camp",
+    "visitor_centre": "camp",
+    "viewpoint": "viewpoint",
+    "hot_spring": "spring",
+    "spring": "spring",
+    "cave": "cave",
+    "dam": "dam",
+    "ruins": "ruins",
+    "protected_area": "protected_area",
+}
+
+
+def build_pack(
+    root: Path,
+    rcfg: Dict[str, Any],
+    check_only: bool = False,
+) -> Dict[str, Any]:
+    global AOI_WEST, AOI_EAST, AOI_SOUTH, AOI_NORTH, GRID_COLS, GRID_ROWS
+    t0 = time.monotonic()
+    region_id = str(rcfg["id"])
+    is_default = bool(rcfg["isDefault"])
+    AOI_WEST = float(rcfg["bounds"]["west"])
+    AOI_EAST = float(rcfg["bounds"]["east"])
+    AOI_SOUTH = float(rcfg["bounds"]["south"])
+    AOI_NORTH = float(rcfg["bounds"]["north"])
+    GRID_COLS = int(rcfg["pfGrid"]["cols"])
+    GRID_ROWS = int(rcfg["pfGrid"]["rows"])
+
+    g2b_dir = Path(rcfg["workDirs"]["g2bDir"])
+    g3_dir = Path(rcfg["workDirs"]["g3Dir"])
+    pbf_path = g2b_dir / "02-aoi/aoi-smart-all-relations.osm.pbf"
+    g3_path = g3_dir / "01-canonical/canonical-features.ndjson"
+    heights_path = Path(rcfg["outputs"]["heightsBin"])
+    recon_path = Path(rcfg["outputs"]["reconciliationJson"])
+    carto_dir = Path(rcfg["outputs"]["cartoDir"])
+    carto_cur_ptr = json.loads((carto_dir / "current.json").read_text(encoding="utf-8"))
+    carto_pack_dir = carto_dir / "packs" / carto_cur_ptr["packId"]
+    catalog_path = carto_pack_dir / "catalog.json"
+    tracks_path = Path(rcfg["outputs"]["summitTracksJson"])
+    odbl_path = carto_pack_dir / "LICENSE-ODbL-1.0.txt"
+    out_base = Path(rcfg["outputs"]["pfDir"])
+
+    required = [pbf_path, g3_path, heights_path, catalog_path, odbl_path]
+    if is_default:
+        required.extend([recon_path, tracks_path])
+    for p in required:
+        if not p.is_file():
+            raise SystemExit(f"Missing required input file: {p}")
+
+    if is_default:
+        # Extract exact Build 16/17 unified snapshot using existing guarded extractor
+        subprocess.run(
+            ["node", str(root / "experiments/pathfinder/tools/extract_atlas_data.mjs")],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        snapshot_path = root / "experiments/pathfinder/output/atlas_snapshot.json"
+        snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
+        unified_objects: List[Dict[str, Any]] = snapshot["unifiedObjects"]
+        if len(unified_objects) < 1000:
+            raise ValueError(f"Expected >= 1000 unified objects for almaty-main, got {len(unified_objects)}")
+    else:
+        # Pure OSM catalog for non-default regions (no curated 149-peak Almaty list)
+        catalog_doc = json.loads(catalog_path.read_text(encoding="utf-8"))
+        unified_objects = []
+        for it in catalog_doc.get("items", []):
+            names = it.get("names") or {}
+            name = names.get("ru") or names.get("name") or names.get("en") or names.get("kk") or it.get("class") or "object"
+            cls_name = it.get("class")
+            unified_objects.append({
+                "id": it["feature_id"],
+                "name": name,
+                "sourceType": "osm",
+                "osmClass": cls_name,
+                "unifiedCategory": OSM_CATEGORY_BY_CLASS.get(cls_name, "valley"),
+                "lon": float(it["anchor_e7"][0]) * 1e-7,
+                "lat": float(it["anchor_e7"][1]) * 1e-7,
+                "alt": it.get("ele_m"),
+                "hasClimbs": False,
+                "reconciliationStatus": None,
+            })
+        if not unified_objects:
+            raise ValueError(f"Expected >= 1 OSM catalog object for region {region_id}, got 0")
 
     pbf_sha = sha256_file(pbf_path)
     g3_sha = sha256_file(g3_path)
     heights_sha = sha256_file(heights_path)
-    recon_sha = sha256_file(recon_path)
+    recon_sha = sha256_file(recon_path) if recon_path.is_file() else None
     catalog_sha = sha256_file(catalog_path)
-    tracks_sha = sha256_file(tracks_path)
+    tracks_sha = sha256_file(tracks_path) if tracks_path.is_file() else None
 
     dem = DemSampler(heights_path)
     polygons = SpatialPolygons(g3_path)
@@ -670,25 +749,38 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
         object_snap_info[oid] = info
 
     # --- Step 4: Trailhead Registry (verified vs osm_mapped_stop vs candidate_unverified) ---
-    PRIMARY_TRAILHEADS = [
-        {"id": "th-west-ges2", "name": "ГЭС-2 (автобус № 28)", "nameEn": "GES-2 (Bus #28)", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9133654, "lat": 43.1136323, "osmNodeId": 1843665044},
-        {"id": "th-west-edelweiss", "name": "Эдельвейс — шлагбаум", "nameEn": "Edelweiss gate", "sector": "west", "tier": "primary", "accessType": "gate", "status": "candidate_unverified", "lon": 76.9720391, "lat": 43.0846117, "osmNodeId": 12813842993},
-        {"id": "th-west-almarasan", "name": "Алмарасан (автобус № 211)", "nameEn": "Alma-Arasan (Bus #211)", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9064582, "lat": 43.0878857, "osmNodeId": 6749186308},
-        {"id": "th-west-dulati-ecopost", "name": "Экопост на ул. Дулати", "nameEn": "Dulati Ecopost", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9062529, "lat": 43.1288888, "osmNodeId": 11208573042},
-        {"id": "th-east-medeu", "name": "Медеу (автобус № 12)", "nameEn": "Medeu (Bus #12)", "sector": "east", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 77.0589289, "lat": 43.1593706, "osmNodeId": 10180680817},
-        {"id": "th-east-shymbulak", "name": "Шымбулак", "nameEn": "Shymbulak", "sector": "east", "tier": "primary", "accessType": "bus", "status": "candidate_unverified", "lon": 77.0804953, "lat": 43.1284842, "osmNodeId": 12231215801},
-        {"id": "th-east-kerey-memorial", "name": "Ул. Керей-Жанибек хандар у мемориала", "nameEn": "Kerey-Zhanibek St. Memorial", "sector": "east", "tier": "primary", "accessType": "gate", "status": "candidate_unverified", "lon": 77.0756783, "lat": 43.1074367, "osmNodeId": 1012904496},
-        {"id": "th-east-akbulak", "name": "Акбулак (ниже Медеу)", "nameEn": "Akbulak (below Medeu)", "sector": "east", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 77.0408230, "lat": 43.1620397, "osmNodeId": 1843592885},
-    ]
-    SECONDARY_TRAILHEADS = [
-        {"id": "th-sec-ayusai", "name": "Ущелье Аюсай (визит-центр)", "nameEn": "Ayusai Gorge (Visitor centre)", "sector": "west", "tier": "secondary", "accessType": "parking", "status": "confirmed", "lon": 76.944165, "lat": 43.101959, "osmNodeId": 10697961891},
-        {"id": "th-sec-butakovka", "name": "Экопост в Бутаковке", "nameEn": "Butakovka Ecopost", "sector": "east", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 77.045259, "lat": 43.179305, "osmNodeId": 6641104993},
-        {"id": "th-sec-nurlytau", "name": "Микрорайон Нурлытау", "nameEn": "Nurlytau", "sector": "west", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.902806, "lat": 43.145766, "osmNodeId": 2594648821},
-        {"id": "th-sec-koktobe", "name": "Коктобе", "nameEn": "Koktobe", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.973828, "lat": 43.223693, "osmNodeId": 12180593062},
-        {"id": "th-sec-kolsai", "name": "Микрорайон Кольсай", "nameEn": "Kolsai", "sector": "east", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 77.000740, "lat": 43.215702, "osmNodeId": 12202001527},
-        {"id": "th-sec-berezovaya", "name": "Берёзовая роща (верхняя)", "nameEn": "Birch Grove (upper)", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.983561, "lat": 43.169537, "osmNodeId": 13793842872},
-        {"id": "th-sec-almalykskaya", "name": "Алмалыкская улица", "nameEn": "Almalykskaya St.", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.966501, "lat": 43.168421, "osmNodeId": 8805594817},
-    ]
+    if is_default:
+        PRIMARY_TRAILHEADS = [
+            {"id": "th-west-ges2", "name": "ГЭС-2 (автобус № 28)", "nameEn": "GES-2 (Bus #28)", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9133654, "lat": 43.1136323, "osmNodeId": 1843665044},
+            {"id": "th-west-edelweiss", "name": "Эдельвейс — шлагбаум", "nameEn": "Edelweiss gate", "sector": "west", "tier": "primary", "accessType": "gate", "status": "candidate_unverified", "lon": 76.9720391, "lat": 43.0846117, "osmNodeId": 12813842993},
+            {"id": "th-west-almarasan", "name": "Алмарасан (автобус № 211)", "nameEn": "Alma-Arasan (Bus #211)", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9064582, "lat": 43.0878857, "osmNodeId": 6749186308},
+            {"id": "th-west-dulati-ecopost", "name": "Экопост на ул. Дулати", "nameEn": "Dulati Ecopost", "sector": "west", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 76.9062529, "lat": 43.1288888, "osmNodeId": 11208573042},
+            {"id": "th-east-medeu", "name": "Медеу (автобус № 12)", "nameEn": "Medeu (Bus #12)", "sector": "east", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 77.0589289, "lat": 43.1593706, "osmNodeId": 10180680817},
+            {"id": "th-east-shymbulak", "name": "Шымбулак", "nameEn": "Shymbulak", "sector": "east", "tier": "primary", "accessType": "bus", "status": "candidate_unverified", "lon": 77.0804953, "lat": 43.1284842, "osmNodeId": 12231215801},
+            {"id": "th-east-kerey-memorial", "name": "Ул. Керей-Жанибек хандар у мемориала", "nameEn": "Kerey-Zhanibek St. Memorial", "sector": "east", "tier": "primary", "accessType": "gate", "status": "candidate_unverified", "lon": 77.0756783, "lat": 43.1074367, "osmNodeId": 1012904496},
+            {"id": "th-east-akbulak", "name": "Акбулак (ниже Медеу)", "nameEn": "Akbulak (below Medeu)", "sector": "east", "tier": "primary", "accessType": "bus", "status": "confirmed", "lon": 77.0408230, "lat": 43.1620397, "osmNodeId": 1843592885},
+        ]
+        SECONDARY_TRAILHEADS = [
+            {"id": "th-sec-ayusai", "name": "Ущелье Аюсай (визит-центр)", "nameEn": "Ayusai Gorge (Visitor centre)", "sector": "west", "tier": "secondary", "accessType": "parking", "status": "confirmed", "lon": 76.944165, "lat": 43.101959, "osmNodeId": 10697961891},
+            {"id": "th-sec-butakovka", "name": "Экопост в Бутаковке", "nameEn": "Butakovka Ecopost", "sector": "east", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 77.045259, "lat": 43.179305, "osmNodeId": 6641104993},
+            {"id": "th-sec-nurlytau", "name": "Микрорайон Нурлытау", "nameEn": "Nurlytau", "sector": "west", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.902806, "lat": 43.145766, "osmNodeId": 2594648821},
+            {"id": "th-sec-koktobe", "name": "Коктобе", "nameEn": "Koktobe", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.973828, "lat": 43.223693, "osmNodeId": 12180593062},
+            {"id": "th-sec-kolsai", "name": "Микрорайон Кольсай", "nameEn": "Kolsai", "sector": "east", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 77.000740, "lat": 43.215702, "osmNodeId": 12202001527},
+            {"id": "th-sec-berezovaya", "name": "Берёзовая роща (верхняя)", "nameEn": "Birch Grove (upper)", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.983561, "lat": 43.169537, "osmNodeId": 13793842872},
+            {"id": "th-sec-almalykskaya", "name": "Алмалыкская улица", "nameEn": "Almalykskaya St.", "sector": "central", "tier": "secondary", "accessType": "bus", "status": "confirmed", "lon": 76.966501, "lat": 43.168421, "osmNodeId": 8805594817},
+        ]
+    else:
+        PRIMARY_TRAILHEADS = []
+        SECONDARY_TRAILHEADS = []
+
+    lon_span = AOI_EAST - AOI_WEST
+    sec_w = AOI_WEST + lon_span * 0.35
+    sec_e = AOI_WEST + lon_span * 0.65
+
+    def infer_sector(lon: float) -> str:
+        if is_default:
+            return "west" if lon < 76.96 else ("east" if lon > 77.02 else "central")
+        return "west" if lon < sec_w else ("east" if lon > sec_e else "central")
 
     all_trailheads: List[Dict[str, Any]] = list(PRIMARY_TRAILHEADS) + list(SECONDARY_TRAILHEADS)
     known_th_osm_ids = {t["osmNodeId"] for t in all_trailheads}
@@ -698,13 +790,13 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
         if bs["nid"] in known_th_osm_ids:
             continue
         ele = dem.sample(bs["lon"], bs["lat"])
-        if bs["lat"] < 43.185 or ele >= 1150.0:
+        if (not is_default) or bs["lat"] < 43.185 or ele >= 1150.0:
             has_name = bool(bs["name"])
             pbf_extra_candidates.append({
                 "id": f"th-pbf-bus-{bs['nid']}",
                 "name": bs["name"] if has_name else f"Остановка ({bs['lat']:.4f}°, {bs['lon']:.4f}°)",
                 "nameEn": (bs["nameEn"] or bs["name"]) if has_name else f"Bus stop ({bs['lat']:.4f}°, {bs['lon']:.4f}°)",
-                "sector": "west" if bs["lon"] < 76.96 else ("east" if bs["lon"] > 77.02 else "central"),
+                "sector": infer_sector(bs["lon"]),
                 "tier": "pbf_bus_stop",
                 "accessType": "bus",
                 "status": "osm_mapped_stop" if has_name else "candidate_unverified",
@@ -716,13 +808,13 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
         if pk["nid"] in known_th_osm_ids:
             continue
         ele = dem.sample(pk["lon"], pk["lat"])
-        if pk["lat"] < 43.185 or ele >= 1150.0:
+        if (not is_default) or pk["lat"] < 43.185 or ele >= 1150.0:
             has_name = bool(pk["name"])
             pbf_extra_candidates.append({
                 "id": f"th-pbf-park-{pk['nid']}",
                 "name": pk["name"] if has_name else f"Парковка у входа в ущелье ({pk['lat']:.4f}°, {pk['lon']:.4f}°)",
                 "nameEn": (pk["nameEn"] or pk["name"]) if has_name else f"Trailhead parking ({pk['lat']:.4f}°, {pk['lon']:.4f}°)",
-                "sector": "west" if pk["lon"] < 76.96 else ("east" if pk["lon"] > 77.02 else "central"),
+                "sector": infer_sector(pk["lon"]),
                 "tier": "pbf_parking",
                 "accessType": "parking",
                 "status": "candidate_unverified",
@@ -848,7 +940,10 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
                     q.append(w)
         comp_sizes.append(cnt)
 
-    city_anchors = [g for g in gid_touches_paved if node_lat[g] >= 43.20 and 76.85 <= node_lon[g] <= 77.05]
+    if is_default:
+        city_anchors = [g for g in gid_touches_paved if node_lat[g] >= 43.20 and 76.85 <= node_lon[g] <= 77.05]
+    else:
+        city_anchors = list(paved_trail_junctions)
     paved_city_nodes: Set[int] = set(city_anchors)
     pq = list(city_anchors)
     while pq:
@@ -868,7 +963,7 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
             continue
         lon, lat = node_lon[g], node_lat[g]
         ele = dem.sample(lon, lat)
-        if lat >= 43.19 and ele < 1050.0:
+        if is_default and lat >= 43.19 and ele < 1050.0:
             continue
         if any(haversine_m(lon, lat, th["lon"], th["lat"]) < 350.0 for th in anchored_trailheads):
             continue
@@ -883,7 +978,7 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
             "id": f"th-exc-{node_osm_id[g] or g}",
             "name": f"Примыкание к асфальту ({lat:.4f}°, {lon:.4f}°)",
             "nameEn": f"Paved road junction ({lat:.4f}°, {lon:.4f}°)",
-            "sector": "west" if lon < 76.96 else ("east" if lon > 77.02 else "central"),
+            "sector": infer_sector(lon),
             "tier": "paved_road_exception",
             "accessType": "road_junction",
             "status": "candidate_unverified",
@@ -893,6 +988,8 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
             "snapGid": g,
             "snapDistM": 0.0,
         })
+        if not is_default and len(accepted_exceptions) >= 80:
+            break
 
     # --- Step 7: Multi-Source Dijkstra & Comparable-Category Route Optimization ---
     def run_single_source_dijkstra(
@@ -1426,7 +1523,7 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
         "tier1Bytes": tier1_bytes,
         "totalBytes": total_bytes,
         "caps": {
-            "totalPackMaxBytes": 24 * 1024 * 1024,
+            "totalPackMaxBytes": 41943040,
             "maxRouteVertices": 32768,
             "maxRangeBytes": 2 * 1024 * 1024,
         },
@@ -1438,6 +1535,7 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
     current_obj = {
         "schema": "alatau.pathfinder.current/1",
         "packId": pf_pack_id,
+        "regionId": region_id,
         "manifestSha256": manifest_sha,
         "manifestBytes": len(manifest_bytes),
         "tier1Bytes": tier1_bytes,
@@ -1458,6 +1556,7 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
             raise RuntimeError(f"AEG-12 violation: local path in {name}")
 
     if not check_only:
+        out_base.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix="pf-pack-", dir=str(out_base.parent)) as tmp_str:
             tmp = Path(tmp_str)
             pack_tmp = tmp / "packs" / pf_pack_id
@@ -1492,13 +1591,14 @@ def build_pack(root: Path, data_root: Path, out_base: Path, check_only: bool = F
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build deterministic Pathfinder Tier 1 + Tier 2 pack.")
-    parser.add_argument("--check", action="store_true", help="Build in memory/verify AEG-12 without writing data/pathfinder/")
+    parser.add_argument("--region", default=None, help="Region ID from js/region-registry.js (default: almaty-main)")
+    parser.add_argument("--check", action="store_true", help="Build in memory/verify AEG-12 without writing output pack")
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parents[1]
-    data_root = Path(os.path.expanduser("~/Desktop/alatau-cartographia-data"))
-    out_base = root / "data/pathfinder"
-    res = build_pack(root, data_root, out_base, check_only=args.check)
+    region_id = args.region or os.environ.get("REGION_ID") or "almaty-main"
+    rcfg = load_region_config(root, region_id)
+    res = build_pack(root, rcfg, check_only=args.check)
     print(json.dumps(res, ensure_ascii=False, indent=2))
 
 

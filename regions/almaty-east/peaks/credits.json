@@ -1,0 +1,210 @@
+{
+  "osm:node/1843530729": {
+    "title": "Медвежий водопад",
+    "title_en": "Medvezhiy (Bear) Waterfall",
+    "title_kk": "Аюлы сарқырамасы",
+    "artist": "Мирсаитов Ислам",
+    "alt": "Медвежий водопад в Тургеньском ущелье",
+    "alt_en": "Medvezhiy (Bear) Waterfall in Turgen Gorge",
+    "alt_kk": "Түрген шатқалындағы Аюлы сарқырамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D1%8C.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D1%8C.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Один из самых популярных водопадов Тургеньского ущелья высотой около 30 м (DEM: 1 596 м). Доступен по короткой пешей тропе от трассы.",
+      "en": "One of the most popular waterfalls in Turgen Gorge (~30 m tall, DEM: 1,596 m), reached by a short hike from the main gorge road.",
+      "kk": "Түрген шатқалындағы ең танымал сарқырамалардың бірі (биіктігі ~30 м, DEM: 1 596 м). Тасжолдан қысқа жаяу соқпақпен жетуге болады."
+    }
+  },
+  "osm:node/2440155576": {
+    "title": "Кайракский водопад",
+    "title_en": "Kairak Waterfall",
+    "title_kk": "Қайрақ сарқырамасы",
+    "artist": "MariSimonova",
+    "alt": "Кайракский водопад в верховьях Тургеня",
+    "alt_en": "Kairak Waterfall in the upper Turgen Gorge",
+    "alt_kk": "Түрген шатқалының жоғарғы бөлігіндегі Қайрақ сарқырамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B9%D1%80%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B9%D1%80%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Самый мощный и высокий водопад Тургеньского ущелья (~55 м, DEM: 2 200 м). Расположен в Кайракском ущелье в ~8 км пешком от Батана.",
+      "en": "Largest waterfall in Turgen Gorge (~55 m drop, DEM: 2,200 m), tucked inside Kairak Gorge roughly 8 km up the trail from Batan.",
+      "kk": "Түрген шатқалындағы ең қуатты әрі биік сарқырама (~55 м, DEM: 2 200 м). Батаннан ~8 км жаяу қашықтықтағы Қайрақ шатқалында орналасқан."
+    }
+  },
+  "osm:way/1236186569": {
+    "title": "Ущелье Тургень",
+    "title_en": "Turgen Gorge",
+    "title_kk": "Түрген шатқалы",
+    "artist": "Nikolai Bulykin",
+    "alt": "Дорога в Тургеньском ущелье к Кайракскому водопаду",
+    "alt_en": "Mountain trail in Turgen Gorge toward Kairak Waterfall",
+    "alt_kk": "Қайрақ сарқырамасына апаратын Түрген шатқалындағы жол",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%95%D0%BD%D0%B1%D0%B5%D0%BA%D1%88%D0%B8%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%D0%9A%D0%B0%D0%B9%D1%80%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4%2C_%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D1%8C_(2).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%BD%D0%B1%D0%B5%D0%BA%D1%88%D0%B8%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD,_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%D0%9A%D0%B0%D0%B9%D1%80%D0%B0%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4,_%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D1%8C_(2).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Одно из самых протяжённых и живописных ущелий восточной части Заилийского Алатау. Известно хвойными и моховыми лесами, водопадами Медвежий и Кайракский, а также подъёмом к плато Ассы.",
+      "en": "One of the longest and most scenic gorges of the eastern Zailiysky Alatau, known for spruce and mossy forests, Medvezhiy and Kairak waterfalls, and the climb to Assy Plateau.",
+      "kk": "Шығыс Іле Алатауының ең ұзын әрі көрікті шатқалдарының бірі. Қылқан жапырақты ормандарымен, Аюлы және Қайрақ сарқырамаларымен, сондай-ақ Асы үстіртіне шығатын жолымен танымал."
+    }
+  },
+  "osm:node/13661108769": {
+    "title": "Плато Асы",
+    "title_en": "Assy Plateau",
+    "title_kk": "Асы үстірті",
+    "artist": "Tleules d",
+    "alt": "Высокогорное плато Ассы в восточной части Заилийского Алатау",
+    "alt_en": "High-altitude Assy Plateau in the eastern Zailiysky Alatau",
+    "alt_kk": "Шығыс Іле Алатауындағы биік таулы Асы үстірті",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D1%81%D0%BE%D0%BA%D0%BE%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BB%D0%B0%D1%82%D0%BE_%D0%90%D1%81%D1%81%D1%8B.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Высокогорное джайляу на высоте ~2 500–2 700 м между Заилийским Алатау и Бартогаем. Популярно благодаря обсерватории Ассы-Тургень и панорамам хребтов.",
+      "en": "Vast alpine pasture plateau at ~2,500–2,700 m between the Zailiysky Alatau and Bartogay, known for Assy-Turgen Observatory and sweeping ridge panoramas.",
+      "kk": "Іле Алатауы мен Бартоғай арасындағы ~2 500–2 700 м биіктіктегі кең жайлау. Асы-Түрген обсерваториясымен және панорамалық көріністерімен белгілі."
+    }
+  },
+  "osm:relation/17950167": {
+    "title": "Национальный парк «Кольсайские озёра»",
+    "title_en": "Kolsai Lakes National Park",
+    "title_kk": "«Көлсай көлдері» ұлттық саябағы",
+    "artist": "Anastasia Samoilova",
+    "alt": "Горный ландшафт национального парка «Кольсайские озёра»",
+    "alt_en": "Alpine landscape of Kolsai Lakes National Park",
+    "alt_kk": "«Көлсай көлдері» ұлттық табиғи паркінің таулы көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolsay_Lakes_national_park_1.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kolsay_Lakes_national_park_1.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Kolsai_Lakes_National_Park",
+    "summary": {
+      "ru": "Южная часть карты затрагивает территорию государственного национального природного парка «Кольсайские озёра» (площадь 161 045 га).",
+      "en": "The southern edge of this region overlaps Kolsai Lakes National Park (161,045 ha).",
+      "kk": "Картаның оңтүстік бөлігі «Көлсай көлдері» мемлекеттік ұлттық табиғи паркінің аумағын қамтиды (161 045 га)."
+    }
+  },
+  "osm:relation/21255164": {
+    "title": "Иле-Алатауский нацпарк",
+    "title_en": "Ile-Alatau National Park",
+    "title_kk": "Іле-Алатау ұлттық саябағы",
+    "summary": {
+      "ru": "Иле-Алатауский государственный национальный природный парк охватывает северный склон Заилийского Алатау, включая Тургеньское и Кайракское ущелья.",
+      "en": "Ile-Alatau State National Nature Park protects the northern slopes of the Zailiysky Alatau, including Turgen and Kairak gorges.",
+      "kk": "Іле-Алатау мемлекеттік ұлттық табиғи паркі Іле Алатауының солтүстік беткейін, соның ішінде Түрген мен Қайрақ шатқалдарын қорғайды."
+    }
+  },
+  "osm:node/1738488934": {
+    "title": "Пик Саз",
+    "eleM": 4246,
+    "eleSource": "Топографические карты / отчёты",
+    "summary": {
+      "ru": "Высшая из именованных вершин верховий Тургеньского ущелья в этом квадрате (4 246 м; Copernicus DEM: 4 226 м).",
+      "en": "Highest named summit in the upper Turgen basin within this cartridge (4,246 m; Copernicus DEM: 4,226 m).",
+      "kk": "Осы картадағы Түрген шатқалы бастауының ең биік атаулы шыңы (4 246 м; Copernicus DEM: 4 226 м)."
+    }
+  },
+  "osm:node/8084169206": {
+    "title": "Пик Байкетау",
+    "eleM": 4200,
+    "eleSource": "Справочники / карты",
+    "summary": {
+      "ru": "Оледенелая вершина в верховьях бассейна Тургеня (4 200 м; Copernicus DEM: 4 190 м).",
+      "en": "Glaciated peak at the head of the Turgen basin (4,200 m; Copernicus DEM: 4,190 m).",
+      "kk": "Түрген алабының бастауындағы мұздықты шың (4 200 м; Copernicus DEM: 4 190 м)."
+    }
+  },
+  "osm:node/1738488966": {
+    "title": "Узловая Тургеньская",
+    "eleM": 4112,
+    "eleSource": "Справочники / карты",
+    "summary": {
+      "ru": "Ключевая узловая вершина гребня в верховьях Тургеня (4 112 м; Copernicus DEM: 4 097 м).",
+      "en": "Key junction peak on the ridge above upper Turgen (4,112 m; Copernicus DEM: 4,097 m).",
+      "kk": "Жоғарғы Түрген үстіндегі жотаның негізгі түйіндік шыңы (4 112 м; Copernicus DEM: 4 097 м)."
+    }
+  },
+  "osm:node/1738488967": {
+    "title": "Пик Восточный (Шыгыс)",
+    "summary": {
+      "ru": "Четырёхтысячник восточного отрога Заилийского Алатау (DEM: 4 145 м).",
+      "en": "Four-thousander in the eastern crest of the Zailiysky Alatau (DEM: 4,145 m).",
+      "kk": "Іле Алатауының шығыс сілеміндегі төртмыңдық (DEM: 4 145 м)."
+    }
+  },
+  "osm:node/1738489045": {
+    "title": "Пик Ермектас",
+    "summary": {
+      "ru": "Высокогорная вершина над одноимённым ущельем Ермектас (DEM: 4 142 м).",
+      "en": "High peak overlooking Ermektas Gorge (DEM: 4,142 m).",
+      "kk": "Ермектас шатқалының үстіндегі биік шың (DEM: 4 142 м)."
+    }
+  },
+  "osm:node/1738488879": {
+    "title": "Старший Гляциолог",
+    "summary": {
+      "ru": "Четырёхтысячник ледникового узла в верховьях Тургеня (DEM: 4 021 м).",
+      "en": "Four-thousander in the upper Turgen glacier cirque (DEM: 4,021 m).",
+      "kk": "Түрген бастауындағы мұздық циркінің төртмыңдығы (DEM: 4 021 м)."
+    }
+  },
+  "osm:node/1738488888": {
+    "title": "Младший Гляциолог",
+    "summary": {
+      "ru": "Соседняя с пиком Старший Гляциолог вершина (DEM: 3 994 м).",
+      "en": "Neighboring summit beside Senior Glaciologist Peak (DEM: 3,994 m).",
+      "kk": "Бас Гляциолог шыңымен көршілес шың (DEM: 3 994 м)."
+    }
+  },
+  "osm:node/12880789984": {
+    "title": "Водопад Скалистый",
+    "summary": {
+      "ru": "Водопад в средней части Тургеньского ущелья выше Медвежьего водопада (DEM: 1 926 м).",
+      "en": "Waterfall in the middle Turgen Gorge upstream of Medvezhiy (DEM: 1,926 m).",
+      "kk": "Түрген шатқалының орта бөлігіндегі, Аюлыдан жоғары орналасқан сарқырама (DEM: 1 926 м)."
+    }
+  },
+  "osm:way/314808878": {
+    "title": "Озеро Жасылколь (Тургень)",
+    "summary": {
+      "ru": "Небольшое горное озеро в урочище Тургень (DEM: 1 885 м).",
+      "en": "Small alpine lake in the Turgen valley area (DEM: 1,885 m).",
+      "kk": "Түрген шатқалы маңындағы шағын тау көлі (DEM: 1 885 м)."
+    }
+  },
+  "osm:way/1064835941": {
+    "title": "Озеро Шукырганколь",
+    "summary": {
+      "ru": "Высокогорное моренное озеро у ледников верховий Тургеня (DEM: 3 484 м).",
+      "en": "High-altitude moraine lake near the upper Turgen glaciers (DEM: 3,484 m).",
+      "kk": "Түрген бастауындағы мұздықтар маңындағы биік таулы морендік көл (DEM: 3 484 м)."
+    }
+  },
+  "osm:way/1232458078": {
+    "title": "Озеро Бартугуль",
+    "summary": {
+      "ru": "Высокогорное озеро в восточной части Тургеньского узла (DEM: 3 213 м).",
+      "en": "Alpine lake on the eastern side of the upper Turgen massif (DEM: 3,213 m).",
+      "kk": "Түрген торабының шығыс бөлігіндегі биік таулы көл (DEM: 3 213 м)."
+    }
+  },
+  "osm:node/11212093347": {
+    "title": "Хижина Тургень",
+    "summary": {
+      "ru": "Высокогорная хижина/приют в верховьях Тургеньского ущелья (DEM: 2 678 м). Состояние и доступность требуют уточнения на месте.",
+      "en": "Alpine refuge hut in upper Turgen Gorge (DEM: 2,678 m). Condition and access should be verified locally.",
+      "kk": "Түрген шатқалының жоғарғы бөлігіндегі тау үйшігі/панасы (DEM: 2 678 м). Жағдайын жергілікті жерде тексеру қажет."
+    }
+  }
+}

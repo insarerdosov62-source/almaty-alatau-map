@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "khan-tengri",
+  "build": "42",
+  "generated": "2026-12-24T09:59:54.270Z",
+  "bounds": {
+    "west": 79.6,
+    "east": 80.6,
+    "south": 41.9,
+    "north": 42.45
+  },
+  "base": 2400,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2401,
+    "ny1s": 1321
+  },
+  "totalBytes": 17462799,
+  "files": [
+    {
+      "path": "regions/khan-tengri/data/cartographia/current.json",
+      "bytes": 259,
+      "sha256": "9f0259fd35674e6e14ffd5309ff08ea74eca40dfe9fa7d2d90effc698674ee83",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/base.pmtiles",
+      "bytes": 3305758,
+      "sha256": "5bce7b8332b11f3d361affd017943d087af5001feb282c08a45284516c2337b5",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/catalog.json",
+      "bytes": 326121,
+      "sha256": "fc82bc539b4a1e340652f1c315c512750a806cd582f108c9c747277268c0666c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/current.json",
+      "bytes": 259,
+      "sha256": "9f0259fd35674e6e14ffd5309ff08ea74eca40dfe9fa7d2d90effc698674ee83",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/inventory.json",
+      "bytes": 4050,
+      "sha256": "7e33ed8f95d438c906eed97ea6302894543b59f038b74a46e3d204768bc31ba0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/manifest.json",
+      "bytes": 2353,
+      "sha256": "7cacbb341cc1eee7cf431b20a081f00f97ed2ca3a0087a75b51e21e243e605cb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/provenance.json",
+      "bytes": 2088,
+      "sha256": "e796cde4719520e46be22f584f809c8ec1297c7d500a88173cc4f74fd090c7a6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/cartographia/packs/mf-27963d335ab8/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "5e360d1fbd85360540a4886f2458b904dd97d4c493916ed52ff975d53867c215",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/current.json",
+      "bytes": 265,
+      "sha256": "5e360d1fbd85360540a4886f2458b904dd97d4c493916ed52ff975d53867c215",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/graph.pf1",
+      "bytes": 33781,
+      "sha256": "55e4a5c5173602b565a7c91afe85912e765156c7efe43576f3fa29996f03b451",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/manifest.json",
+      "bytes": 1470,
+      "sha256": "93ce2c6f0cb0911daa8de75d449276ba434aefaec7d8212f51bb91d2d781bd68",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/provenance.json",
+      "bytes": 1355,
+      "sha256": "87075d4c45a30d2cc21a52b7fa64cc7006ec127643eeab8676d5c4ff24489bc1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/routes-geom.pf1",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/routes-index.json",
+      "bytes": 54795,
+      "sha256": "4512ce1005abe11e58bfbef4898fa196fcbaf2ad19a7f6add5934316ac0ded9a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/routes-ways.json",
+      "bytes": 61,
+      "sha256": "1dd510a2d156017c46a60ca0f30fe1df73ccd24a6a9db69e5baeda06e3a9d687",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/pathfinder/packs/pf-3c92e47ec2e6/trailheads.json",
+      "bytes": 59,
+      "sha256": "000f9359f5d02bab1d4840198cadfcb51ce9dd9c278dd71b86e539bb6eea687c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 300,
+      "sha256": "0b2940d3717b66d442568aebc65da2643b62726fccede41ff340c5f062a2f076",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/data/summit-tracks.json",
+      "bytes": 6468,
+      "sha256": "6f940f48163cdb84677287e2842807eaa754ef38ff588ad53e3eb454dd1de3f2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/dem-source.json",
+      "bytes": 1649,
+      "sha256": "550989129ba4c99b1a120a7d3568c71e8884a15c2d1c6ef7b3e28c0a102d402e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/heights.bin",
+      "bytes": 2626050,
+      "sha256": "23e6b674deb73d9452d27dd88d16afe3979b797b5d8f292d3486f2583eb8600b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/khan-tengri/peaks/credits.json",
+      "bytes": 57635,
+      "sha256": "6674368b7cf34054366e028fed122fabd2c4a043c917b4cf0263e6d0f9570b42",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/satellite-source.json",
+      "bytes": 1293,
+      "sha256": "b702cf30f104ba0a7990b9acd58c635ff6c5e09d8108d66eefef0c8334c55024",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/ao-shadow.png",
+      "bytes": 2581370,
+      "sha256": "9db683ff247ea4cb79fe8b71aec7c28382ab1c6c6038d87ba3af6562b1200c33",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/ATTRIBUTION.txt",
+      "bytes": 1043,
+      "sha256": "65c9069232dfc554a32b7f3d7d062c036867fff5ece5f93e76780dccaafb60d5",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/biome-atlas.webp",
+      "bytes": 795026,
+      "sha256": "94f675922df091785551e11a3642ed02b9b4e135cda6154bba5852161cd1e253",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/heights-1arcsec.bin.gz",
+      "bytes": 3635248,
+      "sha256": "165c1c1c39b7b4b5c1ff84873acb46a9d4cf7b55eafccb2f9aaef97094fac27b",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/horizon-east-15km.bin.gz",
+      "bytes": 120400,
+      "sha256": "0ae24c8facfedcffe4ceb9d19ae390b458ce5c53fa2ab403855a6ebef19e19dc",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/provenance.json",
+      "bytes": 4278,
+      "sha256": "565240d53fc6cabaf5b902067a1c83f16c6fa7da6864fe7d18bfab78580ae910",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/satellite-4k.webp",
+      "bytes": 3258764,
+      "sha256": "0492edd781e539955d6db861b6e4a37da8c00c4ab9fb74136c60d7d4343fb4a1",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/khan-tengri/terraform/surface-masks.png",
+      "bytes": 395729,
+      "sha256": "3dbc4e8c7a12ed2ab93407ef7c83c21a7b4ad51daf1e98d997d9c9331812e853",
+      "mime": "image/png"
+    }
+  ]
+}

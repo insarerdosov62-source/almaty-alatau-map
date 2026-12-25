@@ -12,13 +12,13 @@
 #include <tiffio.h>
 #include <png.h>
 
-#define AOI_WEST  76.75
-#define AOI_EAST  77.40
-#define AOI_SOUTH 42.92
-#define AOI_NORTH 43.30
+static double AOI_WEST  = 76.50;
+static double AOI_EAST  = 77.60;
+static double AOI_SOUTH = 42.75;
+static double AOI_NORTH = 43.35;
 
-#define DEM_W 2341
-#define DEM_H 1369
+static int DEM_W = 2641;
+static int DEM_H = 1441;
 
 #define TIFFTAG_GEOPIXELSCALE   33550
 #define TIFFTAG_GEOTIEPOINTS    33922
@@ -255,10 +255,14 @@ static int cmd_bake_lighting(const char *demF32Path, const char *outPngPath, con
     return rc == 0 ? 0 : 1;
 }
 
-// 2. Extract ESA WorldCover 2021 v200 AOI window using dynamic GeoTIFF tags
-static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) {
+// 2. Extract ESA WorldCover 2021 v200 AOI window (single or multi-tile composite)
+static int load_worldcover_crop(const char *wcTifPath, uint8_t **outCrop, size_t *outCropW, size_t *outCropH,
+                                double *outOriginX, double *outOriginY, double *outScaleX, double *outScaleY,
+                                double *outPixOff, uint32_t *outTx0, uint32_t *outTy0, uint32_t *outTw, uint32_t *outTh,
+                                uint32_t *outNtx, uint32_t *outNty) {
+    *outCrop = NULL;
     TIFF *tif = TIFFOpen(wcTifPath, "r");
-    if (!tif) { fprintf(stderr, "Cannot open %s\n", wcTifPath); return 1; }
+    if (!tif) { fprintf(stderr, "Cannot open %s\n", wcTifPath); return -1; }
     TIFFMergeFieldInfo(tif, wcFieldInfo, (uint32_t)(sizeof(wcFieldInfo) / sizeof(wcFieldInfo[0])));
 
     uint32_t w = 0, h = 0, tw = 0, th = 0;
@@ -270,13 +274,13 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
         !TIFFGetField(tif, TIFFTAG_TILELENGTH, &th) ||
         w == 0 || h == 0 || tw == 0 || th == 0) {
         fprintf(stderr, "Invalid tiled WorldCover GeoTIFF %s\n", wcTifPath);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif); return -1;
     }
     TIFFGetFieldDefaulted(tif, TIFFTAG_BITSPERSAMPLE, &bps);
     TIFFGetFieldDefaulted(tif, TIFFTAG_SAMPLESPERPIXEL, &spp);
     if (bps != 8 || spp != 1) {
         fprintf(stderr, "Unsupported WorldCover sample format bps=%u spp=%u\n", bps, spp);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif); return -1;
     }
 
     uint32_t nScale = 0; double *scales = NULL;
@@ -285,7 +289,7 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
         !TIFFGetField(tif, TIFFTAG_GEOTIEPOINTS, &nTie, &ties) || nTie < 6 ||
         !isfinite(scales[0]) || !isfinite(scales[1]) || scales[0] <= 0.0 || scales[1] <= 0.0) {
         fprintf(stderr, "Missing GeoPixelScale/GeoTiePoints in %s\n", wcTifPath);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif); return -1;
     }
 
     uint16_t rasterType = 1, geoCrs = 0;
@@ -302,7 +306,7 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
     }
     if (geoCrs != 0 && geoCrs != 4326) {
         fprintf(stderr, "Unsupported WorldCover GeographicTypeGeoKey=%u\n", geoCrs);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif); return -1;
     }
 
     double scaleX = scales[0], scaleY = scales[1];
@@ -319,8 +323,8 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
     if (col1 >= (int64_t)w) col1 = (int64_t)w - 1;
     if (row1 >= (int64_t)h) row1 = (int64_t)h - 1;
     if (col0 > col1 || row0 > row1) {
-        fprintf(stderr, "WorldCover tile %s does not intersect AOI\n", wcTifPath);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif);
+        return 1; // does not intersect AOI
     }
 
     uint32_t tx0 = (uint32_t)(col0 / (int64_t)tw), tx1 = (uint32_t)(col1 / (int64_t)tw);
@@ -329,7 +333,7 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
     size_t cropW = (size_t)ntx * tw, cropH = (size_t)nty * th;
     if (cropW > 32768 || cropH > 32768) {
         fprintf(stderr, "WorldCover crop too large (%zux%zu)\n", cropW, cropH);
-        TIFFClose(tif); return 1;
+        TIFFClose(tif); return -1;
     }
 
     uint8_t *crop = (uint8_t *)malloc(cropW * cropH);
@@ -338,7 +342,7 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
     if (!crop || !tbuf) {
         free(crop); if (tbuf) _TIFFfree(tbuf); TIFFClose(tif);
         fprintf(stderr, "Out of memory in extract-worldcover\n");
-        return 1;
+        return -1;
     }
 
     for (uint32_t ty = ty0; ty <= ty1; ty++) {
@@ -346,7 +350,7 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
             if (TIFFReadTile(tif, tbuf, tx * tw, ty * th, 0, 0) < 0) {
                 fprintf(stderr, "WorldCover tile read error at %u,%u\n", tx * tw, ty * th);
                 free(crop); _TIFFfree(tbuf); TIFFClose(tif);
-                return 1;
+                return -1;
             }
             for (uint32_t j = 0; j < th; j++) {
                 size_t dst = ((size_t)(ty - ty0) * th + j) * cropW + (size_t)(tx - tx0) * tw;
@@ -357,39 +361,77 @@ static int cmd_extract_worldcover(const char *wcTifPath, const char *outU8Path) 
     _TIFFfree(tbuf);
     TIFFClose(tif);
 
+    *outCrop = crop;
+    *outCropW = cropW; *outCropH = cropH;
+    *outOriginX = originX; *outOriginY = originY;
+    *outScaleX = scaleX; *outScaleY = scaleY;
+    *outPixOff = pixOff;
+    *outTx0 = tx0; *outTy0 = ty0;
+    *outTw = tw; *outTh = th;
+    *outNtx = ntx; *outNty = nty;
+    return 0;
+}
+
+static int cmd_extract_worldcover_multi(const char *const *wcPaths, int nPaths, const char *outU8Path) {
     const int outW = 2048, outH = 1638;
-    uint8_t *out = (uint8_t *)malloc((size_t)outW * outH);
-    if (!out) { free(crop); return 1; }
+    uint8_t *out = (uint8_t *)calloc((size_t)outW * outH, 1);
+    if (!out) return 1;
+
+    int usedTiles = 0;
+    for (int t = 0; t < nPaths; t++) {
+        uint8_t *crop = NULL;
+        size_t cropW = 0, cropH = 0;
+        double originX = 0, originY = 0, scaleX = 0, scaleY = 0, pixOff = 0.5;
+        uint32_t tx0 = 0, ty0 = 0, tw = 0, th = 0, ntx = 0, nty = 0;
+        int rc = load_worldcover_crop(wcPaths[t], &crop, &cropW, &cropH,
+                                      &originX, &originY, &scaleX, &scaleY, &pixOff,
+                                      &tx0, &ty0, &tw, &th, &ntx, &nty);
+        if (rc < 0) { free(out); return 1; }
+        if (rc == 1) {
+            fprintf(stderr, "Skipping non-intersecting WorldCover tile %s\n", wcPaths[t]);
+            continue;
+        }
+        usedTiles++;
+        double xBase = (double)((size_t)tx0 * tw);
+        double yBase = (double)((size_t)ty0 * th);
+        for (int j = 0; j < outH; j++) {
+            double lat = AOI_NORTH - (double)j / (outH - 1) * (AOI_NORTH - AOI_SOUTH);
+            double gy = (originY - lat) / scaleY - pixOff - yBase;
+            int64_t py = (int64_t)llround(gy);
+            if (py < 0 || py >= (int64_t)cropH) continue;
+            for (int i = 0; i < outW; i++) {
+                size_t idx = (size_t)j * outW + i;
+                if (out[idx] != 0) continue;
+                double lon = AOI_WEST + (double)i / (outW - 1) * (AOI_EAST - AOI_WEST);
+                double gx = (lon - originX) / scaleX - pixOff - xBase;
+                int64_t px = (int64_t)llround(gx);
+                if (px < 0 || px >= (int64_t)cropW) continue;
+                uint8_t c = crop[(size_t)py * cropW + (size_t)px];
+                if (c != 0) out[idx] = c;
+            }
+        }
+        free(crop);
+    }
+
+    if (usedTiles == 0) {
+        fprintf(stderr, "No WorldCover tile intersected AOI\n");
+        free(out);
+        return 1;
+    }
 
     uint64_t counts[256] = {0};
-    for (int j = 0; j < outH; j++) {
-        double lat = AOI_NORTH - (double)j / (outH - 1) * (AOI_NORTH - AOI_SOUTH);
-        double gy = (originY - lat) / scaleY - pixOff - (double)((size_t)ty0 * th);
-        int64_t py = (int64_t)llround(gy);
-        if (py < 0) py = 0;
-        if (py >= (int64_t)cropH) py = (int64_t)cropH - 1;
-        for (int i = 0; i < outW; i++) {
-            double lon = AOI_WEST + (double)i / (outW - 1) * (AOI_EAST - AOI_WEST);
-            double gx = (lon - originX) / scaleX - pixOff - (double)((size_t)tx0 * tw);
-            int64_t px = (int64_t)llround(gx);
-            if (px < 0) px = 0;
-            if (px >= (int64_t)cropW) px = (int64_t)cropW - 1;
-            uint8_t c = crop[(size_t)py * cropW + (size_t)px];
-            out[(size_t)j * outW + i] = c;
-            counts[c]++;
-        }
-    }
+    for (size_t i = 0; i < (size_t)outW * outH; i++) counts[out[i]]++;
 
     int rc = write_exact_file(outU8Path, out, (size_t)outW * outH);
     if (rc == 0) {
         double total = (double)outW * outH;
-        printf("WorldCover AOI (%dx%d, origin=%.4f,%.4f, read %ux%u tiles): Tree(10)=%.1f%% Shrub(20)=%.1f%% Grass(30)=%.1f%% Crop(40)=%.1f%% Urban(50)=%.1f%% Bare(60)=%.1f%% SnowIce(70)=%.1f%% Water(80)=%.2f%%\n",
-               outW, outH, originX, originY, ntx, nty,
+        printf("WorldCover AOI (%dx%d, %d tile(s)): Tree(10)=%.1f%% Shrub(20)=%.1f%% Grass(30)=%.1f%% Crop(40)=%.1f%% Urban(50)=%.1f%% Bare(60)=%.1f%% SnowIce(70)=%.1f%% Water(80)=%.2f%%\n",
+               outW, outH, usedTiles,
                100.0 * counts[10] / total, 100.0 * counts[20] / total, 100.0 * counts[30] / total,
                100.0 * counts[40] / total, 100.0 * counts[50] / total, 100.0 * counts[60] / total,
                100.0 * counts[70] / total, 100.0 * counts[80] / total);
     }
-    free(out); free(crop);
+    free(out);
     return rc == 0 ? 0 : 1;
 }
 
@@ -615,21 +657,52 @@ static int cmd_bake_biomes(const char *dataDir, const char *s2Dir, const char *o
 }
 
 int main(int argc, char **argv) {
-    if (argc < 2) return 1;
-    if (strcmp(argv[1], "bake-lighting") == 0 && argc >= 5) {
-        return cmd_bake_lighting(argv[2], argv[3], argv[4], argc >= 6 ? argv[5] : NULL);
+    int idx = 1;
+    while (idx < argc && strncmp(argv[idx], "--", 2) == 0) {
+        if (idx + 1 >= argc) {
+            fprintf(stderr, "Missing value for option %s\n", argv[idx]);
+            return 1;
+        }
+        if (strcmp(argv[idx], "--west") == 0) AOI_WEST = strtod(argv[++idx], NULL);
+        else if (strcmp(argv[idx], "--east") == 0) AOI_EAST = strtod(argv[++idx], NULL);
+        else if (strcmp(argv[idx], "--south") == 0) AOI_SOUTH = strtod(argv[++idx], NULL);
+        else if (strcmp(argv[idx], "--north") == 0) AOI_NORTH = strtod(argv[++idx], NULL);
+        else if (strcmp(argv[idx], "--dem-w") == 0) DEM_W = (int)strtol(argv[++idx], NULL, 10);
+        else if (strcmp(argv[idx], "--dem-h") == 0) DEM_H = (int)strtol(argv[++idx], NULL, 10);
+        else {
+            fprintf(stderr, "Unknown option %s\n", argv[idx]);
+            return 1;
+        }
+        idx++;
     }
-    if (strcmp(argv[1], "extract-worldcover") == 0 && argc >= 4) {
-        return cmd_extract_worldcover(argv[2], argv[3]);
+    if (DEM_W < 2 || DEM_H < 2 || AOI_EAST <= AOI_WEST || AOI_NORTH <= AOI_SOUTH) {
+        fprintf(stderr, "Invalid AOI/DEM configuration\n");
+        return 1;
     }
-    if (strcmp(argv[1], "bake-detail-maps") == 0 && argc >= 3) {
-        return cmd_bake_detail_maps(argv[2]);
+    int rem = argc - idx;
+    if (rem < 1) return 1;
+    const char *cmd = argv[idx];
+    if (strcmp(cmd, "bake-lighting") == 0 && rem >= 4) {
+        return cmd_bake_lighting(argv[idx + 1], argv[idx + 2], argv[idx + 3], rem >= 5 ? argv[idx + 4] : NULL);
     }
-    if (strcmp(argv[1], "bake-biomes") == 0 && argc >= 5) {
-        double boaOffset = (argc >= 6) ? strtod(argv[5], NULL) : 0.0;
-        return cmd_bake_biomes(argv[2], argv[3], argv[4], boaOffset);
+    if (strcmp(cmd, "extract-worldcover") == 0 && rem >= 3) {
+        const char *a1 = argv[idx + 1];
+        size_t len1 = strlen(a1);
+        int legacyOrder = (rem == 3 && len1 > 4 && strcmp(a1 + len1 - 4, ".tif") == 0);
+        if (legacyOrder) {
+            const char *single[1] = { a1 };
+            return cmd_extract_worldcover_multi(single, 1, argv[idx + 2]);
+        }
+        return cmd_extract_worldcover_multi((const char *const *)(argv + idx + 2), rem - 2, a1);
     }
-    fprintf(stderr, "Usage:\n  %s bake-lighting <dem_f32.bin> <out_normal_ao.png> <out_shadow.png>\n  %s extract-worldcover <wc.tif> <out.u8>\n  %s bake-detail-maps <out_dir>\n  %s bake-biomes <data_dir> <s2_dir> <out_dir> [boa_offset]\n",
+    if (strcmp(cmd, "bake-detail-maps") == 0 && rem >= 2) {
+        return cmd_bake_detail_maps(argv[idx + 1]);
+    }
+    if (strcmp(cmd, "bake-biomes") == 0 && rem >= 4) {
+        double boaOffset = (rem >= 5) ? strtod(argv[idx + 4], NULL) : 0.0;
+        return cmd_bake_biomes(argv[idx + 1], argv[idx + 2], argv[idx + 3], boaOffset);
+    }
+    fprintf(stderr, "Usage:\n  %s [--west W --east E --south S --north N --dem-w W --dem-h H] bake-lighting <dem_f32.bin> <out_normal_ao.png> <out_shadow.png> [out_ao_shadow.png]\n  %s [...] extract-worldcover <out.u8> <wc1.tif> [wc2.tif ...]\n  %s [...] bake-detail-maps <out_dir>\n  %s [...] bake-biomes <data_dir> <s2_dir> <out_dir> [boa_offset]\n",
             argv[0], argv[0], argv[0], argv[0]);
     return 1;
 }

@@ -2,24 +2,24 @@
   "file": "heights.bin",
   "nx": 1281,
   "ny": 1025,
-  "west": 76.75,
-  "east": 77.4,
-  "south": 42.92,
-  "north": 43.3,
+  "west": 76.5,
+  "east": 77.6,
+  "south": 42.75,
+  "north": 43.35,
   "crs": "EPSG:4326",
   "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
   "nodeStepDegrees": {
-    "longitude": 0.0005078125000000045,
-    "latitude": 0.00037109374999999556
+    "longitude": 0.0008593749999999956,
+    "latitude": 0.0005859375000000014
   },
-  "geometry": "Equal-angular geographic grid. Approximate horizontal node spacing 41 m in both directions.",
+  "geometry": "Equal-angular geographic grid. Approximate horizontal node spacing 70 m (E–W) × 65 m (N–S), bilinearly downsampled from the 2641×1441 (~1.5 arc-second) Copernicus DEM GLO-30 mosaic.",
   "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
   "heightDatum": "Orthometric elevation in metres, EGM2008.",
-  "minimum": 702,
-  "maximum": 4961,
+  "minimum": 655,
+  "maximum": 4957,
   "maxGridPoint": {
-    "lon": 77.340078125,
-    "lat": 43.11853515625
+    "lon": 77.339609375,
+    "lat": 43.1185546875
   },
   "sources": [
     "https://s3.eu-central-1.amazonaws.com/copernicus-dem-30m/Copernicus_DSM_COG_10_N42_00_E076_00_DEM/Copernicus_DSM_COG_10_N42_00_E076_00_DEM.tif",
@@ -33,13 +33,13 @@
   "licenseUrl": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
   "attribution": "produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
   "disclaimer": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.",
-  "dateAccessed": "2026-11-21",
-  "sha256": "3f0f34fc75bc031255387e6ee5463897e8fab0b230191fdb9aabf4895a83d1a4",
+  "dateAccessed": "2026-12-23",
+  "sha256": "7620e5379e7ba54bc6971ede4c8c4502130fdef6a950233b55064d72bce10927",
   "interpolatedGridSamplesMetres": {
-    "Almaty, Republic Square": 878,
+    "Almaty, Republic Square": 872,
     "Big Almaty Lake, centre": 2508,
-    "Big Almaty Peak": 3649,
-    "Pik Sovetov": 4252,
+    "Big Almaty Peak": 3646,
+    "Pik Sovetov": 4249,
     "Talgar Peak": 4949
   }
 }

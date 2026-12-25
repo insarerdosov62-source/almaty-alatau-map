@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "almaty-east",
+  "build": "42",
+  "generated": "2026-12-24T14:47:40.356Z",
+  "bounds": {
+    "west": 77.6,
+    "east": 78.25,
+    "south": 42.8,
+    "north": 43.35
+  },
+  "base": 1050,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1561,
+    "ny1s": 1321
+  },
+  "totalBytes": 14939228,
+  "files": [
+    {
+      "path": "regions/almaty-east/data/cartographia/current.json",
+      "bytes": 259,
+      "sha256": "feb2228dd8b5294a1a0e47c5a20960c0315810f4dab6babec8a6b645efec6f5a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/base.pmtiles",
+      "bytes": 2921863,
+      "sha256": "933c17e0714b02afd5f04a3822208d5ba2d6f2cecdf3ae2fa2a530c5d1089110",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/catalog.json",
+      "bytes": 102410,
+      "sha256": "b5bce78d388aee45b4af900b80d2ca80b39419353f3c166f27b92f5888e1da1b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/current.json",
+      "bytes": 259,
+      "sha256": "feb2228dd8b5294a1a0e47c5a20960c0315810f4dab6babec8a6b645efec6f5a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/inventory.json",
+      "bytes": 4373,
+      "sha256": "82f16c692f1870dfd88e05ba9ccf0adfa94270f6b80b77ece4a005a635414fd3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/manifest.json",
+      "bytes": 2353,
+      "sha256": "18b38f7098e48d2d7792a61ca9af5c80ac435d48b41d0c662b21c0f56bb551bb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/provenance.json",
+      "bytes": 2089,
+      "sha256": "e462468fbc10bcead1f0dabe4811c3073c7c7273cafea9d214879dfba85721ff",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/cartographia/packs/mf-d720c2f402c2/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/current.json",
+      "bytes": 266,
+      "sha256": "6e08470abe1daa1c128049596837653f6573f3d606920f87b2ebbaa35fe78125",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/current.json",
+      "bytes": 266,
+      "sha256": "6e08470abe1daa1c128049596837653f6573f3d606920f87b2ebbaa35fe78125",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/graph.pf1",
+      "bytes": 137126,
+      "sha256": "3531148353e91e27cdcfbec7e14f98d618f88887147b7bd58c731b0e9046804f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/manifest.json",
+      "bytes": 1482,
+      "sha256": "a8c8d77546abda12ae25de5276f4aa965c63099677a001499379579f4e093f0a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/provenance.json",
+      "bytes": 1481,
+      "sha256": "1f3597830b89abbb16bc2f50d075141a550314e112aff629ecbc79dbbd6f9eef",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/routes-geom.pf1",
+      "bytes": 215404,
+      "sha256": "1b5a4ac8708b0eff6056b27f23bce11c7fa2666d672803f25b4f3b70dce3080c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/routes-index.json",
+      "bytes": 29916,
+      "sha256": "348f48202f70bf61bf4c948c7f18a0738db29a3f4d52c75422841d461e203799",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/routes-ways.json",
+      "bytes": 26491,
+      "sha256": "b2a671f50b1fdf9951833f6596168945c2b0bd4047d40fd6adbc6a2083a75d2e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/pathfinder/packs/pf-49fb7dd60521/trailheads.json",
+      "bytes": 1963,
+      "sha256": "1382bf0b122ef472dd6ab3efa7264f7ba57a79708b3bd493a76f782b43cef885",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 300,
+      "sha256": "87737e5d5fd002e6c3ba0712e6c944bc23f84c316d0935166d8745ac98a431f3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/dem-source.json",
+      "bytes": 1665,
+      "sha256": "c94c941fa2b1be572a7712afed2196380893a86a4559e83a17e458876e232174",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/heights.bin",
+      "bytes": 2626050,
+      "sha256": "f33afba0ad10247ce0c0db977b95ec54604ce4a737668be6a16b84e67011ec94",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/almaty-east/peaks/credits.json",
+      "bytes": 15872,
+      "sha256": "bc622f20020c79b496b8102f7a4fffd8043518acc3abaf7dcdb0ba37d96632cb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/satellite-source.json",
+      "bytes": 1268,
+      "sha256": "cbcbd6c369229b3cc94a9df7f6b0f15a9cd02081843da8fca062be55f2489a17",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/terraform/ao-shadow.png",
+      "bytes": 1778266,
+      "sha256": "50e3b783cdd571c2e63e2f3834df11d27774ad883e20267ea9b8d40dfcfe1b8f",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/almaty-east/terraform/ATTRIBUTION.txt",
+      "bytes": 1018,
+      "sha256": "7c0eb66641a0dfc3220712ca043efa5d4760c25286d9b4ceee88764bc7bfcb51",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/almaty-east/terraform/biome-atlas.webp",
+      "bytes": 1430490,
+      "sha256": "920009927a6be8d7f77ca454d4018afa16fa2d31ff8a9aa264531ec8aa37492b",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2300348,
+      "sha256": "7a2bd2c64588b3ebb6ee8c678c7c9d05ca377d5492b93f46eb4f71a5beea6e59",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/almaty-east/terraform/horizon-east-15km.bin.gz",
+      "bytes": 115247,
+      "sha256": "88b1e7115eb548ff80eb7381f7c0f7ba4d656c38dc78bf07c87eb299c9614761",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/almaty-east/terraform/provenance.json",
+      "bytes": 4253,
+      "sha256": "0fddae09b4101e2ec29f040d8d0ccc07fd6d5a7dfe148ae74c5a0ffbed618264",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/almaty-east/terraform/satellite-4k.webp",
+      "bytes": 2835696,
+      "sha256": "a2fd465c22b93a945262985d3de77a963e0ab7a0e4ca44be473cca633eefb2c3",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/almaty-east/terraform/surface-masks.png",
+      "bytes": 136144,
+      "sha256": "777ba2986d17bc32c39ca74188dc971e3557eb72666114c78c5cd54d1a084d3f",
+      "mime": "image/png"
+    }
+  ]
+}

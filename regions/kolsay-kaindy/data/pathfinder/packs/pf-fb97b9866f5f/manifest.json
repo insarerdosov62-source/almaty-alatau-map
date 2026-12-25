@@ -1,0 +1,53 @@
+{
+  "caps": {
+    "maxRangeBytes": 2097152,
+    "maxRouteVertices": 32768,
+    "totalPackMaxBytes": 41943040
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "tier": 1
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "tier": 1
+    },
+    "graph.pf1": {
+      "bytes": 146669,
+      "sha256": "511db3930c4fa2ea1d429a9ebadc3f004e99fbf037ce76f31e5db60851cd8263",
+      "tier": 2
+    },
+    "provenance.json": {
+      "bytes": 1420,
+      "sha256": "2ab80285d9f40b963d1ebe3ec1b7be271f8e050cb116151aeb881169bfee9fc7",
+      "tier": 1
+    },
+    "routes-geom.pf1": {
+      "bytes": 11304,
+      "sha256": "5c1fb7e3127afa87a5f12936924b0aea6165e737f3a095f22de2c7da1f279919",
+      "tier": 1
+    },
+    "routes-index.json": {
+      "bytes": 9242,
+      "sha256": "a109d84f07a044a9c7ba2c703d7370946a524ab0c3428f97f4e5d30fe8480c9b",
+      "tier": 1
+    },
+    "routes-ways.json": {
+      "bytes": 3182,
+      "sha256": "87b90c9cedf05f97c60be7dd4fb802b1e4e18040d76b137cf89af447cac4f1ca",
+      "tier": 1
+    },
+    "trailheads.json": {
+      "bytes": 2426,
+      "sha256": "bc8abad801a529c1b592a9b040cd10ad3535f25c99947db8c2ca62355a2d985c",
+      "tier": 1
+    }
+  },
+  "packId": "pf-fb97b9866f5f",
+  "schema": "alatau.pathfinder.pack/1",
+  "tier1Bytes": 53167,
+  "totalBytes": 199836
+}

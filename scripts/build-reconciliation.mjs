@@ -13,10 +13,10 @@ const HEIGHTS_PATH = path.join(ROOT, "assets/heights.bin");
 const OUT_PATH = path.join(ROOT, "data/reconciliation/atlas-reconciliation.json");
 
 const REGION = Object.freeze({
-  west: 76.75,
-  east: 77.4,
-  south: 42.92,
-  north: 43.3,
+  west: 76.5,
+  east: 77.6,
+  south: 42.75,
+  north: 43.35,
   nx: 1281,
   ny: 1025,
   base: 704,

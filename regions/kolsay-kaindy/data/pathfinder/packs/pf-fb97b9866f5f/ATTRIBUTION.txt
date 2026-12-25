@@ -1,0 +1,4 @@
+Alatau Atlas Pathfinder Pack
+Routing graph & trail network derived from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0).
+Elevation profiles computed from Copernicus DEM GLO-30 (© DLR e.V. & Airbus DS, EU/ESA COPERNICUS).
+Geometric connectivity does not guarantee physical passability or safety.

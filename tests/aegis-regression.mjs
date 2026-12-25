@@ -292,7 +292,7 @@ await check("AEG-16", "render path: stale / legacy / missing states are distingu
 /* ---------- Worker: AEG-04 / AEG-05 ---------- */
 function makeWorker(fetchImpl, { fullCap } = {}) {
   let code = between(workerSrc, "const RANGE_TIMEOUT_MS", "function tileBoundsUV");
-  const ctx = { fetch: fetchImpl, pmtilesUrl: "https://t.example/base.pmtiles", fullArchiveBuf: null, AbortController, Uint8Array, Number, Error, String, Math, setTimeout, clearTimeout, MAX_FULL_ARCHIVE_BYTES: fullCap ?? 32 * 1024 * 1024 };
+  const ctx = { ACTIVE_REGION: { dem: { nx1s: 2341, ny1s: 1369 } }, fetch: fetchImpl, pmtilesUrl: "https://t.example/base.pmtiles", fullArchiveBuf: null, AbortController, Uint8Array, Number, Error, String, Math, setTimeout, clearTimeout, MAX_FULL_ARCHIVE_BYTES: fullCap ?? 32 * 1024 * 1024 };
   vm.createContext(ctx);
   vm.runInContext(code.replace("const MAX_RANGE_BYTES", "var MAX_RANGE_BYTES") + "\nthis.fetchRange = fetchRange; this.reset = () => { fullArchiveBuf = null; };", ctx);
   return ctx;
@@ -362,7 +362,7 @@ await check("AEG-04", "worker HTTP 200 fallback still works within the cap (comp
 });
 await check("AEG-05", "worker read deadline aborts a stalled body", async () => {
   const code = between(workerSrc, "const RANGE_TIMEOUT_MS", "function tileBoundsUV").replace("const RANGE_TIMEOUT_MS = 30000", "const RANGE_TIMEOUT_MS = 80").replace("const MAX_RANGE_BYTES", "var MAX_RANGE_BYTES");
-  const ctx = { fetch: (_u, init) => new Promise((_, rej) => init.signal.addEventListener("abort", () => rej(new Error("aborted")))), pmtilesUrl: "x", fullArchiveBuf: null, AbortController, Uint8Array, Number, Error, String, Math, setTimeout, clearTimeout, MAX_FULL_ARCHIVE_BYTES: 1e6 };
+  const ctx = { ACTIVE_REGION: { dem: { nx1s: 2341, ny1s: 1369 } }, fetch: (_u, init) => new Promise((_, rej) => init.signal.addEventListener("abort", () => rej(new Error("aborted")))), pmtilesUrl: "x", fullArchiveBuf: null, AbortController, Uint8Array, Number, Error, String, Math, setTimeout, clearTimeout, MAX_FULL_ARCHIVE_BYTES: 1e6 };
   vm.createContext(ctx); vm.runInContext(code + "\nthis.fetchRange = fetchRange;", ctx);
   await rejects(() => ctx.fetchRange(0, 10), /aborted/);
 });
@@ -746,7 +746,7 @@ await check("AEG-08", "ledger is deterministic and identifies the exact output b
     const s2 = buildPublic({ root: ROOT, out: path.join(b, "dist"), ...quiet });
     eq(s1.ledgerSha256, s2.ledgerSha256);
     eq(s1.ledgerSha256, computeLedger(ROOT, validateSource(ROOT).files).sha256);
-    eq(s1.files, 141);
+    eq(s1.files, 143);
     return { ledgerSha256: s1.ledgerSha256, files: s1.files };
   } finally { fs.rmSync(a, { recursive: true, force: true }); fs.rmSync(b, { recursive: true, force: true }); }
 });

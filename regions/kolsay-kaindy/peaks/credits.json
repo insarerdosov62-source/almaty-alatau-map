@@ -1,0 +1,219 @@
+{
+  "osm:way/117881869": {
+    "title": "Кольсай №1 (Нижнее озеро)",
+    "artist": "Lfvelynis",
+    "alt": "Нижнее Кольсайское озеро в хвойном ущелье хребта Кунгей Алатау",
+    "alt_en": "Lower Kolsay Lake surrounded by spruce slopes in the Kungey Alatau range",
+    "alt_kk": "Күнгей Алатау жотасының қылқан жапырақты шатқалындағы Төменгі Көлсай көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Kolsay_lake_2023.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:First_Kolsay_lake_2023.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Kolsai_Lakes_National_Park",
+    "summary": {
+      "ru": "Нижнее (первое) озеро каскада Кольсай на высоте около 1 818 м (DEM: 1 817 м) в нацпарке «Кольсайские озёра». Доступно по дороге от села Саты; от берега начинается пешая тропа к Среднему озеру (~8 км).",
+      "en": "The lower (first) lake of the Kolsay cascade at about 1,818 m elevation (DEM: 1,817 m) inside Kolsai Lakes National Park. Accessible by road from Saty village; the hiking trail to Middle Kolsay Lake (~8 km) starts along its shore.",
+      "kk": "«Көлсай көлдері» ұлттық паркіндегі каскадтың төменгі (бірінші) көлі, теңіз деңгейінен шамамен 1 818 м биіктікте (DEM: 1 817 м). Саты ауылынан көлік жолымен жетуге болады; жағалаудан Орта Көлсайға жаяу соқпақ (~8 км) басталады."
+    }
+  },
+  "osm:way/237179072": {
+    "title": "Кольсай №2 (Среднее озеро)",
+    "artist": "Man77",
+    "alt": "Среднее Кольсайское озеро среди горных склонов Кунгей Алатау",
+    "alt_en": "Middle Kolsay Lake framed by Kungey Alatau peaks and spruce forest",
+    "alt_kk": "Күнгей Алатау шыңдары мен шырша орманы аясындағы Орта Көлсай көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2nd_Kolsay_Lake_01.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:2nd_Kolsay_Lake_01.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Kolsai_Lakes_National_Park",
+    "summary": {
+      "ru": "Среднее (второе) озеро каскада Кольсай (Мынжылгы) на высоте 2 252 м (полностью совпадает с DEM). По данным графа OSM до центра озера ~8,4 км от Нижнего Кольсая (последние ~290 м — от береговой тропы до центра водоёма).",
+      "en": "The middle (second) lake of the Kolsay cascade (Mynzhylgy) at 2,252 m elevation (matches DEM). Along the OSM trail graph it is ~8.4 km from Lower Kolsay (last ~290 m off-trail from shore path to lake centroid).",
+      "kk": "Көлсай каскадының ортаңғы (екінші) көлі (Мыңжылғы), биіктігі 2 252 м (DEM дерегімен толық сәйкес). OSM соқпақ графы бойынша Төменгі Көлсайдан ~8,4 км (соңғы ~290 м — жағалаудағы соқпақтан көл ортасына дейін)."
+    }
+  },
+  "osm:way/391771355": {
+    "title": "Верхний Кольсай (третье озеро)",
+    "refUrl": "https://en.wikipedia.org/wiki/Kolsai_Lakes_National_Park",
+    "summary": {
+      "ru": "Верхнее (третье) озеро каскада Кольсай рядом с границей Казахстана и Кыргызстана. Высота по Copernicus DEM — 2 632 м (в туристических справочниках часто указывают 2 850 м). По графу OSM — ~12 км от Нижнего Кольсая; посещение приграничной зоны требует пропуска.",
+      "en": "The upper (third) lake of the Kolsay cascade near the Kazakhstan–Kyrgyzstan border. Copernicus DEM elevation is 2,632 m (some guides quote 2,850 m). About 12 km from Lower Kolsay along the OSM trail graph; border-zone permits apply.",
+      "kk": "Қазақстан мен Қырғызстан шекарасына жақын орналасқан Көлсай каскадының жоғарғы (үшінші) көлі. Copernicus DEM бойынша биіктігі — 2 632 м (кейбір анықтамалықтарда 2 850 м). OSM графы бойынша Төменгі Көлсайдан ~12 км; шекара аймағына рұқсат қажет."
+    }
+  },
+  "osm:way/60961015": {
+    "title": "Озеро Каинды",
+    "artist": "Jonas Satkauskas",
+    "alt": "Затопленные стволы тянь-шаньских елей в бирюзовой воде озера Каинды",
+    "alt_en": "Submerged Tien Shan spruce trunks rising from turquoise Lake Kaindy",
+    "alt_kk": "Қайыңды көлінің көгілдір суынан көрініп тұрған Тянь-Шань шыршаларының діңдері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaindy_lake_south-east_Kazakhstan.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaindy_lake_south-east_Kazakhstan.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Attribution",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kaindy_lake_south-east_Kazakhstan.jpg",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Kaindy",
+    "summary": {
+      "ru": "Горное озеро на северном склоне Кунгей Алатау, образованное в январе 1911 года после Кеминского землетрясения и обвала, перекрывшего ущелье. Длина ~400 м, глубина до 25–30 м. Известно стволами затопленных тянь-шаньских елей. Высота по DEM — 1 857 м (в источниках встречаются оценки 1 667–2 000 м).",
+      "en": "A landslide-dammed lake on the northern slope of the Kungey Alatau formed by the January 1911 Kemin earthquake. Roughly 400 m long and up to 25–30 m deep, famous for submerged Tien Shan spruce trunks. DEM elevation is 1,857 m (published sources vary from 1,667 to 2,000 m).",
+      "kk": "1911 жылғы қаңтардағы Кемин жер сілкінісінен кейінгі тау көшкіні шатқалды бөгеп тастағанда пайда болған Күнгей Алатаудың солтүстік беткейіндегі көл. Ұзындығы ~400 м, тереңдігі 25–30 м-ге дейін. Су астында қалған Тянь-Шань шыршаларымен әйгілі. DEM бойынша биіктігі — 1 857 м (дереккөздерде 1 667–2 000 м)."
+    }
+  },
+  "osm:relation/17950167": {
+    "title": "Национальный парк «Кольсайские озёра»",
+    "artist": "Anastasia Samoilova",
+    "alt": "Горный ландшафт национального парка «Кольсайские озёра»",
+    "alt_en": "Alpine landscape of Kolsai Lakes National Park in Kungey Alatau",
+    "alt_kk": "«Көлсай көлдері» ұлттық табиғи паркінің таулы көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolsay_Lakes_national_park_1.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kolsay_Lakes_national_park_1.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Kolsai_Lakes_National_Park",
+    "summary": {
+      "ru": "Государственный национальный природный парк «Кольсайские озёра» (каз. «Көлсай көлдері») на северном склоне хребта Кунгей Алатау. Площадь — 161 045 га (1 610 км²). Объединяет каскад трёх Кольсайских озёр и озеро Каинды.",
+      "en": "Kolsai Lakes National Park on the northern slope of the Kungey Alatau range, covering 161,045 ha (1,610 km²). Protects the cascade of three Kolsay Lakes and Lake Kaindy.",
+      "kk": "Күнгей Алатау жотасының солтүстік беткейіндегі «Көлсай көлдері» мемлекеттік ұлттық табиғи паркі. Аумағы — 161 045 га (1 610 км²). Үш Көлсай көлінің каскадын және Қайыңды көлін қамтиды."
+    }
+  },
+  "osm:way/183158003": {
+    "title": "Озеро Саты",
+    "summary": {
+      "ru": "Небольшое озеро рядом с горным селом Саты — отправной точкой маршрутов к Кольсайским озёрам и озеру Каинды. Высота по DEM — около 1 607 м.",
+      "en": "A small lake near the mountain village of Saty, the main gateway to Kolsay Lakes and Lake Kaindy. DEM elevation is approximately 1,607 m.",
+      "kk": "Көлсай көлдері мен Қайыңды көліне баратын бағыттардың бастапқы нүктесі — Саты ауылының маңындағы шағын көл. DEM бойынша биіктігі — шамамен 1 607 м."
+    }
+  },
+  "osm:relation/18041175": {
+    "title": "Озеро Егез Коль",
+    "summary": {
+      "ru": "Горное озеро к востоку от Нижнего Кольсая рядом с районом Каинды (DEM: 1 907 м). В графе OSM связано с основной сетью троп (~164 м от береговой тропы до центра водоёма).",
+      "en": "A mountain lake east of Lower Kolsay near the Kaindy valley (DEM: 1,907 m). Connected to the main OSM trail network (~164 m from shore path to lake centroid).",
+      "kk": "Төменгі Көлсайдан шығысқа қарай, Қайыңды аймағының маңындағы тау көлі (DEM: 1 907 м). OSM негізгі соқпақ желісіне жалғанған (~164 м)."
+    }
+  },
+  "osm:way/1136480839": {
+    "title": "Озеро Жасыбай (Кунгей Алатау)",
+    "summary": {
+      "ru": "Высокогорное озеро в хребте Кунгей Алатау (DEM: 3 223 м) — не путать с озером Жасыбай в Баянауле (Павлодарская область). Ближайшая тропа в OSM образует изолированный фрагмент без связки с дорогами у Саты.",
+      "en": "A high-alpine lake in the Kungey Alatau range (DEM: 3,223 m) — distinct from Lake Jasybay in Bayanaul (Pavlodar Region). Nearby OSM trail segments are currently disconnected from the Saty road network.",
+      "kk": "Күнгей Алатау жотасындағы биік таулы көл (DEM: 3 223 м) — Баянауылдағы (Павлодар облысы) Жасыбай көлімен шатастырмау керек. Жақын маңдағы OSM соқпақтары Саты жол желісіне жалғанбаған."
+    }
+  },
+  "osm:node/6744953893": {
+    "title": "Смотровая точка — озеро Жасыбай",
+    "summary": {
+      "ru": "Видовая точка у высокогорного озера Жасыбай в Кунгей Алатау (DEM: 3 224 м). Локальная тропа в OSM не соединена с основной сетью от села Саты.",
+      "en": "Viewpoint overlooking alpine Lake Zhasybay in Kungey Alatau (DEM: 3,224 m). The local OSM trail fragment is not connected to the main Saty network.",
+      "kk": "Күнгей Алатаудағы биік таулы Жасыбай көліне қарайтын көру алаңы (DEM: 3 224 м). Жергілікті OSM соқпағы Сатыдағы негізгі желіге қосылмаған."
+    }
+  },
+  "osm:way/1418743465": {
+    "title": "Озеро Кольтор",
+    "summary": {
+      "ru": "Высокогорное озеро в восточной части района Кунгей Алатау (DEM: 2 449 м). В текущем снимке OSM сплошных подходов от дорог не отмечено.",
+      "en": "An alpine lake in the eastern Kungey Alatau sector (DEM: 2,449 m). No continuous mapped approach trail from roads is present in the current OSM extract.",
+      "kk": "Күнгей Алатаудың шығыс бөлігіндегі биік таулы көл (DEM: 2 449 м). Қолданыстағы OSM үзіндісінде жолдан үздіксіз соқпақ белгіленбеген."
+    }
+  },
+  "osm:way/1530211076": {
+    "title": "Зоологический заказник Кен-Суу",
+    "summary": {
+      "ru": "Охраняемая природная территория (зоологический заказник) в восточной части района. Ориентир границ и высоты по OpenStreetMap и Copernicus DEM.",
+      "en": "Protected wildlife sanctuary (zoological reserve) in the eastern sector of the region. Reference boundary from OpenStreetMap and elevation from Copernicus DEM.",
+      "kk": "Аймақтың шығыс бөлігіндегі ерекше қорғалатын табиғи аумақ (зоологиялық қорықша). Шекарасы — OpenStreetMap, биіктігі — Copernicus DEM."
+    }
+  },
+  "osm:node/1867580106": {
+    "title": "Перевал Курменты",
+    "summary": {
+      "ru": "Высокогорный перевал в главном гребне Кунгей Алатау (справочно ~3 445 м; DEM: 3 509 м). Соединяет ущелье Курменты (Казахстан) и бассейн озера Иссык-Куль (Кыргызстан). В текущем OSM сплошной тропы через перевал нет.",
+      "en": "A high mountain pass on the main Kungey Alatau ridge (reference ~3,445 m; DEM: 3,509 m), linking Kurmenty gorge (Kazakhstan) with the Issyk-Kul basin (Kyrgyzstan). No continuous OSM trail currently crosses the pass.",
+      "kk": "Күнгей Алатаудың бас жотасындағы биік таулы асу (анықтамалық ~3 445 м; DEM: 3 509 м). Күрметі шатқалын (Қазақстан) Ыстықкөл алабымен (Қырғызстан) байланыстырады. Қазіргі OSM-де үздіксіз соқпақ жоқ."
+    }
+  },
+  "osm:node/1867580108": {
+    "title": "Перевал Сарыбулак",
+    "summary": {
+      "ru": "Перевал в главном гребне Кунгей Алатау (справочно ~3 250 м; DEM: 3 257 м). Связывает долину Кольсай / бассейн Чилика (Казахстан) с долиной Чон-Сарыбулак у Иссык-Куля (Кыргызстан).",
+      "en": "Mountain pass on the main Kungey Alatau crest (reference ~3,250 m; DEM: 3,257 m), connecting the Kolsay / Chilik basin (Kazakhstan) with Chon-Sarybulak near Issyk-Kul (Kyrgyzstan).",
+      "kk": "Күнгей Алатаудың бас жотасындағы асу (анықтамалық ~3 250 м; DEM: 3 257 м). Көлсай / Шелек алабын (Қазақстан) Ыстықкөл маңындағы Чон-Сарыбұлақ аңғарымен (Қырғызстан) байланыстырады."
+    }
+  },
+  "osm:node/1867580109": {
+    "title": "Перевал Саты",
+    "summary": {
+      "ru": "Высокогорный перевал хребта Кунгей Алатау к югу от села Саты (DEM: 3 279 м). В текущем снимке OSM до седловины отсутствует размеченная тропа.",
+      "en": "High mountain pass on the Kungey Alatau ridge south of Saty (DEM: 3,279 m). No mapped OSM trail currently reaches the saddle.",
+      "kk": "Саты ауылынан оңтүстікке қарай орналасқан Күнгей Алатау жотасындағы биік асу (DEM: 3 279 м). Қазіргі OSM деректерінде асуға белгіленген соқпақ жоқ."
+    }
+  },
+  "osm:node/1867580105": {
+    "title": "Перевал Корумду",
+    "summary": {
+      "ru": "Высокогорный перевал в восточной части хребта Кунгей Алатау (DEM: 3 182 м). Подходы в OSM представлены разрозненными фрагментами.",
+      "en": "High mountain pass in the eastern Kungey Alatau range (DEM: 3,182 m). Approaches are currently fragmented in OSM.",
+      "kk": "Күнгей Алатау жотасының шығыс бөлігіндегі биік таулы асу (DEM: 3 182 м). OSM-де асуға апаратын соқпақтар үзік-үзік берілген."
+    }
+  },
+  "osm:node/1867580112": {
+    "title": "Перевал Чонгташ",
+    "summary": {
+      "ru": "Высокогорный перевал в восточном секторе Кунгей Алатау близ озера Кольтор (DEM: 3 212 м). Ближайший сегмент тропы в OSM изолирован.",
+      "en": "High mountain pass in eastern Kungey Alatau near Lake Koltor (DEM: 3,212 m). The nearest OSM trail segment is disconnected.",
+      "kk": "Көлтор көлінің маңындағы шығыс Күнгей Алатау асуы (DEM: 3 212 м). Жақын маңдағы OSM соқпағы негізгі желіден оқшауланған."
+    }
+  },
+  "osm:node/12079944548": {
+    "title": "Вершина Сказка",
+    "summary": {
+      "ru": "Горная вершина хребта Кунгей Алатау в районе Кенсу / озера Жасыбай (DEM: 3 562 м). Без размеченной тропы в OSM.",
+      "en": "Mountain summit in the Kungey Alatau range near Kensu and Lake Zhasybay (DEM: 3,562 m). No mapped OSM trail.",
+      "kk": "Кенсу / Жасыбай көлі маңындағы Күнгей Алатау шыңы (DEM: 3 562 м). OSM-де белгіленген соқпақ жоқ."
+    }
+  },
+  "osm:node/12080033474": {
+    "title": "Вершина Кенсу",
+    "summary": {
+      "ru": "Вершина в восточной части хребта Кунгей Алатау (DEM: 3 532 м). Ближайшие фрагменты троп в OSM не соединены с дорожной сетью.",
+      "en": "Summit in the eastern Kungey Alatau range (DEM: 3,532 m). Nearest OSM trail fragments are disconnected from the road network.",
+      "kk": "Күнгей Алатау жотасының шығыс бөлігіндегі шың (DEM: 3 532 м). Жақын маңдағы OSM соқпақтары жол желісіне қосылмаған."
+    }
+  },
+  "osm:node/12248822460": {
+    "title": "Вершина Сары-Булак",
+    "summary": {
+      "ru": "Вершина главного гребня Кунгей Алатау южнее Кольсайских озёр (DEM: 3 275 м). Без непрерывной тропы в OSM.",
+      "en": "Summit on the main Kungey Alatau ridge south of the Kolsay Lakes (DEM: 3,275 m). No continuous OSM trail.",
+      "kk": "Көлсай көлдерінен оңтүстікке қарай Күнгей Алатау бас жотасындағы шың (DEM: 3 275 м). OSM-де үздіксіз соқпақ жоқ."
+    }
+  },
+  "osm:node/1867580103": {
+    "title": "Вершина Ичкесу",
+    "summary": {
+      "ru": "Вершина хребта Кунгей Алатау между ущельями Кольсай и Кенсу (DEM: 3 381 м). Без размеченной тропы в OSM.",
+      "en": "Summit on the Kungey Alatau range between Kolsay and Kensu valleys (DEM: 3,381 m). No mapped OSM trail.",
+      "kk": "Көлсай мен Кенсу шатқалдары арасындағы Күнгей Алатау шыңы (DEM: 3 381 м). OSM-де белгіленген соқпақ жоқ."
+    }
+  },
+  "osm:node/1867580110": {
+    "title": "Вершина Таптатау",
+    "summary": {
+      "ru": "Высокогорная вершина западного края района Кунгей Алатау (DEM: 3 567 м). Без размеченной тропы в OSM.",
+      "en": "Alpine summit on the western side of the Kungey Alatau sector (DEM: 3,567 m). No mapped OSM trail.",
+      "kk": "Күнгей Алатау аймағының батыс шетіндегі биік таулы шың (DEM: 3 567 м). OSM-де белгіленген соқпақ жоқ."
+    }
+  },
+  "osm:node/7896707985": {
+    "title": "Лагерь Шитика",
+    "summary": {
+      "ru": "Стояночный / кемпинговый ориентир в предгорной части района между Саты и ущельем Каинды (DEM: 1 626 м). По графу OSM доступен с внетроповым подходом (~72 м от ближайшего сегмента сети).",
+      "en": "Campsite reference point in the foothills between Saty and Kaindy gorge (DEM: 1,626 m). Reachable on the OSM network with a short off-trail connector (~72 m).",
+      "kk": "Саты мен Қайыңды шатқалы арасындағы тау бөктеріндегі кемпинг/тұрақ нүктесі (DEM: 1 626 м). OSM желісінен қысқа соқпақсыз учаскемен (~72 м) жетуге болады."
+    }
+  }
+}

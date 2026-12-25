@@ -9,7 +9,8 @@
   const NUDGE_DELAY_MS=15000;
   const COPIED_RESET_MS=2000;
 
-  const isEn=()=>(window.__alatauI18n&&window.__alatauI18n.language==="en")||document.documentElement.lang==="en";
+  const getLang=()=>{const l=(window.__alatauI18n&&window.__alatauI18n.language)||document.documentElement.lang;return l==="en"||l==="kk"?l:"ru";};
+  const isEn=()=>getLang()==="en";
   let copyTimer=0;
   let nudgeTimer=0;
   let nudgeScheduled=false;
@@ -51,10 +52,27 @@
       nudgeCta:"Support",
       nudgeLater:"Later",
       nudgeClose:"Dismiss prompt"
+    },
+    kk:{
+      openTip:"Жобаны қолдау",
+      title:"Жобаны қолдау",
+      close:"Жабу",
+      lead:"Бұл 3D-картаны жарнамасыз және ақылы жазылымсыз жалғыз жасаймын. Егер жорықта көмектескен болса немесе ұнаса — шайға немесе сервер ақысына қолдау білдіре аласыз.",
+      numLabel:"Kaspi Gold карта нөмірі",
+      copy:"Карта нөмірін көшіру",
+      copied:"Көшірілді ✓",
+      copiedNote:"Нөмір алмасу буферіне көшірілді",
+      manualNote:"Нөмір белгіленді — қолмен көшіріңіз",
+      hints:"500 ₸ — жорықтағы шай · 1500 ₸ — хостинг және дамыту",
+      nudgeTitle:"Alatau Atlas ұнай ма?",
+      nudgeBody:"Картаны жарнамасыз жалғыз жасаймын. Шайға немесе хостингке кез келген қолдау қуантады.",
+      nudgeCta:"Қолдау",
+      nudgeLater:"Кейінірек",
+      nudgeClose:"Ұсынысты жабу"
     }
   };
 
-  function getText(){return isEn()?TEXT.en:TEXT.ru;}
+  function getText(){const l=getLang();return TEXT[l]||TEXT.ru;}
 
   function syncSupportText(){
     const t=getText();

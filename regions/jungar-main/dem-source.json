@@ -1,0 +1,36 @@
+{
+  "file": "heights.bin",
+  "regionId": "jungar-main",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 78.9,
+  "east": 80.45,
+  "south": 44.55,
+  "north": 45.1,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.0012109374999999978,
+    "latitude": 0.0005371093750000042
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 1195,
+  "maximum": 4598,
+  "maxGridPoint": {
+    "lon": 80.25625000000001,
+    "lat": 45.042529296875
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E078_00_DEM/Copernicus_DSM_COG_10_N44_00_E078_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E079_00_DEM/Copernicus_DSM_COG_10_N44_00_E079_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E080_00_DEM/Copernicus_DSM_COG_10_N44_00_E080_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E078_00_DEM/Copernicus_DSM_COG_10_N45_00_E078_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E079_00_DEM/Copernicus_DSM_COG_10_N45_00_E079_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E080_00_DEM/Copernicus_DSM_COG_10_N45_00_E080_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-24",
+  "sha256": "7a1fec4c467efcbe2db8e40385ac014e9852e26e5024adc654703362bd0a9225"
+}

@@ -1,17 +1,17 @@
 {
-  "file": "satellite.webp",
-  "width": 2304,
-  "height": 1840,
+  "file": "terraform/satellite-4k.webp",
+  "width": 4096,
+  "height": 3272,
   "crs": "EPSG:4326",
   "bounds_edges": {
-    "west": 76.75,
-    "east": 77.4,
-    "north": 43.3,
-    "south": 42.92
+    "west": 76.5,
+    "east": 77.6,
+    "north": 43.35,
+    "south": 42.75
   },
   "orientation": "north-up, west at left",
   "source": "Copernicus Sentinel-2C MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
-  "processing": "Resampled from 10 m resolution to a north-up geographic grid with GDAL bilinear resampling, tone-mapped for relief and encoded as WebP.",
+  "processing": "Resampled from 10 m resolution to a north-up 4096×3272 geographic grid (76.50–77.60° E × 42.75–43.35° N), tone-mapped for relief and encoded as WebP.",
   "item_id": "S2C_43TFH_20250723_0_L2A",
   "time_utc": "2025-07-23T05:57:29.498000Z",
   "sun_azimuth_deg": 145.731808975579,

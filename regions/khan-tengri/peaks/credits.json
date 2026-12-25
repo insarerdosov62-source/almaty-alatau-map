@@ -1,0 +1,685 @@
+{
+  "osm:node/274275911": {
+    "title": "Пик Победы",
+    "eleM": 7439,
+    "eleSource": "Wikipedia / ФАР (классификатор)",
+    "artist": "Chen Zhao",
+    "alt": "Пик Победы (Джениш-Чокусу) со стороны базового лагеря",
+    "alt_en": "Jengish Chokusu (Victory Peak / Pik Pobedy) viewed from Base Camp",
+    "alt_kk": "Жеңіс шыңы (Пик Победы) базалық лагерь жақтан көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jengish_Chokusu_from_BC.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_from_BC.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B",
+    "summary": {
+      "ru": "Высшая точка Тянь-Шаня (7 439 м; Copernicus DEM: 7 358 м) и самый северный семитысячник планеты. Расположен в хребте Кокшаал-Тоо на границе Кыргызстана и Китая. Известен суровыми ветрами, протяжённым гребнем и высокой лавинной опасностью. Входит в программу «Снежный барс».",
+      "en": "Highest peak of the Tian Shan (7,439 m; Copernicus DEM: 7,358 m) and the northernmost 7,000 m peak on Earth, on the Kyrgyzstan–China border in the Kokshaal-Too range. Notorious for severe storms, a long summit ridge, and extreme avalanche hazard. Part of the Snow Leopard award.",
+      "kk": "Тянь-Шаньның ең биік нүктесі (7 439 м; Copernicus DEM: 7 358 м) және Жер шарындағы ең солтүстік жетімыңдық. Қырғызстан мен Қытай шекарасындағы Көкшаал-Тоо жотасында орналасқан. Қатал дауылдарымен, ұзақ жотасымен және жоғары көшкін қаупімен белгілі. «Қар барысы» бағдарламасына кіреді."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классический маршрут через пик Важа Пшавела (Западный гребень)",
+        "name_en": "Classic route via Vazha-Pshavela Peak (West Ridge)",
+        "name_kk": "Важа Пшавела шыңы арқылы классикалық маршрут (Батыс жота)",
+        "detail": "Подход с ледника Звёздочка через перевал Дикий на пик Важа Пшавела (6 918 м) и далее по протяжённому высотному гребню к Главной вершине. Экстремально суровая высота и погода.",
+        "detail_en": "Approach from Zvyozdochka Glacier over Dikiy Pass to Vazha-Pshavela Peak (6,918 m), then along the long high-altitude ridge to the main summit. Severe altitude and weather exposure.",
+        "detail_kk": "Жұлдызша мұздығынан Дикий асуы арқылы Важа Пшавела шыңына (6 918 м), одан әрі ұзақ биік жотамен Бас шыңға шығу. Өте қатал биіктік пен ауа райы.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "6А",
+        "name": "Северное ребро (маршрут В. Абалакова, 1956)",
+        "name_en": "North Rib (V. Abalakov route, 1956)",
+        "name_kk": "Солтүстік қыр (В. Абалаков маршруты, 1956)",
+        "detail": "Исторический маршрут первовосхождения 1956 года с ледника Звёздочка на гребень массива в районе пика Важа Пшавела и далее на Главную вершину.",
+        "detail_en": "Historic 1956 first-ascent line from Zvyozdochka Glacier onto the massif ridge near Vazha-Pshavela Peak and onward to the main summit.",
+        "detail_kk": "1956 жылғы алғашқы өрлеудің тарихи маршруты: Жұлдызша мұздығынан Важа Пшавела маңындағы жотаға және Бас шыңға.",
+        "source": "https://www.mountain.ru/"
+      },
+      {
+        "grade": "6Б",
+        "name": "Стенные маршруты северной стены и траверсы массива",
+        "name_en": "North Face lines and massif traverses",
+        "name_kk": "Солтүстік қабырға маршруттары мен массив траверстері",
+        "detail": "Высшая категория сложности: прямые стенные линии и высотные траверсы гребня массива Победы.",
+        "detail_en": "Top technical grade: direct face routes and full high-altitude traverses of the Pobeda massif ridge.",
+        "detail_kk": "Ең жоғарғы күрделілік санаты: тікелей қабырға желілері мен Жеңіс массиві жотасының биік траверстері.",
+        "source": "https://www.risk.ru/"
+      }
+    ]
+  },
+  "osm:node/2117690354": {
+    "title": "Хан-Тенгри",
+    "eleM": 7010,
+    "eleSource": "Wikipedia / ФАР (7 010 м с ледовой шапкой, 6 995 м скала)",
+    "artist": "Chen Zhao",
+    "alt": "Мраморная пирамида Хан-Тенгри на закате",
+    "alt_en": "Marble pyramid of Khan Tengri glowing in evening light",
+    "alt_kk": "Кешкі сәуледе жарқыраған Хан Тәңірінің мәрмәр пирамидасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khan_Tengri_Pyramid.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_Pyramid.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8",
+    "summary": {
+      "ru": "Знаменитая мраморная пирамида хребта Тенгри-Таг и высшая точка Казахстана (7 010 м с ледовой шапкой, 6 995 м по скале; Copernicus DEM: 6 934 м). Расположен на стыке границ Казахстана, Кыргызстана и Китая. Входит в программу «Снежный барс».",
+      "en": "Iconic marble pyramid of the Tengri-Tag range and highest point of Kazakhstan (7,010 m with ice cap, 6,995 m rock; Copernicus DEM: 6,934 m). Sits near the tripoint of Kazakhstan, Kyrgyzstan, and China. Part of the Snow Leopard award.",
+      "kk": "Тәңіртау (Тенгри-Таг) жотасының әйгілі мәрмәр пирамидасы және Қазақстанның ең биік нүктесі (мұз қалпағымен 7 010 м, жартасы 6 995 м; Copernicus DEM: 6 934 м). Қазақстан, Қырғызстан және Қытай шекараларының түйісінде орналасқан. «Қар барысы» бағдарламасына кіреді."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классический с севера (через плечо пика Чапаева и СВ ребро)",
+        "name_en": "Classic North Route (via Chapaev Shoulder and NE Rib)",
+        "name_kk": "Солтүстіктен классикалық маршрут (Чапаев иығы мен СШ қыры арқылы)",
+        "detail": "С ледника Северный Иныльчек через плечо пика Чапаева на перемычку (~5 900 м) и далее по западному гребню к вершине.",
+        "detail_en": "From North Inylchek Glacier over Chapaev Shoulder to the col (~5,900 m), then along the West Ridge to the summit.",
+        "detail_kk": "Солтүстік Иныльчек мұздығынан Чапаев иығы арқылы седловинаға (~5 900 м), одан әрі Батыс жотамен шыңға.",
+        "source": "https://silkadv.com/",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5А",
+        "name": "Классический с юга (через Западный гребень)",
+        "name_en": "Classic South Route (via West Ridge)",
+        "name_kk": "Оңтүстіктен классикалық маршрут (Батыс жота арқылы)",
+        "detail": "Подход с ледника Южный Иныльчек через лавиноопасный ледопад и долину на перемычку между Хан-Тенгри и пиком Чапаева, затем по западному гребню.",
+        "detail_en": "From South Inylchek Glacier up the avalanche-prone western gully to the saddle between Khan Tengri and Chapaev Peak, then up the West Ridge.",
+        "detail_kk": "Оңтүстік Иныльчек мұздығынан көшкін қаупі бар шатқал арқылы Хан Тәңірі мен Чапаев шыңы арасындағы асуға, содан кейін Батыс жотамен.",
+        "source": "https://silkadv.com/",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Восточный контрфорс (с ледника Северный Иныльчек)",
+        "name_en": "East Buttress (from North Inylchek Glacier)",
+        "name_kk": "Шығыс контрфорс (Солтүстік Иныльчек мұздығынан)",
+        "detail": "Высотно-технический маршрут по восточным контрфорсам северной стороны вершины.",
+        "detail_en": "Technical high-altitude line along the east buttresses of the north side.",
+        "detail_kk": "Шыңның солтүстік бетіндегі шығыс контрфорстар бойынша биік техникалық маршрут.",
+        "source": "https://silkadv.com/"
+      },
+      {
+        "grade": "6А",
+        "name": "Северная стена (маршрут Б. Студенина, 1974)",
+        "name_en": "North Face (B. Studenin route, 1974)",
+        "name_kk": "Солтүстік қабырға (Б. Студенин маршруты, 1974)",
+        "detail": "Знаменитая отвесная Северная стена, впервые пройденная казахстанскими альпинистами под руководством Б. Студенина в 1974 году.",
+        "detail_en": "Renowned steep North Face first climbed by Kazakhstan alpinists led by B. Studenin in 1974.",
+        "detail_kk": "1974 жылы Б. Студенин жетекшілігімен қазақстандық альпинистер алғаш рет бағындырған әйгілі тік Солтүстік қабырға.",
+        "source": "https://www.mountain.ru/"
+      }
+    ]
+  },
+  "osm:node/3541044736": {
+    "title": "Важа Пшавела",
+    "eleM": 6918,
+    "eleSource": "Классификаторы / отчёты альпинистов",
+    "artist": "Maryliflower",
+    "alt": "Пик Победы и пик Важа Пшавела на закате с БЛ Южный Иныльчек",
+    "alt_en": "Pik Pobedy and Vazha-Pshavela Peak at sunset from South Inylchek Base Camp",
+    "alt_kk": "Оңтүстік Иныльчек базалық лагерінен күн батар кездегі Жеңіс пен Важа Пшавела шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Западная вершина массива пика Победы (6 918 м; Copernicus DEM: 6 833 м). Ключевой высотный узел и штурмовой лагерь на классическом маршруте к Главной вершине Победы.",
+      "en": "Western summit of the Pik Pobedy massif (6,918 m; Copernicus DEM: 6,833 m). Key high-altitude landmark and assault camp along the classic ridge route to the main summit.",
+      "kk": "Жеңіс шыңы массивінің батыс шыңы (6 918 м; Copernicus DEM: 6 833 м). Бас шыңға баратын классикалық жотадағы негізгі биіктік нүктесі."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Северное ребро (через перевал Дикий)",
+        "name_en": "North Rib (via Dikiy Pass)",
+        "name_kk": "Солтүстік қыр (Дикий асуы арқылы)",
+        "detail": "Снежно-ледовый гребень массива Победы с ледника Звёздочка через перевал Дикий (используется как часть классического маршрута и спуска с Победы).",
+        "detail_en": "Snow-and-ice rib of the Pobeda massif from Zvyozdochka Glacier over Dikiy Pass (used as part of the classic Pobeda ascent and descent).",
+        "detail_kk": "Жұлдызша мұздығынан Дикий асуы арқылы өтетін қарлы-мұзды қыр (Жеңіс шыңына өрлеу мен түсудің классикалық бөлігі).",
+        "source": "https://www.risk.ru/"
+      }
+    ]
+  },
+  "osm:node/2588407036": {
+    "title": "Пик Военных Топографов",
+    "eleM": 6873,
+    "eleSource": "Классификаторы / ФАР",
+    "refUrl": "https://www.mountain.ru/",
+    "summary": {
+      "ru": "Третья по высоте вершина Центрального Тянь-Шаня (6 873 м; Copernicus DEM: 6 802 м) в хребте Кокшаал-Тоо восточнее пика Победы. Один из самых труднодоступных и суровых шеститысячников района.",
+      "en": "Third-highest peak of the Central Tian Shan (6,873 m; Copernicus DEM: 6,802 m) in the Kokshaal-Too range east of Pik Pobedy. One of the most remote and severe 6,000 m peaks in the region.",
+      "kk": "Орталық Тянь-Шаньның биіктігі бойынша үшінші шыңы (6 873 м; Copernicus DEM: 6 802 м), Жеңіс шыңынан шығысқа қарай Көкшаал-Тоо жотасында. Аймақтағы жетуі ең қиын алтымыңдықтардың бірі."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классический через перевал Высокий и Западную вершину (1965)",
+        "name_en": "Classic via Vysokiy Pass and West Summit (1965)",
+        "name_kk": "Биік асуы мен Батыс шың арқылы классикалық маршрут (1965)",
+        "detail": "Маршрут первовосхождения 1965 года под руководством В. Водоходова.",
+        "detail_en": "1965 first-ascent line led by V. Vodokhodov.",
+        "detail_kk": "1965 жылы В. Водоходов жетекшілігімен өткен алғашқы өрлеу маршруты.",
+        "source": "https://www.risk.ru/"
+      },
+      {
+        "grade": "6Б",
+        "name": "Южная и юго-западная стены (2021 / 2023)",
+        "name_en": "South and Southwest Face lines (2021 / 2023)",
+        "name_kk": "Оңтүстік және оңтүстік-батыс қабырғалар (2021 / 2023)",
+        "detail": "Высшая категория сложности: первопрохождения южной стены (команда С. Нилова, 2021) и юго-западной стены «Затерянный мир» (2023).",
+        "detail_en": "Top technical grade: first ascents of the South Face (S. Nilov team, 2021) and SW Face 'Lost World' (2023).",
+        "detail_kk": "Ең жоғарғы күрделілік санаты: оңтүстік қабырға (С. Нилов тобы, 2021) мен оңтүстік-батыс қабырғадағы «Жоғалған әлем» (2023) алғашқы өтулері.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/2117818681": {
+    "title": "Обелиск",
+    "summary": {
+      "ru": "Известная скала-ориентир («Обелиск») на высотном гребне массива пика Победы. Высота по Copernicus DEM — 6 934 м (в описаниях маршрутов встречается от 6 850 до 7 150 м); рядом устанавливают верхние штурмовые лагеря.",
+      "en": "Famous rock landmark ('Obelisk') on the high ridge of the Pik Pobedy massif. Copernicus DEM elevation is 6,934 m (route guides quote 6,850–7,150 m); upper assault camps are pitched nearby.",
+      "kk": "Жеңіс шыңы массивінің биік жотасындағы әйгілі жартас бағдар («Обелиск»). Copernicus DEM бойынша биіктігі — 6 934 м (сипаттамаларда 6 850–7 150 м аралығы кездеседі); маңында жоғарғы шабуыл лагерьлері тігіледі."
+    }
+  },
+  "osm:node/2117818451": {
+    "title": "Пик Советской Армении",
+    "summary": {
+      "ru": "Высотная вершина на главном гребне массива пика Победы восточнее Главной вершины. Высота по Copernicus DEM — 6 797 м (в отдельных отчётах упоминаются оценки 6 762–7 150 м).",
+      "en": "High summit on the main ridge of the Pik Pobedy massif east of the main peak. Copernicus DEM elevation is 6,797 m (some reports quote 6,762–7,150 m).",
+      "kk": "Жеңіс шыңы массивінің бас жотасында, Бас шыңнан шығысқа қарай орналасқан биік шың. Copernicus DEM бойынша биіктігі — 6 797 м (кейбір есептерде 6 762–7 150 м)."
+    }
+  },
+  "osm:node/2117818531": {
+    "title": "Восточный пик Победы",
+    "summary": {
+      "ru": "Восточная вершина гребня массива пика Победы (высота по Copernicus DEM — 6 770 м; в справочниках часто указывают 7 060–7 079 м для соседней узловой отметки).",
+      "en": "Eastern summit along the Pik Pobedy massif ridge (Copernicus DEM: 6,770 m; published guides often cite 7,060–7,079 m for the East Victory ridge node).",
+      "kk": "Жеңіс шыңы массиві жотасының шығыс шыңы (Copernicus DEM: 6 770 м; анықтамалықтарда көрші түйінге жиі 7 060–7 079 м көрсетіледі)."
+    }
+  },
+  "osm:node/4547084709": {
+    "title": "Пик Дружбы",
+    "eleM": 6800,
+    "eleSource": "Энциклопедии / отчёты о траверсе Иныльчека",
+    "summary": {
+      "ru": "Выдающаяся вершина Меридионального хребта (6 800 м; Copernicus DEM: 6 759 м). Впервые пройдена в 1953 году (группа В. Ноздрюхина). Ключевой старт высотного траверса «подковы ледника Южный Иныльчек».",
+      "en": "Major summit of the Meridionalny Range (6,800 m; Copernicus DEM: 6,759 m), first climbed in 1953 by V. Nozdryukhin's team. Marks the southern anchor of the famed South Inylchek Horseshoe traverse.",
+      "kk": "Меридиональный жотасының ірі шыңы (6 800 м; Copernicus DEM: 6 759 м), алғаш рет 1953 жылы (В. Ноздрюхин тобы) бағындырылған. «Оңтүстік Иныльчек тағасы» траверсінің негізгі нүктесі."
+    },
+    "climbs": [
+      {
+        "grade": "6Б",
+        "name": "Траверс «подковы ледника Южный Иныльчек» (Дружба — Шатёр — Хан-Тенгри)",
+        "name_en": "South Inylchek Horseshoe traverse (Druzhba – Shatyor – Khan Tengri)",
+        "name_kk": "«Оңтүстік Иныльчек тағасы» траверсі (Достық — Шатыр — Хан Тәңірі)",
+        "detail": "Легендарный многодневный высотный траверс со сложными снежно-ледовыми гребнями и крутыми скальными стенками до 65°.",
+        "detail_en": "Legendary multi-day high-altitude traverse across steep snow-and-ice ridges and rock faces up to 65°.",
+        "detail_kk": "Тік қарлы-мұзды жоталар мен 65°-қа дейінгі жартасты қабырғалары бар аңызға айналған көпкүндік биіктік траверсі.",
+        "source": "https://www.mountain.ru/"
+      }
+    ]
+  },
+  "osm:node/2117819222": {
+    "title": "Пик Неру",
+    "eleM": 6740,
+    "eleSource": "Справочники альпинистов (6 740–6 742 м)",
+    "summary": {
+      "ru": "Западная оконечность высотного гребня массива пика Победы (6 740 м; Copernicus DEM: 6 663 м).",
+      "en": "Western end of the high ridge of the Pik Pobedy massif (6,740 m; Copernicus DEM: 6,663 m).",
+      "kk": "Жеңіс шыңы массивінің биік жотасының батыс шеті (6 740 м; Copernicus DEM: 6 663 м)."
+    }
+  },
+  "osm:node/2117690370": {
+    "title": "Восточный Шатёр",
+    "eleM": 6637,
+    "eleSource": "Wikipedia",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D1%91%D1%80_(%D0%B3%D0%BE%D1%80%D0%B0)",
+    "summary": {
+      "ru": "Высокий пик на стыке Меридионального хребта и хребта Тенгри-Таг (6 637 м; Copernicus DEM: 6 542 м). Участник высотных траверсов подковы ледника Южный Иныльчек.",
+      "en": "High peak at the junction of the Meridionalny and Tengri-Tag ranges (6,637 m; Copernicus DEM: 6,542 m). Forms part of the South Inylchek Horseshoe traverses.",
+      "kk": "Меридиональный және Тәңіртау жоталарының түйісіндегі биік шың (6 637 м; Copernicus DEM: 6 542 м). Оңтүстік Иныльчек тағасы траверсіне кіреді."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Высотные маршруты и связки Меридионального хребта (5Б–6А)",
+        "name_en": "Meridionalny Range high-altitude routes (5B–6A)",
+        "name_kk": "Меридиональный жотасының биік маршруттары (5Б–6А)",
+        "detail": "Основные маршруты и траверсы района оцениваются категориями 5Б–6А.",
+        "detail_en": "Main summit routes and ridge traverses are graded 5B to 6A.",
+        "detail_kk": "Негізгі маршруттар мен траверстер 5Б–6А санаттарымен бағаланады.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D1%91%D1%80_(%D0%B3%D0%BE%D1%80%D0%B0)"
+      }
+    ]
+  },
+  "osm:node/10223838501": {
+    "title": "Западный Шатёр",
+    "eleM": 6511,
+    "eleSource": "Справочники альпинистов",
+    "summary": {
+      "ru": "Западная вершина массива Шатёр в хребте Тенгри-Таг (6 511 м; Copernicus DEM: 6 353 м), восточный сосед Хан-Тенгри.",
+      "en": "Western summit of the Shatyor massif in the Tengri-Tag range (6,511 m; Copernicus DEM: 6,353 m), east of Khan Tengri.",
+      "kk": "Тәңіртау жотасындағы Шатыр массивінің батыс шыңы (6 511 м; Copernicus DEM: 6 353 м), Хан Тәңірінен шығыста орналасқан."
+    }
+  },
+  "osm:node/10218619992": {
+    "title": "Пик Чапаева",
+    "eleM": 6371,
+    "eleSource": "Wikipedia",
+    "refUrl": "https://en.wikipedia.org/wiki/Chapaev_Peak",
+    "summary": {
+      "ru": "Знаменитый шеститысячник хребта Тенгри-Таг (6 371 м; Copernicus DEM: 6 315 м), соединённый с Хан-Тенгри перемычкой длиной ~3,3 км. Впервые покорён 20 августа 1937 года группой Е. М. Абалакова.",
+      "en": "Prominent 6,000 m peak in the Tengri-Tag range (6,371 m; Copernicus DEM: 6,315 m), linked to Khan Tengri by a ~3.3 km ridge. First climbed on 20 August 1937 by E. M. Abalakov's team.",
+      "kk": "Тәңіртау жотасындағы әйгілі алтымыңдық (6 371 м; Copernicus DEM: 6 315 м), Хан Тәңірімен ~3,3 км жота арқылы жалғасқан. Алғаш рет 1937 жылы 20 тамызда Е. М. Абалаков тобы бағындырған."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "По восточному гребню (1971)",
+        "name_en": "East Ridge route (1971)",
+        "name_kk": "Шығыс жота бойынша маршрут (1971)",
+        "detail": "Классифицированный маршрут 5А категории по восточному гребню (1971); северное плечо вершины также служит частью классики на Хан-Тенгри с севера.",
+        "detail_en": "Graded 5A route along the East Ridge (1971); the north shoulder also serves as part of the classic northern approach to Khan Tengri.",
+        "detail_kk": "Шығыс жота бойынша 5А санатты маршрут (1971); солтүстік иығы Хан Тәңіріне солтүстіктен шығудың классикалық жолына кіреді.",
+        "source": "https://silkadv.com/",
+        "gradeSource": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/2117690408": {
+    "title": "Пик Пржевальского",
+    "eleM": 6276,
+    "eleSource": "Wikipedia",
+    "summary": {
+      "ru": "Шеститысячник Меридионального хребта (6 276 м; Copernicus DEM: 6 203 м) на границе Казахстана и Китая.",
+      "en": "Six-thousander in the Meridionalny Range (6,276 m; Copernicus DEM: 6,203 m) on the Kazakhstan–China border.",
+      "kk": "Қазақстан мен Қытай шекарасындағы Меридиональный жотасының алтымыңдығы (6 276 м; Copernicus DEM: 6 203 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Высотно-технические маршруты (5Б–6Б)",
+        "name_en": "Technical high-altitude lines (5B–6B)",
+        "name_kk": "Биік техникалық маршруттар (5Б–6Б)",
+        "detail": "Сложные гребневые и стенные восхождения Меридионального хребта (от 5Б до 6Б).",
+        "detail_en": "Demanding ridge and face ascents in the Meridionalny Range (5B to 6B).",
+        "detail_kk": "Меридиональный жотасындағы күрделі жоталық және қабырғалық өрлеулер (5Б–6Б).",
+        "source": "https://ru.wikipedia.org/"
+      }
+    ]
+  },
+  "osm:node/2117690415": {
+    "title": "Пик 100-летия РГО",
+    "eleM": 6203,
+    "eleSource": "Wikipedia",
+    "summary": {
+      "ru": "Шеститысячник Меридионального хребта (6 203 м; Copernicus DEM: 6 115 м), ранее также известный как пик 100 лет ВГО.",
+      "en": "Six-thousander of the Meridionalny Range (6,203 m; Copernicus DEM: 6,115 m), historically also known as 100 Years of VGO Peak.",
+      "kk": "Меридиональный жотасының алтымыңдығы (6 203 м; Copernicus DEM: 6 115 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "По западному ребру",
+        "name_en": "West Rib",
+        "name_kk": "Батыс қыр бойынша",
+        "detail": "Классифицированный технический маршрут 5Б категории по западному ребру.",
+        "detail_en": "Classified 5B technical ascent via the West Rib.",
+        "detail_kk": "Батыс қыр бойынша 5Б санатты техникалық маршрут.",
+        "source": "https://ru.wikipedia.org/"
+      }
+    ]
+  },
+  "osm:node/2117690481": {
+    "title": "Мраморная Стена",
+    "eleM": 6146,
+    "eleSource": "Wikipedia (в старых картах 6 400 м)",
+    "artist": "On The Hidden Mountain",
+    "alt": "Пик Мраморная Стена в Меридиональном хребте",
+    "alt_en": "Marble Wall Peak (Mramornaya Stena) in the Meridionalny Range",
+    "alt_kk": "Меридиональный жотасындағы Мәрмәр қабырға (Мраморная Стена) шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mramornaya_stena01.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mramornaya_stena01.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "summary": {
+      "ru": "Один из самых северных шеститысячников мира в Меридиональном хребте на границе Казахстана и Китая (6 146 м; на старых картах часто указывали 6 400 м; Copernicus DEM: 6 059 м).",
+      "en": "One of the northernmost 6,000 m peaks in the world, on the Kazakhstan–China border in the Meridionalny Range (6,146 m; older maps often quoted 6,400 m; Copernicus DEM: 6,059 m).",
+      "kk": "Қазақстан мен Қытай шекарасындағы Меридиональный жотасында орналасқан әлемдегі ең солтүстік алтымыңдықтардың бірі (6 146 м; ескі карталарда 6 400 м көрсетілетін; Copernicus DEM: 6 059 м)."
+    },
+    "climbs": [
+      {
+        "grade": "4А",
+        "name": "Классический маршрут через пик Узловая (гребень «Нож»)",
+        "name_en": "Classic route via Uzlovaya Peak ('Knife' Ridge)",
+        "name_kk": "Узловая шыңы («Пышақ» жотасы) арқылы классикалық маршрут",
+        "detail": "Популярный снежно-ледовый маршрут категории 3Б–4А через пик Узловая и гребень к вершине.",
+        "detail_en": "Classic snow-and-ice ascent (graded 3B–4A depending on conditions) via Uzlovaya Peak and the summit ridge.",
+        "detail_kk": "Узловая шыңы мен жота арқылы өтетін танымал қарлы-мұзды маршрут (3Б–4А).",
+        "source": "https://www.mountain.ru/"
+      },
+      {
+        "grade": "5А",
+        "name": "По контрфорсу с севера (Б. Студенин, 1965)",
+        "name_en": "North Buttress (B. Studenin, 1965)",
+        "name_kk": "Солтүстік контрфорс (Б. Студенин, 1965)",
+        "detail": "Скально-комбинированный маршрут первопрохождения 1965 года.",
+        "detail_en": "Mixed rock-and-ice first ascent line from 1965.",
+        "detail_kk": "1965 жылғы алғашқы өрлеудің аралас жартасты-мұзды маршруты.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/10218619965": {
+    "title": "Пик Максима Горького",
+    "eleM": 6050,
+    "eleSource": "Классификатор ФАР / Mountain.RU",
+    "summary": {
+      "ru": "Шеститысячник хребта Тенгри-Таг (6 050 м; Copernicus DEM: 6 031 м), расположен западнее пика Чапаева и Хан-Тенгри.",
+      "en": "Six-thousander of the Tengri-Tag range (6,050 m; Copernicus DEM: 6,031 m), standing west of Chapaev Peak and Khan Tengri.",
+      "kk": "Тәңіртау жотасының алтымыңдығы (6 050 м; Copernicus DEM: 6 031 м), Чапаев пен Хан Тәңірі шыңдарынан батыста."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "По Южному гребню (Б. Гаврилов, 1962)",
+        "name_en": "South Ridge (B. Gavrilov, 1962)",
+        "name_kk": "Оңтүстік жота (Б. Гаврилов, 1962)",
+        "detail": "Ледово-снежный классифицированный маршрут 5Б категории.",
+        "detail_en": "Classified 5B snow-and-ice ridge route.",
+        "detail_kk": "5Б санатты мұзды-қарлы жота маршруты.",
+        "source": "https://www.mountain.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Правый контрфорс Южного гребня (В. Наугольный, 1970)",
+        "name_en": "Right Buttress of the South Ridge (V. Naugolny, 1970)",
+        "name_kk": "Оңтүстік жотаның оң контрфорсы (В. Наугольный, 1970)",
+        "detail": "Комбинированный маршрут с ледника Горького.",
+        "detail_en": "Mixed route rising from the Gorky Glacier.",
+        "detail_kk": "Горький мұздығынан көтерілетін аралас маршрут.",
+        "source": "https://www.mountain.ru/"
+      },
+      {
+        "grade": "6А",
+        "name": "Траверс Горького — Хан-Тенгри / СЗ стена (1971 / 2001)",
+        "name_en": "Gorky – Khan Tengri traverse / NW Face (1971 / 2001)",
+        "name_kk": "Горький — Хан Тәңірі траверсі / СБ қабырғасы (1971 / 2001)",
+        "detail": "Высотно-технический траверс по ЮЗ ребру (В. Кочетов, 1971) и комбинированные линии по СЗ стене СВ вершины.",
+        "detail_en": "High-altitude traverse (V. Kochetov, 1971) and NW Face lines on the NE sub-peak.",
+        "detail_kk": "Биік техникалық траверс (В. Кочетов, 1971) және СШ шыңның солтүстік-батыс қабырғасындағы маршруттар.",
+        "source": "https://www.mountain.ru/"
+      }
+    ]
+  },
+  "osm:node/349005227": {
+    "title": "Пик Семёнова",
+    "eleM": 5816,
+    "eleSource": "Wikipedia",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B0",
+    "summary": {
+      "ru": "Высшая точка хребта Сарыджаз (5 816 м; Copernicus DEM: 5 784 м) над ледником Северный Иныльчек.",
+      "en": "Highest summit of the Saryjaz Range (5,816 m; Copernicus DEM: 5,784 m), towering above the North Inylchek Glacier.",
+      "kk": "Солтүстік Иныльчек мұздығының үстіндегі Сарыжаз жотасының ең биік нүктесі (5 816 м; Copernicus DEM: 5 784 м)."
+    },
+    "climbs": [
+      {
+        "grade": "4Б",
+        "name": "Классифицированные маршруты хребта Сарыджаз (4Б–5А)",
+        "name_en": "Classified Saryjaz Range routes (4B–5A)",
+        "name_kk": "Сарыжаз жотасының жіктелген маршруттары (4Б–5А)",
+        "detail": "Снежно-ледовые и комбинированные высотные маршруты категорий 4Б–5А.",
+        "detail_en": "Snow-and-ice and mixed high-altitude routes graded 4B–5A.",
+        "detail_kk": "4Б–5А санатты қарлы-мұзды және аралас биіктік маршруттары.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B0"
+      }
+    ]
+  },
+  "osm:node/5605661202": {
+    "title": "Пик Баянкол",
+    "eleM": 5841,
+    "eleSource": "Wikipedia",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%8F%D0%BD%D0%BA%D0%BE%D0%BB_(%D0%BF%D0%B8%D0%BA)",
+    "summary": {
+      "ru": "Яркая вершина в восточной части хребта Сарыджаз (5 841 м; Copernicus DEM: 5 740 м), в верховьях одноимённого ущелья Баянкол со стороны Казахстана.",
+      "en": "Prominent peak in the eastern Saryjaz Range (5,841 m; Copernicus DEM: 5,740 m) at the head of the Bayankol Gorge on the Kazakhstan side.",
+      "kk": "Қазақстан жақтағы Байынқол шатқалының басында, Сарыжаз жотасының шығыс бөлігінде орналасқан айбынды шың (5 841 м; Copernicus DEM: 5 740 м)."
+    },
+    "climbs": [
+      {
+        "grade": "4Б",
+        "name": "Классический маршрут (В. Шипилов, 1953)",
+        "name_en": "Classic route (V. Shipilov, 1953)",
+        "name_kk": "Классикалық маршрут (В. Шипилов, 1953)",
+        "detail": "Классический маршрут первовосхождения 1953 года.",
+        "detail_en": "1953 first-ascent classic route.",
+        "detail_kk": "1953 жылғы алғашқы өрлеудің классикалық маршруты.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%8F%D0%BD%D0%BA%D0%BE%D0%BB_(%D0%BF%D0%B8%D0%BA)"
+      },
+      {
+        "grade": "5Б",
+        "name": "Стенные маршруты северной и южной стен (5А–6А)",
+        "name_en": "North and South Face lines (5A–6A)",
+        "name_kk": "Солтүстік және оңтүстік қабырға маршруттары (5А–6А)",
+        "detail": "Сложные технические линии категорий 5А–6А, включая восхождения казахстанских альпинистов.",
+        "detail_en": "Demanding technical lines graded 5A–6A, including notable ascents by Kazakhstani alpinists.",
+        "detail_kk": "Қазақстандық альпинистердің өрлеулерін қоса алғанда, 5А–6А санатты күрделі техникалық маршруттар.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%8F%D0%BD%D0%BA%D0%BE%D0%BB_(%D0%BF%D0%B8%D0%BA)"
+      }
+    ]
+  },
+  "osm:node/10223838405": {
+    "title": "Пик Казахстан",
+    "eleM": 5761,
+    "eleSource": "Wikipedia",
+    "summary": {
+      "ru": "Вершина хребта Сарыджаз между пиками Баянкол и Мраморная Стена (5 761 м; Copernicus DEM: 5 705 м).",
+      "en": "Peak in the Saryjaz Range standing between Bayankol and Marble Wall (5,761 m; Copernicus DEM: 5,705 m).",
+      "kk": "Байынқол мен Мәрмәр қабырға шыңдарының арасындағы Сарыжаз жотасының шыңы (5 761 м; Copernicus DEM: 5 705 м)."
+    }
+  },
+  "osm:node/3299276604": {
+    "title": "Пик Нансена",
+    "eleM": 5697,
+    "eleSource": "Справочники альпинистов",
+    "summary": {
+      "ru": "Снежно-ледовая вершина Центрального Тянь-Шаня (5 697 м; Copernicus DEM: 5 614 м) к югу от ледника Южный Иныльчек.",
+      "en": "Snow-and-ice peak in the Central Tian Shan (5,697 m; Copernicus DEM: 5,614 m) south of the South Inylchek Glacier.",
+      "kk": "Оңтүстік Иныльчек мұздығынан оңтүстікке қарай орналасқан Орталық Тянь-Шаньның қарлы-мұзды шыңы (5 697 м; Copernicus DEM: 5 614 м)."
+    },
+    "climbs": [
+      {
+        "grade": "3А",
+        "name": "Снежно-ледовые и комбинированные маршруты (3А–5А)",
+        "name_en": "Snow-ice and mixed routes (3A–5A)",
+        "name_kk": "Қарлы-мұзды және аралас маршруттар (3А–5А)",
+        "detail": "Высотные маршруты в диапазоне 3А–5А; требуют ледниковой и высотной подготовки.",
+        "detail_en": "High-altitude lines ranging from 3A to 5A, requiring glacier travel and altitude preparation.",
+        "detail_kk": "3А–5А аралығындағы биіктік маршруттары; мұздық және биіктік дайындығын талап етеді.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/3292066658": {
+    "title": "Пик Шокальского",
+    "eleM": 5722,
+    "eleSource": "Wikipedia / справочники",
+    "summary": {
+      "ru": "Высшая точка хребта Иныльчектау (5 722 м; Copernicus DEM: 5 469 м) к югу от ледника Южный Иныльчек.",
+      "en": "Highest point of the Inylchektau Range (5,722 m; Copernicus DEM: 5,469 m) south of the South Inylchek Glacier.",
+      "kk": "Оңтүстік Иныльчек мұздығынан оңтүстікке қарай орналасқан Иныльчектау жотасының ең биік нүктесі (5 722 м; Copernicus DEM: 5 469 м)."
+    },
+    "climbs": [
+      {
+        "grade": "3Б",
+        "name": "Гребневые маршруты хребта Иныльчектау (3Б–5А)",
+        "name_en": "Inylchektau Range ridge routes (3B–5A)",
+        "name_kk": "Иныльчектау жотасының жоталық маршруттары (3Б–5А)",
+        "detail": "Снежно-ледовые и комбинированные линии с подходов ледников района (3Б–5А).",
+        "detail_en": "Snow-ice and mixed lines approached from adjacent valley glaciers (3B–5A).",
+        "detail_kk": "Аймақтағы мұздықтардан келетін қарлы-мұзды және аралас маршруттар (3Б–5А).",
+        "source": "https://ruwiki.ru/"
+      }
+    ]
+  },
+  "osm:node/2117819488": {
+    "title": "Пик Актау",
+    "summary": {
+      "ru": "Высотная вершина в районе ледника Южный Иныльчек (Copernicus DEM: 6 100 м; в отдельных базах — ~6 181 м).",
+      "en": "High peak near the South Inylchek Glacier (Copernicus DEM: 6,100 m; some databases list ~6,181 m).",
+      "kk": "Оңтүстік Иныльчек мұздығы маңындағы биік шың (Copernicus DEM: 6 100 м; кейбір дерекқорларда ~6 181 м)."
+    },
+    "climbs": [
+      {
+        "grade": "4Б",
+        "name": "Высотные маршруты по рёбрам и контрфорсам (4Б–5Б)",
+        "name_en": "High-altitude rib and buttress lines (4B–5B)",
+        "name_kk": "Қырлар мен контрфорстар бойынша биік маршруттар (4Б–5Б)",
+        "detail": "Технические восхождения в диапазоне 4Б–5Б в зависимости от выбранного ребра.",
+        "detail_en": "Technical ascents between 4B and 5B depending on the chosen rib or buttress.",
+        "detail_kk": "Таңдалған қырға байланысты 4Б–5Б аралығындағы техникалық өрлеулер.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/2117690534": {
+    "title": "Пик Узловая",
+    "summary": {
+      "ru": "Узловая вершина на подходе к пику Мраморная Стена (Copernicus DEM: 4 899 м; в отчётах часто указывают ~4 910 м).",
+      "en": "Junction peak along the approach to Marble Wall (Copernicus DEM: 4,899 m; reports commonly cite ~4,910 m).",
+      "kk": "Мәрмәр қабырға шыңына барар жолдағы түйіндік шың (Copernicus DEM: 4 899 м; есептерде жиі ~4 910 м)."
+    },
+    "climbs": [
+      {
+        "grade": "3Б",
+        "name": "Гребневой подход к Мраморной Стене (3А–4А)",
+        "name_en": "Ridge approach toward Marble Wall (3A–4A)",
+        "name_kk": "Мәрмәр қабырғаға жоталық жол (3А–4А)",
+        "detail": "Самостоятельный объект или промежуточный этап классического маршрута на Мраморную Стену.",
+        "detail_en": "Standalone peak or intermediate stage along the classic Marble Wall ascent.",
+        "detail_kk": "Дербес нысан немесе Мәрмәр қабырғаға классикалық өрлеудің аралық кезеңі.",
+        "source": "https://www.mountain.ru/"
+      }
+    ]
+  },
+  "osm:way/27426748": {
+    "title": "Верхнее озеро Мерцбахера",
+    "artist": "NASA",
+    "alt": "Ледниковое озеро Мерцбахера со снимка МКС",
+    "alt_en": "Glacial Lake Merzbacher imaged from the International Space Station",
+    "alt_kk": "ХҒС-дан түсірілген Мерцбахер мұздық көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Merzbacher_from_the_ISS.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Merzbacher_from_the_ISS.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public Domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lake_Merzbacher_from_the_ISS.jpg",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Merzbacher",
+    "summary": {
+      "ru": "Верхний бассейн знаменитого подпруженного ледникового озера Мерцбахера между ветвями Северного и Южного Иныльчека (DEM: 3 316 м). Известно ежегодными прорывами ледяной плотины.",
+      "en": "Upper basin of the moraine- and ice-dammed Lake Merzbacher between the North and South Inylchek glaciers (DEM: 3,316 m), famous for annual glacial lake outburst floods.",
+      "kk": "Солтүстік және Оңтүстік Иныльчек мұздықтарының арасындағы әйгілі Мерцбахер көлінің жоғарғы алабы (DEM: 3 316 м). Жыл сайынғы мұз бөгетінің жарылуымен белгілі."
+    }
+  },
+  "osm:relation/14976591": {
+    "title": "Нижнее озеро Мерцбахера",
+    "artist": "Julia Neelmeijer",
+    "alt": "Айсберги на дне озера Мерцбахера после ежегодного прорыва",
+    "alt_en": "Stranded icebergs on the floor of Lake Merzbacher after seasonal drainage",
+    "alt_kk": "Жыл сайынғы су ағуынан кейінгі Мерцбахер көлінің түбіндегі айсбергтер",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merzbacher_Lake_after_Outburst.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Free content (VRT #2013031310007895)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Merzbacher",
+    "summary": {
+      "ru": "Нижний бассейн озера Мерцбахера («исчезающее озеро», DEM: 3 256 м). Каждый год во второй половине лета озеро почти полностью спускается под ледник Иныльчек, оставляя на дне ледяные айсберги.",
+      "en": "Lower basin of Lake Merzbacher ('the disappearing lake', DEM: 3,256 m). Each late summer it drains dramatically beneath the Inylchek Glacier, stranding icebergs across the lakebed.",
+      "kk": "Мерцбахер көлінің төменгі алабы («жоғалатын көл», DEM: 3 256 м). Жыл сайын жаздың соңында көл суы Иныльчек мұздығының астына ағып кетіп, түбінде айсбергтер қалады."
+    }
+  },
+  "osm:way/1483944116": {
+    "title": "БЛ Южный Иныльчек",
+    "artist": "Simon Garbutt",
+    "alt": "Базовый лагерь Южный Иныльчек на фоне пика Хан-Тенгри",
+    "alt_en": "South Inylchek Base Camp with Khan Tengri rising behind the glacier",
+    "alt_kk": "Хан Тәңірі шыңы аясындағы Оңтүстік Иныльчек базалық лагері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Inylchek_Base_Camp.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Inylchek_Base_Camp.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public Domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:South_Inylchek_Base_Camp.jpg",
+    "summary": {
+      "ru": "Главный высокогорный базовый лагерь экспедиций на пик Победы и Хан-Тенгри с юга (DEM: 4 054 м). Расположен на морене слияния ледников Южный Иныльчек и Звёздочка; сообщение летом — вертолётом или многодневным переходом по леднику.",
+      "en": "Main high-altitude base camp for southern expeditions to Pik Pobedy and Khan Tengri (DEM: 4,054 m), perched on moraine where the South Inylchek and Zvyozdochka glaciers meet. Reached by helicopter or multi-day glacier trek.",
+      "kk": "Жеңіс және Хан Тәңірі шыңдарына оңтүстіктен шығатын экспедициялардың негізгі базалық лагері (DEM: 4 054 м). Оңтүстік Иныльчек пен Жұлдызша мұздықтарының түйісінде орналасқан; тікұшақпен немесе көпкүндік мұздық жорықпен жетіледі."
+    }
+  },
+  "osm:node/3488440797": {
+    "title": "Поляна Мерцбахера",
+    "artist": "Julia Neelmeijer",
+    "alt": "Исследовательская станция имени Готфрида Мерцбахера у ледника Иныльчек",
+    "alt_en": "Gottfried Merzbacher research station overlooking the Inylchek Glacier",
+    "alt_kk": "Иныльчек мұздығы жанындағы Готфрид Мерцбахер ғылыми станциясы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merzbacher_Station.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Merzbacher_Station.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Free content (VRT #2013031310007895)",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Merzbacher_Station.jpg",
+    "summary": {
+      "ru": "Поляна и гляциологическая стоянка на берегу ледника Иныльчек (DEM: 3 431 м), ключевая точка треккинга к озеру Мерцбахера и БЛ Южный Иныльчек.",
+      "en": "High alpine meadow and glaciological camp alongside the Inylchek Glacier (DEM: 3,431 m), a key waypoint on the trek to Lake Merzbacher and South Inylchek Base Camp.",
+      "kk": "Иныльчек мұздығының жағасындағы алаңқай мен гляциологиялық тұрақ (DEM: 3 431 м), Мерцбахер көлі мен Оңтүстік Иныльчек БЛ-ге баратын негізгі бекет."
+    }
+  },
+  "osm:node/8989476318": {
+    "title": "Базовый лагерь Хан-Тенгри",
+    "summary": {
+      "ru": "Базовый лагерь на леднике Северный Иныльчек (DEM: 3 965 м), отправная точка классических маршрутов с севера на Хан-Тенгри и пик Чапаева.",
+      "en": "Base camp on the North Inylchek Glacier (DEM: 3,965 m), staging point for classic northern ascents of Khan Tengri and Chapaev Peak.",
+      "kk": "Солтүстік Иныльчек мұздығындағы базалық лагерь (DEM: 3 965 м), Хан Тәңірі мен Чапаев шыңдарына солтүстіктен шығудың бастапқы нүктесі."
+    }
+  },
+  "osm:relation/20999185": {
+    "title": "Государственный природный парк «Хан-Тенгри»",
+    "artist": "Maryliflower",
+    "alt": "Ледниковый рельеф Южного Иныльчека в Центральном Тянь-Шане",
+    "alt_en": "Aerial view of glacial topography on the South Inylchek Glacier, Central Tian Shan",
+    "alt_kk": "Орталық Тянь-Шаньдағы Оңтүстік Иныльчек мұздығының әуе көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Особо охраняемая природная территория Кыргызстана, охватывающая ледник Иныльчек, озеро Мерцбахера и высочайшие массивы Центрального Тянь-Шаня.",
+      "en": "Protected natural park in Kyrgyzstan encompassing the Inylchek Glacier, Lake Merzbacher, and the highest massifs of the Central Tian Shan.",
+      "kk": "Иныльчек мұздығын, Мерцбахер көлін және Орталық Тянь-Шаньның ең биік массивтерін қамтитын Қырғызстанның ерекше қорғалатын табиғи паркі."
+    }
+  },
+  "osm:way/1213915749": {
+    "title": "Тянь-Шань",
+    "artist": "韵升 (Yunsheng) 白 (Bai)",
+    "alt": "Высокогорный массив пика Победы (Тянь-Шань)",
+    "alt_en": "High-altitude massif of Pik Pobedy (Tomur) in the Tian Shan",
+    "alt_kk": "Тянь-Шаньдағы Жеңіс шыңының биік таулы массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peak_Pobeda2.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Peak_Pobeda2.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "summary": {
+      "ru": "Высочайший узел Центрального Тянь-Шаня на границе Казахстана, Кыргызстана и Китая, объединяющий хребты Кокшаал-Тоо, Тенгри-Таг, Сарыджаз и Меридиональный.",
+      "en": "Highest alpine knot of the Central Tian Shan spanning Kazakhstan, Kyrgyzstan, and China, uniting the Kokshaal-Too, Tengri-Tag, Saryjaz, and Meridionalny ranges.",
+      "kk": "Қазақстан, Қырғызстан және Қытай шекарасындағы Орталық Тянь-Шаньның ең биік тау түйіні (Көкшаал-Тоо, Тәңіртау, Сарыжаз және Меридиональный жоталары)."
+    }
+  }
+}

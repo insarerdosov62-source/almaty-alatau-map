@@ -1,0 +1,28 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "khan-tengri",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 79.6,
+    "east": 80.6,
+    "south": 41.9,
+    "north": 42.45
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2B_44TMM_20260915_0_L2A+S2A_44TLM_20260727_0_L2A+S2B_44TLN_20260928_0_L2A",
+  "time_utc": "2026-09-15T05:37:14.976000Z",
+  "sun_azimuth_deg": 158.270988723355,
+  "sun_elevation_deg": 49.0641721579312,
+  "full_tile_cloud_percent": 4.755027,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_44TMM_20260915_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/T/MM/2026/9/S2B_44TMM_20260915_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/T/MM/2026/9/S2B_44TMM_20260915_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/T/MM/2026/9/S2B_44TMM_20260915_0_L2A/B02.tif"
+  }
+}

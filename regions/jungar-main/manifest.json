@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "jungar-main",
+  "build": "42",
+  "generated": "2026-12-24T14:43:40.479Z",
+  "bounds": {
+    "west": 78.9,
+    "east": 80.45,
+    "south": 44.55,
+    "north": 45.1
+  },
+  "base": 1100,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2791,
+    "ny1s": 1321
+  },
+  "totalBytes": 17422711,
+  "files": [
+    {
+      "path": "regions/jungar-main/data/cartographia/current.json",
+      "bytes": 259,
+      "sha256": "9963f50669f7e7941ada08d59a280c5f1b5d1ce62c4d944675a2a8663ecb1552",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/base.pmtiles",
+      "bytes": 1489837,
+      "sha256": "57578caf083d6d4c46fce316193cb712e33b8a5b93dd03e93063e132d89d601a",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/catalog.json",
+      "bytes": 214289,
+      "sha256": "8e2765e14c60f938f842a6fa2a7bcc184f668378df84e20e175638fde7ff2a71",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/current.json",
+      "bytes": 259,
+      "sha256": "9963f50669f7e7941ada08d59a280c5f1b5d1ce62c4d944675a2a8663ecb1552",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/inventory.json",
+      "bytes": 4192,
+      "sha256": "7f453d2ad86741e42d07b3d6f23f8f09ffdc0a64e6fd343a33c5eec0bc595bf6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/manifest.json",
+      "bytes": 2353,
+      "sha256": "8d2ff7a59876029436770958bfcbb7fb951698292219c17026e817f2134f6b2e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/provenance.json",
+      "bytes": 2088,
+      "sha256": "251489e33c7a52ee3c1ca42d5bb66a056f5f6cb77ea419e8d9ab505691438701",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "b072383f655eee59dea58472ed091e4ebe7b3e0bdcc42e97f78a056f31f8e3e6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/current.json",
+      "bytes": 265,
+      "sha256": "b072383f655eee59dea58472ed091e4ebe7b3e0bdcc42e97f78a056f31f8e3e6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/graph.pf1",
+      "bytes": 96968,
+      "sha256": "6d583e3affefcd99945eca5f48545ea2b5344bbeff5b46f8138445be180b5cac",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/manifest.json",
+      "bytes": 1475,
+      "sha256": "17f24bb1c23e38713bfbf547acf3edd38b10318afb4106bbbd15f23f069c1af0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/provenance.json",
+      "bytes": 1387,
+      "sha256": "1d23bcc6079b519db081e9183aeab7b0ae5eedff0ed38df18a7aa86a141043fb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/routes-geom.pf1",
+      "bytes": 9570,
+      "sha256": "c71783b29a65c04dabaf82fdb6cb020dd419949b915148bb177c0ba87564ffc0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/routes-index.json",
+      "bytes": 40715,
+      "sha256": "bfa72c6500ee4f1c71dac82aea0b39cd35e27d33f03e1a1b8a059cdc345d194e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/routes-ways.json",
+      "bytes": 716,
+      "sha256": "8aaf25d9baf7e0b3cca29c480b3f6089826d4e6803cd986a3242d53333e240f1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/pathfinder/packs/pf-1e59fc9069e5/trailheads.json",
+      "bytes": 649,
+      "sha256": "a1b3dfcb49c1b4ab1ad33d84ac107627d112418df15231a335204e2a9c20d88c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 300,
+      "sha256": "fd00994829999bcb496a0bccdd372fb99330037e472a17d0801a17cb23972230",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/dem-source.json",
+      "bytes": 1941,
+      "sha256": "190e2612e1b3214f87817cfa426d010617e367a5823bf3c79e0257c3b39bdeeb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/heights.bin",
+      "bytes": 2626050,
+      "sha256": "7a1fec4c467efcbe2db8e40385ac014e9852e26e5024adc654703362bd0a9225",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/jungar-main/peaks/credits.json",
+      "bytes": 14584,
+      "sha256": "4c84a5a70b2cc2754d7bc771dabe8850e9884a94c5e99cfbbf9d0c69b396b59d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/satellite-source.json",
+      "bytes": 1268,
+      "sha256": "541c334bfcd0e67f999d2bd4f9437c012cc68f89dc18127c8f572e6e10a92710",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/terraform/ao-shadow.png",
+      "bytes": 3182681,
+      "sha256": "b743822e7f36bfd2be242f49e800ed52d685ded174fa7a3dae070d49efad49b4",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/jungar-main/terraform/ATTRIBUTION.txt",
+      "bytes": 1018,
+      "sha256": "2c9c0e123d087bbe45a147fa23ee8155b378410633272eb83e461447a1b52005",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/jungar-main/terraform/biome-atlas.webp",
+      "bytes": 1541096,
+      "sha256": "4e7c0dfde73b5fedcc09c9be033e6ddf94b8e1662638ed255638f3cdc4af9443",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/heights-1arcsec.bin.gz",
+      "bytes": 4261579,
+      "sha256": "556e2a1ed7962c142c0e278750c30d54498b06d38eb74f6b247186491bfdae9b",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/jungar-main/terraform/horizon-east-15km.bin.gz",
+      "bytes": 110224,
+      "sha256": "92fb429b7b9ed2d141199f7b36a6e70a3cfd996cabc6eddafe4a19a256836057",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/jungar-main/terraform/provenance.json",
+      "bytes": 4541,
+      "sha256": "3aa85b49594cee4a8f20ff55e33034992a5e71f00fda3239e5f74e4a74158308",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/jungar-main/terraform/satellite-4k.webp",
+      "bytes": 3159420,
+      "sha256": "bda43622253401c25deacca0cac7879a3e9b5b4507fc291711cdbb96048c1ad5",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/jungar-main/terraform/surface-masks.png",
+      "bytes": 408112,
+      "sha256": "f140f897cb30b5838acf33a571e49968adc73f3aedb2b202d0261c1b6a1c0684",
+      "mime": "image/png"
+    }
+  ]
+}

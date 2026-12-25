@@ -1,0 +1,110 @@
+[
+  {
+    "peak": "osm:node/274275911",
+    "name": "Классический с юга (через Важа Пшавела, 5Б)",
+    "name_en": "Classic South Route (via Vazha-Pshavela, 5B)",
+    "name_kk": "Оңтүстіктен классикалық маршрут (Важа Пшавела арқылы, 5Б)",
+    "startName": "БЛ Южный Иныльчек",
+    "endName": "Пик Победы",
+    "scope": "summit",
+    "fromCity": false,
+    "alpine": true,
+    "schematic": true,
+    "summitGrade": "5Б",
+    "conditions": ["glacier", "unmarked"],
+    "source": "https://www.openstreetmap.org/node/274275911",
+    "context": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B",
+    "coords": [
+      [80.0962377, 42.1426628],
+      [80.0962379, 42.0754341],
+      [80.0794047, 42.0683347],
+      [80.0782515, 42.0676993],
+      [80.0766970, 42.0570169],
+      [80.0773077, 42.0544234],
+      [80.0772128, 42.0515633],
+      [80.0808102, 42.0450102],
+      [80.0819505, 42.0438266],
+      [80.1067580, 42.0382649],
+      [80.1071531, 42.0383247],
+      [80.1295134, 42.0350156]
+    ],
+    "waypoints": [
+      { "id": "osm:way/1483944116", "ru": "БЛ Южный Иныльчек", "en": "South Inylchek BC", "kk": "Оңтүстік Иныльчек БЛ", "eleM": 4054 },
+      { "id": "osm:node/3541171243", "ru": "Лагерь 1", "en": "Camp 1", "kk": "Лагерь 1", "eleM": 4447 },
+      { "id": "osm:node/5940399135", "ru": "пер. Дикий", "en": "Dikiy Pass", "kk": "Дикий асуы", "eleM": 5052 },
+      { "id": "osm:node/3541171244", "ru": "Лагерь 2", "en": "Camp 2", "kk": "Лагерь 2", "eleM": 5068 },
+      { "id": "osm:node/3541171245", "ru": "Лагерь 3", "en": "Camp 3", "kk": "Лагерь 3", "eleM": 5801 },
+      { "id": "osm:node/3541171246", "ru": "Лагерь 6100", "en": "Camp 6100", "kk": "Лагерь 6100", "eleM": 6061 },
+      { "id": "osm:node/3541171247", "ru": "Лагерь 4", "en": "Camp 4", "kk": "Лагерь 4", "eleM": 6332 },
+      { "id": "osm:node/3541044736", "ru": "Важа Пшавела", "en": "Vazha-Pshavela", "kk": "Важа Пшавела", "eleM": 6918 },
+      { "id": "osm:node/3541171248", "ru": "Лагерь 5", "en": "Camp 5", "kk": "Лагерь 5", "eleM": 6854 },
+      { "id": "osm:node/3541171250", "ru": "Лагерь 6", "en": "Camp 6", "kk": "Лагерь 6", "eleM": 6940 },
+      { "id": "osm:node/2117818681", "ru": "Обелиск", "en": "Obelisk", "kk": "Обелиск", "eleM": 6934 },
+      { "id": "osm:node/274275911", "ru": "Пик Победы", "en": "Jengish Chokusu", "kk": "Жеңіс шыңы", "eleM": 7439 }
+    ]
+  },
+  {
+    "peak": "osm:node/2117690354",
+    "name": "Классический с юга (Западный гребень, 5А)",
+    "name_en": "Classic South Route (West Ridge, 5A)",
+    "name_kk": "Оңтүстіктен классикалық маршрут (Батыс жота, 5А)",
+    "startName": "БЛ Южный Иныльчек",
+    "endName": "Хан-Тенгри",
+    "scope": "summit",
+    "fromCity": false,
+    "alpine": true,
+    "schematic": true,
+    "summitGrade": "5А",
+    "conditions": ["glacier", "unmarked"],
+    "source": "https://www.openstreetmap.org/node/2117690354",
+    "context": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8",
+    "coords": [
+      [80.0962377, 42.1426628],
+      [80.1559723, 42.1764447],
+      [80.1522161, 42.2043584],
+      [80.1529518, 42.2164781],
+      [80.1548969, 42.2159163],
+      [80.1750120, 42.2108108]
+    ],
+    "waypoints": [
+      { "id": "osm:way/1483944116", "ru": "БЛ Южный Иныльчек", "en": "South Inylchek BC", "kk": "Оңтүстік Иныльчек БЛ", "eleM": 4054 },
+      { "id": "osm:node/3541814824", "ru": "Шубинские ночёвки", "en": "Shubinskie camp", "kk": "Шубин тұрағы", "eleM": 4275 },
+      { "id": "osm:node/3541814826", "ru": "Лагерь 2 (юг)", "en": "Camp 2 (south)", "kk": "Лагерь 2 (оңтүстік)", "eleM": 5417 },
+      { "id": "osm:node/3541814827", "ru": "Лагерь 3 (перемычка)", "en": "Camp 3 (col)", "kk": "Лагерь 3 (бел)", "eleM": 5859 },
+      { "id": "osm:node/5605661166", "ru": "Западное седло", "en": "West Saddle", "kk": "Батыс ертоқым", "eleM": 5836 },
+      { "id": "osm:node/2117690354", "ru": "Хан-Тенгри", "en": "Khan Tengri", "kk": "Хан Тәңірі", "eleM": 7010 }
+    ]
+  },
+  {
+    "peak": "osm:node/2117690354",
+    "name": "Классический с севера (через плечо Чапаева, 5А)",
+    "name_en": "Classic North Route (via Chapaev Shoulder, 5A)",
+    "name_kk": "Солтүстіктен классикалық маршрут (Чапаев иығы арқылы, 5А)",
+    "startName": "БЛ Северный Иныльчек",
+    "endName": "Хан-Тенгри",
+    "scope": "summit",
+    "fromCity": false,
+    "alpine": true,
+    "schematic": true,
+    "summitGrade": "5А",
+    "conditions": ["glacier", "unmarked"],
+    "source": "https://www.openstreetmap.org/node/2117690354",
+    "context": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8",
+    "coords": [
+      [80.1372418, 42.2458698],
+      [80.1569719, 42.2320735],
+      [80.1522359, 42.2230262],
+      [80.1529518, 42.2164781],
+      [80.1548969, 42.2159163],
+      [80.1750120, 42.2108108]
+    ],
+    "waypoints": [
+      { "id": "osm:node/8989476318", "ru": "БЛ Хан-Тенгри (север)", "en": "North Inylchek BC", "kk": "Хан Тәңірі БЛ (солтүстік)", "eleM": 3965 },
+      { "id": "osm:node/8989476317", "ru": "Лагерь 1 (север)", "en": "Camp 1 (north)", "kk": "Лагерь 1 (солтүстік)", "eleM": 4540 },
+      { "id": "osm:node/8989476417", "ru": "Лагерь 2 (север)", "en": "Camp 2 (north)", "kk": "Лагерь 2 (солтүстік)", "eleM": 5469 },
+      { "id": "osm:node/3541814827", "ru": "Лагерь 3 (перемычка)", "en": "Camp 3 (col)", "kk": "Лагерь 3 (бел)", "eleM": 5859 },
+      { "id": "osm:node/5605661166", "ru": "Западное седло", "en": "West Saddle", "kk": "Батыс ертоқым", "eleM": 5836 },
+      { "id": "osm:node/2117690354", "ru": "Хан-Тенгри", "en": "Khan Tengri", "kk": "Хан Тәңірі", "eleM": 7010 }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 {
-  "build": "23",
-  "generated": "2026-12-09T16:20:57.364Z",
+  "build": "42",
+  "generated": "2026-12-23T17:56:49.942Z",
   "files": [
     {
       "path": "assets/data/summit-tracks.json",
@@ -10,8 +10,8 @@
     },
     {
       "path": "assets/dem-source.json",
-      "bytes": 2557,
-      "sha256": "7434d935b86b4e222b6ce4a1307764ff23e1ed000bda91329fee3f7ffa3a26eb",
+      "bytes": 2651,
+      "sha256": "ad466d489f8d9d102d0a781b08a5d2fa015062afb3e600894b73bba4c9c83b9d",
       "mime": "application/json"
     },
     {
@@ -29,7 +29,7 @@
     {
       "path": "assets/heights.bin",
       "bytes": 2626050,
-      "sha256": "3f0f34fc75bc031255387e6ee5463897e8fab0b230191fdb9aabf4895a83d1a4",
+      "sha256": "7620e5379e7ba54bc6971ede4c8c4502130fdef6a950233b55064d72bce10927",
       "mime": "application/octet-stream"
     },
     {
@@ -406,14 +406,14 @@
     },
     {
       "path": "assets/satellite-source.json",
-      "bytes": 1363,
-      "sha256": "b293009f7628749ad785f5a6013cb32e4008da8d7def34d0cd98a1d6698dbb76",
+      "bytes": 1398,
+      "sha256": "375182b048da4556686d820fe6a7bd7fde03973711b22981860ecf2df341cd09",
       "mime": "application/json"
     },
     {
       "path": "assets/terraform/ao-shadow.png",
-      "bytes": 2477619,
-      "sha256": "94e3634022c9f9e3ba81eae310987e62f414e223eaeeaa6900aab52b4ba63998",
+      "bytes": 3135755,
+      "sha256": "75a12989afdfdb287e19af596ddca0df99b71cd253290b6b6801e551920b9939",
       "mime": "image/png"
     },
     {
@@ -424,8 +424,8 @@
     },
     {
       "path": "assets/terraform/biome-atlas.webp",
-      "bytes": 1443896,
-      "sha256": "3f216872652a075bd749cab1e10d0c20a665bf8478f8abe595c34b2ebe89e7a3",
+      "bytes": 1685222,
+      "sha256": "8d2ae4bff23faf0bb920199e6ab00f8acf851283aeb3625cdc9d9267dcb28043",
       "mime": "image/webp"
     },
     {
@@ -454,32 +454,32 @@
     },
     {
       "path": "assets/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3454969,
-      "sha256": "7c13dbf0721fc25a1518430ed64f477a80d2d3468f89e2634518f53d2bd5724b",
+      "bytes": 4208799,
+      "sha256": "f63af6d6997aa611ad4716cca1a5726e59506a31cd91827cae589dae369fe410",
       "mime": "application/gzip"
     },
     {
       "path": "assets/terraform/horizon-east-15km.bin.gz",
-      "bytes": 129867,
-      "sha256": "d5a8c526e0a0fcb1a9ef90087881318d7ed1c3094bc876d8f3ce9a7b4f4bdfe1",
+      "bytes": 128235,
+      "sha256": "fd0616b24ad04684d15ada05ed13fa891820c9015f5b588938b75ea7efc6614f",
       "mime": "application/gzip"
     },
     {
       "path": "assets/terraform/provenance.json",
       "bytes": 3925,
-      "sha256": "beff819952309de10d80ca460ca4e08204d6c144d292db8bb90845af99e95438",
+      "sha256": "893fe9ec7c1461b1e082bb5c04bf5b5431eed77bf7d30b3b526b323ec3d99b6e",
       "mime": "application/json"
     },
     {
       "path": "assets/terraform/satellite-4k.webp",
-      "bytes": 3166316,
-      "sha256": "d313b7d8595623a04a565b319ace999ed631fda4fa9b1da9f7d45bf0beb39e16",
+      "bytes": 3804516,
+      "sha256": "f38f1600a5fad829dbae313a980394c5b6c8b1ea0772412fe8fa455ead0ab747",
       "mime": "image/webp"
     },
     {
       "path": "assets/terraform/surface-masks.png",
-      "bytes": 179180,
-      "sha256": "2865dd8837fba4b36501cf157f9d1ff14d1149578ac7266ffd4354f14a9316cb",
+      "bytes": 379050,
+      "sha256": "dc347b8940206cd34ac9f16e370d0667958bb399139f69065bdf468ef5afe4f7",
       "mime": "image/png"
     },
     {

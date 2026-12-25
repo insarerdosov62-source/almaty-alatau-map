@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 776000000,
+    "northE7": 433500000,
+    "southE7": 427500000,
+    "westE7": 765000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 36443,
+      "sha256": "40f7f6a75e575cda319d85dfbce5a89a3e34fe1227566bd1595dcc5373c45103"
+    },
+    "base.pmtiles": {
+      "bytes": 13294790,
+      "sha256": "c23ec777ea87f2c69c28ec747e8cc5579065cd014a17a4837e542b9a11ec44a7"
+    },
+    "catalog.json": {
+      "bytes": 920254,
+      "sha256": "d8a488961d25490a70329b11a2ac4e7d255e7d49e8d7cdddc2a1cc05d4573094"
+    },
+    "inventory.json": {
+      "bytes": 5870,
+      "sha256": "588593ceca62126dd349be0b7fb4ad31f284f5e6072c7b778b67b2dcb53f121a"
+    },
+    "provenance.json": {
+      "bytes": 2081,
+      "sha256": "1d2ac7b85f1d64992b10ec2cc4af5ea1c6fd1abbccab9b1644da86111d22c7ab"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-4326d5fb1bf7",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "d81bc590d79233b5a6962419ddebe45f8b1ea814087333fe2adfb74f53467f81",
+  "territory": "alatau-territory/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "file": "heights.bin",
+  "regionId": "almaty-east",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 77.6,
+  "east": 78.25,
+  "south": 42.8,
+  "north": 43.35,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.0005078125000000045,
+    "latitude": 0.0005371093750000042
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 1092,
+  "maximum": 4283,
+  "maxGridPoint": {
+    "lon": 77.60152343749999,
+    "lat": 43.1072265625
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E077_00_DEM/Copernicus_DSM_COG_10_N42_00_E077_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E078_00_DEM/Copernicus_DSM_COG_10_N42_00_E078_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_E077_00_DEM/Copernicus_DSM_COG_10_N43_00_E077_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N43_00_E078_00_DEM/Copernicus_DSM_COG_10_N43_00_E078_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-24",
+  "sha256": "f33afba0ad10247ce0c0db977b95ec54604ce4a737668be6a16b84e67011ec94"
+}

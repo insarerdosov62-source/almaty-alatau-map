@@ -8,7 +8,7 @@ import {
   FLOOR,
   EARTH_CURV_K,
   clamp,
-} from "./elevation-service.js?v=23";
+} from "./elevation-service.js?v=42";
 
 export const PATCH_N = 16;
 export const MAX_QUAD_DEPTH = 7;
@@ -392,6 +392,7 @@ uniform vec3 uEyePos;
 uniform float uExag;
 uniform float uPatchN;
 uniform float uCurvK;
+uniform float uBaseM;
 uniform int uUseRG8;
 
 out vec2 vUV;
@@ -471,7 +472,7 @@ void main() {
   vec3 wp = vec3(x, y, z);
   gl_Position = uViewProj * vec4(wp, 1.0);
   vUV = uv;
-  vElevM = hKm * 1000.0 + ${REGION.base.toFixed(1)};
+  vElevM = hKm * 1000.0 + uBaseM;
   vSkirt = aGrid.z;
   vDepth = aInstMeta.y;
   vWorldPos = wp;
@@ -579,9 +580,8 @@ export class TerrainCore {
     this.quadtree = new TerrainQuadtree(dem, MAX_QUAD_DEPTH);
 
     if (this.heightTex) this.tracker.deleteTexture(this.heightTex);
-    // Probe OES_texture_float_linear on this live GL context; sampling uses exact 4-tap texelFetch
-    const floatLinExt = !forceRG8 ? gl.getExtension("OES_texture_float_linear") : null;
-    const canR32F = !forceRG8 && this.caps.maxVertexTextureUnits > 0 && Boolean(floatLinExt);
+    // Sampling uses exact 4-tap texelFetch with NEAREST filter; OES_texture_float_linear is not required in WebGL2.
+    const canR32F = !forceRG8 && this.caps.maxVertexTextureUnits > 0;
     gl.activeTexture(gl.TEXTURE0);
     gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
 
@@ -611,6 +611,25 @@ export class TerrainCore {
       this._buildEastSkirt(elevationService.eastSkirt, elevationService.dem);
     }
     this._buildPlatformWalls(elevationService.dem);
+  }
+
+  clearElevation() {
+    if (this.heightTex) { this.tracker.deleteTexture(this.heightTex); this.heightTex = null; }
+    if (this.skirtVao) { this.tracker.deleteVertexArray(this.skirtVao); this.skirtVao = null; }
+    if (this.skirtVbo) { this.tracker.deleteBuffer(this.skirtVbo); this.skirtVbo = null; }
+    if (this.skirtIbo) { this.tracker.deleteBuffer(this.skirtIbo); this.skirtIbo = null; }
+    if (this.wallVao) { this.tracker.deleteVertexArray(this.wallVao); this.wallVao = null; }
+    if (this.wallVbo) { this.tracker.deleteBuffer(this.wallVbo); this.wallVbo = null; }
+    if (this.wallIbo) { this.tracker.deleteBuffer(this.wallIbo); this.wallIbo = null; }
+    this.skirtCount = 0;
+    this.wallCount = 0;
+    this.wallFaces = null;
+    this.quadtree = null;
+    this.dem = null;
+    this.useRG8 = false;
+    this.heightFormat = "none";
+    this.stats.instances = 0;
+    this.stats.triangles = 0;
   }
 
   _buildEastSkirt(skirtGrid, mainDem = null) {

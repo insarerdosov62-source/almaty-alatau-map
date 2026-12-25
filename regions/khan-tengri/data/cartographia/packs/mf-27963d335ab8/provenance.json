@@ -1,0 +1,57 @@
+{
+  "chain": {
+    "g2bExtractSha256": "5977a2973d148e8e3a57bc79e28a4c1005977b396449031a3d6bac3d577e4cea",
+    "g3CanonicalBytes": 5325700,
+    "g3CanonicalSha256": "424af5620dcd3d43c1a208d56608383bf7f1494e64cd0c17c0c0541591aa1ead",
+    "g3ReconciliationResidualDelta": 0,
+    "g4BasePmtilesSha256": "5bce7b8332b11f3d361affd017943d087af5001feb282c08a45284516c2337b5",
+    "g4CatalogSha256": "fc82bc539b4a1e340652f1c315c512750a806cd582f108c9c747277268c0666c"
+  },
+  "g2bExtractSha256": "5977a2973d148e8e3a57bc79e28a4c1005977b396449031a3d6bac3d577e4cea",
+  "odbl": {
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL-1.0",
+    "licenseFile": "LICENSE-ODbL-1.0.txt",
+    "licenseSha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+    "producedWorkPolicy": "OD-G4-05: permanent visible OSM attribution required in C3+; do not assume Produced Work-only exemption."
+  },
+  "packId": "mf-27963d335ab8",
+  "reproducibility": "FULL",
+  "schema": "alatau.cartographia.g4-provenance/1",
+  "terrainContract": {
+    "boundsE7": {
+      "eastE7": 806000000,
+      "northE7": 424500000,
+      "southE7": 419000000,
+      "westE7": 796000000
+    },
+    "crs": "EPSG:4326",
+    "demSha256": "23e6b674deb73d9452d27dd88d16afe3979b797b5d8f292d3486f2583eb8600b",
+    "id": "alatau-region-khan-tengri/1"
+  },
+  "tooling": {
+    "python": "3.13.13",
+    "tippecanoe": {
+      "binary": "/opt/homebrew/bin/tippecanoe",
+      "installSource": "homebrew/core (bottle)",
+      "version": "tippecanoe v2.79.0"
+    },
+    "tippecanoeArgs": [
+      "--force",
+      "--minimum-zoom=10",
+      "--maximum-zoom=15",
+      "--full-detail=12",
+      "--low-detail=10",
+      "--buffer=8",
+      "--no-feature-limit",
+      "--no-tile-size-limit",
+      "--no-tiny-polygon-reduction-at-maximum-zoom",
+      "--simplification=10",
+      "--simplification-at-maximum-zoom=2",
+      "--preserve-input-order",
+      "--name=alatau-cartographia-p0",
+      "--attribution=© OpenStreetMap contributors"
+    ]
+  }
+}

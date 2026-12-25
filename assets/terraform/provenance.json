@@ -2,8 +2,8 @@
   "schema": "alatau.terraform.assets-provenance/1",
   "generator": "scripts/terraform/build-assets.mjs",
   "demGrid": {
-    "nx": 2341,
-    "ny": 1369,
+    "nx": 2641,
+    "ny": 1441,
     "offsetM": 600,
     "scaleM": 0.1,
     "encoding": "delta-row+byteplane+gzip9"
@@ -59,11 +59,11 @@
     },
     "sentinel2/B03_4096x3272.u16": {
       "bytes": 26804224,
-      "sha256": "cba12039cdbc693ddf96d8125bb10c0cadb684ad030b815e1bf7c79a7210e70d"
+      "sha256": "4a81eae57db55113805c0cc971dd7c6d58bf77d67019d13c752942b266ec79c4"
     },
     "sentinel2/B04_4096x3272.u16": {
       "bytes": 26804224,
-      "sha256": "ff22dcc65720c74a6ed9139880812424b1ace899a40f51fc06a9bef09873a85d"
+      "sha256": "b744890cda17f477a625901e60de65378e4ed937b7e17411435c523cd1e7d546"
     },
     "sentinel2/B08_4096x3272.u16": {
       "bytes": 26804224,
@@ -80,12 +80,12 @@
       "sha256": "7f621def665f4174e1e0d096d1d3db3aa02b42f0d1fbe0c05d860e86712f1d62"
     },
     "ao-shadow.png": {
-      "bytes": 2544959,
-      "sha256": "ebc505cf51d07cbb51763df2ce0e9cda60c90140b23e9701d687a8ede9c19bc4"
+      "bytes": 3135755,
+      "sha256": "75a12989afdfdb287e19af596ddca0df99b71cd253290b6b6801e551920b9939"
     },
     "biome-atlas.webp": {
-      "bytes": 1443896,
-      "sha256": "3f216872652a075bd749cab1e10d0c20a665bf8478f8abe595c34b2ebe89e7a3"
+      "bytes": 1685222,
+      "sha256": "8d2ae4bff23faf0bb920199e6ab00f8acf851283aeb3625cdc9d9267dcb28043"
     },
     "detail-forest.webp": {
       "bytes": 50382,
@@ -104,20 +104,20 @@
       "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
     },
     "heights-1arcsec.bin.gz": {
-      "bytes": 3454969,
-      "sha256": "7c13dbf0721fc25a1518430ed64f477a80d2d3468f89e2634518f53d2bd5724b"
+      "bytes": 4208799,
+      "sha256": "f63af6d6997aa611ad4716cca1a5726e59506a31cd91827cae589dae369fe410"
     },
     "horizon-east-15km.bin.gz": {
-      "bytes": 129867,
-      "sha256": "d5a8c526e0a0fcb1a9ef90087881318d7ed1c3094bc876d8f3ce9a7b4f4bdfe1"
+      "bytes": 128235,
+      "sha256": "fd0616b24ad04684d15ada05ed13fa891820c9015f5b588938b75ea7efc6614f"
     },
     "satellite-4k.webp": {
-      "bytes": 3166316,
-      "sha256": "d313b7d8595623a04a565b319ace999ed631fda4fa9b1da9f7d45bf0beb39e16"
+      "bytes": 3804516,
+      "sha256": "f38f1600a5fad829dbae313a980394c5b6c8b1ea0772412fe8fa455ead0ab747"
     },
     "surface-masks.png": {
-      "bytes": 336470,
-      "sha256": "c7928bb1984f53a7fb5cd569cf3ef0a4ff9979deafe0d18316125358fec5258d"
+      "bytes": 379050,
+      "sha256": "dc347b8940206cd34ac9f16e370d0667958bb399139f69065bdf468ef5afe4f7"
     }
   }
 }

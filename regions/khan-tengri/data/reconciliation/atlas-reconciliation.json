@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "7cacbb341cc1eee7cf431b20a081f00f97ed2ca3a0087a75b51e21e243e605cb"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-27963d335ab8",
+  "regionId": "khan-tengri",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

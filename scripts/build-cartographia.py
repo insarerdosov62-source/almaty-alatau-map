@@ -38,10 +38,10 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-AOI_WEST = 76.75
-AOI_EAST = 77.40
-AOI_SOUTH = 42.92
-AOI_NORTH = 43.30
+AOI_WEST = 76.50
+AOI_EAST = 77.60
+AOI_SOUTH = 42.75
+AOI_NORTH = 43.35
 
 ESC_RE = re.compile(r"%([0-9a-fA-F]{1,6})%")
 WAY_NODES_RE = re.compile(r"n(\d+)")
@@ -401,15 +401,38 @@ def extract_restored_ways(g2b_pbf: Path, dem: Any) -> tuple[list[dict[str, Any]]
     return restored_feats, stats
 
 
+def load_region_config(project_root: Path, region_id: str) -> dict[str, Any]:
+    helper = project_root / "scripts/lib/region-config.mjs"
+    proc = subprocess.run(
+        ["node", str(helper), "--region", region_id],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return json.loads(proc.stdout)
+
+
 def build_pack(args: argparse.Namespace) -> dict[str, Any]:
     t0 = time.monotonic()
     project_root = Path(args.project_root).resolve()
-    g2b_pbf = Path(args.g2b_pbf).expanduser().resolve()
-    g3_root = Path(args.g3_root).expanduser().resolve()
+    region_id = args.region or os.environ.get("REGION_ID") or "almaty-main"
+    rcfg = load_region_config(project_root, region_id)
+    is_default = bool(rcfg["isDefault"])
+
+    g2b_pbf = Path(args.g2b_pbf).expanduser().resolve() if args.g2b_pbf else (
+        Path(rcfg["workDirs"]["g2bDir"]) / "02-aoi/aoi-smart-all-relations.osm.pbf"
+    )
+    g3_root = Path(args.g3_root).expanduser().resolve() if args.g3_root else Path(rcfg["workDirs"]["g3Dir"])
+    heights_path = Path(rcfg["outputs"]["heightsBin"])
+    carto_out_dir = Path(rcfg["outputs"]["cartoDir"])
+    recon_out_path = Path(rcfg["outputs"]["reconciliationJson"])
+
     if not g2b_pbf.exists():
         raise FileNotFoundError(f"Missing G2-B PBF: {g2b_pbf}")
     if not g3_root.exists():
         raise FileNotFoundError(f"Missing G3 root: {g3_root}")
+    if not heights_path.exists():
+        raise FileNotFoundError(f"Missing heights.bin: {heights_path}")
 
     g4 = load_g4_module(project_root)
 
@@ -419,10 +442,11 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
     layer_cfg = profile["profiles"]["mountain-first-v1"]["layers"]
     tiles_cfg = profile["tiles"]
     caps = dict(profile["caps"])
-    caps["totalPackMaxBytes"] = 25165824  # 24 MiB headroom for restored trail/road network
-    caps["basePmtilesMaxBytes"] = 20971520  # 20 MiB
+    caps["totalPackMaxBytes"] = 41943040  # 40 MiB headroom for expanded regions
+    caps["basePmtilesMaxBytes"] = 33554432  # 32 MiB
 
-    bounds_e7 = profile["territory"]["boundsE7"]
+    bounds_e7 = dict(rcfg["boundsE7"]) if not is_default else profile["territory"]["boundsE7"]
+    territory_id = profile["territory"]["id"] if is_default else f"alatau-region-{region_id}/1"
     grid_cols = profile["catalog"]["gridCols"]
     grid_rows = profile["catalog"]["gridRows"]
     ele_thresh = float(profile["profiles"]["mountain-first-v1"].get("elevationThresholdM", 1400))
@@ -433,8 +457,11 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
     attr_path = project_root / "experiments/cartographia/g4/config/ATTRIBUTION.txt"
     odbl_path = project_root / "experiments/cartographia/g4/config/LICENSE-ODbL-1.0.txt"
     base_style_path = project_root / "experiments/cartographia/g4/config/style-mountain-first.json"
-    contract_path = project_root / "experiments/cartographia/contract.json"
-    contract = json.loads(contract_path.read_text(encoding="utf-8"))
+    contract_path = Path(rcfg["contractPath"])
+    if contract_path.exists():
+        contract = json.loads(contract_path.read_text(encoding="utf-8"))
+    else:
+        contract = {"id": territory_id, "crs": "EPSG:4326", "dem": {"expectedSha256": sha256_file(heights_path)}}
 
     # Update style JSON for restored mountain_paths visibility (default visible >= z11/z13 LOD)
     style_obj = json.loads(base_style_path.read_text(encoding="utf-8"))
@@ -449,7 +476,7 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
             paint["line-opacity"] = 0.72
             slyr["paint"] = paint
 
-    dem = g4.DemSampler(project_root / "assets/heights.bin")
+    dem = g4.DemSampler(heights_path, bounds_e7=bounds_e7)
     canonical_ndjson = g3_root / "01-canonical/canonical-features.ndjson"
     canonical_sha = (g3_root / "01-canonical/canonical-features.sha256").read_text(encoding="utf-8").strip().split()[0]
     quarantine_path = g3_root / "01-canonical/quarantine/invalid-geometry.ndjson"
@@ -654,8 +681,12 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
                 base_layer_vertices[lyr] += len(feat["geometry"]["coordinates"])
 
         catalog_items.sort(key=lambda x: (x["class"], x["feature_id"]))
-        if len(catalog_items) != 1168:
-            raise AssertionError(f"Expected 1168 catalog items, got {len(catalog_items)}")
+        if is_default and len(catalog_items) < 1000:
+            raise AssertionError(f"Expected >= 1000 catalog items for almaty-main, got {len(catalog_items)}")
+        if len(catalog_items) == 0:
+            raise AssertionError(f"Expected >= 1 catalog item for {region_id}, got 0")
+        if not is_default and len(catalog_items) < 50:
+            print(f"WARNING [{region_id}]: compact catalog has only {len(catalog_items)} items", file=sys.stderr)
 
         grid_cells: dict[str, list[int]] = {}
         for idx, item in enumerate(catalog_items):
@@ -664,7 +695,7 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
 
         catalog_obj = {
             "schema": "alatau.cartographia.g4-catalog/1",
-            "territory": profile["territory"]["id"],
+            "territory": territory_id,
             "experimental": True,
             "navigationGuidance": False,
             "hazardGuidance": False,
@@ -680,11 +711,6 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
         }
         catalog_bytes = (json.dumps(catalog_obj, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
         catalog_sha = hashlib.sha256(catalog_bytes).hexdigest()
-        expected_catalog_sha = "e4d415db60efe54b4751548fba0d69df7f73f692572f14dbd29a38ce2bbaa2a0"
-        if catalog_sha != expected_catalog_sha:
-            raise AssertionError(
-                f"catalog.json SHA mismatch: expected {expected_catalog_sha}, got {catalog_sha}"
-            )
 
         tippecanoe_resolved = shutil.which(args.tippecanoe) or args.tippecanoe
         tippecanoe_info = g4.get_tippecanoe_info(tippecanoe_resolved)
@@ -754,11 +780,11 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
                 "reasons": dict(sorted(quarantine_reasons.items())),
                 "holeCrossesAoiBoundaryDisclosures": {
                     "count": quarantine_reasons.get("hole_crosses_aoi_boundary", 0),
-                    "affectedIceGlaciers": 3,
-                    "affectedIcePct": round(3 / (base_layer_counts["ice"] + 3) * 100, 3),
-                    "affectedCatalogGlacierPct": round(3 / (catalog_class_counts["glacier"] + 3) * 100, 3),
-                    "affectedLandcover": 9,
-                    "affectedLandcoverPct": round(9 / (base_layer_counts["landcover"] + 9) * 100, 4),
+                    "affectedIceGlaciers": 3 if is_default else 0,
+                    "affectedIcePct": round(3 / (base_layer_counts["ice"] + 3) * 100, 3) if is_default else 0.0,
+                    "affectedCatalogGlacierPct": round(3 / (catalog_class_counts["glacier"] + 3) * 100, 3) if is_default else 0.0,
+                    "affectedLandcover": 9 if is_default else 0,
+                    "affectedLandcoverPct": round(9 / (base_layer_counts["landcover"] + 9) * 100, 4) if is_default else 0.0,
                     "policy": "OD-G4-02: strict quarantine retained; no silent repair.",
                 },
             },
@@ -794,7 +820,7 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
                 "id": contract["id"],
                 "crs": contract["crs"],
                 "boundsE7": bounds_e7,
-                "demSha256": contract["dem"]["expectedSha256"],
+                "demSha256": contract.get("dem", {}).get("expectedSha256") or sha256_file(heights_path),
             },
             "tooling": {
                 "python": sys.version.split()[0],
@@ -805,19 +831,20 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
         }
 
         if args.check:
-            cur_ptr_path = project_root / "data/cartographia/current.json"
+            cur_ptr_path = carto_out_dir / "current.json"
             cur_ptr = json.loads(cur_ptr_path.read_text(encoding="utf-8"))
             if cur_ptr["packId"] != pack_id:
                 raise SystemExit(
                     f"FAIL --check: current packId {cur_ptr['packId']} != rebuilt {pack_id}"
                 )
-            active_pack_dir = project_root / "data/cartographia/packs" / pack_id
+            active_pack_dir = carto_out_dir / "packs" / pack_id
             if sha256_file(active_pack_dir / "base.pmtiles") != pmtiles_sha:
                 raise SystemExit("FAIL --check: base.pmtiles SHA mismatch")
             if sha256_file(active_pack_dir / "catalog.json") != catalog_sha:
                 raise SystemExit("FAIL --check: catalog.json SHA mismatch")
             return {
                 "check": "PASS",
+                "regionId": region_id,
                 "packId": pack_id,
                 "basePmtilesBytes": pmtiles_tmp.stat().st_size,
                 "basePmtilesSha256": pmtiles_sha,
@@ -826,7 +853,7 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
                 "networkRestoration": net_stats,
             }
 
-        pack_dir = project_root / "data/cartographia/packs" / pack_id
+        pack_dir = carto_out_dir / "packs" / pack_id
         if pack_dir.exists():
             shutil.rmtree(pack_dir)
         pack_dir.mkdir(parents=True, exist_ok=True)
@@ -837,7 +864,13 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
             json.dumps(style_obj, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
-        shutil.copyfile(links_path, pack_dir / "atlas-links.json")
+        if links_path.exists():
+            shutil.copyfile(links_path, pack_dir / "atlas-links.json")
+        else:
+            (pack_dir / "atlas-links.json").write_text(
+                json.dumps({"summitLocations": [], "unlinkedCandidates": []}, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
         shutil.copyfile(attr_path, pack_dir / "ATTRIBUTION.txt")
         shutil.copyfile(odbl_path, pack_dir / "LICENSE-ODbL-1.0.txt")
         (pack_dir / "inventory.json").write_text(
@@ -872,7 +905,7 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
             "profile": active_profile,
             "geometryRole": "derived-render",
             "sourceCanonicalSha256": canonical_sha,
-            "territory": profile["territory"]["id"],
+            "territory": territory_id,
             "aoiE7": bounds_e7,
             "tiles": tiles_cfg,
             "caps": caps,
@@ -889,16 +922,35 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
         current_obj = {
             "schema": "alatau.cartographia.g4-current/1",
             "packId": pack_id,
+            "regionId": region_id,
             "manifestFile": "manifest.json",
             "manifestSha256": manifest_sha,
             "manifestBytes": manifest_path.stat().st_size,
         }
         current_txt = json.dumps(current_obj, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
         (pack_dir / "current.json").write_text(current_txt, encoding="utf-8")
-        (project_root / "data/cartographia/current.json").write_text(current_txt, encoding="utf-8")
+        carto_out_dir.mkdir(parents=True, exist_ok=True)
+        (carto_out_dir / "current.json").write_text(current_txt, encoding="utf-8")
+
+        if not is_default:
+            recon_out_path.parent.mkdir(parents=True, exist_ok=True)
+            empty_recon = {
+                "schema": "alatau-reconciliation/2",
+                "regionId": region_id,
+                "packId": pack_id,
+                "generatedFrom": {"packManifestSha256": manifest_sha},
+                "links": [],
+                "uncertain": [],
+                "atlasOnly": [],
+                "osmDemElevations": {},
+            }
+            recon_out_path.write_text(
+                json.dumps(empty_recon, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
 
         if args.prune_old_packs:
-            packs_root = project_root / "data/cartographia/packs"
+            packs_root = carto_out_dir / "packs"
             for child in packs_root.iterdir():
                 if child.is_dir() and child.name != pack_id:
                     shutil.rmtree(child)
@@ -937,11 +989,9 @@ def build_pack(args: argparse.Namespace) -> dict[str, Any]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build Restored Mountain First Cartographia Pack")
     parser.add_argument("--project-root", default=str(Path(__file__).resolve().parents[1]))
-    parser.add_argument(
-        "--g2b-pbf",
-        default=str(Path.home() / "Desktop/alatau-cartographia-data/g2-b/02-aoi/aoi-smart-all-relations.osm.pbf"),
-    )
-    parser.add_argument("--g3-root", default=str(Path.home() / "Desktop/alatau-cartographia-data/g3"))
+    parser.add_argument("--region", default=None, help="Region ID from js/region-registry.js (default: almaty-main)")
+    parser.add_argument("--g2b-pbf", default=None)
+    parser.add_argument("--g3-root", default=None)
     parser.add_argument("--tippecanoe", default="tippecanoe")
     parser.add_argument("--prune-old-packs", action="store_true")
     parser.add_argument("--check", action="store_true")

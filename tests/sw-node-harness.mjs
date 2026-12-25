@@ -15,6 +15,7 @@ const results = { environment: { node: process.version, origin: ORIGIN }, checks
 let failPath = null;
 let corruptPath = null;
 let hangPath = null;
+let offlineAll = false;
 let failOnce = false;
 
 const MIME = {
@@ -44,6 +45,9 @@ function fileBody(url) {
 function fakeFetch(input, init = {}) {
   const url = urlOf(input);
   const parsed = new URL(url, ORIGIN);
+  if (offlineAll) {
+    return Promise.reject(new Error("offline"));
+  }
   if (hangPath && parsed.pathname.includes(hangPath)) {
     return new Promise((_, reject) => {
       if (init.signal) init.signal.addEventListener("abort", () => reject(new Error("aborted")), { once: true });
@@ -96,7 +100,7 @@ const pending = [];
 const messages = [];
 const sandbox = {
   self: {
-    location: { href: ORIGIN + "/sw.js" },
+    location: { href: ORIGIN + "/sw.js", origin: ORIGIN },
     addEventListener(type, handler) { (this.listeners[type] ||= []).push(handler); },
     listeners: {},
     skipWaiting: async () => {},
@@ -210,7 +214,50 @@ record("hung manifest is bounded by timeout", timedOut.status === "error" && tim
   Date.now() - timeoutStart >= 14000 && Date.now() - timeoutStart < 20000, {
     elapsedMs: Date.now() - timeoutStart, error: timedOut.error
   });
+async function dispatchFetch(request) {
+  let out = null;
+  for (const handler of sandbox.self.listeners.fetch || []) {
+    handler({
+      request,
+      waitUntil(promise) { pending.push(promise); },
+      respondWith(promise) { out = promise; }
+    });
+  }
+  const res = out ? await out : undefined;
+  await drain();
+  return res;
+}
 hangPath = null;
+
+// Non-default region cartridge caching (with .pmtiles served as application/octet-stream) + offline Range 206.
+const kolsayMan = JSON.parse(fs.readFileSync(path.join(ROOT, "regions/kolsay-kaindy/manifest.json"), "utf8"));
+const kolsayPmt = kolsayMan.files.find((f) => f.path.endsWith("base.pmtiles"));
+const kolsayCur = kolsayMan.files.find((f) => f.path.endsWith("cartographia/current.json"));
+await dispatch("message", { type: "atlas:region-download", regionId: "kolsay-kaindy", requestId: "reg-dl-1" });
+const regDl = messages.filter((m) => m && m.requestId === "reg-dl-1").at(-1);
+record("non-default region caches cleanly with octet-stream pmtiles", Boolean(regDl && regDl.ready === true && regDl.status === "ready" && regDl.files === kolsayMan.files.length && regDl.bytes === kolsayMan.totalBytes), {
+  status: regDl?.status, ready: regDl?.ready, files: regDl?.files, bytes: regDl?.bytes, error: regDl?.error
+});
+
+offlineAll = true;
+const rangeRes = await dispatchFetch(new Request(ORIGIN + "/" + kolsayPmt.path, { headers: { Range: "bytes=0-126" } }));
+const rangeBytes = rangeRes ? new Uint8Array(await rangeRes.arrayBuffer()) : new Uint8Array(0);
+const magicOk = rangeBytes.length === 127 && new TextDecoder().decode(rangeBytes.subarray(0, 7)) === "PMTiles" && rangeBytes[7] === 3;
+record("offline Range request serves 206 from cached region pmtiles", Boolean(rangeRes && rangeRes.status === 206 && rangeRes.headers.get("Content-Range") === `bytes 0-126/${kolsayPmt.bytes}` && magicOk), {
+  status: rangeRes?.status, contentRange: rangeRes?.headers?.get("Content-Range"), len: rangeBytes.length, contentType: rangeRes?.headers?.get("Content-Type"), magicOk
+});
+
+const curRes = await dispatchFetch(new Request(ORIGIN + "/" + kolsayCur.path));
+const curOk = Boolean(curRes && curRes.status === 200 && JSON.parse(await curRes.text()).packId);
+record("offline unversioned region current.json hits region cache", curOk, { status: curRes?.status });
+offlineAll = false;
+
+await dispatch("message", { type: "atlas:region-delete", regionId: "kolsay-kaindy", requestId: "reg-del-1" });
+const regDel = messages.filter((m) => m && m.requestId === "reg-del-1").at(-1);
+const coreAfterDel = await waitFor((s) => s.ready === true && s.activeCache);
+record("deleting non-default region keeps core offline cache intact", Boolean(regDel && regDel.ready === false && coreAfterDel.ready === true), {
+  regReady: regDel?.ready, coreReady: coreAfterDel.ready, activeCache: coreAfterDel.activeCache
+});
 
 results.summary = {
   total: results.checks.length,

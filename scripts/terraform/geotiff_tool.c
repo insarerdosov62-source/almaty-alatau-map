@@ -346,51 +346,109 @@ static float sample_copdem(const Raster *tiles, int nTiles, double lon, double l
     return NAN;
 }
 
-static int cmd_extract_copdem(const char *rawDir, const char *outDir) {
-    const char *names[4] = { "N42_E076.tif", "N42_E077.tif", "N43_E076.tif", "N43_E077.tif" };
-    Raster tiles[4];
+typedef struct {
+    double west, east, south, north;
+    uint32_t nx1s, ny1s;
+    uint32_t nx21, ny21;
+    double skirtWest, skirtEast;
+    uint32_t skirtNx, skirtNy;
+    double offsetM, scaleM;
+    const char *tilesCsv;
+} ExtractOpts;
+
+static int parse_tile_list(const char *csv, char tileNames[32][64], int *outCount) {
+    int count = 0;
+    if (!csv || !csv[0]) {
+        const char *defaults[4] = { "N42_E076.tif", "N42_E077.tif", "N43_E076.tif", "N43_E077.tif" };
+        for (int i = 0; i < 4; i++) {
+            snprintf(tileNames[i], 64, "%s", defaults[i]);
+        }
+        *outCount = 4;
+        return 0;
+    }
+    const char *p = csv;
+    while (*p) {
+        if (count >= 32) {
+            fprintf(stderr, "Too many CopDEM tiles (max 32)\n");
+            return -1;
+        }
+        const char *comma = strchr(p, ',');
+        size_t len = comma ? (size_t)(comma - p) : strlen(p);
+        if (len > 0 && len < 64) {
+            memcpy(tileNames[count], p, len);
+            tileNames[count][len] = '\0';
+            count++;
+        } else if (len >= 64) {
+            fprintf(stderr, "Tile filename too long\n");
+            return -1;
+        }
+        if (!comma) break;
+        p = comma + 1;
+    }
+    if (count == 0) {
+        fprintf(stderr, "Empty --tiles list\n");
+        return -1;
+    }
+    *outCount = count;
+    return 0;
+}
+
+static int cmd_extract_copdem(const char *rawDir, const char *outDir, const ExtractOpts *opts) {
+    char tileNames[32][64];
+    int nTiles = 0;
+    if (parse_tile_list(opts->tilesCsv, tileNames, &nTiles) != 0) return 1;
+
+    Raster tiles[32];
     memset(tiles, 0, sizeof(tiles));
     char path[1024];
-    for (int i = 0; i < 4; i++) {
-        snprintf(path, sizeof(path), "%s/%s", rawDir, names[i]);
+    for (int i = 0; i < nTiles; i++) {
+        snprintf(path, sizeof(path), "%s/%s", rawDir, tileNames[i]);
         if (load_raster(path, &tiles[i], 0) != 0) {
-            for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+            for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
             return 1;
         }
     }
 
-    const uint32_t nx = 2341, ny = 1369;
-    const double west = 76.75, east = 77.40, south = 42.92, north = 43.30;
-    const double offset_m = 600.0, scale_m = 0.1;
+    const uint32_t nx = opts->nx1s, ny = opts->ny1s;
+    const double west = opts->west, east = opts->east, south = opts->south, north = opts->north;
+    const double offset_m = opts->offsetM, scale_m = opts->scaleM;
+    const double maxEncodable = offset_m + 65535.0 * scale_m;
+
+    if (nx < 2 || ny < 2 || opts->nx21 < 2 || opts->ny21 < 2 || opts->skirtNx < 2 || opts->skirtNy < 2) {
+        fprintf(stderr, "Invalid DEM grid dimensions\n");
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
+        return 1;
+    }
 
     float *f32 = (float *)malloc((size_t)nx * ny * sizeof(float));
     uint16_t *u16 = (uint16_t *)malloc((size_t)nx * ny * sizeof(uint16_t));
     if (!f32 || !u16) {
         free(f32); free(u16);
-        for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
         fprintf(stderr, "Out of memory allocating AOI DEM buffers\n");
         return 1;
     }
 
     double minH = 1e9, maxH = -1e9, maxErr = 0.0;
     uint32_t maxI = 0, maxJ = 0;
+    uint64_t clippedHi = 0;
 
     for (uint32_t j = 0; j < ny; j++) {
         double lat = north - (double)j / (ny - 1) * (north - south);
         for (uint32_t i = 0; i < nx; i++) {
             double lon = west + (double)i / (nx - 1) * (east - west);
-            float h = sample_copdem(tiles, 4, lon, lat);
+            float h = sample_copdem(tiles, nTiles, lon, lat);
             if (!isfinite(h) || h < -100.0f || h > 9000.0f) {
                 fprintf(stderr, "Invalid/NoData elevation %.3f at (%.6f, %.6f)\n", h, lon, lat);
                 free(f32); free(u16);
-                for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+                for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
                 return 1;
             }
             size_t idx = (size_t)j * nx + i;
             f32[idx] = h;
             long q = lround((h - offset_m) / scale_m);
             if (q < 0) q = 0;
-            if (q > 65535) q = 65535;
+            if (q > 65535) { q = 65535; clippedHi++; }
             u16[idx] = (uint16_t)q;
             double hq = offset_m + q * scale_m;
             double err = fabs(hq - h);
@@ -400,31 +458,79 @@ static int cmd_extract_copdem(const char *rawDir, const char *outDir) {
         }
     }
 
+    if (clippedHi > 0) {
+        fprintf(stderr, "WARNING: %llu samples exceeded uint16 ceiling %.1f m (max=%.2f m); adjust --offset-m/--scale-m\n",
+                (unsigned long long)clippedHi, maxEncodable, maxH);
+    }
+
     double maxLon = west + (double)maxI / (nx - 1) * (east - west);
     double maxLat = north - (double)maxJ / (ny - 1) * (north - south);
-    float hTalgarNominal = sample_copdem(tiles, 4, 77.34139, 43.11778);
-    printf("AOI 1\" DEM (%ux%u): min=%.3f m, max=%.3f m at (%.6f E, %.6f N), TalgarNominal=%.3f m, maxQuantErr=%.4f m\n",
-           nx, ny, minH, maxH, maxLon, maxLat, hTalgarNominal, maxErr);
+    double refLon = (77.34139 >= west && 77.34139 <= east && 43.11778 >= south && 43.11778 <= north)
+        ? 77.34139 : 0.5 * (west + east);
+    double refLat = (77.34139 >= west && 77.34139 <= east && 43.11778 >= south && 43.11778 <= north)
+        ? 43.11778 : 0.5 * (south + north);
+    float hRef = sample_copdem(tiles, nTiles, refLon, refLat);
+    printf("AOI DEM (%ux%u, %.4f..%.4f E x %.4f..%.4f N, %d tiles): min=%.3f m, max=%.3f m at (%.6f E, %.6f N), ref(%.4f,%.4f)=%.3f m, maxQuantErr=%.4f m\n",
+           nx, ny, west, east, south, north, nTiles, minH, maxH, maxLon, maxLat, refLon, refLat, hRef, maxErr);
 
     snprintf(path, sizeof(path), "%s/heights-1arcsec-01m.bin", outDir);
     if (write_u16_le_array(path, u16, (size_t)nx * ny) != 0) {
         free(f32); free(u16);
-        for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
         return 1;
     }
     snprintf(path, sizeof(path), "%s/heights-1arcsec-f32.bin", outDir);
     if (write_f32_le_array(path, f32, (size_t)nx * ny) != 0) {
         free(f32); free(u16);
-        for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
         return 1;
     }
 
-    const uint32_t sx = 223, sy = 457;
-    const double sWest = 77.40, sEast = 77.585;
+    const uint32_t lx = opts->nx21, ly = opts->ny21;
+    uint16_t *legacy = (uint16_t *)malloc((size_t)lx * ly * sizeof(uint16_t));
+    if (!legacy) {
+        free(f32); free(u16);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
+        fprintf(stderr, "Out of memory allocating legacy heights.bin buffer\n");
+        return 1;
+    }
+    for (uint32_t j = 0; j < ly; j++) {
+        double fy = ((double)j / (ly - 1)) * (ny - 1);
+        uint32_t y0 = (uint32_t)floor(fy);
+        if (y0 >= ny - 1) y0 = ny - 2;
+        double wy = fy - y0;
+        for (uint32_t i = 0; i < lx; i++) {
+            double fx = ((double)i / (lx - 1)) * (nx - 1);
+            uint32_t x0 = (uint32_t)floor(fx);
+            if (x0 >= nx - 1) x0 = nx - 2;
+            double wx = fx - x0;
+            double h00 = f32[(size_t)y0 * nx + x0];
+            double h10 = f32[(size_t)y0 * nx + x0 + 1];
+            double h01 = f32[(size_t)(y0 + 1) * nx + x0];
+            double h11 = f32[(size_t)(y0 + 1) * nx + x0 + 1];
+            double h = (h00 * (1.0 - wx) + h10 * wx) * (1.0 - wy) +
+                       (h01 * (1.0 - wx) + h11 * wx) * wy;
+            long q = lround(h);
+            if (q < 0) q = 0;
+            if (q > 65535) q = 65535;
+            legacy[(size_t)j * lx + i] = (uint16_t)q;
+        }
+    }
+    snprintf(path, sizeof(path), "%s/heights.bin", outDir);
+    if (write_u16_le_array(path, legacy, (size_t)lx * ly) != 0) {
+        free(legacy); free(f32); free(u16);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
+        return 1;
+    }
+    printf("Legacy heights.bin (%ux%u, uint16 LE metres): bytes=%zu\n", lx, ly, (size_t)lx * ly * 2);
+    free(legacy);
+
+    const uint32_t sx = opts->skirtNx, sy = opts->skirtNy;
+    const double sWest = opts->skirtWest, sEast = opts->skirtEast;
     uint16_t *skirt = (uint16_t *)malloc((size_t)sx * sy * sizeof(uint16_t));
     if (!skirt) {
         free(f32); free(u16);
-        for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+        for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
         return 1;
     }
     double sMin = 1e9, sMax = -1e9;
@@ -432,11 +538,11 @@ static int cmd_extract_copdem(const char *rawDir, const char *outDir) {
         double lat = north - (double)j / (sy - 1) * (north - south);
         for (uint32_t i = 0; i < sx; i++) {
             double lon = sWest + (double)i / (sx - 1) * (sEast - sWest);
-            float h = sample_copdem(tiles, 4, lon, lat);
+            float h = sample_copdem(tiles, nTiles, lon, lat);
             if (!isfinite(h) || h < -100.0f || h > 9000.0f) {
                 fprintf(stderr, "Invalid/NoData skirt elevation %.3f at (%.6f, %.6f)\n", h, lon, lat);
                 free(skirt); free(f32); free(u16);
-                for (int k = 0; k < 4; k++) free_raster(&tiles[k]);
+                for (int k = 0; k < nTiles; k++) free_raster(&tiles[k]);
                 return 1;
             }
             long q = lround((h - offset_m) / scale_m);
@@ -447,26 +553,60 @@ static int cmd_extract_copdem(const char *rawDir, const char *outDir) {
             if (h > sMax) sMax = h;
         }
     }
-    printf("East Horizon Skirt (%ux%u, 77.40..77.585 E): min=%.2f m, max=%.2f m, bytes=%zu\n",
-           sx, sy, sMin, sMax, (size_t)sx * sy * 2);
+    printf("East Horizon Skirt (%ux%u, %.3f..%.3f E): min=%.2f m, max=%.2f m, bytes=%zu\n",
+           sx, sy, sWest, sEast, sMin, sMax, (size_t)sx * sy * 2);
     snprintf(path, sizeof(path), "%s/horizon-east-15km.bin", outDir);
     int rc = write_u16_le_array(path, skirt, (size_t)sx * sy);
 
     free(skirt); free(f32); free(u16);
-    for (int i = 0; i < 4; i++) free_raster(&tiles[i]);
+    for (int i = 0; i < nTiles; i++) free_raster(&tiles[i]);
     return rc == 0 ? 0 : 1;
 }
 
 int main(int argc, char **argv) {
     if (argc < 3) {
-        fprintf(stderr, "Usage:\n  %s inspect <file.tif>\n  %s extract-copdem <raw_dir> <out_dir>\n", argv[0], argv[0]);
+        fprintf(stderr, "Usage:\n  %s inspect <file.tif>\n  %s extract-copdem <raw_dir> <out_dir> [--west W --east E --south S --north N --nx1s X --ny1s Y --nx21 X --ny21 Y --skirt-west W --skirt-east E --skirt-nx X --skirt-ny Y --offset-m O --scale-m S --tiles t1,t2,...]\n", argv[0], argv[0]);
         return 1;
     }
     if (strcmp(argv[1], "inspect") == 0) {
         Raster r;
         return load_raster(argv[2], &r, -1) != 0 ? 1 : 0;
     } else if (strcmp(argv[1], "extract-copdem") == 0 && argc >= 4) {
-        return cmd_extract_copdem(argv[2], argv[3]);
+        ExtractOpts opts = {
+            .west = 76.50, .east = 77.60, .south = 42.75, .north = 43.35,
+            .nx1s = 2641, .ny1s = 1441,
+            .nx21 = 1281, .ny21 = 1025,
+            .skirtWest = 77.60, .skirtEast = 77.785,
+            .skirtNx = 223, .skirtNy = 457,
+            .offsetM = 600.0, .scaleM = 0.1,
+            .tilesCsv = NULL,
+        };
+        for (int i = 4; i < argc; i++) {
+            if (i + 1 >= argc) {
+                fprintf(stderr, "Missing value for option %s\n", argv[i]);
+                return 1;
+            }
+            if (strcmp(argv[i], "--west") == 0) opts.west = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--east") == 0) opts.east = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--south") == 0) opts.south = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--north") == 0) opts.north = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--nx1s") == 0) opts.nx1s = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--ny1s") == 0) opts.ny1s = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--nx21") == 0) opts.nx21 = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--ny21") == 0) opts.ny21 = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--skirt-west") == 0) opts.skirtWest = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--skirt-east") == 0) opts.skirtEast = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--skirt-nx") == 0) opts.skirtNx = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--skirt-ny") == 0) opts.skirtNy = (uint32_t)strtoul(argv[++i], NULL, 10);
+            else if (strcmp(argv[i], "--offset-m") == 0) opts.offsetM = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--scale-m") == 0) opts.scaleM = strtod(argv[++i], NULL);
+            else if (strcmp(argv[i], "--tiles") == 0) opts.tilesCsv = argv[++i];
+            else {
+                fprintf(stderr, "Unknown option %s\n", argv[i]);
+                return 1;
+            }
+        }
+        return cmd_extract_copdem(argv[2], argv[3], &opts);
     }
     fprintf(stderr, "Unknown command or missing arguments\n");
     return 1;

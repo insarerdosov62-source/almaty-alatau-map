@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 806000000,
+    "northE7": 424500000,
+    "southE7": 419000000,
+    "westE7": 796000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 3305758,
+      "sha256": "5bce7b8332b11f3d361affd017943d087af5001feb282c08a45284516c2337b5"
+    },
+    "catalog.json": {
+      "bytes": 326121,
+      "sha256": "fc82bc539b4a1e340652f1c315c512750a806cd582f108c9c747277268c0666c"
+    },
+    "inventory.json": {
+      "bytes": 4050,
+      "sha256": "7e33ed8f95d438c906eed97ea6302894543b59f038b74a46e3d204768bc31ba0"
+    },
+    "provenance.json": {
+      "bytes": 2088,
+      "sha256": "e796cde4719520e46be22f584f809c8ec1297c7d500a88173cc4f74fd090c7a6"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-27963d335ab8",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "424af5620dcd3d43c1a208d56608383bf7f1494e64cd0c17c0c0541591aa1ead",
+  "territory": "alatau-region-khan-tengri/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

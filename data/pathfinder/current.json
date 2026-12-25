@@ -1,8 +1,8 @@
 {
-  "manifestBytes": 1490,
-  "manifestSha256": "14c1eebe89473db9c127332732ea28f7f5b8343bc914783cb99a46474c4ff071",
-  "packId": "pf-672e2ecd59a7",
+  "manifestBytes": 1491,
+  "manifestSha256": "021b3352ee089b75e743dd0dad7e622dd3693b95f5a53baefb871ba72ad1cf0f",
+  "packId": "pf-857f06b41b6d",
   "schema": "alatau.pathfinder.current/1",
-  "tier1Bytes": 2917200,
-  "totalBytes": 10636084
+  "tier1Bytes": 3514633,
+  "totalBytes": 15451787
 }
