@@ -128,6 +128,7 @@ export function isAllowed(relative) {
   const rel = assertInsideRoot(relative);
   if (ROOT_FILES.includes(rel)) return true;
   if (rel.startsWith("regions/")) return true;
+  if (rel.startsWith("places/")) return true;
   return PUBLIC_DIRS.some((dir) => rel.startsWith(dir + "/"));
 }
 
@@ -298,6 +299,23 @@ function assertRegionCartridges(root, files) {
   return warnings;
 }
 
+function collectPlaceFiles(root) {
+  const placesRoot = path.join(root, "places");
+  if (!fs.existsSync(placesRoot)) return [];
+  const rootStat = fs.lstatSync(placesRoot);
+  if (rootStat.isSymbolicLink()) fail("Символические ссылки запрещены: places");
+  if (!rootStat.isDirectory()) fail("Ожидался каталог: places");
+  const raw = [];
+  walk(root, "places", raw);
+  const out = [];
+  for (const rel of raw) {
+    if (rel.split("/").some((segment) => segment.startsWith("."))) continue;
+    if (!rel.endsWith(".html")) fail("Недопустимый файл в places/ (ожидается .html): " + rel);
+    out.push(rel);
+  }
+  return out;
+}
+
 export function collectSourceFiles(root = DEFAULT_ROOT) {
   const files = [];
   for (const relative of ROOT_FILES) {
@@ -317,6 +335,7 @@ export function collectSourceFiles(root = DEFAULT_ROOT) {
     walk(root, dir, files);
   }
   files.push(...collectRegionFiles(root));
+  files.push(...collectPlaceFiles(root));
   const dataAllowed = publicDataFiles(root);
   const filtered = files.filter((relative) => {
     if (EXCLUDED_PUBLIC_FILES.includes(relative)) return false;

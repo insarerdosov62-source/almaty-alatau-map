@@ -63,3 +63,6 @@
 
 /regions/:region/terraform/*
   Cache-Control: public, max-age=31536000, immutable
+
+/places/*
+  Cache-Control: public, max-age=3600, must-revalidate
