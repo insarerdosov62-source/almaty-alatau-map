@@ -297,6 +297,11 @@ if("serviceWorker"in navigator){
   if(coreRetry){
     coreRetry.addEventListener("click",async()=>{
       if(!window.__alatauOffline)return;
+      if(!navigator.onLine){
+        setBadge(coreBadge,tr("Нет сети — нужно подключение","No network — connection required","Желі жоқ — қосылым қажет"),"error");
+        window.__alatauAtlasBridge?.showToast?.(tr("Нет сети — нужно подключение к интернету.","No network — internet connection required.","Желі жоқ — интернет қосылымы қажет."));
+        return;
+      }
       coreRetry.disabled=true;
       setBadge(coreBadge,tr("Повтор…","Retrying…","Қайталау…"),"idle");
       requestPersistentStorage().catch(()=>{});
@@ -308,6 +313,11 @@ if("serviceWorker"in navigator){
   if(c2Download){
     c2Download.addEventListener("click",async()=>{
       if(bundleBusy||!("serviceWorker"in navigator))return;
+      if(!navigator.onLine){
+        setBadge(c2Badge,tr("Нет сети — нужно подключение","No network — connection required","Желі жоқ — қосылым қажет"),"error");
+        window.__alatauAtlasBridge?.showToast?.(tr("Нет сети — нужно подключение для скачивания.","No network — connection required to download.","Желі жоқ — жүктеу үшін қосылым қажет."));
+        return;
+      }
       bundleBusy=true;
       c2Download.disabled=true;
       requestPersistentStorage().catch(()=>{});
@@ -367,6 +377,8 @@ if("serviceWorker"in navigator){
   window.addEventListener("atlas:offline-status",(ev)=>renderCoreStatus(ev.detail));
   window.addEventListener("atlas:c2-status-changed",(ev)=>renderC2Status(ev.detail));
   window.addEventListener("atlas:pf-status-changed",(ev)=>renderPfStatus(ev.detail));
+  window.addEventListener("online",()=>{loadPackSizes().catch(()=>{});renderBundleStatus();renderCoreStatus();});
+  window.addEventListener("offline",()=>{renderBundleStatus();renderCoreStatus();});
   window.__alatauStoragePersist=requestPersistentStorage;
   window.__alatauOfflineDialog=Object.freeze({open:openOfflineDialog,refresh:refreshDialog,});
   if(standalone)updateTopButtonState();

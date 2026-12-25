@@ -259,6 +259,103 @@ record("deleting non-default region keeps core offline cache intact", Boolean(re
   regReady: regDel?.ready, coreReady: coreAfterDel.ready, activeCache: coreAfterDel.activeCache
 });
 
+// Offline GPS routing test using cached graph.pf1 + heights.bin via SW (offlineAll = true, zero network).
+await dispatch("message", { type: "atlas:pf-download", requestId: "pf-dl-1" });
+const pfDl = messages.filter((m) => m && m.requestId === "pf-dl-1").at(-1);
+record("pathfinder pack downloads cleanly for offline GPS routing", Boolean(pfDl && pfDl.ready === true && pfDl.status === "ready"), {
+  status: pfDl?.status, ready: pfDl?.ready, packId: pfDl?.packId, bytes: pfDl?.bytes, error: pfDl?.error
+});
+
+if (pfDl && pfDl.ready === true) {
+  offlineAll = true;
+  sandbox.self.navigator = { onLine: false };
+  const pfCurRes = await dispatchFetch(new Request(ORIGIN + "/data/pathfinder/current.json"));
+  const pfCur = JSON.parse(await pfCurRes.text());
+  const pfBase = ORIGIN + "/data/pathfinder/packs/" + encodeURIComponent(pfCur.packId) + "/";
+  const pfManRes = await dispatchFetch(new Request(pfBase + "manifest.json"));
+  const pfMan = JSON.parse(await pfManRes.text());
+
+  const workerReplies = [];
+  const workerSandbox = {
+    self: {
+      location: { href: ORIGIN + "/js/pathfinder-worker.js", origin: ORIGIN },
+      crypto: { subtle: crypto.webcrypto.subtle },
+      navigator: { onLine: false },
+      listeners: {},
+      addEventListener(type, fn) { (this.listeners[type] ||= []).push(fn); },
+      postMessage(msg) { workerReplies.push(msg); }
+    },
+    globalThis: null,
+    importScripts() {},
+    fetch: (url, opts) => dispatchFetch(new Request(url, opts)),
+    crypto: { subtle: crypto.webcrypto.subtle },
+    Request, Response, Headers, AbortController, URL, TextDecoder, TextEncoder,
+    DataView, Uint8Array, Uint16Array, Uint32Array, Int32Array, Float32Array, Float64Array,
+    Map, Set, Array, Object, Number, String, Boolean, Math, JSON, Error, Promise, Date,
+    setTimeout, clearTimeout, console
+  };
+  workerSandbox.globalThis = workerSandbox;
+  vm.createContext(workerSandbox);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "js/region-registry.js"), "utf8"), workerSandbox, { filename: "region-registry.js" });
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "js/pathfinder-worker.js"), "utf8"), workerSandbox, { filename: "pathfinder-worker.js" });
+
+  const reg = workerSandbox.__alatauRegionRegistry.getActiveRegion();
+  const callPfWorker = async (msg) => {
+    const startLen = workerReplies.length;
+    for (const h of workerSandbox.self.listeners.message || []) {
+      await h({ data: msg });
+    }
+    const started = Date.now();
+    while (workerReplies.length === startLen && Date.now() - started < 15000) {
+      await delay(10);
+    }
+    return workerReplies[workerReplies.length - 1];
+  };
+
+  const initRep = await callPfWorker({
+    id: 1,
+    type: "init",
+    packId: pfCur.packId,
+    baseUrl: pfBase,
+    heightsUrl: ORIGIN + "/assets/heights.bin",
+    region: { west: reg.bounds.west, east: reg.bounds.east, south: reg.bounds.south, north: reg.bounds.north, base: reg.base, nx21: reg.dem.nx21, ny21: reg.dem.ny21 },
+    manifest: pfMan
+  });
+
+  // Arbitrary off-trail GPS coordinate (~250 m off Medeu trailhead) -> Shymbulak area
+  const gpsStartLon = 77.0589289 + 0.0022;
+  const gpsStartLat = 43.1593706 + 0.0018;
+  const gpsTargetLon = 77.0804953;
+  const gpsTargetLat = 43.1284842;
+  const solveRep = await callPfWorker({
+    id: 2,
+    type: "solveDynamic",
+    startLon: gpsStartLon,
+    startLat: gpsStartLat,
+    targetLon: gpsTargetLon,
+    targetLat: gpsTargetLat,
+    maxStartSnapM: 1000
+  });
+  const coordsMatchStart = Boolean(
+    solveRep && solveRep.coords && solveRep.coords.length >= 4 &&
+    Math.abs(solveRep.coords[0] - gpsStartLon) < 1e-5 &&
+    Math.abs(solveRep.coords[1] - gpsStartLat) < 1e-5
+  );
+  record("offline GPS route solves locally from cached graph.pf1 with off-trail approach", Boolean(
+    initRep && initRep.ok && solveRep && solveRep.ok && solveRep.found === true &&
+    solveRep.lenM > 200 && solveRep.profile && solveRep.profile.length >= 2 &&
+    solveRep.startOffTrail === true && solveRep.startOffTrailMeters > 5 &&
+    solveRep.startOffTrailCount === 1 && coordsMatchStart
+  ), {
+    initOk: initRep?.ok, found: solveRep?.found, reason: solveRep?.reason,
+    lenM: solveRep?.lenM, startOffTrailMeters: solveRep?.startOffTrailMeters,
+    startOffTrailCount: solveRep?.startOffTrailCount, profileLen: solveRep?.profile?.length,
+    coordsMatchStart, error: solveRep?.error
+  });
+  delete sandbox.self.navigator;
+  offlineAll = false;
+}
+
 results.summary = {
   total: results.checks.length,
   passed: results.checks.filter((check) => check.pass).length,
