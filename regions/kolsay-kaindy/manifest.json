@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "kolsay-kaindy",
-  "build": "45",
+  "build": "47",
   "generated": "2026-12-24T08:46:29.444Z",
   "bounds": {
     "west": 78.1,

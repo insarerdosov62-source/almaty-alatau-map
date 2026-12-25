@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "khan-tengri",
-  "build": "45",
+  "build": "47",
   "generated": "2026-12-24T09:59:54.270Z",
   "bounds": {
     "west": 79.6,
