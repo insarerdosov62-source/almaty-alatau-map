@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=53";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=53";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=53";
+} from "./elevation-service.js?v=54";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=54";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=54";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -418,6 +418,7 @@ export class SatelliteTileLayer {
   _requestTile(z, x, y, notifyReady) {
     if (this.disposed || !this.config.enabled) return;
     if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+    if (typeof globalThis !== "undefined" && globalThis.__alatauNavActive) return;
     const key = `${z}/${x}/${y}`;
     if (this.cache.has(key) || this.inFlight.has(key)) return;
     if (this.inFlight.size >= (this.config.maxInFlight || 10)) return;

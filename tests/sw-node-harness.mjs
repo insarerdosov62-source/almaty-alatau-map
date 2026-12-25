@@ -356,6 +356,102 @@ if (pfDl && pfDl.ready === true) {
   offlineAll = false;
 }
 
+// Turn-by-Turn navigation unit tests: route progress, nearest maneuver, and off-route detector.
+{
+  const navSandbox = {
+    window: null,
+    globalThis: null,
+    navigator: { onLine: false },
+    location: { origin: ORIGIN, href: ORIGIN + "/" },
+    document: {
+      documentElement: { lang: "ru" },
+      baseURI: ORIGIN + "/",
+      readyState: "complete",
+      hidden: false,
+      addEventListener() {},
+      getElementById() { return null; },
+      querySelector() { return null; }
+    },
+    CustomEvent: class CustomEvent { constructor(t, o) { this.type = t; this.detail = o?.detail; } },
+    URL, TextDecoder, TextEncoder, Map, Set, Array, Object, Number, String, Boolean, Math, JSON, Error, Promise, Date,
+    Float32Array, Float64Array, Uint8Array, Uint16Array, Uint32Array, Int32Array,
+    setTimeout, clearTimeout, setInterval, clearInterval, console
+  };
+  navSandbox.window = navSandbox;
+  navSandbox.globalThis = navSandbox;
+  vm.createContext(navSandbox);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "js/region-registry.js"), "utf8"), navSandbox, { filename: "region-registry.js" });
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "js/pathfinder.js"), "utf8"), navSandbox, { filename: "pathfinder.js" });
+
+  const nm = navSandbox.__alatauPathfinder?.navMath;
+  // Synthetic mountain route: ~200m North -> 90° Right (~200m East) -> 135° Sharp Left (~200m NW)
+  const baseLat = 43.1400;
+  const baseLon = 77.0600;
+  const dLat100 = 100 / 111195;
+  const dLon100 = 100 / (111320 * Math.cos((baseLat * Math.PI) / 180));
+  const testCoords = [
+    [baseLon, baseLat],
+    [baseLon, baseLat + dLat100],
+    [baseLon, baseLat + 2 * dLat100], // ~200m: 90° right turn (North -> East)
+    [baseLon + dLon100, baseLat + 2 * dLat100],
+    [baseLon + 2 * dLon100, baseLat + 2 * dLat100], // ~400m: 135° sharp-left turn (East -> NW)
+    [baseLon + 2 * dLon100 - 0.7071 * dLon100, baseLat + 2 * dLat100 + 0.7071 * dLat100],
+    [baseLon + 2 * dLon100 - 1.4142 * dLon100, baseLat + 2 * dLat100 + 1.4142 * dLat100] // ~600m finish
+  ];
+  const testProfile = [1800, 1850, 1900, 1950, 2000, 2050, 2100];
+  const model = nm?.buildNavRouteModel(testCoords, testProfile, { totalGainM: 300 });
+
+  const pStart = nm?.computeRouteProgress(model, testCoords[0][0], testCoords[0][1]);
+  const pMid = nm?.computeRouteProgress(model, baseLon, baseLat + dLat100);
+  const pEnd = nm?.computeRouteProgress(model, testCoords[6][0], testCoords[6][1]);
+  const progressOk = Boolean(
+    model &&
+    Math.abs(model.totalLenM - 600) < 12 &&
+    pStart && pStart.traveledM < 1 && Math.abs(pStart.remainingM - model.totalLenM) < 1 &&
+    Math.abs(pStart.remainingGainM - 300) < 2 && pStart.offRoute === false &&
+    pMid && Math.abs(pMid.traveledM - 100) < 3 && Math.abs(pMid.remainingM - 500) < 12 &&
+    Math.abs(pMid.elevationM - 1850) < 5 && pMid.remainingGainM > 200 && pMid.remainingGainM < 280 &&
+    pMid.remainingHours > 0 && pMid.progressFrac > 0.14 && pMid.progressFrac < 0.20 &&
+    pEnd && pEnd.remainingM < 1 && pEnd.arrived === true && pEnd.progressFrac >= 0.99
+  );
+  record("navigation route progress calculates distance, remaining gain, elevation, and arrival", progressOk, {
+    totalLenM: model?.totalLenM,
+    pStart: pStart ? { traveledM: pStart.traveledM, remainingM: pStart.remainingM, remainingGainM: pStart.remainingGainM } : null,
+    pMid: pMid ? { traveledM: pMid.traveledM, remainingM: pMid.remainingM, elevationM: pMid.elevationM, remainingGainM: pMid.remainingGainM, progressFrac: pMid.progressFrac } : null,
+    pEnd: pEnd ? { remainingM: pEnd.remainingM, arrived: pEnd.arrived } : null
+  });
+
+  const mAt80 = nm?.findNextManeuver(model?.maneuvers, 80);
+  const mAt250 = nm?.findNextManeuver(model?.maneuvers, 250);
+  const mAt450 = nm?.findNextManeuver(model?.maneuvers, 450);
+  const mAt590 = nm?.findNextManeuver(model?.maneuvers, model.totalLenM - 10);
+  const maneuversOk = Boolean(
+    model && Array.isArray(model.maneuvers) && model.maneuvers.length >= 3 &&
+    mAt80 && mAt80.type === "right" && Math.abs(mAt80.distToManeuverM - 120) < 8 && mAt80.arrived === false &&
+    mAt250 && mAt250.type === "sharp-left" && Math.abs(mAt250.distToManeuverM - 150) < 10 && mAt250.arrived === false &&
+    mAt450 && mAt450.type === "finish" && Math.abs(mAt450.distToManeuverM - 150) < 12 && mAt450.arrived === false &&
+    mAt590 && mAt590.type === "finish" && mAt590.arrived === true
+  );
+  record("navigation maneuver detector finds right, sharp-left, and finish turns locally", maneuversOk, {
+    maneuvers: model?.maneuvers,
+    mAt80, mAt250, mAt450, mAt590
+  });
+
+  // Off-route detector: 20m east of first N-S segment (on-route) vs 75m east (off-route > 50m)
+  const pOn20 = nm?.computeRouteProgress(model, baseLon + 0.20 * dLon100, baseLat + 0.5 * dLat100);
+  const pOff75 = nm?.computeRouteProgress(model, baseLon + 0.75 * dLon100, baseLat + 0.5 * dLat100);
+  const offRouteOk = Boolean(
+    pOn20 && pOn20.offRouteM > 15 && pOn20.offRouteM < 25 &&
+    pOn20.offRoute === false && nm.isOffRoute(pOn20, 50) === false &&
+    pOff75 && pOff75.offRouteM > 70 && pOff75.offRouteM < 80 &&
+    pOff75.offRoute === true && nm.isOffRoute(pOff75, 50) === true
+  );
+  record("navigation off-route detector triggers accurately beyond 50 m threshold", offRouteOk, {
+    pOn20: pOn20 ? { offRouteM: pOn20.offRouteM, offRoute: pOn20.offRoute } : null,
+    pOff75: pOff75 ? { offRouteM: pOff75.offRouteM, offRoute: pOff75.offRoute } : null
+  });
+}
+
 results.summary = {
   total: results.checks.length,
   passed: results.checks.filter((check) => check.pass).length,
