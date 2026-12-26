@@ -39,7 +39,11 @@ if("serviceWorker"in navigator){
   const iosSteps=document.getElementById("install-steps-ios");
   const browserSteps=document.getElementById("install-steps-browser");
   const ok=document.getElementById("install-ok");
-  const standalone=window.matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+  const standalone=window.matchMedia("(display-mode: standalone)").matches
+    ||window.matchMedia("(display-mode: fullscreen)").matches
+    ||window.matchMedia("(display-mode: minimal-ui)").matches
+    ||navigator.standalone===true
+    ||(typeof document.referrer==="string"&&document.referrer.startsWith("android-app://"));
   const ua=navigator.userAgent||"";
   const isIOS=/iPad|iPhone|iPod/.test(navigator.platform)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
   const isInAppBrowser=Boolean(
@@ -48,8 +52,20 @@ if("serviceWorker"in navigator){
       (/WebKit/i.test(ua)&&!/Safari/i.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua))
     )
   );
+  const INSTALLED_KEY="alatau.pwa.installed";
+  const DISMISS_KEY="alatau.pwa.nudge_dismissed_at";
+  const NUDGE_DELAY_MS=4500;
+  const NUDGE_COOLDOWN_MS=7*24*3600*1000;
+  const readInstalledFlag=()=>{try{return localStorage.getItem(INSTALLED_KEY)==="1";}catch{return false;}};
+  const markInstalledFlag=()=>{try{localStorage.setItem(INSTALLED_KEY,"1");}catch{}};
+  const isNudgeCoolingDown=()=>{try{const ts=Number(localStorage.getItem(DISMISS_KEY)||"0");return Number.isFinite(ts)&&ts>0&&(Date.now()-ts)<NUDGE_COOLDOWN_MS;}catch{return false;}};
+  const markNudgeDismissed=()=>{try{localStorage.setItem(DISMISS_KEY,String(Date.now()));}catch{}};
   let deferred=null;
-  let installed=standalone;
+  let installed=standalone||readInstalledFlag();
+  let nudgeEl=null;
+  let nudgeTimer=0;
+  let nudgeScheduled=false;
+  let nudgeDismissedThisSession=false;
   let bundleBusy=false;
   let lastC2Res=null;
   let lastPfRes=null;
@@ -267,12 +283,166 @@ if("serviceWorker"in navigator){
     renderBundleStatus();
     return{c2,pf};
   }
+  function installNudgeCopy(){
+    const body=isInAppBrowser
+      ?tr("Откройте ссылку в Safari, чтобы установить на экран «Домой».","Open this link in Safari to install on your Home Screen.","«Негізгі экранға» орнату үшін сілтемені Safari-да ашыңыз.")
+      :isIOS&&!deferred
+        ?tr("Добавьте на экран «Домой» — откроется как приложение и офлайн.","Add to Home Screen — opens like an app and works offline.","«Негізгі экранға» қосыңыз — қолданба сияқты және офлайн ашылады.")
+        :tr("Работает как нативное приложение — и без интернета в горах.","Works like a native app — even offline in the mountains.","Тауларда интернетсіз де нативті қолданба сияқты жұмыс істейді.");
+    const cta=deferred
+      ?tr("Установить","Install","Орнату")
+      :tr("Как установить","How to install","Қалай орнату");
+    return{
+      title:tr("Скачать Alatau Atlas","Get Alatau Atlas","Alatau Atlas жүктеп алу"),
+      body,
+      cta,
+      later:tr("Позже","Later","Кейінірек"),
+      close:tr("Закрыть предложение","Dismiss prompt","Ұсынысты жабу"),
+    };
+  }
+  function syncInstallNudgeText(){
+    if(!nudgeEl)return;
+    const c=installNudgeCopy();
+    const t=nudgeEl.querySelector(".install-nudge-title");
+    const b=nudgeEl.querySelector(".install-nudge-body");
+    const cta=nudgeEl.querySelector(".install-nudge-cta");
+    const later=nudgeEl.querySelector(".install-nudge-later");
+    const cls=nudgeEl.querySelector(".install-nudge-close");
+    if(t)t.textContent=c.title;
+    if(b)b.textContent=c.body;
+    if(cta)cta.textContent=c.cta;
+    if(later)later.textContent=c.later;
+    if(cls)cls.setAttribute("aria-label",c.close);
+  }
+  function dismissInstallNudge(persist=false){
+    clearTimeout(nudgeTimer);
+    nudgeTimer=0;
+    if(persist){nudgeDismissedThisSession=true;markNudgeDismissed();}
+    if(!nudgeEl)return;
+    const el=nudgeEl;
+    nudgeEl=null;
+    el.classList.remove("is-visible");
+    setTimeout(()=>{el.remove();},240);
+  }
+  function showInstallNudge(force=false){
+    if(installed||nudgeEl)return;
+    if(!force&&(nudgeDismissedThisSession||isNudgeCoolingDown()))return;
+    if(!force&&(document.querySelector("dialog[open]")||document.body.classList.contains("nav-active")||document.getElementById("support-nudge"))){
+      clearTimeout(nudgeTimer);
+      nudgeTimer=setTimeout(()=>showInstallNudge(false),4000);
+      return;
+    }
+    const c=installNudgeCopy();
+    const wrap=document.createElement("aside");
+    wrap.id="install-nudge";
+    wrap.className="install-nudge notranslate";
+    wrap.setAttribute("translate","no");
+    wrap.setAttribute("role","status");
+    wrap.setAttribute("aria-live","polite");
+    wrap.setAttribute("data-i18n-ignore","");
+
+    const closeBtn=document.createElement("button");
+    closeBtn.type="button";
+    closeBtn.className="install-nudge-close";
+    closeBtn.setAttribute("aria-label",c.close);
+    closeBtn.textContent="×";
+
+    const head=document.createElement("div");
+    head.className="install-nudge-head";
+
+    const icoWrap=document.createElement("span");
+    icoWrap.className="install-nudge-ico";
+    icoWrap.setAttribute("aria-hidden","true");
+    icoWrap.innerHTML='<svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>';
+
+    const textBox=document.createElement("div");
+    textBox.className="install-nudge-text";
+    const title=document.createElement("strong");
+    title.className="install-nudge-title";
+    title.textContent=c.title;
+    const body=document.createElement("p");
+    body.className="install-nudge-body";
+    body.textContent=c.body;
+    textBox.append(title,body);
+    head.append(icoWrap,textBox);
+
+    const actions=document.createElement("div");
+    actions.className="install-nudge-actions";
+    const cta=document.createElement("button");
+    cta.type="button";
+    cta.className="install-nudge-cta";
+    cta.textContent=c.cta;
+    const later=document.createElement("button");
+    later.type="button";
+    later.className="install-nudge-later";
+    later.textContent=c.later;
+    actions.append(cta,later);
+
+    wrap.append(closeBtn,head,actions);
+
+    closeBtn.addEventListener("click",()=>dismissInstallNudge(true));
+    later.addEventListener("click",()=>dismissInstallNudge(true));
+    cta.addEventListener("click",()=>{
+      if(deferred){
+        const pending=deferred;deferred=null;
+        try{
+          const choice=pending.prompt();
+          if(choice&&typeof choice.then==="function"){
+            choice.then((result)=>{
+              if(result&&result.outcome==="accepted"){
+                installed=true;markInstalledFlag();dismissInstallNudge(false);renderPwaSection();updateTopButtonState();
+              }else{
+                dismissInstallNudge(true);
+              }
+            }).catch(()=>dismissInstallNudge(false));
+          }
+        }catch{dismissInstallNudge(false);openOfflineDialog();}
+      }else{
+        dismissInstallNudge(true);
+        openOfflineDialog();
+        const pwaSec=document.getElementById("offline-pwa-section");
+        if(pwaSec)requestAnimationFrame(()=>{try{pwaSec.scrollIntoView({behavior:"smooth",block:"nearest"});}catch{}});
+      }
+    });
+
+    document.body.append(wrap);
+    nudgeEl=wrap;
+    requestAnimationFrame(()=>{if(nudgeEl===wrap)wrap.classList.add("is-visible");});
+  }
+  function scheduleInstallNudge(){
+    if(installed||nudgeScheduled||nudgeDismissedThisSession||isNudgeCoolingDown())return;
+    const welcome=document.getElementById("welcome");
+    const startTimer=()=>{
+      if(installed||nudgeScheduled||nudgeDismissedThisSession||isNudgeCoolingDown())return;
+      nudgeScheduled=true;
+      nudgeTimer=setTimeout(()=>showInstallNudge(false),NUDGE_DELAY_MS);
+    };
+    if(welcome&&welcome.open){
+      welcome.addEventListener("close",startTimer,{once:true});
+    }else{
+      startTimer();
+    }
+  }
+  async function checkRelatedInstalledApps(){
+    if(installed||typeof navigator.getInstalledRelatedApps!=="function")return;
+    try{
+      const apps=await navigator.getInstalledRelatedApps();
+      if(Array.isArray(apps)&&apps.length>0){
+        installed=true;
+        markInstalledFlag();
+        dismissInstallNudge(false);
+        renderPwaSection();
+        updateTopButtonState();
+      }
+    }catch{}
+  }
   async function refreshDialog(forceAsync=false){
     renderDescs();
     renderCoreStatus();
     renderBundleStatus();
     renderPersistStatus();
     renderPwaSection();
+    syncInstallNudgeText();
     if(!forceAsync&&!dialog.open)return;
     loadPackSizes().catch(()=>{});
     refreshStorageEstimate().catch(()=>{});
@@ -366,21 +536,41 @@ if("serviceWorker"in navigator){
       try{
         const choice=pending.prompt();
         if(choice&&typeof choice.then==="function"){
-          choice.then((result)=>{if(result&&result.outcome==="accepted"){installed=true;renderPwaSection();updateTopButtonState();}}).catch(()=>{});
+          choice.then((result)=>{if(result&&result.outcome==="accepted"){installed=true;markInstalledFlag();dismissInstallNudge(false);renderPwaSection();updateTopButtonState();}}).catch(()=>{});
         }
       }catch{renderPwaSection();}
     });
   }
   if(ok)ok.addEventListener("click",()=>dialog.close());
-  window.addEventListener("beforeinstallprompt",(event)=>{event.preventDefault();deferred=event;renderPwaSection();});
-  window.addEventListener("appinstalled",()=>{installed=true;renderPwaSection();updateTopButtonState();});
+  window.addEventListener("beforeinstallprompt",(event)=>{
+    event.preventDefault();
+    deferred=event;
+    renderPwaSection();
+    syncInstallNudgeText();
+    scheduleInstallNudge();
+  });
+  window.addEventListener("appinstalled",()=>{
+    installed=true;
+    markInstalledFlag();
+    dismissInstallNudge(false);
+    renderPwaSection();
+    updateTopButtonState();
+  });
   window.addEventListener("atlas:offline-status",(ev)=>renderCoreStatus(ev.detail));
   window.addEventListener("atlas:c2-status-changed",(ev)=>renderC2Status(ev.detail));
   window.addEventListener("atlas:pf-status-changed",(ev)=>renderPfStatus(ev.detail));
   window.addEventListener("online",()=>{loadPackSizes().catch(()=>{});renderBundleStatus();renderCoreStatus();});
   window.addEventListener("offline",()=>{renderBundleStatus();renderCoreStatus();});
   window.__alatauStoragePersist=requestPersistentStorage;
-  window.__alatauOfflineDialog=Object.freeze({open:openOfflineDialog,refresh:refreshDialog,});
-  if(standalone)updateTopButtonState();
+  window.__alatauOfflineDialog=Object.freeze({
+    open:openOfflineDialog,
+    refresh:refreshDialog,
+    isInstalled:()=>installed,
+    showInstallNudge:()=>showInstallNudge(true),
+    dismissInstallNudge:()=>dismissInstallNudge(false),
+    resetInstallNudge:()=>{nudgeDismissedThisSession=false;try{localStorage.removeItem(DISMISS_KEY);if(!standalone)localStorage.removeItem(INSTALLED_KEY);}catch{}installed=standalone;},
+  });
+  if(standalone){markInstalledFlag();updateTopButtonState();}
+  else if(!installed){checkRelatedInstalledApps().finally(scheduleInstallNudge);}
   if("serviceWorker"in navigator){refreshBundleStatuses().catch(()=>{});}
 })();
