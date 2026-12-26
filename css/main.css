@@ -2750,17 +2750,29 @@ body.atlas-exit .mobile-nav {
   body[data-sheet-snap="peek"][data-sheet="detail"] .sidebar #peak-detail {
     padding: 2px 14px 12px;
     display: grid !important;
-    grid-template-columns: minmax(0, 1fr) 38px;
+    grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr) 38px;
     grid-template-areas:
-      "title close"
-      "elev elev"
-      "cta cta";
+      "title title close"
+      "elev elev elev"
+      "closeup cta cta";
     align-items: center;
-    column-gap: 10px;
+    column-gap: 8px;
     row-gap: 6px;
   }
-  body[data-sheet-snap="peek"][data-sheet="detail"] .sidebar #peak-detail > :not(#place-title):not(.detail-elevation):not(.detail-sticky-head):not(.mobile-deselect-btn):not(.mobile-detail-expand) {
+  body[data-sheet-snap="peek"][data-sheet="detail"] .sidebar #peak-detail > :not(#place-title):not(.detail-elevation):not(.detail-closeup-btn):not(.detail-sticky-head):not(.mobile-deselect-btn):not(.mobile-detail-expand) {
     display: none !important;
+  }
+  body[data-sheet-snap="peek"][data-sheet="detail"] .sidebar .detail-closeup-btn {
+    grid-area: closeup;
+    height: 40px;
+    min-height: 40px;
+    margin: 2px 0 0;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   body[data-sheet-snap="peek"][data-sheet="detail"] .sidebar .detail-sticky-head {
     display: contents !important;
@@ -2802,14 +2814,14 @@ body.atlas-exit .mobile-nav {
     justify-content: center;
     width: 100%;
     height: 40px;
-    padding: 0 14px;
+    padding: 0 12px;
     margin: 2px 0 0;
     border-radius: 12px;
-    background: #3a2a20;
-    border: 1px solid #f1925b;
-    color: #ffd8be;
-    font-size: 0.86rem;
-    font-weight: 620;
+    background: #232d27;
+    border: 1px solid #49594e;
+    color: #e4ece6;
+    font-size: 0.82rem;
+    font-weight: 580;
     white-space: nowrap;
     touch-action: manipulation;
   }
@@ -2953,6 +2965,223 @@ body.nav-active .stage {
   grid-row: 1 / -1;
   width: 100%;
   height: 100%;
+}
+
+/* Close-up 3D orbit overview button & cinema HUD */
+.detail-closeup-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 42px;
+  margin: 12px 0 4px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid #f1925b;
+  background: linear-gradient(180deg, #432f22 0%, #34241a 100%);
+  color: #ffe0ca;
+  font-size: 0.88rem;
+  font-weight: 620;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+.detail-closeup-btn:hover {
+  background: linear-gradient(180deg, #513929 0%, #3f2b1f 100%);
+  border-color: #f6ab7d;
+}
+.detail-closeup-btn:active {
+  transform: scale(0.985);
+}
+.detail-closeup-btn .icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+body.closeup-active {
+  --top: 0px;
+  --foot: 0px;
+  grid-template-rows: minmax(0, 1fr) !important;
+}
+body.closeup-active .topbar,
+body.closeup-active .statusbar,
+body.closeup-active .sidebar,
+body.closeup-active #sidebar-toggle,
+body.closeup-active .sheet-shade,
+body.closeup-active .mobile-nav,
+body.closeup-active .mobile-quick-chips,
+body.closeup-active .map-header,
+body.closeup-active .legend,
+body.closeup-active #map-scale,
+body.closeup-active .view-toggle,
+body.closeup-active .map-tools,
+body.closeup-active .map-tools > *,
+body.closeup-active #avalanche-legend,
+body.closeup-active #wx-legend,
+body.closeup-active #install-nudge,
+body.closeup-active #support-nudge {
+  display: none !important;
+}
+body.closeup-active .workspace {
+  grid-row: 1 / -1;
+  grid-template-columns: minmax(0, 1fr) !important;
+  height: 100%;
+}
+body.closeup-active .stage {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  width: 100%;
+  height: 100%;
+}
+
+.closeup-hud {
+  position: absolute;
+  left: 50%;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: min(94vw, 720px);
+  padding: 10px 12px 10px 16px;
+  border-radius: 16px;
+  background: rgba(18, 25, 22, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(154, 178, 160, 0.28);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.42);
+  color: #edf3ee;
+  pointer-events: auto;
+}
+.closeup-hud[hidden] {
+  display: none !important;
+}
+.closeup-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  max-width: 240px;
+}
+.closeup-info strong {
+  font-size: 0.94rem;
+  font-weight: 650;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.closeup-info span {
+  font-size: 0.74rem;
+  font-family: var(--mono);
+  color: #f3b58d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.closeup-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+.closeup-presets {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(154, 178, 160, 0.2);
+}
+.closeup-preset,
+.closeup-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 11px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #d6e1d8;
+  font-size: 0.8rem;
+  font-weight: 560;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.closeup-preset:hover,
+.closeup-btn:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fff;
+}
+.closeup-preset[aria-pressed="true"] {
+  background: rgba(241, 146, 91, 0.24);
+  border-color: rgba(241, 146, 91, 0.65);
+  color: #ffe0ca;
+}
+.closeup-orbit-btn {
+  border-color: rgba(154, 178, 160, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+}
+.closeup-orbit-btn[aria-pressed="true"] {
+  border-color: rgba(241, 146, 91, 0.72);
+  background: rgba(241, 146, 91, 0.2);
+  color: #ffe0ca;
+}
+.closeup-exit-btn {
+  width: 36px;
+  padding: 0;
+  border-color: rgba(154, 178, 160, 0.25);
+  background: rgba(255, 255, 255, 0.05);
+}
+.closeup-btn .icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+@media (max-width: 699.98px) {
+  .closeup-hud {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: calc(100vw - 20px);
+    max-width: 440px;
+    padding: 10px 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  .closeup-info {
+    max-width: none;
+  }
+  .closeup-controls {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .closeup-presets {
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+  .closeup-preset {
+    flex: 1 1 0;
+    min-height: 40px;
+    padding: 0 6px;
+    font-size: 0.76rem;
+  }
+  .closeup-orbit-btn {
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+  .closeup-exit-btn {
+    width: 40px;
+    min-height: 40px;
+  }
 }
 
 /* Directional user arrow & finish flag pin */

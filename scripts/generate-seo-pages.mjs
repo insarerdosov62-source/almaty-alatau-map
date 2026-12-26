@@ -209,6 +209,49 @@ function escHtml(value) {
     .replace(/'/g, "&#39;");
 }
 
+function safeJsonLd(obj) {
+  return JSON.stringify(obj).replace(/</g, "\\u003c");
+}
+
+function buildSmartTitle(candidates, maxLen = 65) {
+  for (const c of candidates) {
+    if (c && c.length <= maxLen) return c;
+  }
+  const fallback = candidates[candidates.length - 1] || "";
+  return fallback.length <= maxLen ? fallback : fallback.slice(0, maxLen - 1).replace(/\s+\S*$/, "") + "…";
+}
+
+function buildSmartMetaDesc(prefix, summary, tail, maxLen = 160) {
+  const cleanSummary = String(summary || "").replace(/\s+/g, " ").trim();
+  const sentences = cleanSummary.match(/[^.!?]+[.!?]+/g) || (cleanSummary ? [cleanSummary] : []);
+  const firstSentence = (sentences[0] || "").trim();
+  const full = [prefix, cleanSummary, tail].filter(Boolean).join(" ");
+  if (full.length <= maxLen) return full;
+
+  const withFirstAndTail = [prefix, firstSentence, tail].filter(Boolean).join(" ");
+  if (firstSentence && withFirstAndTail.length <= maxLen) return withFirstAndTail;
+
+  const withFirst = [prefix, firstSentence].filter(Boolean).join(" ");
+  if (firstSentence && withFirst.length <= maxLen) return withFirst;
+
+  const firstAndTail = [firstSentence, tail].filter(Boolean).join(" ");
+  if (firstSentence && firstAndTail.length <= maxLen) return firstAndTail;
+
+  if (firstSentence && firstSentence.length <= maxLen) return firstSentence;
+
+  const base = [prefix, cleanSummary].filter(Boolean).join(" ");
+  if (base.length <= maxLen) return base;
+  return base.slice(0, maxLen - 1).replace(/\s+\S*$/, "").replace(/[,:;.\s-]+$/, "") + "…";
+}
+
+function schemaTypesForKind(kind) {
+  const k = String(kind || "").toLowerCase();
+  if (k.includes("вершин") || k.includes("гора") || k.includes("пик")) return ["TouristAttraction", "Mountain"];
+  if (k.includes("озер")) return ["TouristAttraction", "BodyOfWater"];
+  if (k.includes("водопад")) return ["TouristAttraction", "Waterfall"];
+  return "TouristAttraction";
+}
+
 function haversineKm(lat1, lon1, lat2, lon2) {
   const R = 6371;
   const dLat = ((lat2 - lat1) * Math.PI) / 180;
@@ -361,12 +404,56 @@ function renderPlacePage(place, nearby, regionsMap) {
   const url = `${SITE_URL}/places/${place.slug}/`;
   const heading = place.titleExtra || place.name;
   const altPart = place.alt && !heading.includes(`${place.alt} м`) ? `, ${place.alt} м` : "";
-  const pageTitle = `${heading}${altPart} — 3D-карта, маршруты и координаты | Alatau Atlas`;
+  const pageTitle = buildSmartTitle([
+    `${heading}${altPart} — 3D-карта и маршруты | Alatau Atlas`,
+    `${heading}${altPart} — 3D-карта | Alatau Atlas`,
+    `${place.name}${altPart} — 3D-карта | Alatau Atlas`,
+    `${place.name}${altPart} | Alatau Atlas`,
+  ]);
   const descBase = place.summary || `${heading} на интерактивной 3D-карте Alatau Atlas.`;
-  const rawMetaDesc = `${heading}${altPart} (${regionRange}): ${descBase} Координаты, высота, треки и оффлайн 3D-карта в Alatau Atlas.`;
-  const metaDesc = rawMetaDesc.length <= 165 ? rawMetaDesc : rawMetaDesc.slice(0, 162).replace(/\s+\S*$/, "").replace(/[,:;.\s-]+$/, "") + "…";
+  const metaDesc = buildSmartMetaDesc(
+    `${heading}${altPart} (${regionRange}).`,
+    descBase,
+    "3D-карта, маршруты и координаты в Alatau Atlas."
+  );
   const ogImage = place.photo ? `${SITE_URL}/assets/peaks/${place.photo}` : `${SITE_URL}/icon-512.png`;
   const keywords = [heading, ...(place.aliases || []), regionTitle, regionRange, "3D карта гор Алматы", "Alatau Atlas"].join(", ");
+
+  const placeSchema = {
+    "@type": schemaTypesForKind(place.kind),
+    name: heading,
+    ...(place.aliases && place.aliases.length ? { alternateName: place.aliases } : {}),
+    description: descBase,
+    url,
+    ...(place.photo ? { image: ogImage } : {}),
+    ...(Number.isFinite(place.lat) && Number.isFinite(place.lon)
+      ? {
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: Number(place.lat.toFixed(5)),
+            longitude: Number(place.lon.toFixed(5)),
+            ...(place.alt ? { elevation: `${place.alt} m` } : {}),
+          },
+        }
+      : {}),
+    containedInPlace: {
+      "@type": "Place",
+      name: `${regionTitle} (${regionRange})`,
+      url: `${SITE_URL}/places/region/${place.regionId}/`,
+    },
+  };
+
+  const breadcrumbSchema = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "3D-карта", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: "Каталог мест", item: `${SITE_URL}/places/` },
+      { "@type": "ListItem", position: 3, name: regionTitle, item: `${SITE_URL}/places/region/${place.regionId}/` },
+      { "@type": "ListItem", position: 4, name: heading, item: url },
+    ],
+  };
+
+  const jsonLd = safeJsonLd({ "@context": "https://schema.org", "@graph": [placeSchema, breadcrumbSchema] });
 
   const mapParams = new URLSearchParams();
   if (place.regionId !== "almaty-main") mapParams.set("region", place.regionId);
@@ -439,6 +526,7 @@ function renderPlacePage(place, nearby, regionsMap) {
   <meta name="twitter:title" content="${escHtml(pageTitle)}"/>
   <meta name="twitter:description" content="${escHtml(metaDesc)}"/>
   <meta name="twitter:image" content="${escHtml(ogImage)}"/>
+  <script type="application/ld+json">${jsonLd}</script>
   <style>${baseStyles()}</style>
 </head>
 <body>
@@ -511,8 +599,45 @@ function renderRegionPage(region, regionPlaces) {
   const range = region.meta.ru.range;
   const desc = region.meta.ru.description;
   const url = `${SITE_URL}/places/region/${region.id}/`;
-  const pageTitle = `${title} (${range}) — 3D-карта гор, маршруты и оффлайн-атлас | Alatau Atlas`;
+  const pageTitle = buildSmartTitle([
+    `${title} (${range}) — 3D-карта | Alatau Atlas`,
+    `${title} — 3D-карта и маршруты | Alatau Atlas`,
+    `${title} | Alatau Atlas`,
+  ]);
+  const metaDesc = buildSmartMetaDesc(
+    `${title} (${range}).`,
+    desc,
+    `Макс. высота ${region.maxElevation} м, офлайн 3D-карта в Alatau Atlas.`
+  );
   const mapHref = region.id === "almaty-main" ? "../../../" : `../../../?region=${encodeURIComponent(region.id)}`;
+  const jsonLd = safeJsonLd({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: `${title} — ${range}`,
+        description: metaDesc,
+        url,
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: regionPlaces.map((p, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            name: p.titleExtra || p.name,
+            url: `${SITE_URL}/places/${p.slug}/`,
+          })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "3D-карта", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Каталог мест", item: `${SITE_URL}/places/` },
+          { "@type": "ListItem", position: 3, name: title, item: url },
+        ],
+      },
+    ],
+  });
 
   return `<!doctype html>
 <html lang="ru">
@@ -520,16 +645,21 @@ function renderRegionPage(region, regionPlaces) {
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>${escHtml(pageTitle)}</title>
-  <meta name="description" content="${escHtml(desc)}"/>
+  <meta name="description" content="${escHtml(metaDesc)}"/>
   <link rel="canonical" href="${escHtml(url)}"/>
   <link rel="icon" href="../../../icon-192.png" type="image/png"/>
   <meta name="theme-color" content="#141918"/>
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="Alatau Atlas"/>
   <meta property="og:title" content="${escHtml(pageTitle)}"/>
-  <meta property="og:description" content="${escHtml(desc)}"/>
+  <meta property="og:description" content="${escHtml(metaDesc)}"/>
   <meta property="og:url" content="${escHtml(url)}"/>
   <meta property="og:image" content="${SITE_URL}/icon-512.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="${escHtml(pageTitle)}"/>
+  <meta name="twitter:description" content="${escHtml(metaDesc)}"/>
+  <meta name="twitter:image" content="${SITE_URL}/icon-512.png"/>
+  <script type="application/ld+json">${jsonLd}</script>
   <style>${baseStyles()}</style>
 </head>
 <body>
@@ -589,9 +719,36 @@ function renderRegionPage(region, regionPlaces) {
 
 function renderCatalogIndex(regions, allPlaces) {
   const url = `${SITE_URL}/places/`;
-  const pageTitle = "Каталог вершин, озёр и перевалов Алматы и Казахстана | Alatau Atlas";
+  const pageTitle = "Горы Алматы и Казахстана — каталог мест | Alatau Atlas";
   const desc =
-    "Популярные вершины, горные озёра и перевалы Заилийского Алатау, Кольсая, Каинды, Джунгарского Алатау и Хан-Тенгри: высоты, координаты, маршруты и 3D-карта.";
+    "Популярные вершины, озёра и перевалы Заилийского Алатау, Кольсая, Каинды, Джунгарского Алатау и Хан-Тенгри: высоты, координаты, маршруты и 3D-карта.";
+  const jsonLd = safeJsonLd({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: "Каталог вершин, озёр и перевалов Алматы и Казахстана",
+        description: desc,
+        url,
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: regions.map((r, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            name: `${r.meta.ru.title} (${r.meta.ru.range})`,
+            url: `${SITE_URL}/places/region/${r.id}/`,
+          })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "3D-карта", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Каталог мест", item: url },
+        ],
+      },
+    ],
+  });
 
   const sections = regions
     .map((region) => {
@@ -632,6 +789,11 @@ function renderCatalogIndex(regions, allPlaces) {
   <meta property="og:description" content="${escHtml(desc)}"/>
   <meta property="og:url" content="${escHtml(url)}"/>
   <meta property="og:image" content="${SITE_URL}/icon-512.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="${escHtml(pageTitle)}"/>
+  <meta name="twitter:description" content="${escHtml(desc)}"/>
+  <meta name="twitter:image" content="${SITE_URL}/icon-512.png"/>
+  <script type="application/ld+json">${jsonLd}</script>
   <style>${baseStyles()}</style>
 </head>
 <body>
