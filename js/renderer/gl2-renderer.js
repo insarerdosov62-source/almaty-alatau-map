@@ -1,4 +1,4 @@
-import{REGION,WIDTH,DEPTH,EARTH_CURV_K}from"./elevation-service.js?v=63";import{GpuResourceTracker}from"./gpu-resources.js?v=63";import{detectGraphicsCapabilities,normalizeRenderState}from"./renderer-interface.js?v=63";import{TerrainCore,PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=63";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=63";const PREVIEW_FS=`#version 300 es
+import{REGION,WIDTH,DEPTH,EARTH_CURV_K}from"./elevation-service.js?v=67";import{GpuResourceTracker}from"./gpu-resources.js?v=67";import{detectGraphicsCapabilities,normalizeRenderState}from"./renderer-interface.js?v=67";import{TerrainCore,PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=67";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=67";const PREVIEW_FS=`#version 300 es
 precision highp float;
 precision highp int;
 in vec2 vUV;

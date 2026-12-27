@@ -1,5 +1,5 @@
 {
-  "build": "63",
+  "build": "67",
   "generated": "2026-12-23T17:56:49.942Z",
   "files": [
     {
@@ -466,8 +466,8 @@
     },
     {
       "path": "assets/terraform/provenance.json",
-      "bytes": 3925,
-      "sha256": "893fe9ec7c1461b1e082bb5c04bf5b5431eed77bf7d30b3b526b323ec3d99b6e",
+      "bytes": 4554,
+      "sha256": "7223596eef970f350172a29a8219db4cf5b86e752ea0e524b4b878d1f4b66934",
       "mime": "application/json"
     },
     {

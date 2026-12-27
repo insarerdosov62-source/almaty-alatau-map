@@ -1,0 +1,32 @@
+{
+  "file": "heights.bin",
+  "regionId": "ala-archa",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 74.05,
+  "east": 75.05,
+  "south": 42.25,
+  "north": 42.93,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.00078125,
+    "latitude": 0.0006640624999999997
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 643,
+  "maximum": 4865,
+  "maxGridPoint": {
+    "lon": 74.5703125,
+    "lat": 42.5202734375
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E074_00_DEM/Copernicus_DSM_COG_10_N42_00_E074_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N42_00_E075_00_DEM/Copernicus_DSM_COG_10_N42_00_E075_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-27",
+  "sha256": "183338099ffb69f2e05fc3682b141d02c249fb555a681322aef65cb7b8dac0bb"
+}

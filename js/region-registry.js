@@ -163,7 +163,7 @@
       base: 1050,
       maxElevation: 4289,
       areaKm2: 3230,
-      estimatedOfflineMb: 14,
+      estimatedOfflineMb: 15,
       dem: Object.freeze({
         nx21: 1281,
         ny21: 1025,
@@ -224,9 +224,9 @@
         north: 43.15,
       }),
       base: 1400,
-      maxElevation: 4280,
+      maxElevation: 4014,
       areaKm2: 2100,
-      estimatedOfflineMb: 11,
+      estimatedOfflineMb: 12,
       dem: Object.freeze({
         nx21: 1281,
         ny21: 1025,
@@ -289,7 +289,7 @@
       base: 2400,
       maxElevation: 7439,
       areaKm2: 5050,
-      estimatedOfflineMb: 17,
+      estimatedOfflineMb: 18,
       dem: Object.freeze({
         nx21: 1281,
         ny21: 1025,
@@ -372,7 +372,7 @@
       base: 1100,
       maxElevation: 4622,
       areaKm2: 7460,
-      estimatedOfflineMb: 17,
+      estimatedOfflineMb: 19,
       dem: Object.freeze({
         nx21: 1281,
         ny21: 1025,
@@ -430,6 +430,97 @@
         }),
       }),
       paths: makePlaceholderPaths("jungar-main"),
+    }),
+
+    "ala-archa": Object.freeze({
+      id: "ala-archa",
+      country: "kg",
+      status: "ready",
+      bounds: Object.freeze({
+        west: 74.05,
+        east: 75.05,
+        south: 42.25,
+        north: 42.93,
+      }),
+      base: 643,
+      maxElevation: 4895,
+      areaKm2: 6190,
+      estimatedOfflineMb: 27,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2401,
+        ny1s: 1633,
+        offsetM: 500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 75.05,
+        east: 75.23,
+        south: 42.25,
+        north: 42.93,
+        nx: 217,
+        ny: 521,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([74.2, 74.4, 74.6, 74.8, 75.0]),
+        lat: Object.freeze([42.3, 42.5, 42.7, 42.9]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/3345999243",
+          badge: Object.freeze({
+            ru: "Высшая точка",
+            en: "Highest peak",
+            kk: "Ең биік шың",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3346060521",
+          badge: Object.freeze({
+            ru: "Главная вершина",
+            en: "Iconic peak",
+            kk: "Басты шың",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3346060493",
+          badge: Object.freeze({
+            ru: "Альпинистский символ",
+            en: "Alpine classic",
+            kk: "Альпинизм символы",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Ала-Арча",
+          range: "Кыргызский хребет · Бишкек",
+          locationLabel: "Ала-Арча, Кыргызстан",
+          description:
+            "Кыргызский хребет: ущелья Ала-Арча, Аламедин, Чункурчак, Ысык-Ата и Белогорка, пики Семёнова-Тян-Шанского (4 895 м), Корона, Свободная Корея, хижина Рацека и водопад Ак-Сай.",
+        }),
+        en: Object.freeze({
+          title: "Ala-Archa",
+          range: "Kyrgyz Range · Bishkek",
+          locationLabel: "Ala-Archa, Kyrgyzstan",
+          description:
+            "Kyrgyz Range: Ala-Archa, Alamedin, Chunkurchak, Issyk-Ata, and Belogorka gorges, Semyonov-Tyan-Shanskiy (4,895 m), Korona, Free Korea peaks, Ratsek Hut, and Ak-Sai Waterfall.",
+        }),
+        kk: Object.freeze({
+          title: "Ала-Арша",
+          range: "Қырғыз жотасы · Бішкек",
+          locationLabel: "Ала-Арша, Қырғызстан",
+          description:
+            "Қырғыз жотасы: Ала-Арша, Аламедин, Шұңқыршақ, Ысық-Ата және Белогорка шатқалдары, Семёнов-Тянь-Шанский (4 895 м), Корона, Еркін Корея шыңдары, Рацек лашығы және Ақсай сарқырамасы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("ala-archa"),
     }),
   });
 

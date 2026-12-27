@@ -1,6 +1,13 @@
 {
   "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "almaty-main",
   "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 76.5,
+    "east": 77.6,
+    "south": 42.75,
+    "north": 43.35
+  },
   "demGrid": {
     "nx": 2641,
     "ny": 1441,
@@ -18,6 +25,16 @@
   "sentinel2": {
     "scene": "S2C_43TFH_20250723_0_L2A",
     "boaOffset": 0
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Sentinel-2 cloudless 2025 (EOX IT Services GmbH, WMTS s2cloudless-2025_3857 z=13)",
+    "attribution": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 5333072,
+    "sha256": "7be163c0493a6287c79ef3fea7740f3183fc0c16fc0a21072718e81234d86d2f"
   },
   "normalMapEncoding": {
     "file": "ao-shadow.png",

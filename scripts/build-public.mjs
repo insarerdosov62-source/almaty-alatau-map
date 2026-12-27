@@ -259,7 +259,12 @@ function collectRegionFiles(root) {
   return out;
 }
 
-function assertRegionCartridges(root, files) {
+const MAX_REGION_FILES = 500;
+// Match Cloudflare Pages single-file limit (25 MiB).
+const MAX_REGION_FILE_BYTES = 25 * 1024 * 1024;
+const MAX_REGION_TOTAL_BYTES = 96 * 1024 * 1024;
+
+function assertRegionCartridges(root, files, expectedBuild = null) {
   const regionFiles = files.filter((rel) => rel.startsWith("regions/"));
   if (!regionFiles.length) return [];
   const byRegion = new Map();
@@ -279,16 +284,33 @@ function assertRegionCartridges(root, files) {
     if (!manifest || !Array.isArray(manifest.files) || !manifest.files.length) {
       fail("Некорректный manifest региона: " + manRel);
     }
+    if (String(manifest.regionId || "") !== rid) {
+      fail("Несовпадение regionId в " + manRel + ": " + manifest.regionId + " != " + rid);
+    }
+    if (expectedBuild && manifest.build && String(manifest.build) !== String(expectedBuild)) {
+      fail("Версия картриджа региона не совпадает с BUILD (" + expectedBuild + "): " + manRel + " (" + manifest.build + ")");
+    }
+    if (manifest.files.length > MAX_REGION_FILES) {
+      fail("Слишком много файлов в картридже региона " + rid + ": " + manifest.files.length);
+    }
     const listed = new Set();
+    let totalBytes = 0;
     for (const entry of manifest.files) {
       if (!entry || typeof entry.path !== "string" || !entry.path.startsWith("regions/" + rid + "/")) {
         fail("Недопустимый путь в manifest региона " + rid + ": " + (entry && entry.path));
       }
       if (!fileSet.has(entry.path)) fail("Файл региона отсутствует на диске: " + entry.path);
       const buf = readFile(root, entry.path);
+      if (buf.length > MAX_REGION_FILE_BYTES) {
+        fail("Файл региона превышает лимит 25 MiB (Cloudflare Pages): " + entry.path);
+      }
       if (buf.length !== entry.bytes) fail("Размер файла региона не совпадает: " + entry.path);
       if (sha256(buf) !== String(entry.sha256).toLowerCase()) fail("SHA-256 файла региона не совпадает: " + entry.path);
       listed.add(entry.path);
+      totalBytes += buf.length;
+    }
+    if (totalBytes > MAX_REGION_TOTAL_BYTES) {
+      fail("Суммарный размер картриджа региона превышает 96 MiB: " + rid + " (" + totalBytes + " B)");
     }
     for (const rel of fileSet) {
       if (rel !== manRel && !listed.has(rel)) {
@@ -597,7 +619,7 @@ export function validateSource(root = DEFAULT_ROOT) {
   const warnings = [
     ...assertCartographiaPack(root, files),
     ...assertPathfinderPack(root, files),
-    ...assertRegionCartridges(root, files),
+    ...assertRegionCartridges(root, files, build),
   ];
   for (const excluded of EXCLUDED_PUBLIC_FILES) {
     if (files.includes(excluded)) fail("Исключённый файл попал в публичное дерево: " + excluded);

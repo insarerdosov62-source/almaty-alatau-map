@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "jungar-main",
-  "build": "63",
+  "build": "67",
   "generated": "2026-12-24T14:43:40.479Z",
   "bounds": {
     "west": 78.9,
@@ -16,12 +16,12 @@
     "nx1s": 2791,
     "ny1s": 1321
   },
-  "totalBytes": 19844048,
+  "totalBytes": 19844595,
   "files": [
     {
       "path": "regions/jungar-main/data/cartographia/current.json",
       "bytes": 259,
-      "sha256": "9963f50669f7e7941ada08d59a280c5f1b5d1ce62c4d944675a2a8663ecb1552",
+      "sha256": "8a10adb6b1691e35deaf602dcf7c5db9678df287c2a1271bbafabd539be31dee",
       "mime": "application/json"
     },
     {
@@ -44,14 +44,14 @@
     },
     {
       "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/catalog.json",
-      "bytes": 214289,
-      "sha256": "8e2765e14c60f938f842a6fa2a7bcc184f668378df84e20e175638fde7ff2a71",
+      "bytes": 214330,
+      "sha256": "4b25c2a28af6054e508f12af8059b0f0be964614b4425f661c74d7968e356af8",
       "mime": "application/json"
     },
     {
       "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/current.json",
       "bytes": 259,
-      "sha256": "9963f50669f7e7941ada08d59a280c5f1b5d1ce62c4d944675a2a8663ecb1552",
+      "sha256": "8a10adb6b1691e35deaf602dcf7c5db9678df287c2a1271bbafabd539be31dee",
       "mime": "application/json"
     },
     {
@@ -69,7 +69,7 @@
     {
       "path": "regions/jungar-main/data/cartographia/packs/mf-fdea6b606b61/manifest.json",
       "bytes": 2353,
-      "sha256": "8d2ff7a59876029436770958bfcbb7fb951698292219c17026e817f2134f6b2e",
+      "sha256": "686fad3934c244fa5ed93ff67e9fcb29bafb90c9bb8acfb0b526d3da7901a6ae",
       "mime": "application/json"
     },
     {
@@ -153,7 +153,7 @@
     {
       "path": "regions/jungar-main/data/reconciliation/atlas-reconciliation.json",
       "bytes": 300,
-      "sha256": "fd00994829999bcb496a0bccdd372fb99330037e472a17d0801a17cb23972230",
+      "sha256": "8ae73b3e5f53f94530593366c01716510bc3fec0feebedef0e247c9cfef57ce2",
       "mime": "application/json"
     },
     {
@@ -242,8 +242,8 @@
     },
     {
       "path": "regions/jungar-main/terraform/provenance.json",
-      "bytes": 4541,
-      "sha256": "3aa85b49594cee4a8f20ff55e33034992a5e71f00fda3239e5f74e4a74158308",
+      "bytes": 5047,
+      "sha256": "b4f2e62eac42d2e7f22c50f19efdc563b39e344bae45059c9f9a4c92a96c47bb",
       "mime": "application/json"
     },
     {

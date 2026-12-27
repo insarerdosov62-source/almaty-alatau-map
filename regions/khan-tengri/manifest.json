@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "khan-tengri",
-  "build": "63",
+  "build": "67",
   "generated": "2026-12-24T09:59:54.270Z",
   "bounds": {
     "west": 79.6,
@@ -16,7 +16,7 @@
     "nx1s": 2401,
     "ny1s": 1321
   },
-  "totalBytes": 18794684,
+  "totalBytes": 18795190,
   "files": [
     {
       "path": "regions/khan-tengri/data/cartographia/current.json",
@@ -242,8 +242,8 @@
     },
     {
       "path": "regions/khan-tengri/terraform/provenance.json",
-      "bytes": 4278,
-      "sha256": "565240d53fc6cabaf5b902067a1c83f16c6fa7da6864fe7d18bfab78580ae910",
+      "bytes": 4784,
+      "sha256": "dd878a7c7bc76bfba09fda282df2e125be5dd7838361599fdaf308736eb8639b",
       "mime": "application/json"
     },
     {

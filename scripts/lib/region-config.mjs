@@ -192,6 +192,15 @@ export function resolveRegionConfig(regionId = "almaty-main", options = {}) {
       ? region.demScaleM
       : 0.1;
 
+  const rawRgi = env.RGI_REGION ?? region.rgiRegion;
+  const rgiRegion = rawRgi === null || rawRgi === false || String(rawRgi || "").toLowerCase() === "none"
+    ? "none"
+    : String(rawRgi || "13_central_asia").trim();
+  if (rgiRegion !== "none" && !/^[a-z0-9_]+$/i.test(rgiRegion)) {
+    throw new Error(`Invalid rgiRegion "${rgiRegion}" (allowed: "none" or [a-z0-9_]+)`);
+  }
+  const osmSource = (env.SOURCE_PBF || region.osmSource || "").trim() || null;
+
   return {
     id,
     isDefault,
@@ -206,6 +215,8 @@ export function resolveRegionConfig(regionId = "almaty-main", options = {}) {
     areaFactor: Number(areaFactor.toFixed(4)),
     dem,
     demEncoding: { offsetM: buildOffsetM, scaleM: buildScaleM },
+    rgiRegion,
+    osmSource,
     horizonEast,
     pfGrid: { cols: pfGridCols, rows: pfGridRows },
     copdemTiles: computeCopdemTiles(bounds, horizonEast),
@@ -343,6 +354,8 @@ function runCli() {
       REGION_RECON_JSON: cfg.outputs.reconciliationJson,
       REGION_PF_DIR: cfg.outputs.pfDir,
       REGION_MANIFEST_JSON: cfg.outputs.offlineManifestJson,
+      REGION_RGI: cfg.rgiRegion,
+      ...(cfg.osmSource ? { SOURCE_PBF: cfg.osmSource } : {}),
     };
     for (const [k, v] of Object.entries(pairs)) {
       process.stdout.write(`${k}=${shellQuote(v)}\n`);

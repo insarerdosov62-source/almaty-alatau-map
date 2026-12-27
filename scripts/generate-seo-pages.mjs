@@ -198,6 +198,54 @@ const REGIONAL_LANDMARKS = [
     summary:
       "Горное озеро в восточной части Заилийского Алатау в районе Иссыкского и Тургеньского ущелий.",
   },
+  {
+    slug: "semyonov-tyan-shanskiy",
+    regionId: "ala-archa",
+    featureId: "osm:node/3345999243",
+    name: "Пик Семёнова-Тян-Шанского",
+    titleExtra: "Пик Семёнова-Тян-Шанского (Ала-Арча, 4895 м)",
+    aliases: ["Пик Семёнова-Тян-Шанского", "Ала-Арча", "Кыргызский хребет"],
+    kind: "Вершина",
+    alt: 4895,
+    summary:
+      "Высшая точка Кыргызского хребта и национального парка Ала-Арча рядом с Бишкеком. Возвышается над верховьями ледника Ак-Сай.",
+  },
+  {
+    slug: "korona-peak",
+    regionId: "ala-archa",
+    featureId: "osm:node/3346060521",
+    name: "Пик Корона",
+    titleExtra: "Пик Корона (Ала-Арча, 4860 м)",
+    aliases: ["Пик Корона", "Корона 4860", "Ала-Арча"],
+    kind: "Вершина",
+    alt: 4860,
+    summary:
+      "Знаменитый шестибашенный гранитный массив над ледником Ак-Сай в национальном парке Ала-Арча. Один из самых узнаваемых силуэтов Кыргызского хребта.",
+  },
+  {
+    slug: "free-korea",
+    regionId: "ala-archa",
+    featureId: "osm:node/3346060493",
+    name: "Пик Свободная Корея",
+    titleExtra: "Пик Свободная Корея (Ала-Арча, 4777 м)",
+    aliases: ["Пик Свободная Корея", "Свободная Корея", "Ала-Арча"],
+    kind: "Вершина",
+    alt: 4777,
+    summary:
+      "Легендарная альпинистская вершина ущелья Ак-Сай с отвесной северной стеной. Классика высотно-технического альпинизма в Кыргызском хребте.",
+  },
+  {
+    slug: "ratsek-hut",
+    regionId: "ala-archa",
+    featureId: "osm:way/151374159",
+    name: "Хижина Рацека",
+    titleExtra: "Хижина Рацека (Ала-Арча, 3386 м)",
+    aliases: ["Хижина Рацека", "Рацека", "Ала-Арча", "Ак-Сай"],
+    kind: "Приют",
+    alt: 3386,
+    summary:
+      "Базовый горный приют в ущелье Ак-Сай на пути к пикам Учитель, Корона, Свободная Корея и Семёнова-Тян-Шанского. Популярный однодневный трек из альплагеря Ала-Арча.",
+  },
 ];
 
 function escHtml(value) {
@@ -694,8 +742,7 @@ function renderRegionPage(region, regionPlaces) {
         <div class="grid">
           ${regionPlaces
             .map(
-              (p) => `<a class="place-card" href="../../${escHtml(p.slug)}/">
-            ${p.photo ? `<img src="../../../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
+              (p) => `<a class="place-card" href="../../${escHtml(p.slug)}/">${p.photo ? `\n            <img src="../../../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
             <div class="place-card-body">
               <div class="place-card-title">${escHtml(p.titleExtra || p.name)}</div>
               <div class="place-card-meta">${escHtml(p.kind)}${p.alt ? ` · ${p.alt} м` : ""}</div>
@@ -759,8 +806,7 @@ function renderCatalogIndex(regions, allPlaces) {
       <div class="grid">
         ${list
           .map(
-            (p) => `<a class="place-card" href="./${escHtml(p.slug)}/">
-          ${p.photo ? `<img src="../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
+            (p) => `<a class="place-card" href="./${escHtml(p.slug)}/">${p.photo ? `\n          <img src="../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
           <div class="place-card-body">
             <div class="place-card-title">${escHtml(p.titleExtra || p.name)}</div>
             <div class="place-card-meta">${escHtml(p.kind)}${p.alt ? ` · ${p.alt} м` : ""}</div>

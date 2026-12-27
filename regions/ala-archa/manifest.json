@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "ala-archa",
+  "build": "67",
+  "generated": "2026-12-27T18:02:20.033Z",
+  "bounds": {
+    "west": 74.05,
+    "east": 75.05,
+    "south": 42.25,
+    "north": 42.93
+  },
+  "base": 720,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2401,
+    "ny1s": 1633
+  },
+  "totalBytes": 27334370,
+  "files": [
+    {
+      "path": "regions/ala-archa/data/cartographia/current.json",
+      "bytes": 257,
+      "sha256": "b27da89140dc6244f0b1f876a2db799652c48e6444bb06bad8a84aff0624e28a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/base.pmtiles",
+      "bytes": 6785702,
+      "sha256": "99d6fd039088960c5c00fede2e65f75b10951a7d4f22d0c9a91c80e397aaf5a8",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/catalog.json",
+      "bytes": 296752,
+      "sha256": "ea38cd5854ceacf5b40af92d33be06b11c98f2d4d96e43cd984839dce7223be2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/current.json",
+      "bytes": 257,
+      "sha256": "b27da89140dc6244f0b1f876a2db799652c48e6444bb06bad8a84aff0624e28a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/inventory.json",
+      "bytes": 5666,
+      "sha256": "fe719cd019269c15fe4a7c5cc74265d75049fdc0a5e5b522729c10f2bd4e920a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/manifest.json",
+      "bytes": 2351,
+      "sha256": "496aa73353171635c2449756ebdcf36416f2945eafe2848df7c8eea717a959aa",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/provenance.json",
+      "bytes": 2088,
+      "sha256": "4c514bdd4b191cd5bf9ac3a8aa5d50186545407bea98faac45b1e0aa0942fbbf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/cartographia/packs/mf-34c2dffab980/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "22ca7ff94c73189ef8e33e028fafe25390eb4f916125e1e51b5f8eeb776d8c9d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/current.json",
+      "bytes": 265,
+      "sha256": "22ca7ff94c73189ef8e33e028fafe25390eb4f916125e1e51b5f8eeb776d8c9d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/graph.pf1",
+      "bytes": 4952884,
+      "sha256": "e24cb8dd56a6bf793b06020ee40466d9177428ece92cdbeeb0892c2b79510387",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/manifest.json",
+      "bytes": 1486,
+      "sha256": "1834c473999765477f975630fed5335079a3cd3a5688ebb6030406fd0b035c44",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/provenance.json",
+      "bytes": 1489,
+      "sha256": "9d0294c6a00d48652fc96d08bf8a6a11e07a1ec865377fa8b6a7354ede437209",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/routes-geom.pf1",
+      "bytes": 356470,
+      "sha256": "4a308a9fdd830c5ae3bd9092766768aae679978b4d678609a940c303f1c7afaa",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/routes-index.json",
+      "bytes": 106202,
+      "sha256": "3d02a6c085b2a63f5324331fec363da457ad944eb33f834e23d597e0855d5864",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/routes-ways.json",
+      "bytes": 51272,
+      "sha256": "f3b97bb9ae9a23d6eed96fdb33de98ec1df0caae24e87a1ed33d3a896dd4f390",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/pathfinder/packs/pf-906e9205f0c6/trailheads.json",
+      "bytes": 11893,
+      "sha256": "256a2cf3caa9f1827cbb5163e49ecea5ec7a407243add7cc626ccb5d7fff6024",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 298,
+      "sha256": "12763973b01766656d5871a13a58784e3915dee7e16c65a1addb8cc638e66fd5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/dem-source.json",
+      "bytes": 1372,
+      "sha256": "b8fd803a47a05399f1dae85238dd909f891a6b30a3df5aad185cc7fbdff26a41",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/heights.bin",
+      "bytes": 2626050,
+      "sha256": "183338099ffb69f2e05fc3682b141d02c249fb555a681322aef65cb7b8dac0bb",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/ala-archa/peaks/credits.json",
+      "bytes": 44580,
+      "sha256": "86993f05b8e3e7b929b4688f9bab6fbd6ed108e87c701b12157640629a845a37",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/satellite-source.json",
+      "bytes": 1368,
+      "sha256": "2adf7dbdf257aa44b9f0eb124758d3d052d966418e7074be8348d62fc735eab8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/terraform/ao-shadow.png",
+      "bytes": 2881517,
+      "sha256": "bfd502dd7e3e28c5ac9ba65003dbca25d5192c603a5846e33707384f1431aa1f",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/ala-archa/terraform/ATTRIBUTION.txt",
+      "bytes": 1009,
+      "sha256": "5ac976ca2908b0816eba06bf407f0bdc3d3d05e61b561d99cdde94293a4adf46",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/ala-archa/terraform/biome-atlas.webp",
+      "bytes": 1395588,
+      "sha256": "efc4155405f9d446bd2db85f02dc6267be7548b3e23530beb44ca89505e28b73",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/heights-1arcsec.bin.gz",
+      "bytes": 4075146,
+      "sha256": "a3407fcf87df17c8e1ae7e73c340facf09cdb548f8ea581d827876fb489a8e06",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/ala-archa/terraform/horizon-east-15km.bin.gz",
+      "bytes": 125742,
+      "sha256": "1594f5c990ed76072a8d5b9fafb3dab4deaaac89795672b46568da93b4961aa8",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/ala-archa/terraform/provenance.json",
+      "bytes": 4408,
+      "sha256": "430eee6c422e43c4440ecd64a509489cb2cdfd307f19ca012917c75c345abba3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/ala-archa/terraform/satellite-4k.webp",
+      "bytes": 3079578,
+      "sha256": "1d7e5d06c4a6a68c98966f9215e928a36c5a4d66a8b3edf1e340df0e7bd84555",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/ala-archa/terraform/surface-masks.png",
+      "bytes": 277805,
+      "sha256": "8cbdcd6bee9d37e214d8cf290ffd3f854438f808fc3ee68471e01b331456489c",
+      "mime": "image/png"
+    }
+  ]
+}

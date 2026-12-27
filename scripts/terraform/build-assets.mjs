@@ -296,7 +296,16 @@ async function runBuild(cfg, targetOutDir, opts) {
   const maxEncodable = cfg.demEncoding.offsetM + 65535 * cfg.demEncoding.scaleM;
   if (cfg.maxElevation && cfg.maxElevation > maxEncodable) {
     console.warn(
-      `WARNING [${cfg.id}]: maxElevation (${cfg.maxElevation} m) exceeds uint16 encoding ceiling (${maxEncodable} m for offset=${cfg.demEncoding.offsetM}, scale=${cfg.demEncoding.scaleM}). Add demOffsetM/demScaleM support in asset-loader.js + region-registry.js before shipping ${cfg.id}.`
+      `WARNING [${cfg.id}]: maxElevation (${cfg.maxElevation} m) exceeds uint16 encoding ceiling (${maxEncodable} m for offset=${cfg.demEncoding.offsetM}, scale=${cfg.demEncoding.scaleM}). Set dem.offsetM/dem.scaleM in region-registry.js before shipping ${cfg.id}.`
+    );
+  }
+  if (Number.isFinite(cfg.base) && cfg.base < cfg.demEncoding.offsetM) {
+    console.warn(
+      `WARNING [${cfg.id}]: base (${cfg.base} m) is below uint16 dem.offsetM (${cfg.demEncoding.offsetM} m). Valleys below ${cfg.demEncoding.offsetM} m will clamp! Lower dem.offsetM in region-registry.js before shipping ${cfg.id}.`
+    );
+  } else if (Number.isFinite(cfg.base) && cfg.base - cfg.demEncoding.offsetM < 50) {
+    console.warn(
+      `WARNING [${cfg.id}]: base (${cfg.base} m) is close to dem.offsetM (${cfg.demEncoding.offsetM} m; margin ${cfg.base - cfg.demEncoding.offsetM} m). Verify DEM minimum does not clamp below offsetM.`
     );
   }
 
@@ -455,8 +464,12 @@ async function runBuild(cfg, targetOutDir, opts) {
       "   © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)",
       "   processed by ESA WorldCover consortium — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
       "",
-      "3. Randolph Glacier Inventory (RGI) 7.0 — Region 13 Central Asia:",
-      "   RGI 7.0 Consortium (2023), NSIDC — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      cfg.rgiRegion === "none"
+        ? "3. Glacier mask: none (--rgi-region none; no RGI 7.0 glaciers configured)."
+        : `3. Randolph Glacier Inventory (RGI) 7.0 — ${cfg.rgiRegion || "13_central_asia"}:`,
+      cfg.rgiRegion === "none"
+        ? ""
+        : "   RGI 7.0 Consortium (2023), NSIDC — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
       "",
       `4. Copernicus Sentinel-2 L2A (${s2Meta.sceneId}, 4096x3272):`,
       "   Contains modified Copernicus Sentinel data, processed by ESA / Copernicus.",
@@ -484,12 +497,15 @@ async function runBuild(cfg, targetOutDir, opts) {
       const fp = path.join(cfg.sharedRaw.worldcoverDir, t.file);
       rawInputs[`worldcover/${t.file}`] = { bytes: fs.statSync(fp).size, sha256: sha256File(fp) };
     }
-    const rgiZip = path.join(cfg.sharedRaw.rgi7Dir, "rgi2000-v7.0-g-13_central_asia.zip");
-    if (fs.existsSync(rgiZip)) {
-      rawInputs["rgi7/rgi2000-v7.0-g-13_central_asia.zip"] = {
-        bytes: fs.statSync(rgiZip).size,
-        sha256: sha256File(rgiZip),
-      };
+    if (cfg.rgiRegion !== "none") {
+      const rgiName = `rgi2000-v7.0-g-${String(cfg.rgiRegion || "13_central_asia").toLowerCase()}.zip`;
+      const rgiZip = path.join(cfg.sharedRaw.rgi7Dir, rgiName);
+      if (fs.existsSync(rgiZip)) {
+        rawInputs[`rgi7/${rgiName}`] = {
+          bytes: fs.statSync(rgiZip).size,
+          sha256: sha256File(rgiZip),
+        };
+      }
     }
     for (const f of [
       "B02_4096x3272.u16",

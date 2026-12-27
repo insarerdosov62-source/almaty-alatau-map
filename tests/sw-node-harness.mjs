@@ -252,11 +252,45 @@ const curOk = Boolean(curRes && curRes.status === 200 && JSON.parse(await curRes
 record("offline unversioned region current.json hits region cache", curOk, { status: curRes?.status });
 offlineAll = false;
 
+// Build-mismatch check: stale region cache must report status="outdated" / ready=false and must not serve offline.
+const staleMetaCache = await caches.open("atlas-region-meta");
+const staleMapUrl = ORIGIN + "/region-registry-state.json";
+const curMapRes = await staleMetaCache.match(staleMapUrl);
+const staleMap = curMapRes ? await curMapRes.json() : {};
+if (staleMap["kolsay-kaindy"]) staleMap["kolsay-kaindy"].build = "0";
+await staleMetaCache.put(staleMapUrl, new Response(JSON.stringify(staleMap), { headers: { "Content-Type": "application/json" } }));
+const staleRegCache = await caches.open("atlas-region-kolsay-kaindy");
+const staleReadyUrl = ORIGIN + "/region-ready/kolsay-kaindy";
+const curReadyRes = await staleRegCache.match(staleReadyUrl);
+const staleReady = curReadyRes ? await curReadyRes.json() : {};
+staleReady.build = "0";
+await staleRegCache.put(staleReadyUrl, new Response(JSON.stringify(staleReady), { headers: { "Content-Type": "application/json" } }));
+await dispatch("message", { type: "atlas:region-status", regionId: "kolsay-kaindy", requestId: "reg-stale-1" });
+const regStale = messages.filter((m) => m && m.requestId === "reg-stale-1").at(-1);
+offlineAll = true;
+const staleFetch = await dispatchFetch(new Request(ORIGIN + "/" + kolsayCur.path));
+offlineAll = false;
+record("stale region cartridge reports outdated and is skipped offline", Boolean(regStale && regStale.status === "outdated" && regStale.ready === false && regStale.build === "0" && (!staleFetch || staleFetch.status !== 200)), {
+  status: regStale?.status, ready: regStale?.ready, build: regStale?.build, fetchStatus: staleFetch?.status
+});
+
 await dispatch("message", { type: "atlas:region-delete", regionId: "kolsay-kaindy", requestId: "reg-del-1" });
 const regDel = messages.filter((m) => m && m.requestId === "reg-del-1").at(-1);
 const coreAfterDel = await waitFor((s) => s.ready === true && s.activeCache);
 record("deleting non-default region keeps core offline cache intact", Boolean(regDel && regDel.ready === false && coreAfterDel.ready === true), {
   regReady: regDel?.ready, coreReady: coreAfterDel.ready, activeCache: coreAfterDel.activeCache
+});
+
+// Cross-region manifest poisoning guard: manifest for kolsay-kaindy referencing another region path must be rejected.
+await dispatch("message", {
+  type: "atlas:region-download",
+  regionId: "kolsay-kaindy",
+  manifestUrl: ORIGIN + "/regions/khan-tengri/manifest.json",
+  requestId: "reg-cross-1"
+});
+const regCross = messages.filter((m) => m && m.requestId === "reg-cross-1").at(-1);
+record("region download rejects cross-region manifestUrl", Boolean(regCross && regCross.ready === false && regCross.status === "error"), {
+  status: regCross?.status, ready: regCross?.ready, error: regCross?.error
 });
 
 // Offline GPS routing test using cached graph.pf1 + heights.bin via SW (offlineAll = true, zero network).

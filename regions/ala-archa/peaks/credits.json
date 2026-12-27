@@ -1,0 +1,616 @@
+{
+  "osm:node/3345999243": {
+    "title": "Пик Семёнова-Тян-Шанского",
+    "title_en": "Semyonov-Tyan-Shanskiy Peak",
+    "title_kk": "Семёнов-Тянь-Шанский шыңы",
+    "aliases": [
+      "Семёнова-Тян-Шанского",
+      "Семенов-Тян-Шанский",
+      "Semenov-Tian-Shansky"
+    ],
+    "eleM": 4895,
+    "eleSource": "Wikipedia / ФАР (4 875–4 895 м в разных источниках)",
+    "artist": "Tadeáš Gregor",
+    "alt": "Пик Семёнова-Тян-Шанского в ущелье Ала-Арча",
+    "alt_en": "Semyonov-Tyan-Shanskiy Peak in Ala-Archa Gorge",
+    "alt_kk": "Ала-Арша шатқалындағы Семёнов-Тянь-Шанский шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pik_Semenova_Tianshanskogo.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pik_Semenova_Tianshanskogo.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak",
+    "summary": {
+      "ru": "Высшая точка Киргизского хребта и национального парка Ала-Арча (4 895 м; в части источников 4 875 м). Возвышается над верховьями ледника Ак-Сай. На вершину проложены классические и стенные маршруты от 3А до 5Б.",
+      "en": "Highest summit of the Kyrgyz Ala-Too Range and Ala-Archa National Park (4,895 m; sometimes listed as 4,875 m), towering above the upper Ak-Sai Glacier. Features classic and wall routes from 3A to 5B.",
+      "kk": "Қырғыз жотасы мен Ала-Арша ұлттық паркінің ең биік нүктесі (4 895 м; кейбір дереккөздерде 4 875 м). Ақсай мұздығының басында орналасқан. 3А–5Б санатындағы классикалық және қабырға маршруттары бар."
+    },
+    "climbs": [
+      {
+        "grade": "3А",
+        "name": "Классический маршрут Плакущева / Еропунова",
+        "name_en": "Classic Plakushchev / Eropunov route",
+        "name_kk": "Плакущев / Еропунов классикалық маршруты",
+        "detail": "Наиболее доступные технически маршруты на высшую точку Киргизского хребта с ледника Ак-Сай.",
+        "detail_en": "The most technically accessible routes to the highest point of the Kyrgyz Range from Ak-Sai Glacier.",
+        "detail_kk": "Ақсай мұздығынан Қырғыз жотасының ең биік шыңына шығатын ең қолжетімді техникалық маршруттар.",
+        "source": "https://trfa.ru/",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "3Б",
+        "name": "Маршрут Губаева / Шубина",
+        "name_en": "Gubaev / Shubin route",
+        "name_kk": "Губаев / Шубин маршруты",
+        "detail": "Комбинированные маршруты средней сложности с выходом на гребень массива.",
+        "detail_en": "Moderate mixed routes leading onto the upper summit ridge.",
+        "detail_kk": "Массив жотасына шығатын орташа күрделіліктегі аралас маршруттар.",
+        "source": "https://trfa.ru/"
+      },
+      {
+        "grade": "5А",
+        "name": "Маршруты Наговициной / Плотникова",
+        "name_en": "Nagovitsyna / Plotnikov routes",
+        "name_kk": "Наговицина / Плотников маршруттары",
+        "detail": "Технически сложные маршруты по крутым участкам массива.",
+        "detail_en": "Technically demanding lines on the steep faces of the massif.",
+        "detail_kk": "Массивтің тік беттеріндегі техникалық күрделі маршруттар.",
+        "source": "https://trfa.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Стенные маршруты Никифоренко / Захарова",
+        "name_en": "Nikiforenko / Zakharov wall routes",
+        "name_kk": "Никифоренко / Захаров қабырға маршруттары",
+        "detail": "Серьёзные стенные линии по западному бастиону и крутым граням пика.",
+        "detail_en": "Serious big-wall lines up the west bastion and steep faces of the peak.",
+        "detail_kk": "Шыңның батыс бастионы мен тік қабырғаларындағы күрделі маршруттар.",
+        "source": "https://risk.ru/"
+      }
+    ]
+  },
+  "osm:node/3346060521": {
+    "title": "Пик Корона (4-я башня)",
+    "title_en": "Korona Peak (4th Tower)",
+    "title_kk": "Корона шыңы (4-мұнара)",
+    "aliases": [
+      "Корона",
+      "Пик Корона",
+      "Korona",
+      "Korona Peak"
+    ],
+    "eleM": 4860,
+    "eleSource": "Wikipedia / ФАР (высшая башня массива — 4 860 м)",
+    "artist": "Tadeáš Gregor",
+    "alt": "Шестибашенный гранитный массив пика Корона над ледником Ак-Сай",
+    "alt_en": "Six-towered granite massif of Korona Peak above Ak-Sai Glacier",
+    "alt_kk": "Ақсай мұздығы үстіндегі алты мұнаралы Корона шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korona.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Korona.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Korona_Peak",
+    "summary": {
+      "ru": "Знаменитый шестибашенный скально-ледовый массив над ледником Ак-Сай в нацпарке Ала-Арча (до 4 860 м). Один из самых узнаваемых силуэтов Киргизского хребта с маршрутами от 2А до 6А.",
+      "en": "Iconic six-towered rock-and-ice massif above Ak-Sai Glacier in Ala-Archa National Park (up to 4,860 m). Features classic and big-wall routes graded 2A to 6A.",
+      "kk": "Ала-Арша ұлттық паркіндегі Ақсай мұздығы үстінде орналасқан әйгілі алты мұнаралы жартас-мұзды массив (4 860 м дейін). 2А–6А санатындағы маршруттары бар."
+    },
+    "climbs": [
+      {
+        "grade": "2А",
+        "name": "Классика на 2-ю башню через ледник Корона",
+        "name_en": "Classic route to 2nd Tower via Korona Glacier",
+        "name_kk": "Корона мұздығы арқылы 2-мұнараға классикалық маршрут",
+        "detail": "Наиболее популярный и доступный маршрут в массиве Короны от хижины Рацека.",
+        "detail_en": "Most popular accessible ascent in the Korona massif starting from Ratsek Hut.",
+        "detail_kk": "Рацек лашығынан басталатын Корона массивіндегі ең танымал әрі қолжетімді маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Korona_Peak"
+      },
+      {
+        "grade": "5Б",
+        "name": "Маршруты Попова (1-я башня) и Плотникова",
+        "name_en": "Popov (1st Tower) & Plotnikov routes",
+        "name_kk": "Попов (1-мұнара) және Плотников маршруттары",
+        "detail": "Стенные маршруты высокой сложности по северо-западным стенам и кулуарам башен.",
+        "detail_en": "High-difficulty wall lines along the northwest faces and couloirs of the towers.",
+        "detail_kk": "Мұнаралардың солтүстік-батыс қабырғалары мен кулуарлары бойынша күрделі маршруттар.",
+        "source": "https://en.wikipedia.org/wiki/Korona_Peak"
+      },
+      {
+        "grade": "6А",
+        "name": "Маршрут Балезина по ЮЗ стене 5-й башни",
+        "name_en": "Balezin route (SW Face, 5th Tower)",
+        "name_kk": "5-мұнараның ОБ қабырғасымен Балезин маршруты",
+        "detail": "Один из самых сложных стенных маршрутов массива Короны.",
+        "detail_en": "One of the hardest big-wall routes on the Korona massif.",
+        "detail_kk": "Корона массивіндегі ең күрделі қабырға маршруттарының бірі.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/3345999227": {
+    "title": "Пик Корона (1-я башня)",
+    "title_en": "Korona Peak (1st Tower)",
+    "title_kk": "Корона шыңы (1-мұнара)",
+    "eleM": 4810,
+    "eleSource": "Справочники Ала-Арчи",
+    "refUrl": "https://en.wikipedia.org/wiki/Korona_Peak",
+    "summary": {
+      "ru": "Первая (западная) башня шестибашенного массива пика Корона в ущелье Ала-Арча. Популярна стенными линиями, включая маршрут Попова (5Б).",
+      "en": "First (westernmost) tower of the six-towered Korona massif in Ala-Archa. Known for steep wall lines including the Popov route (5B).",
+      "kk": "Ала-Аршадағы алты мұнаралы Корона массивінің бірінші (батыс) мұнарасы. Попов (5Б) секілді қабырға маршруттарымен танымал."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Маршрут Попова (СЗ стена)",
+        "name_en": "Popov route (NW Face)",
+        "name_kk": "Попов маршруты (СБ қабырға)",
+        "detail": "Классическая стеновая «пятёрка Б» на 1-ю башню.",
+        "detail_en": "Classic 5B wall line up the 1st Tower.",
+        "detail_kk": "1-мұнараға классикалық 5Б қабырға маршруты."
+      }
+    ]
+  },
+  "osm:node/11125502247": {
+    "title": "Пик Корона (2-я башня)",
+    "title_en": "Korona Peak (2nd Tower)",
+    "title_kk": "Корона шыңы (2-мұнара)",
+    "refUrl": "https://en.wikipedia.org/wiki/Korona_Peak",
+    "summary": {
+      "ru": "Вторая башня массива Корона. На неё ведёт популярный классический маршрут категории 2А через ледник Корона.",
+      "en": "Second tower of the Korona massif, reached by the popular classic 2A route via Korona Glacier.",
+      "kk": "Корона массивінің екінші мұнарасы. Корона мұздығы арқылы өтетін танымал 2А классикалық маршруты осында бастайды."
+    },
+    "climbs": [
+      {
+        "grade": "2А",
+        "name": "Классический через ледник Корона",
+        "name_en": "Classic via Korona Glacier",
+        "name_kk": "Корона мұздығы арқылы классика",
+        "detail": "Доступное восхождение от хижины Рацека.",
+        "detail_en": "Accessible climb from Ratsek Hut.",
+        "detail_kk": "Рацек лашығынан қолжетімді өрлеу."
+      }
+    ]
+  },
+  "osm:node/11125502246": {
+    "title": "Пик Корона (3-я башня)",
+    "title_en": "Korona Peak (3rd Tower)",
+    "title_kk": "Корона шыңы (3-мұнара)",
+    "refUrl": "https://en.wikipedia.org/wiki/Korona_Peak",
+    "summary": {
+      "ru": "Третья башня скального гребня пика Корона над ледником Ак-Сай.",
+      "en": "Third tower of the Korona rocky crest above Ak-Sai Glacier.",
+      "kk": "Ақсай мұздығы үстіндегі Корона шыңының үшінші мұнарасы."
+    }
+  },
+  "osm:node/3350752796": {
+    "title": "Пик Корона (6-я башня)",
+    "title_en": "Korona Peak (6th Tower)",
+    "title_kk": "Корона шыңы (6-мұнара)",
+    "refUrl": "https://en.wikipedia.org/wiki/Korona_Peak",
+    "summary": {
+      "ru": "Шестая (восточная) башня массива Корона; популярна комбинированными маршрутами, включая линию Ружевского (5Б).",
+      "en": "Sixth (eastern) tower of the Korona massif, featuring mixed lines including Ruzhevskiy (5B).",
+      "kk": "Корона массивінің алтыншы (шығыс) мұнарасы; Ружевский (5Б) сияқты аралас маршруттар бар."
+    }
+  },
+  "osm:node/3346060493": {
+    "title": "Пик Свободная Корея",
+    "title_en": "Free Korea Peak",
+    "title_kk": "Еркін Корея шыңы",
+    "aliases": [
+      "Свободная Корея",
+      "Free Korea Peak",
+      "Svobodnaya Koreya"
+    ],
+    "eleM": 4777,
+    "eleSource": "Wikipedia (4 740–4 777 м в разных источниках)",
+    "artist": "Tadeáš Gregor",
+    "alt": "Отвесная Северная стена пика Свободная Корея в Ала-Арче",
+    "alt_en": "Steep North Face of Free Korea Peak in Ala-Archa",
+    "alt_kk": "Ала-Аршадағы Еркін Корея шыңының тік Солтүстік қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peak_Free_Korea.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Peak_Free_Korea.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%B5%D1%8F_(%D0%BF%D0%B8%D0%BA)",
+    "summary": {
+      "ru": "Легендарная вершина ущелья Ак-Сай (4 777 м; в части источников 4 740 м). Знаменита 900-метровой Северной стеной и классическими ледово-микстовыми маршрутами Джеффа Лоу (5А) и Генри Барбера (5Б), пройденными соло в 1976 году.",
+      "en": "Legendary peak of Ak-Sai Gorge (4,777 m; sometimes cited as 4,740 m), famed for its 900 m North Face and the classic ice/mixed solo routes climbed by Jeff Lowe (5A) and Henry Barber (5B) in 1976.",
+      "kk": "Ақсай шатқалының аты аңызға айналған шыңы (4 777 м). 900 метрлік Солтүстік қабырғасымен және 1976 жылы Джефф Лоу (5А) мен Генри Барбер (5Б) соло өткен классикалық мұз-микст маршруттарымен әйгілі."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Маршрут Джеффа Лоу (кулуар СЗ стены, 1976)",
+        "name_en": "Jeff Lowe route (NW Face couloir, 1976)",
+        "name_kk": "Джефф Лоу маршруты (СБ қабырға кулуары, 1976)",
+        "detail": "Историческое соло-первопрохождение 1976 года; самая популярная классическая «пятёрка А» Ала-Арчи.",
+        "detail_en": "Historic 1976 solo first ascent; Ala-Archa's most classic 5A ice-and-mixed line.",
+        "detail_kk": "1976 жылғы тарихи соло алғашқы өрлеу; Ала-Аршаның ең классикалық 5А мұз маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Free_Korea_Peak",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Маршрут Генри Барбера (Северная стена, 1976)",
+        "name_en": "Henry Barber route (North Face, 1976)",
+        "name_kk": "Генри Барбер маршруты (Солтүстік қабырға, 1976)",
+        "detail": "Крутые ледово-микстовые кулуары Северной стены (лёд до 70–80°), соло-первопрохождение Г. Барбера.",
+        "detail_en": "Steep North Face ice and mixed couloirs (up to 70–80° ice), soloed by Henry Barber.",
+        "detail_kk": "Солтүстік қабырғаның тік мұз-микст кулуарлары (мұз 70–80°-қа дейін).",
+        "source": "https://en.wikipedia.org/wiki/Free_Korea_Peak"
+      },
+      {
+        "grade": "6А",
+        "name": "Стенные маршруты центра Северной стены",
+        "name_en": "Central North Face wall lines",
+        "name_kk": "Солтүстік қабырға орталығындағы маршруттар",
+        "detail": "Высшие технические линии перепадом около 900 м по отвесной гранитной стене.",
+        "detail_en": "Top-grade technical lines covering ~900 m up the sheer granite North Face.",
+        "detail_kk": "Тік гранит қабырғадағы ~900 м биіктіктегі жоғары техникалық маршруттар.",
+        "source": "https://risk.ru/"
+      }
+    ]
+  },
+  "osm:node/2068262482": {
+    "title": "Пик Учитель",
+    "title_en": "Uchitel Peak",
+    "title_kk": "Ұстаз шыңы",
+    "eleM": 4527,
+    "eleSource": "Справочники Ала-Арчи (4 527–4 540 м)",
+    "summary": {
+      "ru": "Популярная акклиматизационная вершина над хижиной Рацека (4 527 м). Классический маршрут по западному гребню оценивается категорией 1Б и не требует сложной скальной техники, но предполагает большой набор высоты по осыпям.",
+      "en": "Popular acclimatization summit rising above Ratsek Hut (4,527 m). The classic West Ridge route is graded 1B—mostly high-altitude scree scrambling with panoramic views of Ak-Sai.",
+      "kk": "Рацек лашығы үстіндегі танымал бейімделу шыңы (4 527 м). Батыс жотамен классикалық маршрут 1Б санатына жатады."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классический маршрут с запада (от хижины Рацека)",
+        "name_en": "Classic West Ridge (from Ratsek Hut)",
+        "name_kk": "Батыс жотамен классикалық маршрут (Рацек лашығынан)",
+        "detail": "Начальная альпинистская категория; крутой осыпной склон и кулуар, возможен снег.",
+        "detail_en": "Introductory alpine grade; steep scree slope and couloir, occasional snow.",
+        "detail_kk": "Бастапқы альпинистік санат; тік қорымтас беткейі мен кулуар.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/3346060567": {
+    "title": "Пик Бокс",
+    "title_en": "Boks Peak",
+    "title_kk": "Бокс шыңы",
+    "eleM": 4240,
+    "eleSource": "Справочники Ала-Арчи (4 240–4 298 м)",
+    "summary": {
+      "ru": "Одна из самых популярных тренировочных и стенных вершин Ала-Арчи (4 240 м), расположенная рядом с хижиной Рацека. Диапазон маршрутов — от 1Б/2А до легендарной «пятёрки Б» Михайлова.",
+      "en": "One of Ala-Archa's most popular training and wall peaks (4,240 m) right beside Ratsek Hut, offering lines from 1B/2A up to the famed Mikhailov 5B.",
+      "kk": "Рацек лашығы маңындағы Ала-Аршаның ең танымал оқу және қабырға шыңдарының бірі (4 240 м). Маршруттары 1Б-ден 5Б-ге дейін."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "С перевала Текетор (классика)",
+        "name_en": "Via Teketor Pass (classic)",
+        "name_kk": "Текетор асуынан (классика)",
+        "detail": "Доступный учебный маршрут и основной путь спуска.",
+        "detail_en": "Accessible training route and standard descent.",
+        "detail_kk": "Қолжетімді оқу маршруты және негізгі түсу жолы."
+      },
+      {
+        "grade": "3Б",
+        "name": "Восточная стена",
+        "name_en": "East Face",
+        "name_kk": "Шығыс қабырға",
+        "detail": "Классический скальный маршрут средней сложности.",
+        "detail_en": "Classic moderate rock climb.",
+        "detail_kk": "Орташа күрделіліктегі классикалық жартас маршруты."
+      },
+      {
+        "grade": "5А",
+        "name": "Маршрут «Словения»",
+        "name_en": "Slovenia route",
+        "name_kk": "«Словения» маршруты",
+        "detail": "Популярный технический маршрут по стене пика Бокс.",
+        "detail_en": "Popular technical line on Boks Peak.",
+        "detail_kk": "Бокс шыңындағы танымал техникалық маршрут."
+      },
+      {
+        "grade": "5Б",
+        "name": "Маршрут Михайлова",
+        "name_en": "Mikhailov route",
+        "name_kk": "Михайлов маршруты",
+        "detail": "Знаменитая техническая линия 5Б, классика района.",
+        "detail_en": "Famed 5B technical line, a regional classic.",
+        "detail_kk": "Аймақ классикасы саналатын әйгілі 5Б техникалық маршруты."
+      }
+    ]
+  },
+  "osm:node/3005512675": {
+    "title": "Пик Байчечекей",
+    "title_en": "Baichechekei Peak",
+    "title_kk": "Бәйшешек (Байчечекей) шыңы",
+    "eleM": 4515,
+    "eleSource": "Классификатор ФАР",
+    "summary": {
+      "ru": "Элегантная снежно-скальная вершина в цирке ледника Ак-Сай (4 515 м). Название переводится как «подснежник». Популярны классика 1Б, траверс на пик Учитель (2Б) и ледовые стены до 5А.",
+      "en": "Elegant snow-and-rock peak in the Ak-Sai Glacier cirque (4,515 m); its name means 'snowdrop'. Popular for the 1B classic, 2B traverse to Uchitel, and ice faces up to 5A.",
+      "kk": "Ақсай мұздығы циркіндегі әсем қарлы-жартасты шың (4 515 м). 1Б классикасы, Ұстаз шыңына траверсі (2Б) және 5А-ға дейінгі мұз маршруттары бар."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "С перевала Байчечекей",
+        "name_en": "Via Baichechekei Pass",
+        "name_kk": "Байчечекей асуынан",
+        "detail": "Классический маршрут восхождения.",
+        "detail_en": "Classic ascent line.",
+        "detail_kk": "Классикалық өрлеу маршруты."
+      },
+      {
+        "grade": "2Б",
+        "name": "Траверс Байчечекей — Учитель",
+        "name_en": "Baichechekei–Uchitel traverse",
+        "name_kk": "Байчечекей — Ұстаз траверсі",
+        "detail": "Красивый высотный траверс с видами на Ак-Сай.",
+        "detail_en": "Scenic high-altitude ridge traverse above Ak-Sai.",
+        "detail_kk": "Ақсайға көрінісі бар биік таулы жота траверсі."
+      },
+      {
+        "grade": "5А",
+        "name": "Маршруты Кузьменко / Шваба",
+        "name_en": "Kuzmenko / Shvab routes",
+        "name_kk": "Кузьменко / Шваб маршруттары",
+        "detail": "Технически сложные стенные линии.",
+        "detail_en": "Technically demanding face routes.",
+        "detail_kk": "Техникалық күрделі қабырға маршруттары."
+      }
+    ]
+  },
+  "osm:node/3346060392": {
+    "title": "Пик Байлян-Баши",
+    "title_en": "Bailyan-Bashi Peak",
+    "title_kk": "Байлян-Баши шыңы",
+    "eleM": 4700,
+    "eleSource": "Классификатор ФАР (4 700–4 720 м)",
+    "summary": {
+      "ru": "Мощный пятибашенный скально-ледовый массив рядом с пиками Свободная Корея и Корона (4 700 м). Известен траверсами башен (4А) и серьёзными стенными линиями до 5Б.",
+      "en": "Formidable five-towered rock-and-ice massif beside Free Korea and Korona (4,700 m), known for tower traverses (4A) and steep face climbs up to 5B.",
+      "kk": "Еркін Корея мен Корона маңындағы бес мұнаралы қуатты массив (4 700 м). 4А траверсімен және 5Б-ге дейінгі қабырға маршруттарымен белгілі."
+    },
+    "climbs": [
+      {
+        "grade": "2Б",
+        "name": "1-я башня с юго-востока",
+        "name_en": "1st Tower from SE",
+        "name_kk": "Оңтүстік-шығыстан 1-мұнара",
+        "detail": "Самый доступный маршрут на массив.",
+        "detail_en": "Most accessible route on the massif.",
+        "detail_kk": "Массивке шығатын ең қолжетімді маршрут."
+      },
+      {
+        "grade": "4А",
+        "name": "Траверс башен массива",
+        "name_en": "Full tower traverse",
+        "name_kk": "Мұнаралар траверсі",
+        "detail": "Популярный комбинированный гребневой траверс.",
+        "detail_en": "Popular mixed ridge traverse.",
+        "detail_kk": "Танымал аралас жота траверсі."
+      },
+      {
+        "grade": "5Б",
+        "name": "Маршрут Мансурова (СЗ стена)",
+        "name_en": "Mansurov route (NW Face)",
+        "name_kk": "Мансуров маршруты (СБ қабырға)",
+        "detail": "Крутой стенной маршрут высокой сложности.",
+        "detail_en": "Steep, high-difficulty wall line.",
+        "detail_kk": "Жоғары күрделіліктегі тік қабырға маршруты."
+      }
+    ]
+  },
+  "osm:node/1642960172": {
+    "title": "Пик Комсомолец",
+    "title_en": "Komsomolets Peak",
+    "title_kk": "Комсомолец шыңы",
+    "eleM": 4204,
+    "eleSource": "Справочники Ала-Арчи (4 140–4 204 м)",
+    "summary": {
+      "ru": "Один из самых доступных четырёхтысячников Кыргызстана (4 204 м), популярный для однодневного акклиматизационного восхождения из альплагеря Ала-Арча.",
+      "en": "One of Kyrgyzstan's most accessible 4,000 m peaks (4,204 m), frequently climbed as a demanding day ascent from Ala-Archa Alpine Camp.",
+      "kk": "Қырғызстандағы ең қолжетімді төртмыңдықтардың бірі (4 204 м), Ала-Арша альплагерінен бір күндік өрлеуге танымал."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классический маршрут с запада",
+        "name_en": "Classic West Route",
+        "name_kk": "Батыстан классикалық маршрут",
+        "detail": "Крутой подъём с большим набором высоты без сложной скальной техники.",
+        "detail_en": "Steep high-gain ascent without technical rock climbing.",
+        "detail_kk": "Күрделі жартас техникасынсыз тік көтерілу."
+      }
+    ]
+  },
+  "osm:node/3348588418": {
+    "title": "Пик Владимира Путина",
+    "title_en": "Vladimir Putin Peak",
+    "title_kk": "Владимир Путин шыңы",
+    "eleM": 4446,
+    "eleSource": "Wikipedia",
+    "artist": "Yazykovanton",
+    "alt": "Пик Владимира Путина в Киргизском хребте",
+    "alt_en": "Vladimir Putin Peak in the Kyrgyz Ala-Too Range",
+    "alt_kk": "Қырғыз жотасындағы Владимир Путин шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Putin_Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Putin_Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0_%D0%9F%D1%83%D1%82%D0%B8%D0%BD%D0%B0",
+    "summary": {
+      "ru": "Вершина Киргизского хребта (4 446 м) в Чуйской области Кыргызстана, названная законом Жогорку Кенеша в 2011 году. На южном склоне берёт начало река Джарташ.",
+      "en": "Peak in the Kyrgyz Ala-Too Range (4,446 m) in Chuy Region, officially named by Kyrgyzstan's parliament in 2011.",
+      "kk": "Қырғызстанның Шу облысындағы Қырғыз жотасының шыңы (4 446 м), 2011 жылы ресми атау берілген."
+    }
+  },
+  "osm:way/151374159": {
+    "title": "Хижина Рацека",
+    "title_en": "Ratsek Hut",
+    "title_kk": "Рацек лашығы",
+    "eleM": 3386,
+    "eleSource": "Wikipedia / справочники (~3 300–3 400 м)",
+    "artist": "All015 at English Wikipedia",
+    "alt": "Базовый приют Хижина Рацека в ущелье Ак-Сай",
+    "alt_en": "Ratsek Hut base camp shelter in Ak-Sai Gorge",
+    "alt_kk": "Ақсай шатқалындағы Рацек лашығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratseka_cabin.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ratseka_cabin.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ratseka_cabin.jpg",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B6%D0%B8%D0%BD%D0%B0_%D0%A0%D0%B0%D1%86%D0%B5%D0%BA%D0%B0",
+    "summary": {
+      "ru": "Легендарный высокогорный альпинистский приют в ущелье Ак-Сай (~3 386 м), названный в честь альпиниста Владимира Рацека. Главный базовый лагерь для маршрутов на пики Учитель, Бокс, Свободная Корея, Корона и Семёнова-Тян-Шанского.",
+      "en": "Iconic alpine base-camp hut in Ak-Sai Gorge (~3,386 m), named after mountaineer Vladimir Ratsek. Primary staging point for climbs to Uchitel, Boks, Free Korea, Korona, and Semyonov-Tyan-Shanskiy peaks.",
+      "kk": "Ақсай шатқалындағы әйгілі биік таулы приют (~3 386 м), альпинист Владимир Рацек есімімен аталған. Ұстаз, Бокс, Еркін Корея, Корона және Семёнов-Тянь-Шанский шыңдарына шығудың негізгі базалық лагері."
+    }
+  },
+  "osm:way/328259080": {
+    "title": "Хижина Корона",
+    "title_en": "Korona Hut",
+    "title_kk": "Корона лашығы",
+    "eleM": 3860,
+    "summary": {
+      "ru": "Высокогорный штурмовой приют на морене у ледника Ак-Сай (~3 860 м), используемый как промежуточный лагерь перед маршрутами на Корону, Свободную Корею и Семёнова-Тян-Шанского.",
+      "en": "High-altitude assault hut on the moraine near Ak-Sai Glacier (~3,860 m), used as an upper camp for Korona, Free Korea, and Semyonov-Tyan-Shanskiy routes.",
+      "kk": "Ақсай мұздығы маңындағы биік таулы штурм лашығы (~3 860 м)."
+    }
+  },
+  "osm:node/3005512674": {
+    "title": "Водопад Ак-Сай",
+    "title_en": "Ak-Sai Waterfall",
+    "title_kk": "Ақсай сарқырамасы",
+    "eleM": 2660,
+    "eleSource": "Справочники Ала-Арчи (~2 660–2 820 м; DEM: 2 832 м)",
+    "artist": "Craggy dingo",
+    "alt": "Водопад Ак-Сай в национальном парке Ала-Арча",
+    "alt_en": "Ak-Sai Waterfall in Ala-Archa National Park",
+    "alt_kk": "Ала-Арша ұлттық паркіндегі Ақсай сарқырамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20200711_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_,_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_,_Ala-archa_waterfall.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:20200711_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_,_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_,_Ala-archa_waterfall.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "summary": {
+      "ru": "Один из самых популярных треккинговых маршрутов Ала-Арчи. Каскад высотой около 20–30 м расположен на пути из альплагеря к хижине Рацека.",
+      "en": "One of Ala-Archa's most popular hiking destinations. The 20–30 m waterfall lies along the trail from the alpine camp up toward Ratsek Hut.",
+      "kk": "Ала-Аршадағы ең танымал жаяу маршруттардың бірі. Биіктігі 20–30 м сарқырама альплагерьден Рацек лашығына барар жолда орналасқан."
+    }
+  },
+  "osm:node/5141873234": {
+    "title": "Альплагерь Ала-Арча",
+    "title_en": "Ala-Archa Alpine Camp",
+    "title_kk": "Ала-Арша альплагері",
+    "eleM": 2117,
+    "eleSource": "Copernicus DEM (~2 100 м)",
+    "artist": "Davide Mauro",
+    "alt": "Панорама ущелья Ала-Арча возле альплагеря",
+    "alt_en": "Panorama of Ala-Archa Gorge near the alpine camp",
+    "alt_kk": "Альплагерь маңындағы Ала-Арша шатқалының панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ala_Archa_panorama_01.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ala_Archa_panorama_01.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0",
+    "summary": {
+      "ru": "Стартовая точка большинства треков и альпинистских маршрутов в нацпарке Ала-Арча (~2 100 м, около 40 км от Бишкека). Отсюда начинаются тропы к водопаду Ак-Сай, хижине Рацека и долине Адыгене.",
+      "en": "Main trailhead for hikes and climbs in Ala-Archa National Park (~2,100 m, ~40 km south of Bishkek). Gateway to Ak-Sai Waterfall, Ratsek Hut, and Adygene Valley.",
+      "kk": "Ала-Арша ұлттық паркіндегі көптеген жаяу және альпинистік маршруттардың бастапқы нүктесі (~2 100 м, Бішкектен ~40 км)."
+    }
+  },
+  "osm:relation/15580081": {
+    "title": "Природный парк Ала-Арча",
+    "title_en": "Ala-Archa Nature Park",
+    "title_kk": "Ала-Арша табиғи паркі",
+    "artist": "Maljunulo Respondas",
+    "alt": "Вид на ущелье национального парка Ала-Арча",
+    "alt_en": "View over Ala-Archa National Park gorge",
+    "alt_kk": "Ала-Арша ұлттық паркі шатқалының көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%A3%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_%D0%B2%D0%B8%D0%B4_%D0%B2%D1%8B%D1%88%D0%B5_%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%A3%D1%89%D0%B5%D0%BB%D1%8C%D0%B5_%D0%B2%D0%B8%D0%B4_%D0%B2%D1%8B%D1%88%D0%B5_%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_(%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA)",
+    "summary": {
+      "ru": "Государственный природный парк Кыргызстана (основан в 1976 году), расположенный на северном склоне Киргизского хребта примерно в 40 км от Бишкека. Охватывает ущелья Ала-Арча, Ак-Сай и Адыгене.",
+      "en": "State nature park in Kyrgyzstan established in 1976 on the northern slopes of the Kyrgyz Range, ~40 km from Bishkek. Covers Ala-Archa, Ak-Sai, and Adygene gorges.",
+      "kk": "Қырғыз жотасының солтүстік беткейінде, Бішкектен ~40 км жерде орналасқан мемлекеттік табиғи парк (1976 жылы құрылған)."
+    }
+  },
+  "osm:relation/7725668": {
+    "title": "Киргизский хребет",
+    "title_en": "Kyrgyz Ala-Too Range",
+    "title_kk": "Қырғыз жотасы",
+    "artist": "Radosław Botev",
+    "alt": "Панорама Киргизского хребта в Чуйской области",
+    "alt_en": "Panorama of the Kyrgyz Ala-Too Range in Chuy Region",
+    "alt_kk": "Шу облысындағы Қырғыз жотасының панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyrgyz_Alatau_range,_Chuy_Province_(1).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyrgyz_Alatau_range,_Chuy_Province_(1).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D1%80%D0%B5%D0%B1%D0%B5%D1%82",
+    "summary": {
+      "ru": "Горный хребет в системе Северного Тянь-Шаня, протянувшийся примерно на 375 км вдоль южной границы Чуйской долины (Кыргызстан / Казахстан). Высшая точка — пик Семёнова-Тян-Шанского (4 895 м).",
+      "en": "Major range of the Northern Tian Shan stretching ~375 km along the southern edge of the Chuy Valley (Kyrgyzstan / Kazakhstan). Highest summit: Semyonov-Tyan-Shanskiy Peak (4,895 m).",
+      "kk": "Солтүстік Тянь-Шань жүйесіндегі Шу аңғарының оңтүстігімен ~375 км созылған тау жотасы. Ең биік шыңы — Семёнов-Тянь-Шанский (4 895 м)."
+    }
+  },
+  "osm:relation/4590756": {
+    "title": "Ледник Ак-Сай",
+    "title_en": "Ak-Sai Glacier",
+    "title_kk": "Ақсай мұздығы",
+    "artist": "Tadeáš Gregor",
+    "alt": "Ледопад ледника Ак-Сай в Ала-Арче",
+    "alt_en": "Icefall of the Ak-Sai Glacier in Ala-Archa",
+    "alt_kk": "Ала-Аршадағы Ақсай мұздығының мұзқұламасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ak-Sai_Icefall_-_panoramio.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ak-Sai_Icefall_-_panoramio.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "summary": {
+      "ru": "Крупный долинный ледник в верховьях ущелья Ак-Сай, окружённый стенами Короны, Свободной Кореи, Байчечекея и Семёнова-Тян-Шанского. Главная ледовая арена альпинизма в Ала-Арче.",
+      "en": "Major valley glacier at the head of Ak-Sai Gorge, ringed by Korona, Free Korea, Baichechekei, and Semyonov-Tyan-Shanskiy.",
+      "kk": "Корона, Еркін Корея, Байчечекей және Семёнов-Тянь-Шанский шыңдары қоршаған Ақсай шатқалындағы ірі мұздық."
+    }
+  },
+  "osm:node/925079508": {
+    "title": "Водопад Белогорка",
+    "title_en": "Belogorka Waterfall",
+    "title_kk": "Белогорка сарқырамасы",
+    "summary": {
+      "ru": "Живописный водопад в западной части Киргизского хребта (ущелье Белогорка / район Сокулук). Один из самых высоких и популярных водопадов Чуйской области.",
+      "en": "Scenic waterfall in the western Kyrgyz Range (Belogorka Gorge / Sokuluk area), one of the tallest and most visited waterfalls in Chuy Region.",
+      "kk": "Қырғыз жотасының батыс бөлігіндегі (Белогорка шатқалы) Шу облысының ең биік әрі танымал сарқырамаларының бірі."
+    }
+  },
+  "osm:way/148450711": {
+    "title": "Озеро Адыгене",
+    "title_en": "Adygene Lake",
+    "title_kk": "Адыгене көлі",
+    "summary": {
+      "ru": "Высокогорное моренное озеро в боковом ущелье Адыгене нацпарка Ала-Арча, у подножия одноимённого ледника.",
+      "en": "High-altitude moraine lake in the side valley of Adygene within Ala-Archa National Park, below the Adygene Glacier.",
+      "kk": "Ала-Арша ұлттық паркінің Адыгене шатқалында, аттас мұздық етегінде орналасқан биік таулы мореналық көл."
+    }
+  }
+}

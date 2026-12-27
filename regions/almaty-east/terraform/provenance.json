@@ -26,6 +26,16 @@
     "scene": "S2B_43TGH_20260928_0_L2A+S2A_43TGJ_20260918_1_L2A",
     "boaOffset": 0
   },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Sentinel-2 cloudless 2025 (EOX IT Services GmbH, WMTS s2cloudless-2025_3857 z=13)",
+    "attribution": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 3570686,
+    "sha256": "0b23574e171cf4baa78b5f3a61b93c0c06f6681e315d4b4334a5857955e8f7e6"
+  },
   "normalMapEncoding": {
     "file": "ao-shadow.png",
     "p50Deg": 0,

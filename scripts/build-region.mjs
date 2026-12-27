@@ -22,7 +22,8 @@ import { execFileSync } from "node:child_process";
 import { parseRegionIdFromArgs, resolveRegionConfig } from "./lib/region-config.mjs";
 
 const MAX_REGION_FILES = 500;
-const MAX_REGION_FILE_BYTES = 32 * 1024 * 1024;
+// Match Cloudflare Pages single-file limit (25 MiB).
+const MAX_REGION_FILE_BYTES = 25 * 1024 * 1024;
 const MAX_REGION_TOTAL_BYTES = 96 * 1024 * 1024;
 const FORBIDDEN_EXTS = new Set([".md", ".log", ".tmp", ".bak", ".orig", ".rej", ".map", ".part"]);
 
@@ -112,7 +113,7 @@ function generateRegionManifest(cfg) {
 
     const bytes = fs.statSync(item.abs).size;
     if (bytes > MAX_REGION_FILE_BYTES) {
-      throw new Error(`Region file exceeds SW single-file limit (32 MiB): ${item.rel} (${bytes} B)`);
+      throw new Error(`Region file exceeds Cloudflare Pages / SW single-file limit (25 MiB): ${item.rel} (${bytes} B)`);
     }
     totalBytes += bytes;
     files.push({
@@ -157,14 +158,20 @@ function parseCli(argv) {
     dryRun: argv.includes("--dry-run"),
     sceneUrl: null,
     utmZone: null,
+    osmPbf: null,
+    rgiRegion: null,
   };
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === "--scene-url" && argv[i + 1]) opts.sceneUrl = argv[++i];
     else if (argv[i].startsWith("--scene-url=")) opts.sceneUrl = argv[i].slice("--scene-url=".length);
     else if (argv[i] === "--utm-zone" && argv[i + 1]) opts.utmZone = argv[++i];
     else if (argv[i].startsWith("--utm-zone=")) opts.utmZone = argv[i].slice("--utm-zone=".length);
+    else if (argv[i] === "--osm-pbf" && argv[i + 1]) opts.osmPbf = argv[++i];
+    else if (argv[i].startsWith("--osm-pbf=")) opts.osmPbf = argv[i].slice("--osm-pbf=".length);
+    else if (argv[i] === "--rgi-region" && argv[i + 1]) opts.rgiRegion = argv[++i];
+    else if (argv[i].startsWith("--rgi-region=")) opts.rgiRegion = argv[i].slice("--rgi-region=".length);
     else if (argv[i] === "--help" || argv[i] === "-h") {
-      console.log("Usage: node scripts/build-region.mjs --region <id> [--skip-fetch] [--dry-run] [--scene-url URL] [--utm-zone N]");
+      console.log("Usage: node scripts/build-region.mjs --region <id> [--skip-fetch] [--dry-run] [--scene-url URL] [--utm-zone N] [--osm-pbf PATH] [--rgi-region ID|none]");
       process.exit(0);
     }
   }
@@ -173,7 +180,10 @@ function parseCli(argv) {
 
 function main() {
   const opts = parseCli(process.argv.slice(2));
-  const cfg = resolveRegionConfig(opts.regionId);
+  const envOverrides = { ...process.env };
+  if (opts.osmPbf) envOverrides.SOURCE_PBF = path.resolve(opts.osmPbf);
+  if (opts.rgiRegion) envOverrides.RGI_REGION = opts.rgiRegion;
+  const cfg = resolveRegionConfig(opts.regionId, { env: envOverrides });
 
   const steps = [];
   if (!opts.skipFetch) {
@@ -182,10 +192,12 @@ function main() {
     if (opts.utmZone) s2Args.push("--utm-zone", opts.utmZone);
     steps.push({ name: "fetch-sentinel2", cmd: "node", args: s2Args });
   }
+  const rgiArgs = ["experiments/terraform/lab/tools/extract_rgi7.mjs", "--region", cfg.id];
+  if (cfg.rgiRegion) rgiArgs.push("--rgi-region", cfg.rgiRegion);
   steps.push({
     name: "extract-rgi7",
     cmd: "node",
-    args: ["experiments/terraform/lab/tools/extract_rgi7.mjs", "--region", cfg.id],
+    args: rgiArgs,
   });
   const assetArgs = ["scripts/terraform/build-assets.mjs", "--region", cfg.id];
   if (opts.skipFetch) assetArgs.push("--skip-fetch");
@@ -244,10 +256,12 @@ function main() {
 
   for (const step of steps) {
     console.log(`\n--- [${cfg.id}] Stage: ${step.name} ---`);
+    const stepEnv = { ...envOverrides, REGION_ID: cfg.id, RGI_REGION: cfg.rgiRegion };
+    if (cfg.osmSource) stepEnv.SOURCE_PBF = cfg.osmSource;
     execFileSync(step.cmd, step.args, {
       cwd: cfg.root,
       stdio: "inherit",
-      env: { ...process.env, REGION_ID: cfg.id },
+      env: stepEnv,
     });
   }
 

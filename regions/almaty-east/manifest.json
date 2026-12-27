@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "almaty-east",
-  "build": "63",
+  "build": "67",
   "generated": "2026-12-24T14:47:40.356Z",
   "bounds": {
     "west": 77.6,
@@ -16,7 +16,7 @@
     "nx1s": 1561,
     "ny1s": 1321
   },
-  "totalBytes": 15673775,
+  "totalBytes": 15674281,
   "files": [
     {
       "path": "regions/almaty-east/data/cartographia/current.json",
@@ -242,8 +242,8 @@
     },
     {
       "path": "regions/almaty-east/terraform/provenance.json",
-      "bytes": 4253,
-      "sha256": "0fddae09b4101e2ec29f040d8d0ccc07fd6d5a7dfe148ae74c5a0ffbed618264",
+      "bytes": 4759,
+      "sha256": "15ed7f62e36f05520c2f2b77a2eff50dba9737db7481ea2ea144f709605f8796",
       "mime": "application/json"
     },
     {
