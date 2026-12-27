@@ -46,9 +46,30 @@
     });
   }
 
+  const COUNTRIES = Object.freeze({
+    kz: Object.freeze({ code: "kz", flag: "🇰🇿", ru: "Казахстан", en: "Kazakhstan", kk: "Қазақстан" }),
+    kg: Object.freeze({ code: "kg", flag: "🇰🇬", ru: "Кыргызстан", en: "Kyrgyzstan", kk: "Қырғызстан" }),
+    uz: Object.freeze({ code: "uz", flag: "🇺🇿", ru: "Узбекистан", en: "Uzbekistan", kk: "Өзбекстан" }),
+    tj: Object.freeze({ code: "tj", flag: "🇹🇯", ru: "Таджикистан", en: "Tajikistan", kk: "Тәжікстан" }),
+    ru: Object.freeze({ code: "ru", flag: "🇷🇺", ru: "Россия", en: "Russia", kk: "Ресей" }),
+    ge: Object.freeze({ code: "ge", flag: "🇬🇪", ru: "Грузия", en: "Georgia", kk: "Грузия" }),
+    cn: Object.freeze({ code: "cn", flag: "🇨🇳", ru: "Китай", en: "China", kk: "Қытай" }),
+    np: Object.freeze({ code: "np", flag: "🇳🇵", ru: "Непал", en: "Nepal", kk: "Непал" }),
+  });
+
+  function countryCodeToFlag(code) {
+    const c = String(code || "").trim().toLowerCase();
+    if (!/^[a-z]{2}$/.test(c)) return "";
+    return String.fromCodePoint(
+      0x1f1e6 + (c.charCodeAt(0) - 97),
+      0x1f1e6 + (c.charCodeAt(1) - 97)
+    );
+  }
+
   const REGIONS = Object.freeze({
     "almaty-main": Object.freeze({
       id: "almaty-main",
+      country: "kz",
       status: "ready",
       bounds: Object.freeze({
         west: 76.5,
@@ -131,6 +152,7 @@
 
     "almaty-east": Object.freeze({
       id: "almaty-east",
+      country: "kz",
       status: "ready",
       bounds: Object.freeze({
         west: 77.6,
@@ -193,6 +215,7 @@
 
     "kolsay-kaindy": Object.freeze({
       id: "kolsay-kaindy",
+      country: "kz",
       status: "ready",
       bounds: Object.freeze({
         west: 78.1,
@@ -255,6 +278,7 @@
 
     "khan-tengri": Object.freeze({
       id: "khan-tengri",
+      country: Object.freeze(["kz", "kg"]),
       status: "ready",
       bounds: Object.freeze({
         west: 79.6,
@@ -337,6 +361,7 @@
 
     "jungar-main": Object.freeze({
       id: "jungar-main",
+      country: "kz",
       status: "ready",
       bounds: Object.freeze({
         west: 78.9,
@@ -499,6 +524,44 @@
     return Object.values(REGIONS);
   }
 
+  function getRegionCountries(regionOrId) {
+    const region = typeof regionOrId === "string" ? getRegion(regionOrId) : regionOrId;
+    const raw = region && region.country;
+    const arr = Array.isArray(raw) ? raw : typeof raw === "string" ? [raw] : [];
+    const out = [];
+    for (const item of arr) {
+      const code = String(item || "").trim().toLowerCase();
+      if (code && !out.includes(code)) out.push(code);
+    }
+    return out;
+  }
+
+  function listCountries() {
+    const seen = [];
+    for (const reg of listRegionObjects()) {
+      for (const code of getRegionCountries(reg)) {
+        if (!seen.includes(code)) seen.push(code);
+      }
+    }
+    return seen;
+  }
+
+  function getCountryMeta(code, lang) {
+    const c = String(code || "").trim().toLowerCase();
+    const l = lang === "en" || lang === "kk" ? lang : "ru";
+    const entry = Object.prototype.hasOwnProperty.call(COUNTRIES, c) ? COUNTRIES[c] : null;
+    if (entry) {
+      return { code: c, flag: entry.flag || countryCodeToFlag(c), label: entry[l] || entry.ru || entry.en || c.toUpperCase() };
+    }
+    let label = "";
+    try {
+      if (typeof Intl !== "undefined" && typeof Intl.DisplayNames === "function") {
+        label = new Intl.DisplayNames([l], { type: "region" }).of(c.toUpperCase()) || "";
+      }
+    } catch {}
+    return { code: c, flag: countryCodeToFlag(c), label: label || c.toUpperCase() };
+  }
+
   function getRegionMeta(regionOrId, lang) {
     const region = typeof regionOrId === "string" ? getRegion(regionOrId) : (regionOrId || getActiveRegion());
     const meta = region && region.meta ? region.meta : {};
@@ -509,6 +572,7 @@
   const api = Object.freeze({
     DEFAULT_REGION_ID,
     REGION_STORAGE_KEY,
+    COUNTRIES,
     REGIONS,
     getRegion,
     getActiveRegion,
@@ -517,6 +581,9 @@
     resolveInitialRegionId,
     saveActiveRegionId,
     getRegionMeta,
+    getRegionCountries,
+    getCountryMeta,
+    listCountries,
     listRegions,
     listRegionObjects,
   });

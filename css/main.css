@@ -1355,7 +1355,96 @@
   font-size:.875rem;
   line-height:1.45;
   color:var(--muted);
-  margin:4px 0 16px;
+  margin:4px 0 12px;
+}
+.regions-tabs {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  margin:0 0 14px;
+  padding:2px 1px 4px;
+}
+.regions-tabs::-webkit-scrollbar {
+  display:none;
+}
+.regions-tab {
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:34px;
+  padding:0 11px;
+  border-radius:100px;
+  border:1px solid #3c473e;
+  background:#1e2721;
+  color:#c2cdc1;
+  font-size:.8rem;
+  font-weight:560;
+  white-space:nowrap;
+  touch-action:manipulation;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.regions-tab:hover {
+  background:#28332b;
+  border-color:#617163;
+  color:var(--ink);
+}
+.regions-tab.is-active {
+  background:rgba(241,146,91,0.16);
+  border-color:rgba(241,146,91,0.72);
+  color:#ffd7b8;
+  font-weight:620;
+}
+.regions-tab-flag {
+  font-size:.95rem;
+  line-height:1;
+}
+.regions-tab-count {
+  display:inline-grid;
+  place-items:center;
+  min-width:18px;
+  height:18px;
+  padding:0 5px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.06);
+  color:#9ea9a1;
+  font:500 .7rem/1 var(--mono);
+}
+.regions-tab.is-active .regions-tab-count {
+  background:rgba(241,146,91,0.22);
+  color:#ffd7b8;
+}
+.regions-empty {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  padding:24px 16px;
+  border:1px dashed #39453c;
+  border-radius:11px;
+  background:#1c231f;
+  text-align:center;
+}
+.regions-empty p {
+  margin:0;
+  max-width:40ch;
+  font-size:.84rem;
+  line-height:1.45;
+  color:var(--muted);
+}
+@media (max-width:760px) {
+  .regions-tabs {
+    margin:0 -2px 12px;
+    padding:2px 2px 4px;
+  }
+  .regions-tab {
+    min-height:36px;
+    padding:0 12px;
+    font-size:.81rem;
+  }
 }
 .regions-list {
   display:grid;
@@ -4543,5 +4632,48 @@ body.closeup-active .stage {
   .detail-sticky-head,
   .route-view-head {
     padding-right: 46px;
+  }
+}
+
+/* ===== Suggest Edit / Photo Button (Place Card only) ===== */
+.detail-suggest-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 40px;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  border: 1px solid #39453c;
+  background: rgba(255, 255, 255, 0.025);
+  color: #bcc8bc;
+  font-size: 0.82rem;
+  font-weight: 540;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.detail-suggest-btn .icon {
+  width: 15px;
+  height: 15px;
+  color: var(--accent);
+  opacity: 0.9;
+}
+.detail-suggest-ext {
+  opacity: 0.65;
+  font-size: 0.82rem;
+}
+.detail-suggest-btn:hover,
+.detail-suggest-btn:focus-visible {
+  background: #232d26;
+  border-color: #5b6d5e;
+  color: var(--ink);
+}
+@media (max-width: 768px) and (min-height: 541px) {
+  .detail-suggest-btn {
+    min-height: 42px;
+    margin-bottom: 4px;
   }
 }
