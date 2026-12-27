@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=57";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=57";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=57";
+} from "./elevation-service.js?v=58";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=58";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=58";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
