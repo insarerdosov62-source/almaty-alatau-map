@@ -392,56 +392,103 @@ function loadRegionCatalogIndex(regionId) {
   return map;
 }
 
+function brandMarkSvg() {
+  return `<svg width="26" height="22" viewBox="0 0 46 38" fill="none" aria-hidden="true"><path d="m2.3 30.5 14.8-24L23.3 17l3.3-5.4 13 21.2H4.6" stroke="#f28d57" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="round"/><path d="m10.3 25.6 6.8-10.9 10.8 17.6m-7.4-12.2 2.8-3.1m4.6 15.3 4.1-6.6" stroke="#f28d57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+
 function baseStyles() {
   return `
-:root{--bg:#101514;--surface:#171f1d;--surface-2:#1e2926;--border:rgba(255,255,255,.1);--text:#eef2f0;--muted:#9fb0a9;--accent:#4ade80;--accent-ink:#072013}
+:root{
+  --bg:#151c19;
+  --surface:#1b241f;
+  --surface-2:#232e28;
+  --border:#344038;
+  --border-strong:#526358;
+  --ink:#f3f5ef;
+  --muted:#a6b5a9;
+  --accent:#f1925b;
+  --accent-hover:#ffb282;
+  --accent-ink:#1f1813;
+  --accent-soft:rgba(241,146,91,.13);
+  --accent-border:rgba(241,146,91,.42);
+  --ready:#6fd89a;
+}
 *{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+html,body{margin:0;padding:0;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 0%,#26322b 0%,#151c19 52%,#111714 100%);background-attachment:fixed;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100%}
 a{color:inherit}
-.wrap{max-width:860px;margin:0 auto;padding:20px 18px 56px}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:24px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em;font-size:15px}
-.brand-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px rgba(74,222,128,.55)}
-.crumbs{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(19,25,22,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.topbar-in{max-width:1040px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:680;letter-spacing:-.02em;font-size:15px;color:var(--ink);white-space:nowrap}
+.brand span{color:var(--muted);font-weight:500}
+.crumbs{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
 .crumbs a{color:var(--muted);text-decoration:none}
-.crumbs a:hover{color:var(--text)}
-.hero{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--border);background:var(--surface);margin-bottom:22px}
-.hero img{width:100%;height:340px;object-fit:cover;display:block}
-.hero-credit{position:absolute;right:10px;bottom:10px;background:rgba(16,21,20,.78);backdrop-filter:blur(6px);padding:4px 9px;border-radius:999px;font-size:11px;color:var(--muted)}
-.hero-credit a{color:var(--text);text-decoration:none}
-.pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(74,222,128,.12);color:var(--accent);border:1px solid rgba(74,222,128,.25);margin-bottom:10px}
-h1{margin:0 0 10px;font-size:clamp(26px,4.5vw,38px);line-height:1.15;letter-spacing:-.02em}
-.lead{font-size:16px;color:#d6e0dc;margin:0 0 22px;max-width:70ch}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}
-.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:15px;text-decoration:none;transition:transform .12s ease,opacity .12s ease}
-.btn-primary:hover{opacity:.92;transform:translateY(-1px)}
-.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border-radius:12px;background:var(--surface-2);color:var(--text);border:1px solid var(--border);font-weight:600;font-size:14px;text-decoration:none}
-.btn-secondary:hover{border-color:rgba(255,255,255,.25)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:0 0 28px}
-.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
-.stat-k{font-size:12px;color:var(--muted);margin-bottom:4px}
-.stat-v{font-size:17px;font-weight:700}
-section{margin:0 0 28px}
-h2{font-size:19px;margin:0 0 12px;letter-spacing:-.01em}
+.crumbs a:hover{color:var(--ink)}
+.top-cta{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface-2);color:var(--ink);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .14s ease,border-color .14s ease}
+.top-cta:hover{background:#2d3b34;border-color:var(--accent-border);color:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 60px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:620;letter-spacing:.03em;text-transform:uppercase;background:var(--accent-soft);color:#ffc59f;border:1px solid var(--accent-border);margin-bottom:12px}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+h1{margin:0 0 12px;font-size:clamp(28px,4.8vw,44px);line-height:1.1;letter-spacing:-.035em;font-weight:660}
+.lead{font-size:16px;color:#d6e0d7;margin:0 0 22px;max-width:68ch;line-height:1.6}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-weight:660;font-size:14.5px;text-decoration:none;border:1px solid var(--accent);transition:background .14s ease,border-color .14s ease}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:9px;background:var(--surface);color:var(--ink);border:1px solid var(--border-strong);font-weight:600;font-size:14px;text-decoration:none;transition:background .14s ease,border-color .14s ease}
+.btn-secondary:hover{background:var(--surface-2);border-color:#6d8073;color:#fff}
+.hero{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:var(--surface);margin:0 0 24px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.hero img{width:100%;height:380px;object-fit:cover;display:block}
+.hero-credit{position:absolute;right:10px;bottom:10px;background:rgba(15,21,18,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);padding:4px 10px;border-radius:999px;font-size:11.5px;color:var(--muted)}
+.hero-credit a{color:var(--ink);text-decoration:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 30px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.stat-k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+.stat-v{font-size:17px;font-weight:660;letter-spacing:-.01em}
+section{margin:0 0 34px}
+h2{font-size:20px;margin:0 0 14px;letter-spacing:-.02em;font-weight:650;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}
+.h2-sub{color:var(--muted);font-weight:460;font-size:14px}
+.region-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.reg-card{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border-radius:12px;border:1px solid var(--border);background:var(--surface);transition:border-color .14s ease,background .14s ease}
+.reg-card:hover{border-color:var(--border-strong);background:#202a24}
+.reg-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.reg-title{margin:0;font-size:16px;font-weight:650;line-height:1.25}
+.reg-title a{text-decoration:none}
+.reg-range{font-size:12.5px;color:var(--muted);margin-top:2px}
+.reg-badge{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid rgba(111,216,154,.38);background:rgba(111,216,154,.1);color:#9be8ba;white-space:nowrap}
+.reg-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ready)}
+.reg-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:#b8c6bb}
+.reg-actions{display:flex;gap:8px;margin-top:4px}
+.reg-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 11px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-2);color:var(--ink);font-size:12.5px;font-weight:600;text-decoration:none}
+.reg-btn:hover{background:#2d3a33;border-color:#6a7c70;color:#fff}
+.reg-btn.is-3d{flex:0 0 auto;background:var(--accent-soft);border-color:var(--accent-border);color:#ffd2b3}
+.reg-btn.is-3d:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .card-list{display:grid;gap:10px}
-.route-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.route-name{font-weight:600;font-size:15px}
+.route-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.route-name{font-weight:620;font-size:15px}
 .route-meta{font-size:13px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.place-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
-.place-card:hover{border-color:rgba(74,222,128,.45);transform:translateY(-2px)}
-.place-card img{width:100%;height:132px;object-fit:cover;display:block;background:var(--surface-2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:12px}
+.place-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:border-color .14s ease,background .14s ease}
+.place-card:hover{border-color:var(--accent-border);background:#202a24}
+.place-card img{width:100%;height:136px;object-fit:cover;display:block;background:var(--surface-2)}
+.place-card-ph{width:100%;height:88px;background:linear-gradient(145deg,#202c25,#161e1a);display:grid;place-items:center;border-bottom:1px solid var(--border)}
 .place-card-body{padding:12px 14px;display:flex;flex-direction:column;gap:4px}
-.place-card-title{font-weight:700;font-size:15px}
-.place-card-meta{font-size:12px;color:var(--muted)}
+.place-card-title{font-weight:640;font-size:14.5px;line-height:1.3}
+.place-card-meta{font-size:12.5px;color:var(--muted)}
 .near-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-.near-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;text-decoration:none;display:block}
-.near-card:hover{border-color:rgba(74,222,128,.45)}
-.near-title{font-weight:600;font-size:14px;margin-bottom:3px}
+.near-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;text-decoration:none;display:block;transition:border-color .14s ease,background .14s ease}
+.near-card:hover{border-color:var(--accent-border);background:#202a24}
+.near-title{font-weight:620;font-size:14px;margin-bottom:3px}
 .near-meta{font-size:12px;color:var(--muted)}
-footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:var(--muted)}
-@media (max-width:600px){.hero img{height:230px}.wrap{padding:16px 14px 44px}}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#c9d6cb;text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media (max-width:640px){
+  .topbar-in{padding:10px 14px;gap:8px}
+  .top-cta{min-height:32px;padding:0 11px;font-size:12.5px}
+  .wrap{padding:20px 14px 46px}
+  .hero img{height:230px}
+  .cta-row{flex-direction:column;align-items:stretch}
+  .btn-primary,.btn-secondary{width:100%}
+}
 `.trim();
 }
 
@@ -503,10 +550,16 @@ function renderPlacePage(place, nearby, regionsMap) {
 
   const jsonLd = safeJsonLd({ "@context": "https://schema.org", "@graph": [placeSchema, breadcrumbSchema] });
 
-  const mapParams = new URLSearchParams();
-  if (place.regionId !== "almaty-main") mapParams.set("region", place.regionId);
-  if (place.appId) mapParams.set("place", place.appId);
-  const mapHref = `../../?${mapParams.toString()}`;
+  const mapParams3d = new URLSearchParams();
+  if (place.regionId !== "almaty-main") mapParams3d.set("region", place.regionId);
+  if (place.appId) mapParams3d.set("place", place.appId);
+  mapParams3d.set("view", "3d");
+  const mapHref3d = `../../?${mapParams3d.toString()}`;
+  const mapParams2d = new URLSearchParams();
+  if (place.regionId !== "almaty-main") mapParams2d.set("region", place.regionId);
+  if (place.appId) mapParams2d.set("place", place.appId);
+  mapParams2d.set("view", "2d");
+  const mapHref2d = `../../?${mapParams2d.toString()}`;
 
   const routesHtml =
     place.tracks.length > 0 || (place.routes && place.routes.length > 0)
@@ -578,16 +631,18 @@ function renderPlacePage(place, nearby, regionsMap) {
   <style>${baseStyles()}</style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="../../"><span class="brand-dot" aria-hidden="true"></span>Alatau Atlas</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="../../?view=2d">${brandMarkSvg()}Alatau Atlas</a>
       <nav class="crumbs" aria-label="Навигация">
-        <a href="../../">3D-карта</a><span>/</span>
+        <a href="../../?view=2d">Карта мира</a><span>/</span>
         <a href="../">Каталог</a><span>/</span>
         <a href="../region/${escHtml(place.regionId)}/">${escHtml(regionTitle)}</a>
       </nav>
-    </header>
-
+      <a class="top-cta" href="../../?view=2d">Открыть карту мира</a>
+    </div>
+  </header>
+  <div class="wrap">
     <main>
       <article>
         <span class="pill">${escHtml(place.kind)} · ${escHtml(regionRange)}</span>
@@ -595,7 +650,8 @@ function renderPlacePage(place, nearby, regionsMap) {
         <p class="lead">${escHtml(descBase)}</p>
 
         <div class="cta-row">
-          <a class="btn-primary" href="${escHtml(mapHref)}">Открыть на 3D-карте →</a>
+          <a class="btn-primary" href="${escHtml(mapHref3d)}">Открыть в 3D →</a>
+          <a class="btn-secondary" href="${escHtml(mapHref2d)}">На 2D-карте</a>
           <a class="btn-secondary" href="../region/${escHtml(place.regionId)}/">Все места региона</a>
         </div>
 
@@ -633,8 +689,8 @@ function renderPlacePage(place, nearby, regionsMap) {
     </main>
 
     <footer>
-      <span>Alatau Atlas — оффлайн 3D-карта гор Казахстана</span>
-      <span><a href="../../">Открыть карту</a> · <a href="../">Весь каталог</a></span>
+      <span>Alatau Atlas — глобальная 2D-карта и офлайн 3D-картриджи гор</span>
+      <span><a href="../../?view=2d">Карта мира</a> · <a href="../">Весь каталог</a></span>
     </footer>
   </div>
 </body>
@@ -657,7 +713,8 @@ function renderRegionPage(region, regionPlaces) {
     desc,
     `Макс. высота ${region.maxElevation} м, офлайн 3D-карта в Alatau Atlas.`
   );
-  const mapHref = region.id === "almaty-main" ? "../../../" : `../../../?region=${encodeURIComponent(region.id)}`;
+  const mapHref = region.id === "almaty-main" ? "../../../?view=3d" : `../../../?region=${encodeURIComponent(region.id)}&view=3d`;
+  const mapHref2d = region.id === "almaty-main" ? "../../../?view=2d" : `../../../?region=${encodeURIComponent(region.id)}&view=2d`;
   const jsonLd = safeJsonLd({
     "@context": "https://schema.org",
     "@graph": [
@@ -711,16 +768,18 @@ function renderRegionPage(region, regionPlaces) {
   <style>${baseStyles()}</style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="../../../"><span class="brand-dot" aria-hidden="true"></span>Alatau Atlas</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="../../../?view=2d">${brandMarkSvg()}Alatau Atlas</a>
       <nav class="crumbs" aria-label="Навигация">
-        <a href="../../../">3D-карта</a><span>/</span>
+        <a href="../../../?view=2d">Карта мира</a><span>/</span>
         <a href="../../">Каталог</a><span>/</span>
         <span>${escHtml(title)}</span>
       </nav>
-    </header>
-
+      <a class="top-cta" href="../../../?view=2d">Карта мира</a>
+    </div>
+  </header>
+  <div class="wrap">
     <main>
       <span class="pill">${escHtml(range)}</span>
       <h1>${escHtml(title)}</h1>
@@ -728,6 +787,7 @@ function renderRegionPage(region, regionPlaces) {
 
       <div class="cta-row">
         <a class="btn-primary" href="${escHtml(mapHref)}">Открыть регион в 3D →</a>
+        <a class="btn-secondary" href="${escHtml(mapHref2d)}">На 2D-карте</a>
         <a class="btn-secondary" href="../../">Все регионы</a>
       </div>
 
@@ -742,7 +802,11 @@ function renderRegionPage(region, regionPlaces) {
         <div class="grid">
           ${regionPlaces
             .map(
-              (p) => `<a class="place-card" href="../../${escHtml(p.slug)}/">${p.photo ? `\n            <img src="../../../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
+              (p) => `<a class="place-card" href="../../${escHtml(p.slug)}/">${
+                p.photo
+                  ? `\n            <img src="../../../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>`
+                  : `\n            <div class="place-card-ph">${brandMarkSvg()}</div>`
+              }
             <div class="place-card-body">
               <div class="place-card-title">${escHtml(p.titleExtra || p.name)}</div>
               <div class="place-card-meta">${escHtml(p.kind)}${p.alt ? ` · ${p.alt} м` : ""}</div>
@@ -755,8 +819,8 @@ function renderRegionPage(region, regionPlaces) {
     </main>
 
     <footer>
-      <span>Alatau Atlas — оффлайн 3D-карта гор Казахстана</span>
-      <span><a href="../../../">Открыть 3D-карту</a></span>
+      <span>Alatau Atlas — глобальная 2D-карта и офлайн 3D-картриджи гор</span>
+      <span><a href="../../../?view=2d">Карта мира</a> · <a href="../../">Весь каталог</a></span>
     </footer>
   </div>
 </body>
@@ -766,15 +830,15 @@ function renderRegionPage(region, regionPlaces) {
 
 function renderCatalogIndex(regions, allPlaces) {
   const url = `${SITE_URL}/places/`;
-  const pageTitle = "Горы Алматы и Казахстана — каталог мест | Alatau Atlas";
+  const pageTitle = "Каталог вершин, озёр и перевалов | Alatau Atlas";
   const desc =
-    "Популярные вершины, озёра и перевалы Заилийского Алатау, Кольсая, Каинды, Джунгарского Алатау и Хан-Тенгри: высоты, координаты, маршруты и 3D-карта.";
+    "Исследуйте вершины, озёра и перевалы на глобальной 2D-карте с тропами и в детальных 3D-картриджах регионов: высоты, координаты и маршруты.";
   const jsonLd = safeJsonLd({
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "CollectionPage",
-        name: "Каталог вершин, озёр и перевалов Алматы и Казахстана",
+        name: "Каталог вершин, озёр и перевалов — Alatau Atlas",
         description: desc,
         url,
         mainEntity: {
@@ -790,23 +854,53 @@ function renderCatalogIndex(regions, allPlaces) {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "3D-карта", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 1, name: "Карта мира", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Каталог мест", item: url },
         ],
       },
     ],
   });
 
+  const regionCards = regions
+    .map((r) => {
+      const count = allPlaces.filter((p) => p.regionId === r.id).length;
+      const href3d = r.id === "almaty-main" ? "../?view=3d" : `../?region=${encodeURIComponent(r.id)}&view=3d`;
+      return `<article class="reg-card">
+        <div class="reg-head">
+          <div>
+            <h3 class="reg-title"><a href="./region/${escHtml(r.id)}/">${escHtml(r.meta.ru.title)}</a></h3>
+            <div class="reg-range">${escHtml(r.meta.ru.range)}</div>
+          </div>
+          <span class="reg-badge">Готов</span>
+        </div>
+        <div class="reg-meta">
+          <span>до ${r.maxElevation} м</span>
+          <span>${r.areaKm2} км²</span>
+          <span>~${r.estimatedOfflineMb} МБ</span>
+          <span>${count} мест</span>
+        </div>
+        <div class="reg-actions">
+          <a class="reg-btn" href="./region/${escHtml(r.id)}/">Страница региона</a>
+          <a class="reg-btn is-3d" href="${escHtml(href3d)}">В 3D</a>
+        </div>
+      </article>`;
+    })
+    .join("\n      ");
+
   const sections = regions
     .map((region) => {
       const list = allPlaces.filter((p) => p.regionId === region.id);
       if (!list.length) return "";
       return `<section>
-      <h2><a href="./region/${escHtml(region.id)}/" style="text-decoration:none">${escHtml(region.meta.ru.title)}</a> <span style="color:var(--muted);font-weight:400;font-size:15px">· ${escHtml(region.meta.ru.range)}</span></h2>
+      <h2><a href="./region/${escHtml(region.id)}/" style="text-decoration:none">${escHtml(region.meta.ru.title)}</a> <span class="h2-sub">· ${escHtml(region.meta.ru.range)}</span></h2>
       <div class="grid">
         ${list
           .map(
-            (p) => `<a class="place-card" href="./${escHtml(p.slug)}/">${p.photo ? `\n          <img src="../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>` : ""}
+            (p) => `<a class="place-card" href="./${escHtml(p.slug)}/">${
+              p.photo
+                ? `\n          <img src="../assets/peaks/${escHtml(p.photoThumb || p.photo)}" alt="${escHtml(p.name)}" loading="lazy"/>`
+                : `\n          <div class="place-card-ph">${brandMarkSvg()}</div>`
+            }
           <div class="place-card-body">
             <div class="place-card-title">${escHtml(p.titleExtra || p.name)}</div>
             <div class="place-card-meta">${escHtml(p.kind)}${p.alt ? ` · ${p.alt} м` : ""}</div>
@@ -828,7 +922,7 @@ function renderCatalogIndex(regions, allPlaces) {
   <meta name="description" content="${escHtml(desc)}"/>
   <link rel="canonical" href="${escHtml(url)}"/>
   <link rel="icon" href="../icon-192.png" type="image/png"/>
-  <meta name="theme-color" content="#141918"/>
+  <meta name="theme-color" content="#151c19"/>
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="Alatau Atlas"/>
   <meta property="og:title" content="${escHtml(pageTitle)}"/>
@@ -843,27 +937,36 @@ function renderCatalogIndex(regions, allPlaces) {
   <style>${baseStyles()}</style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span>Alatau Atlas</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="../?view=2d">${brandMarkSvg()}Alatau Atlas</a>
       <nav class="crumbs" aria-label="Навигация">
-        <a href="../">3D-карта</a><span>/</span><span>Каталог мест</span>
+        <a href="../?view=2d">Карта мира</a><span>/</span><span>Каталог</span>
       </nav>
-    </header>
-
+      <a class="top-cta" href="../?view=2d">Открыть карту мира</a>
+    </div>
+  </header>
+  <div class="wrap">
     <main>
-      <span class="pill">5 горных регионов · ${allPlaces.length} объектов</span>
-      <h1>Горы Алматы и Казахстана в 3D</h1>
+      <span class="pill">${regions.length} регионов · ${allPlaces.length} объектов</span>
+      <h1>Каталог вершин, озёр и перевалов</h1>
       <p class="lead">${escHtml(desc)}</p>
       <div class="cta-row">
-        <a class="btn-primary" href="../">Открыть интерактивную 3D-карту →</a>
+        <a class="btn-primary" href="../?view=2d">Открыть карту мира →</a>
+        <a class="btn-secondary" href="#regions">3D-регионы (${regions.length})</a>
       </div>
+      <section id="regions">
+        <h2>3D-регионы <span class="h2-sub">· ${regions.length} готовых картриджей</span></h2>
+        <div class="region-grid">
+          ${regionCards}
+        </div>
+      </section>
       ${sections}
     </main>
 
     <footer>
-      <span>Alatau Atlas — оффлайн 3D-карта гор Казахстана</span>
-      <span><a href="../">На главную</a></span>
+      <span>Alatau Atlas — глобальная 2D-карта и офлайн 3D-картриджи гор</span>
+      <span><a href="../?view=2d">Карта мира</a></span>
     </footer>
   </div>
 </body>

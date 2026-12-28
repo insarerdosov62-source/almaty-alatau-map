@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const BUILD = "76";
+  const BUILD = "81";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
   const MARKERS_URL = "./data/world/markers.geojson?v=" + BUILD;
@@ -121,6 +121,63 @@
       return;
     }
     protocolInstance.tiles.delete(urlFilter);
+  }
+
+  function makeResilientPmtilesSource(url) {
+    let fullBufPromise = null;
+    let fullEtag;
+    const cleanEtag = (resp) => {
+      const e = resp && resp.headers ? resp.headers.get("Etag") : null;
+      return e && !e.startsWith("W/") ? e : undefined;
+    };
+    return {
+      getKey() { return url; },
+      async getBytes(offset, length, signal, etag) {
+        if (fullBufPromise) {
+          const buf = await fullBufPromise;
+          return { data: buf.slice(offset, offset + length), etag: fullEtag };
+        }
+        const headers = { range: "bytes=" + offset + "-" + (offset + length - 1) };
+        let resp = await fetch(url, { signal, headers });
+        if (offset === 0 && resp.status === 416) {
+          const cr = resp.headers.get("Content-Range") || "";
+          if (!cr.startsWith("bytes */")) throw new Error("Missing content-length on 416 response");
+          const actualLen = Number(cr.slice(8));
+          resp = await fetch(url, { signal, cache: "reload", headers: { range: "bytes=0-" + (actualLen - 1) } });
+        }
+        const newEtag = cleanEtag(resp);
+        if (resp.status === 416 || (etag && newEtag && newEtag !== etag)) {
+          throw new Error("ETag mismatch for " + url);
+        }
+        if (resp.status >= 300) throw new Error("Bad response code: " + resp.status);
+        const cl = resp.headers.get("Content-Length");
+        if (resp.status === 200 && (!cl || Number(cl) > length)) {
+          fullEtag = newEtag;
+          const p = resp.arrayBuffer().catch((err) => {
+            if (fullBufPromise === p) fullBufPromise = null;
+            throw err;
+          });
+          fullBufPromise = p;
+          const buf = await p;
+          return { data: buf.slice(offset, offset + length), etag: fullEtag };
+        }
+        const data = await resp.arrayBuffer();
+        return {
+          data,
+          etag: newEtag,
+          cacheControl: resp.headers.get("Cache-Control") || undefined,
+          expires: resp.headers.get("Expires") || undefined
+        };
+      }
+    };
+  }
+
+  function registerResilientSource(url) {
+    if (!url || !protocolInstance || !window.pmtiles || typeof window.pmtiles.PMTiles !== "function") return;
+    if (protocolInstance.tiles && protocolInstance.tiles.has(url)) return;
+    try {
+      protocolInstance.add(new window.pmtiles.PMTiles(makeResilientPmtilesSource(url)));
+    } catch {}
   }
 
   function ensureProtocol() {
@@ -1126,6 +1183,7 @@
       }
     ];
     try {
+      registerResilientSource(pmtilesUrl);
       if (!m.getSource(sourceId)) {
         m.addSource(sourceId, {
           type: "vector",
@@ -1278,6 +1336,19 @@
 
     loadStyleAndMarkers().then((style) => {
       if (seq !== mountSeq || map || !containerEl || containerEl.hidden) return;
+      if (style && style.sources && typeof style.sources === "object") {
+        for (const src of Object.values(style.sources)) {
+          if (src && typeof src.url === "string" && src.url.startsWith("pmtiles://")) {
+            registerResilientSource(src.url.slice("pmtiles://".length));
+          }
+        }
+      }
+      const expr = langField(currentLang);
+      for (const layer of (style && Array.isArray(style.layers) ? style.layers : [])) {
+        if (layer && layer.type === "symbol" && (layer.id === RANGE_LABEL_ID || layer.id === CITY_LABEL_ID || layer.id === REGION_LABEL_ID)) {
+          layer.layout = Object.assign({}, layer.layout, { "text-field": expr });
+        }
+      }
       const initialView = { ...lastView };
       const m = new window.maplibregl.Map({
         container: containerEl,
@@ -1320,6 +1391,11 @@
         if (srcId === "world-base" && !worldBaseRetried) {
           worldBaseRetried = true;
           resetPmtilesCache();
+          try {
+            const srcObj = m.getSource && m.getSource("world-base");
+            const srcUrl = srcObj && typeof srcObj.url === "string" && srcObj.url.startsWith("pmtiles://") ? srcObj.url.slice("pmtiles://".length) : null;
+            if (srcUrl) registerResilientSource(srcUrl);
+          } catch {}
           setTimeout(() => {
             if (map !== m) return;
             try {
