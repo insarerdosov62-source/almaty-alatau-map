@@ -1,8 +1,8 @@
 {
   "schema": "alatau-world-pack/1",
   "build": "81",
-  "generated": "2026-12-28T08:03:34.451Z",
-  "totalBytes": 2453523,
+  "generated": "2026-12-28T19:23:03.848Z",
+  "totalBytes": 2454050,
   "files": [
     {
       "path": "data/world/glyphs/Atlas Sans Medium/0-255.pbf",
@@ -66,8 +66,8 @@
     },
     {
       "path": "data/world/markers.geojson",
-      "bytes": 17564,
-      "sha256": "52841dde9381366ee7cec7cee2cf0596f9ae477510ce7e4bab69a9da0ef6fe7c",
+      "bytes": 18091,
+      "sha256": "b1b90a46904eb8076f8712112b214d5f840e4e7830d5791eca79bc18f7397c2b",
       "mime": "application/geo+json"
     },
     {

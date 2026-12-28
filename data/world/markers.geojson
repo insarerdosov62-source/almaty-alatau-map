@@ -142,6 +142,29 @@
     {
       "type": "Feature",
       "properties": {
+        "id": "region:lenin-peak",
+        "kind": "region",
+        "regionId": "lenin-peak",
+        "status": "ready",
+        "countries": "kg",
+        "name_ru": "Пик Ленина",
+        "name_en": "Lenin Peak",
+        "name_kk": "Ленин шыңы",
+        "area_km2": 6820,
+        "offline_mb": 18,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.925,
+          39.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "id": "city:almaty",
         "kind": "city",
         "name_ru": "Алматы",
