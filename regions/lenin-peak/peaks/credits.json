@@ -1,0 +1,444 @@
+{
+  "osm:node/349008747": {
+    "title": "Пик Ленина (Абу Али ибн Сины)",
+    "title_en": "Lenin Peak (Ibn Sina Peak)",
+    "title_kk": "Ленин шыңы (Ибн Сина шыңы)",
+    "aliases": [
+      "Пик Ленина",
+      "Ленина",
+      "Ибн Сины",
+      "Авиценны",
+      "Lenin Peak",
+      "Ibn Sina Peak",
+      "Avicenna Peak"
+    ],
+    "eleM": 7134,
+    "eleSource": "Wikipedia / ФАР (7 134 м; на модели Copernicus DEM 7 125 м)",
+    "artist": "Nihongarden",
+    "alt": "Северная стена пика Ленина со стороны Сары-Могола",
+    "alt_en": "North face of Lenin Peak viewed from Sary-Mogol",
+    "alt_kk": "Сары-Могол жағынан көрінетін Ленин шыңының солтүстік қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenin_peak_from_Sary-mogol.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenin_peak_from_Sary-mogol.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Высшая точка Заалайского хребта (7 134 м) на границе Кыргызстана и Таджикистана. Один из самых доступных семитысячников мира и одна из пяти вершин программы «Снежный барс». Главный подход с севера проходит из Алайской долины через Сары-Могол, Тулпар-Кёль, БЛ Ачик-Таш и перевал Путешественников.",
+      "en": "Highest summit of the Trans-Alay Range (7,134 m) on the Kyrgyzstan–Tajikistan border. One of the world's most accessible 7,000-meter peaks and one of the five Snow Leopard Award summits. The standard northern approach starts from the Alay Valley via Sary-Mogol, Tulpar-Kol, Achik-Tash Base Camp, and Traveler's Pass.",
+      "kk": "Қырғызстан мен Тәжікстан шекарасындағы Алай арты жотасының ең биік шыңы (7 134 м). Әлемдегі ең қолжетімді жетімыңдықтардың бірі және «Қар барысы» бағдарламасының бес шыңының қатарында. Солтүстіктен негізгі жол Алай аңғары, Сары-Могол, Тұлпар-Көл, Ашық-Таш базалық лагері және Саяхатшылар асуы арқылы өтеді."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классический маршрут с севера через пик Раздельная",
+        "name_en": "Classic north route via Razdelnaya Peak",
+        "name_kk": "Раздельная шыңы арқылы солтүстік классикалық маршрут",
+        "detail": "Самый популярный путь восхождения: БЛ (3 600 м) → Лагерь 1 (4 400 м) → Лагерь 2 (5 300 м) → Лагерь 3 на Раздельной (6 100 м) → западный гребень и вершина.",
+        "detail_en": "Most popular ascent line: BC (3,600 m) → Camp 1 (4,400 m) → Camp 2 (5,300 m) → Camp 3 on Razdelnaya (6,100 m) → west ridge to the summit.",
+        "detail_kk": "Ең танымал бағыт: БЛ (3 600 м) → 1-лагерь (4 400 м) → 2-лагерь (5 300 м) → Раздельнаядағы 3-лагерь (6 100 м) → батыс жота арқылы шыңға.",
+        "source": "https://en.wikipedia.org/wiki/Lenin_Peak",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5А",
+        "name": "Маршрут Аркина (северный гребень)",
+        "name_en": "Arkin route (north ridge / face)",
+        "name_kk": "Аркин маршруты (солтүстік жота)",
+        "detail": "Альтернативный прямой путь со стороны ледника Ленина; требует высокой лавинной осторожности.",
+        "detail_en": "Alternative more direct line from Lenin Glacier requiring careful avalanche assessment.",
+        "detail_kk": "Ленин мұздығы жағынан тікелей балама бағыт; қар көшкіні қаупін мұқият бағалауды талап етеді.",
+        "source": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Восточный гребень с ледника Ленина",
+        "name_en": "East ridge from Lenin Glacier",
+        "name_kk": "Ленин мұздығынан шығыс жота",
+        "detail": "Длинный высотный траверс восточного гребня с серьёзной экспозицией и перепадом высот.",
+        "detail_en": "Long high-altitude ridge traverse with sustained exposure.",
+        "detail_kk": "Ұзақ әрі күрделі биік таулы шығыс жота траверсі.",
+        "source": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "6А",
+        "name": "Стенные маршруты по северной стене и контрфорсам",
+        "name_en": "North face and buttress big-wall routes",
+        "name_kk": "Солтүстік қабырға мен контрфорс маршруттары",
+        "detail": "Экстремальные ледово-скальные маршруты высшей категории сложности (в т.ч. маршрут Боровикова / Липкина).",
+        "detail_en": "Extreme ice-and-rock big-wall lines including classic Soviet-era direct ascents.",
+        "detail_kk": "Ең жоғары күрделілік санатындағы мұз-жартасты қабырға маршруттары.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/1049248544": {
+    "title": "Пик Раздельная",
+    "title_en": "Razdelnaya Peak",
+    "title_kk": "Раздельная шыңы",
+    "aliases": [
+      "Раздельная",
+      "Пик Раздельная",
+      "Razdelnaya",
+      "Razdelnaya Peak"
+    ],
+    "eleM": 6148,
+    "eleSource": "Wikipedia / ФАР (6 148 м)",
+    "artist": "Nihongarden",
+    "alt": "Массив пика Ленина и гребень Раздельной",
+    "alt_en": "Lenin Peak massif and Razdelnaya ridge",
+    "alt_kk": "Ленин шыңы массиві мен Раздельная жотасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenin_Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenin_Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Узловая вершина (6 148 м) на западном плече пика Ленина. На её плоском снежном куполе традиционно устанавливают Лагерь 3 (около 6 100 м) для акклиматизации и старта на штурм семитысячника. Популярна и как самостоятельный шеститысячник.",
+      "en": "Prominent satellite summit (6,148 m) on the west shoulder of Lenin Peak. Its broad snow dome hosts Camp 3 (~6,100 m) for acclimatization and summit pushes on Lenin Peak, and is also climbed as a standalone 6,000-meter objective.",
+      "kk": "Ленин шыңының батыс иығындағы негізгі шың (6 148 м). Оның жазық қарлы күмбезінде дәстүрлі түрде 3-лагерь (шамамен 6 100 м) орналасады. Жеке алтымыңдық шың ретінде де танымал."
+    },
+    "climbs": [
+      {
+        "grade": "4А",
+        "name": "Классический подъём через сковороду и Лагерь 2",
+        "name_en": "Standard ascent via the Frying Pan and Camp 2",
+        "name_kk": "2-лагерь арқылы классикалық көтерілу",
+        "detail": "Снежно-ледовый маршрут по северному склону с выходом к Лагерю 3 на плато 6 100 м.",
+        "detail_en": "Snow-and-ice ascent up the north slope to Camp 3 at the 6,100 m plateau.",
+        "detail_kk": "Солтүстік беткей арқылы 6 100 м үстіртіндегі 3-лагерьге шығатын қар-мұз маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Lenin_Peak"
+      }
+    ]
+  },
+  "osm:way/235890498": {
+    "title": "Озеро Тулпар-Кёль",
+    "title_en": "Tulpar-Kol Lake",
+    "title_kk": "Тұлпар-Көл көлі",
+    "aliases": [
+      "Тулпар-Кёль",
+      "Тулпар-Көл",
+      "Тулпаркуль",
+      "Tulpar-Kol",
+      "Tulpar-Köl"
+    ],
+    "eleM": 3500,
+    "artist": "Kondephy",
+    "alt": "Юрточный лагерь на берегу озера Тулпар-Кёль с видом на пик Ленина",
+    "alt_en": "Yurt camp beside Tulpar-Kol Lake facing Lenin Peak",
+    "alt_kk": "Ленин шыңына қарайтын Тұлпар-Көл жағасындағы киіз үй лагері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp_next_to_Tulpar_Kol_Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Camp_next_to_Tulpar_Kol_Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Живописная система высокогорных озёр на высоте около 3 500 м в урочище Ачик-Таш, прямо напротив северной стены пика Ленина. Главный центр юрточных лагерей для треккинга и акклиматизации в Алайской долине.",
+      "en": "Scenic cluster of alpine lakes at ~3,500 m in the Achik-Tash area, directly facing the north wall of Lenin Peak. Main hub of yurt camps for trekking and acclimatization in the Alay Valley.",
+      "kk": "Алай аңғарында, Ленин шыңының солтүстік қабырғасына тікелей қарама-қарсы 3 500 м биіктіктегі биік таулы көлдер жүйесі. Треккинг пен акклиматизацияға арналған киіз үй лагерьлерінің басты орталығы."
+    }
+  },
+  "osm:node/349008762": {
+    "title": "Пик Дзержинского",
+    "title_en": "Dzerzhinsky Peak",
+    "title_kk": "Дзержинский шыңы",
+    "aliases": [
+      "Пик Дзержинского",
+      "Дзержинского",
+      "Dzerzhinsky Peak"
+    ],
+    "eleM": 6717,
+    "eleSource": "Wikipedia (6 717 м)",
+    "artist": "Thermokarst",
+    "alt": "Панорама Заалайского хребта со стороны Алайской долины",
+    "alt_en": "Panorama of the Trans-Alay Range from the Alay Valley",
+    "alt_kk": "Алай аңғарынан көрінетін Алай арты жотасының панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alai_Valley_1.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Alai_Valley_1.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Trans-Alay_Range",
+    "summary": {
+      "ru": "Мощный шеститысячник Заалайского хребта (6 717 м) примерно в 8 км к западу от пика Ленина. На его склонах берут начало крупные ледники Дзержинского и Большая Саукдара.",
+      "en": "Massive 6,717 m peak in the Trans-Alay Range about 8 km west of Lenin Peak, feeding the Dzerzhinsky and Big Saukdara glaciers.",
+      "kk": "Ленин шыңынан батысқа қарай шамамен 8 км жердегі Алай арты жотасының қуатты алтымыңдық шыңы (6 717 м). Баурайынан Дзержинский және Үлкен Сауқдара мұздықтары басталады."
+    },
+    "climbs": [
+      {
+        "grade": "4Б–5А",
+        "name": "Восточный и северный гребни",
+        "name_en": "East and north ridges",
+        "name_kk": "Шығыс және солтүстік жоталар",
+        "detail": "Серьёзные высотные снежно-ледовые маршруты в малопосещаемой части массива.",
+        "detail_en": "Serious high-altitude snow-and-ice routes in a quieter sector of the massif.",
+        "detail_kk": "Массивтің аз барылатын бөлігіндегі күрделі биік таулы қар-мұз маршруттары.",
+        "source": "https://en.wikipedia.org/wiki/Trans-Alay_Range"
+      }
+    ]
+  },
+  "osm:node/2439724999": {
+    "title": "Октябрьский пик",
+    "title_en": "Oktyabrsky Peak",
+    "title_kk": "Октябрь шыңы",
+    "aliases": [
+      "Октябрьский пик",
+      "Октябрьский",
+      "Oktyabrsky Peak"
+    ],
+    "eleM": 6780,
+    "eleSource": "Wikipedia (6 780 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Trans-Alay_Range",
+    "summary": {
+      "ru": "Одна из высочайших вершин Заалайского хребта (6 780 м), расположенная к юго-востоку от пика Ленина над одноимённым ледником Октябрьским.",
+      "en": "One of the highest summits of the Trans-Alay Range (6,780 m), rising southeast of Lenin Peak above the Oktyabrsky Glacier.",
+      "kk": "Ленин шыңынан оңтүстік-шығысқа қарай Октябрь мұздығының үстінде орналасқан Алай арты жотасының ең биік шыңдарының бірі (6 780 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5А–5Б",
+        "name": "Снежно-ледовые маршруты с ледника Октябрьский",
+        "name_en": "Snow-and-ice routes from Oktyabrsky Glacier",
+        "name_kk": "Октябрь мұздығынан қар-мұз маршруттары",
+        "detail": "Автономные экспедиционные восхождения в труднодоступном восточном секторе массива.",
+        "detail_en": "Remote expedition ascents in the eastern sector of the massif.",
+        "detail_kk": "Массивтің жетуі қиын шығыс бөлігіндегі автономды экспедициялық өрлеулер.",
+        "source": "https://en.wikipedia.org/wiki/Trans-Alay_Range"
+      }
+    ]
+  },
+  "osm:node/3802006428": {
+    "title": "Пик Маршала Жукова",
+    "title_en": "Marshal Zhukov Peak",
+    "title_kk": "Маршал Жуков шыңы",
+    "aliases": [
+      "Маршала Жукова",
+      "Жукова",
+      "Marshal Zhukov Peak"
+    ],
+    "eleM": 6842,
+    "eleSource": "Открытые топографические карты / ФАР",
+    "refUrl": "https://en.wikipedia.org/wiki/Trans-Alay_Range",
+    "summary": {
+      "ru": "Высокий шеститысячник (~6 842 м; 6 786 м по модели Copernicus DEM) в восточном отроге массива пика Ленина между вершинами Ленина и Октябрьским.",
+      "en": "Towering peak (~6,842 m; 6,786 m on Copernicus DEM) on the eastern ridge of the Lenin Peak massif, between Lenin Peak and Oktyabrsky.",
+      "kk": "Ленин шыңы мен Октябрь шыңының арасында орналасқан биік алтымыңдық (~6 842 м)."
+    }
+  },
+  "osm:node/5607882246": {
+    "title": "Пик Кызылагын",
+    "title_en": "Kyzylagyn Peak",
+    "title_kk": "Қызылағын шыңы",
+    "aliases": [
+      "Кызылагын",
+      "Kyzylagyn",
+      "Kyzyl-Agyn"
+    ],
+    "eleM": 6683,
+    "eleSource": "Открытые топографические карты (6 654–6 683 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Trans-Alay_Range",
+    "summary": {
+      "ru": "Крупный массив восточного сектора Заалайского хребта (6 683 м) над ледником Корженевского.",
+      "en": "Major massif of the eastern Trans-Alay Range (6,683 m) overlooking the Korzhenevsky Glacier.",
+      "kk": "Корженевский мұздығының үстіндегі Алай арты жотасының шығыс бөлігіндегі ірі массив (6 683 м)."
+    }
+  },
+  "osm:node/4172272190": {
+    "title": "Пик Юхина",
+    "title_en": "Yukhin Peak",
+    "title_kk": "Юхин шыңы",
+    "aliases": [
+      "Юхина",
+      "Пик Юхина",
+      "Yukhin Peak"
+    ],
+    "eleM": 5130,
+    "eleSource": "Открытые гиды / ФАР (5 130 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Популярный несложный пятитысячник (5 130 м) к северу от Лагеря 1. Используется практически всеми экспедициями как классический выход для акклиматизации перед штурмом пика Ленина.",
+      "en": "Popular non-technical 5,130 m peak just north of Camp 1, widely used by expeditions for acclimatization before attempting Lenin Peak.",
+      "kk": "1-лагерьден солтүстікке қарай орналасқан танымал бесмыңдық (5 130 м). Ленин шыңына шығар алдында акклиматизация үшін кеңінен қолданылады."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Тропа с Лагеря 1 по западному гребню",
+        "name_en": "Trail from Camp 1 via west ridge",
+        "name_kk": "1-лагерьден батыс жота арқылы соқпақ",
+        "detail": "Набор около 730 м от Лагеря 1 по осыпному гребню; панорама северной стены пика Ленина.",
+        "detail_en": "Roughly 730 m elevation gain from Camp 1 up a scree ridge with panoramic views of Lenin Peak's north face.",
+        "detail_kk": "1-лагерьден қорымды жота арқылы шамамен 730 м биіктікке көтерілу; Ленин шыңына панорама.",
+        "source": "https://en.wikipedia.org/wiki/Lenin_Peak"
+      }
+    ]
+  },
+  "osm:node/2439784982": {
+    "title": "Пик Эстония",
+    "title_en": "Estonia Peak",
+    "title_kk": "Эстония шыңы",
+    "aliases": [
+      "Пик Эстония",
+      "Эстония",
+      "Estonia Peak"
+    ],
+    "eleM": 6211,
+    "eleSource": "Wikipedia / открытые карты (6 206–6 211 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Шеститысячник (6 211 м) в гребне к западу от пика Ленина и Раздельной. Впервые покорён эстонской экспедицией в 1960 году.",
+      "en": "6,211 m peak along the ridge west of Lenin Peak and Razdelnaya, first climbed by an Estonian expedition in 1960.",
+      "kk": "Ленин шыңы мен Раздельнаядан батысқа қарай орналасқан алтымыңдық (6 211 м). Алғаш рет 1960 жылы эстон экспедициясы бағындырған."
+    }
+  },
+  "osm:node/1049249156": {
+    "title": "Перевал Путешественников",
+    "title_en": "Traveler's Pass",
+    "title_kk": "Саяхатшылар асуы",
+    "aliases": [
+      "Перевал Путешественников",
+      "Путешественников",
+      "Traveler's Pass",
+      "Traveller's Pass"
+    ],
+    "eleM": 4150,
+    "eleSource": "Открытые треккинговые гиды (4 125–4 150 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Ключевой треккинговый перевал (4 150 м) между ущельем Ачик-Таш и мореной ледника Ленина. Популярный однодневный маршрут от базового лагеря и обязательный участок пути в Лагерь 1.",
+      "en": "Key trekking pass (4,150 m) linking the Achik-Tash valley with the Lenin Glacier moraine. Popular day hike from Base Camp and the standard trail to Camp 1.",
+      "kk": "Ашық-Таш аңғары мен Ленин мұздығының моренасын байланыстыратын негізгі треккинг асуы (4 150 м). Базалық лагерьден 1-лагерьге баратын негізгі жол."
+    },
+    "climbs": [
+      {
+        "grade": "н/к–1А",
+        "name": "Конная/пешая тропа от БЛ Ачик-Таш",
+        "name_en": "Hiking and horse trail from Achik-Tash BC",
+        "name_kk": "Ашық-Таш БЛ-нен жаяу/ат соқпағы",
+        "detail": "Набитая серпантинная тропа через Луковую поляну (~4–6 часов туда-обратно от БЛ).",
+        "detail_en": "Well-worn switchback trail via Onion Meadow (~4–6 hours round trip from Base Camp).",
+        "detail_kk": "Пияз алаңы арқылы жақсы салынған серпантин соқпақ (базалық лагерьден барып-қайту ~4–6 сағат).",
+        "source": "https://en.wikipedia.org/wiki/Lenin_Peak"
+      }
+    ]
+  },
+  "osm:node/249146079": {
+    "title": "Перевал Кызыл-Арт",
+    "title_en": "Kyzyl-Art Pass",
+    "title_kk": "Қызыл-Арт асуы",
+    "aliases": [
+      "Кызыл-Арт",
+      "Kyzyl-Art",
+      "Kyzylart Pass"
+    ],
+    "eleM": 4284,
+    "eleSource": "Wikipedia (4 280–4 284 м)",
+    "artist": "Al-Musafir",
+    "alt": "Высокогорный пограничный перевал Кызыл-Арт на Памирском тракте",
+    "alt_en": "High-altitude Kyzyl-Art border pass on the Pamir Highway",
+    "alt_kk": "Памир трактісіндегі биік таулы Қызыл-Арт шекара асуы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WillkommenInGornoBadachschan.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:WillkommenInGornoBadachschan.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Kyzylart_Pass",
+    "summary": {
+      "ru": "Высокогорный автомобильный перевал (4 284 м) на Памирском тракте (M41), через который проходит граница Кыргызстана и Таджикистана. Главные южные ворота из Алайской долины на Восточный Памир.",
+      "en": "High-altitude mountain road pass (4,284 m) on the Pamir Highway (M41), forming the border crossing between Kyrgyzstan and Tajikistan from the Alay Valley into the Eastern Pamirs.",
+      "kk": "Памир трактісіндегі (M41) биік таулы автомобиль асуы (4 284 м). Қырғызстан мен Тәжікстан шекарасы өтетін Алай аңғарынан Шығыс Памирге шығатын басты қақпа."
+    }
+  },
+  "osm:node/1028221362": {
+    "title": "Перевал Талдык",
+    "title_en": "Taldyk Pass",
+    "title_kk": "Талдық асуы",
+    "aliases": [
+      "Талдык",
+      "Перевал Талдык",
+      "Taldyk Pass"
+    ],
+    "eleM": 3615,
+    "eleSource": "Wikipedia (3 615 м)",
+    "artist": "Ninaras",
+    "alt": "Серпантин перевала Талдык на Памирском тракте",
+    "alt_en": "Switchbacks of Taldyk Pass on the Pamir Highway",
+    "alt_kk": "Памир трактісіндегі Талдық асуының серпантині",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taldok_Pass_in_Kyrgyzstan.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Taldok_Pass_in_Kyrgyzstan.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Taldyk_Pass",
+    "summary": {
+      "ru": "Знаменитый перевал Алайского хребта (3 615 м) на Памирском тракте (M41), соединяющий Ош с Сары-Ташем и Алайской долиной. Известен живописными северными серпантинами.",
+      "en": "Famous pass in the Alay Range (3,615 m) along the Pamir Highway (M41), connecting Osh with Sary-Tash and the Alay Valley. Known for its dramatic northern switchbacks.",
+      "kk": "Ош қаласын Сары-Таш және Алай аңғарымен байланыстыратын Памир трактісіндегі (M41) әйгілі асу (3 615 м). Көркем солтүстік серпантиндерімен танымал."
+    }
+  },
+  "osm:node/2439486668": {
+    "title": "Базовый лагерь Ачик-Таш (Ак-Сай Трэвел)",
+    "title_en": "Achik-Tash Base Camp (Ak-Sai Travel)",
+    "title_kk": "Ашық-Таш базалық лагері (Ak-Sai Travel)",
+    "aliases": [
+      "Ачик-Таш",
+      "Базовый лагерь",
+      "Ak-Sai Travel Basecamp",
+      "Achik-Tash"
+    ],
+    "eleM": 3600,
+    "artist": "Jaan Künnap",
+    "alt": "Юрты базового лагеря у подножия пика Ленина",
+    "alt_en": "Base camp yurts at the foot of Lenin Peak",
+    "alt_kk": "Ленин шыңының етегіндегі базалық лагерь киіз үйлері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenin_jurtaga_05.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenin_jurtaga_05.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Сезонный базовый лагерь (~3 600 м) на зелёных лугах Ачик-Таш — стартовая точка экспедиций на пик Ленина и радиальных походов к Луковой поляне и перевалу Путешественников.",
+      "en": "Seasonal base camp (~3,600 m) on the green Achik-Tash meadows, serving as the launch point for Lenin Peak expeditions and day hikes to Onion Meadow and Traveler's Pass.",
+      "kk": "Ашық-Таш жасыл шалғындарындағы маусымдық базалық лагерь (~3 600 м). Ленин шыңына экспедициялар мен Саяхатшылар асуына жорықтардың басталу нүктесі."
+    }
+  },
+  "osm:node/9355212381": {
+    "title": "МАЛ «Памир» (БЛ Asia Outdoor)",
+    "title_en": "IMC Pamir (Asia Outdoor BC)",
+    "title_kk": "«Памир» ХАЛ (Asia Outdoor БЛ)",
+    "eleM": 3600,
+    "artist": "Jaan Künnap",
+    "alt": "Вертолёт Ми-8 в базовом лагере пика Ленина",
+    "alt_en": "Mi-8 helicopter at Lenin Peak Base Camp",
+    "alt_kk": "Ленин шыңының базалық лагеріндегі Ми-8 тікұшағы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helikopter_Mi-8_Lenin_Peak_Base_Camp_90.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Helikopter_Mi-8_Lenin_Peak_Base_Camp_90.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Международный альпинистский лагерь «Памир» на поляне Ачик-Таш с инфраструктурой для экспедиций, метеоподдержкой и связью с Лагерем 1.",
+      "en": "International Mountaineering Camp Pamir on Achik-Tash meadow providing expedition logistics, weather briefings, and support for Camp 1.",
+      "kk": "Ашық-Таш алаңындағы халықаралық альпинистік лагерь — экспедицияларға арналған инфрақұрылым мен 1-лагерьмен байланыс."
+    }
+  },
+  "osm:relation/5611816": {
+    "title": "Ледник Ленина",
+    "title_en": "Lenin Glacier",
+    "title_kk": "Ленин мұздығы",
+    "aliases": [
+      "Ледник Ленина",
+      "Lenin Glacier"
+    ],
+    "refUrl": "https://en.wikipedia.org/wiki/Lenin_Peak",
+    "summary": {
+      "ru": "Крупнейший северный ледник массива пика Ленина длиной около 13 км. В его средней части на морене у слияния ветвей (~4 400 м) располагается штурмовой Лагерь 1 (ABC).",
+      "en": "Major ~13 km northern glacier draining the Lenin Peak massif. Its central moraine (~4,400 m) hosts Advanced Base Camp (Camp 1).",
+      "kk": "Ленин шыңы массивінің солтүстік жағындағы ең ірі мұздық (ұзындығы ~13 км). Ортаңғы бөлігінде (~4 400 м) 1-лагерь (ABC) орналасқан."
+    }
+  }
+}

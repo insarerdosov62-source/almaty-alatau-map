@@ -522,6 +522,97 @@
       }),
       paths: makePlaceholderPaths("ala-archa"),
     }),
+
+    "lenin-peak": Object.freeze({
+      id: "lenin-peak",
+      country: "kg",
+      status: "ready",
+      bounds: Object.freeze({
+        west: 72.4,
+        east: 73.45,
+        south: 39.15,
+        north: 39.83,
+      }),
+      base: 2609,
+      maxElevation: 7134,
+      areaKm2: 6820,
+      estimatedOfflineMb: 18,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2521,
+        ny1s: 1633,
+        offsetM: 1500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 73.45,
+        east: 73.63,
+        south: 39.15,
+        north: 39.83,
+        nx: 217,
+        ny: 521,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([72.5, 72.7, 72.9, 73.1, 73.3]),
+        lat: Object.freeze([39.2, 39.4, 39.6, 39.8]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/349008747",
+          badge: Object.freeze({
+            ru: "Высшая точка · 7 134 м",
+            en: "Highest peak · 7,134 m",
+            kk: "Ең биік шың · 7 134 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1049248544",
+          badge: Object.freeze({
+            ru: "Классический маршрут",
+            en: "Classic route",
+            kk: "Классикалық бағыт",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/235890498",
+          badge: Object.freeze({
+            ru: "Озёра и базовый лагерь",
+            en: "Lakes & base camp",
+            kk: "Көлдер мен базалық лагерь",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Пик Ленина",
+          range: "Заалайский хребет · Памир",
+          locationLabel: "Алайская долина, Кыргызстан",
+          description:
+            "Семитысячник пик Ленина / Абу Али ибн Сины (7 134 м), пики Раздельная, Дзержинского, Октябрьский и Юхина, базовый лагерь Ачик-Таш, озеро Тулпар-Кёль, Сары-Могол, Сары-Таш и перевал Кызыл-Арт.",
+        }),
+        en: Object.freeze({
+          title: "Lenin Peak",
+          range: "Trans-Alay Range · Pamir",
+          locationLabel: "Alay Valley, Kyrgyzstan",
+          description:
+            "7,134 m Lenin / Ibn Sina Peak, Razdelnaya, Dzerzhinsky, Oktyabrsky, and Yukhin peaks, Achik-Tash Base Camp, Tulpar-Kol Lakes, Sary-Mogol, Sary-Tash, and Kyzyl-Art Pass.",
+        }),
+        kk: Object.freeze({
+          title: "Ленин шыңы",
+          range: "Алай арты жотасы · Памир",
+          locationLabel: "Алай аңғары, Қырғызстан",
+          description:
+            "7 134 м Ленин / Ибн Сина шыңы, Раздельная, Дзержинский, Октябрь және Юхин шыңдары, Ашық-Таш базалық лагері, Тұлпар-Көл көлі, Сары-Могол, Сары-Таш және Қызыл-Арт асуы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("lenin-peak"),
+    }),
   });
 
   function isValidRegionId(id) {

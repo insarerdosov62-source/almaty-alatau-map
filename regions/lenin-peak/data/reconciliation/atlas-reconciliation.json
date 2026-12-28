@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "017629f94e9656b4a0ec0cb5611fcc0a6e45680305a49619816e9ab5994ae471"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-f0071fb9c3c4",
+  "regionId": "lenin-peak",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

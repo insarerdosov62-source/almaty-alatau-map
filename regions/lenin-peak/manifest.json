@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "lenin-peak",
+  "build": "81",
+  "generated": "2026-12-28T16:41:31.141Z",
+  "bounds": {
+    "west": 72.4,
+    "east": 73.45,
+    "south": 39.15,
+    "north": 39.83
+  },
+  "base": 2609,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2521,
+    "ny1s": 1633
+  },
+  "totalBytes": 18570317,
+  "files": [
+    {
+      "path": "regions/lenin-peak/data/cartographia/current.json",
+      "bytes": 258,
+      "sha256": "feaecb999d46725776b7081b636202fe920b64151b361bbfc829a892bb1b0ff4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/base.pmtiles",
+      "bytes": 3401929,
+      "sha256": "ea43a8756053d91de3535ed3e333a09e7be66a201cd292615031179aff401fea",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/catalog.json",
+      "bytes": 159451,
+      "sha256": "f1a20977ef5a3f1fb1d449fd5552f1e55d9888470e3003926490f69ec643c7f1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/current.json",
+      "bytes": 258,
+      "sha256": "feaecb999d46725776b7081b636202fe920b64151b361bbfc829a892bb1b0ff4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/inventory.json",
+      "bytes": 4018,
+      "sha256": "1f812beca056c14b9e894d03afad7dfaa8b1332818c5d65fba193df172d37f26",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/manifest.json",
+      "bytes": 2352,
+      "sha256": "017629f94e9656b4a0ec0cb5611fcc0a6e45680305a49619816e9ab5994ae471",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/provenance.json",
+      "bytes": 2088,
+      "sha256": "764a743404d27a4960170c14e2f4ffdb2eb1230b5154082f8ebbe14aa354aa28",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/cartographia/packs/mf-f0071fb9c3c4/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "0500affa09bc2bd3a8e815e4529831414c3fcc638c847825714e637fe2edabc0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/current.json",
+      "bytes": 265,
+      "sha256": "0500affa09bc2bd3a8e815e4529831414c3fcc638c847825714e637fe2edabc0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/graph.pf1",
+      "bytes": 251796,
+      "sha256": "89a039f8f3634738eb169a0eae0e347a1ed6681927c13c12a140916cba7f509a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/manifest.json",
+      "bytes": 1481,
+      "sha256": "b7ab5bc824c55776286088b842de6802be8484e30acc8862a3de82cdc820def1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/provenance.json",
+      "bytes": 1483,
+      "sha256": "c07b6850bce438d77f94f82036b853888c444014a01c079d31094f49e37308f3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/routes-geom.pf1",
+      "bytes": 84548,
+      "sha256": "2ae7d62b06ae3d3425b515222c17a57977d6d71302694d5ddfb4704654e5a276",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/routes-index.json",
+      "bytes": 36197,
+      "sha256": "aa85f85afd949ed56a6341c9ef92012ee65de1e04b1da095b249cd5da34fb125",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/routes-ways.json",
+      "bytes": 10125,
+      "sha256": "3c76014814b0f2f7acd7a95391e48b122395f309640cd2f5010c70ed48094cc1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/pathfinder/packs/pf-53a0f3cd9273/trailheads.json",
+      "bytes": 1013,
+      "sha256": "d9f2e2425869ea9ff3726b7d5dfffeb99ccecb157708df37908953c747a0a7a1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 299,
+      "sha256": "cc4c6deeb2ff8872c9c387bb6c91e40f8215a0c3b96b0782db67104f5d40b500",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/dem-source.json",
+      "bytes": 1381,
+      "sha256": "029132d9b4d770e5cab526be7312415b6f98e8a661c92ece6cbdbddbf25d2cdd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/heights.bin",
+      "bytes": 2626050,
+      "sha256": "059eb08d73a0320782b1fd5f134f9677be7db35f99c06bb73122b13d3fce0667",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/lenin-peak/peaks/credits.json",
+      "bytes": 30826,
+      "sha256": "223e51b373a377a3be4280e3a1916c40e8c9a2af9c94fb2fd300c47056968f4e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/satellite-source.json",
+      "bytes": 1318,
+      "sha256": "861ca132006316ccdf1b70daccd010f4156b19c825c1f79b46f6186bd812b4d6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/ao-shadow.png",
+      "bytes": 2970539,
+      "sha256": "5758ed7c72112ca100b69019cd88c3ed5f9d970eeea5184c09088551e085060b",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/ATTRIBUTION.txt",
+      "bytes": 1060,
+      "sha256": "3a2d3ca01578358179847502d382ef367d3e3acfbf3ef853868e7e9511ff6e9d",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/biome-atlas.webp",
+      "bytes": 1118626,
+      "sha256": "e93eba7e06871ce1fb58616a21c6057d7765c53b359d6e8ef0db80b54f3f0551",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/heights-1arcsec.bin.gz",
+      "bytes": 4368131,
+      "sha256": "fc943df14ac5dccbac8d08d5ed5c5bc6e8a7ddd007db09fcf4888426ef3fffcd",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/horizon-east-15km.bin.gz",
+      "bytes": 138515,
+      "sha256": "f7d38a6e73fe1fd014d6727c5593caf46c2b7ff08c7acdaaa2e0209426019acd",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/provenance.json",
+      "bytes": 3837,
+      "sha256": "8e703758fcd6860310261073ca3da9e8852fc60af0fbb03a6c05ec42e1bb0a9a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/satellite-4k.webp",
+      "bytes": 2718970,
+      "sha256": "d3053fea429a4169f62f1506126b7c6e7dd1efd73405f1d43bf4c8c9f0aed2d3",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/lenin-peak/terraform/surface-masks.png",
+      "bytes": 388628,
+      "sha256": "861f956e7e3dfebb3d98255e967139e3ff4453a619fe6602873e9de528bf2284",
+      "mime": "image/png"
+    }
+  ]
+}
