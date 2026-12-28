@@ -1,0 +1,157 @@
+{
+  "version": 8,
+  "name": "Alatau Atlas World Dark",
+  "glyphs": "./data/world/glyphs/{fontstack}/{range}.pbf",
+  "sources": {
+    "world-base": {
+      "type": "vector",
+      "url": "pmtiles://./data/world/world-base.pmtiles",
+      "attribution": "Natural Earth"
+    },
+    "world-markers": {
+      "type": "geojson",
+      "data": "./data/world/markers.geojson"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#0e1412"
+      }
+    },
+    {
+      "id": "land-fill",
+      "type": "fill",
+      "source": "world-base",
+      "source-layer": "land",
+      "paint": {
+        "fill-color": "#19221e"
+      }
+    },
+    {
+      "id": "countries-fill",
+      "type": "fill",
+      "source": "world-base",
+      "source-layer": "countries",
+      "paint": {
+        "fill-color": "#1c2622",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "coastline-outline",
+      "type": "line",
+      "source": "world-base",
+      "source-layer": "land",
+      "paint": {
+        "line-color": "rgba(138, 168, 150, 0.24)",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.5, 6, 1.1]
+      }
+    },
+    {
+      "id": "country-boundaries",
+      "type": "line",
+      "source": "world-base",
+      "source-layer": "boundaries",
+      "paint": {
+        "line-color": "rgba(162, 190, 173, 0.22)",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.4, 6, 1.0],
+        "line-dasharray": [3, 2]
+      }
+    },
+    {
+      "id": "world-ranges-label",
+      "type": "symbol",
+      "source": "world-markers",
+      "filter": ["==", ["get", "kind"], "range"],
+      "minzoom": 1.5,
+      "maxzoom": 8,
+      "layout": {
+        "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
+        "text-font": ["Atlas Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 13],
+        "text-letter-spacing": 0.14,
+        "text-transform": "uppercase",
+        "text-max-width": 10
+      },
+      "paint": {
+        "text-color": "rgba(176, 204, 187, 0.62)",
+        "text-halo-color": "rgba(12, 18, 16, 0.85)",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "world-cities-dot",
+      "type": "circle",
+      "source": "world-markers",
+      "filter": ["==", ["get", "kind"], "city"],
+      "minzoom": 5,
+      "paint": {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 2.0, 6, 3.5],
+        "circle-color": "#c9ded1",
+        "circle-stroke-color": "#0e1412",
+        "circle-stroke-width": 1.2
+      }
+    },
+    {
+      "id": "world-cities-label",
+      "type": "symbol",
+      "source": "world-markers",
+      "filter": ["==", ["get", "kind"], "city"],
+      "minzoom": 5,
+      "layout": {
+        "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
+        "text-font": ["Atlas Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 12.5],
+        "text-offset": [0, 0.75],
+        "text-anchor": "top",
+        "text-optional": true
+      },
+      "paint": {
+        "text-color": "#d5e4db",
+        "text-halo-color": "rgba(12, 18, 16, 0.88)",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "world-regions-dot",
+      "type": "circle",
+      "source": "world-markers",
+      "filter": ["==", ["get", "kind"], "region"],
+      "paint": {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 4.5, 6, 6.5],
+        "circle-color": [
+          "match", ["get", "status"],
+          "active", "#f1925b",
+          "offline", "#6fd89a",
+          "ready", "#8fb89f",
+          "soon", "#7a8880",
+          "#8fb89f"
+        ],
+        "circle-stroke-color": "#f2f5f1",
+        "circle-stroke-width": 1.6
+      }
+    },
+    {
+      "id": "world-regions-label",
+      "type": "symbol",
+      "source": "world-markers",
+      "filter": ["==", ["get", "kind"], "region"],
+      "layout": {
+        "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
+        "text-font": ["Atlas Sans Medium"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 2, 11, 6, 13.5],
+        "text-offset": [0, 0.9],
+        "text-anchor": "top",
+        "text-allow-overlap": false
+      },
+      "paint": {
+        "text-color": "#f5e3d6",
+        "text-halo-color": "rgba(12, 18, 16, 0.92)",
+        "text-halo-width": 1.5
+      }
+    }
+  ]
+}

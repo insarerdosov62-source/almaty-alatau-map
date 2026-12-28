@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=67";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=67";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=67";
+} from "./elevation-service.js?v=75";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=75";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=75";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -17,16 +17,17 @@ const EST_TILE_BYTES = Math.round(256 * 256 * 4 * 1.333);
 export const DEFAULT_TILE_CONFIG = Object.freeze({
   enabled: true,
   urlTemplate:
-    "https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
   minZoom: 13,
   maxZoom: 17,
-  maxTiles: 128,
+  maxTiles: 192,
   maxInFlight: 12,
   maxVisibleTiles: 64,
   fadeMs: 240,
   errorCooldownMs: 30000,
+  tileTimeoutMs: 8000,
   tileSize: 256,
-  attribution: "Tiles © Esri — World Imagery (Clarity), Maxar, Earthstar Geographics",
+  attribution: "Tiles © Esri — World Imagery, Maxar, Earthstar Geographics",
   attributionUrl: "https://www.esri.com/",
 });
 
@@ -266,10 +267,11 @@ export class SatelliteTileLayer {
     this.caps = caps;
     const regionCfg = getActiveRegion?.()?.satelliteTiles || {};
     this.config = Object.freeze({ ...DEFAULT_TILE_CONFIG, ...regionCfg, ...options });
-    this.maxTiles = Math.max(8, Math.min(128, Number(this.config.maxTiles) || 128));
+    this.maxTiles = Math.max(8, Math.min(256, Number(this.config.maxTiles) || 192));
     this.cache = new Map();
     this.inFlight = new Map();
     this.failedAt = new Map();
+    this._protectedKeys = null;
     this.anisoExt = caps.anisotropyExt
       ? gl.getExtension("EXT_texture_filter_anisotropic") ||
         gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic")
@@ -312,6 +314,10 @@ export class SatelliteTileLayer {
     this._boundIbo = null;
     this._matchBuf = new Float32Array(MAX_MATCH_INSTANCES * 8);
     this._lastAniso = 0;
+    this._generation = 0;
+    this.consecutiveErrors = 0;
+    this.globalCooldownUntil = 0;
+    this.lastDrawCount = 0;
     this.disposed = false;
   }
 
@@ -320,8 +326,15 @@ export class SatelliteTileLayer {
       cachedTiles: this.cache.size,
       maxTiles: this.maxTiles,
       inFlight: this.inFlight.size,
+      activeTiles: this.lastDrawCount,
       estimatedBytes: this.estimatedGpuBytes(),
     };
+  }
+
+  resetErrorState() {
+    this.failedAt.clear();
+    this.consecutiveErrors = 0;
+    this.globalCooldownUntil = 0;
   }
 
   estimatedGpuBytes() {
@@ -364,12 +377,19 @@ export class SatelliteTileLayer {
     this.cache.set(entry.key, entry);
   }
 
-  _evictIfNeeded() {
-    while (this.cache.size > this.maxTiles) {
-      const oldestKey = this.cache.keys().next().value;
-      const oldest = this.cache.get(oldestKey);
-      this.cache.delete(oldestKey);
-      if (oldest && oldest.tex) this.tracker.deleteTexture(oldest.tex);
+  _evictIfNeeded(protectedKeys = null) {
+    if (this.cache.size <= this.maxTiles) return;
+    for (const [key, entry] of this.cache.entries()) {
+      if (this.cache.size <= this.maxTiles) break;
+      if (protectedKeys && protectedKeys.has(key)) continue;
+      this.cache.delete(key);
+      if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
+    }
+    if (this.cache.size <= this.maxTiles) return;
+    for (const [key, entry] of this.cache.entries()) {
+      if (this.cache.size <= this.maxTiles) break;
+      this.cache.delete(key);
+      if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
     }
   }
 
@@ -404,7 +424,7 @@ export class SatelliteTileLayer {
     }
   }
 
-  abortStale(wantedKeys = null) {
+  abortStale(wantedKeys = null, _force = false) {
     for (const [key, ctrl] of this.inFlight.entries()) {
       if (!wantedKeys || !wantedKeys.has(key)) {
         try {
@@ -419,31 +439,48 @@ export class SatelliteTileLayer {
     if (this.disposed || !this.config.enabled) return;
     if (typeof navigator !== "undefined" && navigator.onLine === false) return;
     if (typeof globalThis !== "undefined" && globalThis.__alatauNavActive) return;
+    const now = Date.now();
+    if (this.globalCooldownUntil && now < this.globalCooldownUntil) return;
     const key = `${z}/${x}/${y}`;
     if (this.cache.has(key) || this.inFlight.has(key)) return;
     if (this.inFlight.size >= (this.config.maxInFlight || 10)) return;
     const prevFail = this.failedAt.get(key) || 0;
-    if (prevFail && Date.now() - prevFail < (this.config.errorCooldownMs || 30000)) return;
+    if (prevFail && now - prevFail < (this.config.errorCooldownMs || 30000)) return;
     const url = buildTileUrl(this.config.urlTemplate, z, x, y);
     if (!this._isSafeTileUrl(url)) return;
 
-    const controller = typeof AbortController === "function" ? new AbortController() : null;
-    this.inFlight.set(key, controller || { abort() {} });
+    const gen = this._generation;
+    let controller = typeof AbortController === "function" ? new AbortController() : null;
+    let activeEntry = controller || { abort() {} };
+    this.inFlight.set(key, activeEntry);
 
-    const finishError = () => {
-      if (this.inFlight.get(key) === controller || !controller) {
+    const finishError = ({ countTowardCooldown = true } = {}) => {
+      if (gen !== this._generation) return;
+      if (this.inFlight.get(key) === activeEntry) {
         this.inFlight.delete(key);
       }
-      this.failedAt.set(key, Date.now());
+      const ts = Date.now();
+      this.failedAt.set(key, ts);
+      if (countTowardCooldown) {
+        this.consecutiveErrors += 1;
+        if (this.consecutiveErrors >= 5) {
+          this.globalCooldownUntil = ts + (this.config.errorCooldownMs || 30000);
+        }
+      }
     };
 
     const commitBitmap = (source, w, h) => {
-      this.inFlight.delete(key);
-      if (this.disposed) {
+      if (gen !== this._generation || this.disposed) {
+        if (gen === this._generation && this.inFlight.get(key) === activeEntry) {
+          this.inFlight.delete(key);
+        }
         try {
           source?.close?.();
         } catch {}
         return;
+      }
+      if (this.inFlight.get(key) === activeEntry) {
+        this.inFlight.delete(key);
       }
       try {
         const geo = tileBoundsGeo(z, x, y);
@@ -465,7 +502,9 @@ export class SatelliteTileLayer {
         if (prev && prev.tex) this.tracker.deleteTexture(prev.tex);
         this.cache.set(key, entry);
         this.failedAt.delete(key);
-        this._evictIfNeeded();
+        this.consecutiveErrors = 0;
+        this.globalCooldownUntil = 0;
+        this._evictIfNeeded(this._protectedKeys);
         if (typeof notifyReady === "function") notifyReady();
       } catch {
         this.failedAt.set(key, Date.now());
@@ -477,9 +516,25 @@ export class SatelliteTileLayer {
     };
 
     if (typeof fetch === "function" && typeof createImageBitmap === "function") {
-      fetch(url, { mode: "cors", signal: controller ? controller.signal : undefined })
+      const timeoutMs = Math.max(1000, Number(this.config.tileTimeoutMs) || 8000);
+      let timedOut = false;
+      const timer = setTimeout(() => {
+        timedOut = true;
+        try {
+          controller?.abort();
+        } catch {}
+      }, timeoutMs);
+      fetch(url, { mode: "cors", credentials: "omit", signal: controller ? controller.signal : undefined })
         .then((res) => {
-          if (!res.ok) throw new Error("HTTP " + res.status);
+          if (!res || !res.ok) {
+            const httpErr = new Error("HTTP " + (res?.status || 0));
+            httpErr.status = res?.status || 0;
+            throw httpErr;
+          }
+          const ct = res.headers?.get?.("content-type") || "";
+          if (ct && !ct.toLowerCase().startsWith("image/")) {
+            throw new Error("Non-image content-type");
+          }
           return res.blob();
         })
         .then((blob) => createImageBitmap(blob))
@@ -493,17 +548,63 @@ export class SatelliteTileLayer {
           commitBitmap(bmp, bmp.width, bmp.height);
         })
         .catch((err) => {
-          if (err && err.name === "AbortError") {
-            this.inFlight.delete(key);
+          if (err && err.name === "AbortError" && !timedOut) {
+            if (gen === this._generation && this.inFlight.get(key) === activeEntry) {
+              this.inFlight.delete(key);
+            }
             return;
           }
-          finishError();
+          finishError({ countTowardCooldown: err?.status !== 404 });
+        })
+        .finally(() => {
+          clearTimeout(timer);
         });
     } else if (typeof Image === "function") {
+      const timeoutMs = Math.max(1000, Number(this.config.tileTimeoutMs) || 8000);
       const img = new Image();
+      let settled = false;
+      let timer = 0;
+      const cleanup = () => {
+        if (timer) {
+          clearTimeout(timer);
+          timer = 0;
+        }
+        img.onload = null;
+        img.onerror = null;
+      };
+      activeEntry = {
+        abort() {
+          if (settled) return;
+          settled = true;
+          cleanup();
+          try {
+            img.src = "";
+          } catch {}
+        },
+      };
+      this.inFlight.set(key, activeEntry);
+      timer = setTimeout(() => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        try {
+          img.src = "";
+        } catch {}
+        finishError({ countTowardCooldown: true });
+      }, timeoutMs);
       img.crossOrigin = "anonymous";
-      img.onload = () => commitBitmap(img, img.naturalWidth || 256, img.naturalHeight || 256);
-      img.onerror = () => finishError();
+      img.onload = () => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        commitBitmap(img, img.naturalWidth || 256, img.naturalHeight || 256);
+      };
+      img.onerror = () => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        finishError({ countTowardCooldown: true });
+      };
       img.src = url;
     } else {
       finishError();
@@ -590,16 +691,28 @@ export class SatelliteTileLayer {
       return Math.log2(eqKmPerPxZ0 * Math.max(1, cssPxPerKm * effDpr));
     };
 
-    // Start from every visible minZoom root (prioritize closest if roots exceed maxVisible).
-    roots.sort((a, b) => a.distKm - b.distKm);
-    const leaves = roots.slice(0, maxVisible).map((r) => ({
-      key: `${r.z}/${r.x}/${r.y}`,
-      z: r.z,
-      x: r.x,
-      y: r.y,
-      distKm: r.distKm,
-      deficit: idealZAt(r.distKm) - r.z,
-    }));
+    // Keep only roots that actually benefit from Esri detail so distant ridges stay on the
+    // seamless Sentinel-2 base instead of starving close oblique tiles at z=13.
+    const qualRoots = [];
+    for (const r of roots) {
+      const idealZ = idealZAt(r.distKm);
+      if (idealZ >= minZ - 0.15) {
+        qualRoots.push({
+          key: `${r.z}/${r.x}/${r.y}`,
+          z: r.z,
+          x: r.x,
+          y: r.y,
+          distKm: r.distKm,
+          deficit: idealZ - r.z,
+        });
+      }
+    }
+    if (qualRoots.length === 0) return [];
+
+    // Sort closest-first and reserve budget so near tiles can refine up to z=15..17.
+    qualRoots.sort((a, b) => a.distKm - b.distKm);
+    const maxInitialRoots = Math.max(12, Math.floor(maxVisible * 0.45));
+    const leaves = qualRoots.slice(0, maxInitialRoots);
 
     const SPLIT_THRESHOLD = 0.32;
     while (leaves.length < maxVisible) {
@@ -639,7 +752,7 @@ export class SatelliteTileLayer {
       leaves.splice(bestIdx, 1, ...children);
     }
 
-    // Sort front-to-back so near tiles get network priority while far z=12/13 stay included.
+    // Sort front-to-back so near tiles get network priority.
     leaves.sort((a, b) => a.distKm - b.distKm);
     return leaves;
   }
@@ -648,12 +761,15 @@ export class SatelliteTileLayer {
     if (
       this.disposed ||
       !this.config.enabled ||
+      state.hdSatellite === false ||
+      (typeof navigator !== "undefined" && navigator.onLine === false) ||
       state.surfaceMode !== "satellite" ||
       !terrainCore?.quadtree ||
       !materials?.normalAoTex ||
       nInst <= 0
     ) {
       this.abortStale(null);
+      this.lastDrawCount = 0;
       return 0;
     }
 
@@ -661,12 +777,15 @@ export class SatelliteTileLayer {
     const wanted = this._collectLodTiles(camera, terrainCore, Math.min(dpr, 2.0));
     if (wanted.length === 0) {
       this.abortStale(null);
+      this.lastDrawCount = 0;
       return 0;
     }
 
-    const profileAniso = Math.max(1, Number(profile?.aniso) || 2);
+    const baseAniso = Math.max(1, Number(profile?.aniso) || 2);
+    const profileAniso = profile?.id === "eco" ? baseAniso : Math.max(baseAniso, 8);
     this._lastAniso = profileAniso;
     const wantedSet = new Set(wanted.map((t) => t.key));
+    this._protectedKeys = wantedSet;
     this.abortStale(wantedSet);
 
     const drawMap = new Map();
@@ -684,7 +803,11 @@ export class SatelliteTileLayer {
         }
       }
     }
-    if (drawMap.size === 0) return 0;
+    this._protectedKeys = new Set([...wantedSet, ...drawMap.keys()]);
+    if (drawMap.size === 0) {
+      this.lastDrawCount = 0;
+      return 0;
+    }
 
     // Draw coarser parent fallbacks first, then target-zoom tiles on top.
     const drawList = [...drawMap.values()].sort((a, b) => a.z - b.z);
@@ -806,24 +929,30 @@ export class SatelliteTileLayer {
     gl.disable(gl.BLEND);
     gl.bindVertexArray(null);
 
+    this.lastDrawCount = drawCalls;
     if (needsFadeRedraw && typeof notifyReady === "function") notifyReady();
     return drawCalls;
   }
 
   clearCache() {
+    this._generation += 1;
     this.abortStale(null);
     for (const entry of this.cache.values()) {
       if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
     }
     this.cache.clear();
     this.failedAt.clear();
+    this._protectedKeys = null;
+    this.consecutiveErrors = 0;
+    this.globalCooldownUntil = 0;
+    this.lastDrawCount = 0;
   }
 
   setRegionConfig(region) {
     this.clearCache();
     const regionCfg = region?.satelliteTiles || getActiveRegion?.()?.satelliteTiles || {};
     this.config = Object.freeze({ ...DEFAULT_TILE_CONFIG, ...regionCfg });
-    this.maxTiles = Math.max(8, Math.min(128, Number(this.config.maxTiles) || 128));
+    this.maxTiles = Math.max(8, Math.min(256, Number(this.config.maxTiles) || 192));
   }
 
   dispose() {

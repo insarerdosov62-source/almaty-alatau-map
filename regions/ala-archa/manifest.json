@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "ala-archa",
-  "build": "67",
+  "build": "75",
   "generated": "2026-12-27T18:02:20.033Z",
   "bounds": {
     "west": 74.05,

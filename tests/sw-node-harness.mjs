@@ -486,6 +486,61 @@ if (pfDl && pfDl.ready === true) {
   });
 }
 
+// Cross-origin HD satellite tiles (Esri World Imagery) must NOT be intercepted or cached by SW.
+const esriTileUrl = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/15/11990/23386";
+const esriSwRes = await dispatchFetch(new Request(esriTileUrl, { method: "GET", mode: "cors" }));
+let esriCachedCount = 0;
+for (const cacheName of await caches.keys()) {
+  const c = await caches.open(cacheName);
+  for (const req of await c.keys()) {
+    if (String(req.url || "").includes("arcgisonline.com")) esriCachedCount += 1;
+  }
+}
+record(
+  "cross-origin Esri World Imagery tiles bypass SW and are not cached",
+  esriSwRes === undefined && esriCachedCount === 0,
+  { intercepted: esriSwRes !== undefined, cachedCount: esriCachedCount }
+);
+
+// Cross-origin OpenFreeMap TileJSON & vector tiles must NOT be intercepted or cached by SW.
+const ofmUrls = [
+  "https://tiles.openfreemap.org/planet",
+  "https://tiles.openfreemap.org/planet/20250101_001001_pt/10/731/378.pbf",
+];
+let ofmIntercepted = 0;
+for (const u of ofmUrls) {
+  const res = await dispatchFetch(new Request(u, { method: "GET", mode: "cors" }));
+  if (res !== undefined) ofmIntercepted += 1;
+}
+let ofmCachedCount = 0;
+for (const cacheName of await caches.keys()) {
+  const c = await caches.open(cacheName);
+  for (const req of await c.keys()) {
+    if (String(req.url || "").includes("openfreemap.org")) ofmCachedCount += 1;
+  }
+}
+record(
+  "cross-origin OpenFreeMap vector tiles bypass SW and are not cached",
+  ofmIntercepted === 0 && ofmCachedCount === 0,
+  { intercepted: ofmIntercepted, cachedCount: ofmCachedCount }
+);
+
+// Cross-origin Waymarked Trails raster overlay must NOT be intercepted or cached by SW.
+const wmtUrl = "https://tile.waymarkedtrails.org/hiking/10/731/378.png";
+const wmtRes = await dispatchFetch(new Request(wmtUrl, { method: "GET", mode: "cors" }));
+let wmtCachedCount = 0;
+for (const cacheName of await caches.keys()) {
+  const c = await caches.open(cacheName);
+  for (const req of await c.keys()) {
+    if (String(req.url || "").includes("waymarkedtrails.org")) wmtCachedCount += 1;
+  }
+}
+record(
+  "cross-origin Waymarked Trails overlay bypasses SW and is not cached",
+  wmtRes === undefined && wmtCachedCount === 0,
+  { intercepted: wmtRes !== undefined, cachedCount: wmtCachedCount }
+);
+
 results.summary = {
   total: results.checks.length,
   passed: results.checks.filter((check) => check.pass).length,

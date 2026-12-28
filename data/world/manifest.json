@@ -1,0 +1,86 @@
+{
+  "schema": "alatau-world-pack/1",
+  "build": "75",
+  "generated": "2026-12-28T08:03:34.451Z",
+  "totalBytes": 2453523,
+  "files": [
+    {
+      "path": "data/world/glyphs/Atlas Sans Medium/0-255.pbf",
+      "bytes": 92197,
+      "sha256": "bf6b6b31f80f8892efe15cc0988c470f6887d74aca7496d21830779dfbfd5dfe",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Medium/1024-1279.pbf",
+      "bytes": 143194,
+      "sha256": "37f9724705f334803ddb6c4e0a4d4d9299f3f857ec0651f13c6acce956d00c6a",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Medium/1280-1535.pbf",
+      "bytes": 118019,
+      "sha256": "e0ca3db5b8ca0b9816529eca731a9e79ce548bbdd6ad2ad45f13fcb4d13ee0e5",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Medium/256-511.pbf",
+      "bytes": 148812,
+      "sha256": "2b0e8d9437242f238d2109957b0bb8d0c39a3bec156f9fa57e896242c1e9e90b",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Medium/8192-8447.pbf",
+      "bytes": 125029,
+      "sha256": "0cdd44cc5188be712b84bf3beb6897e730369b2504a77a106c3f6507a4e83ac5",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Regular/0-255.pbf",
+      "bytes": 87612,
+      "sha256": "b1341640d5b028e00bf42e657e3afcf5f48a90a8903cbd3f50e96a372e5d3b75",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Regular/1024-1279.pbf",
+      "bytes": 136544,
+      "sha256": "fe711cd816b78828bfd63133a8b2b09e0a2bf8ea1070689554ef61025d2151ea",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Regular/1280-1535.pbf",
+      "bytes": 113312,
+      "sha256": "14ec4a244f45e6e8da7c7e63eb736783bd1d5189f76a638c1e2e7e7aa838a113",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Regular/256-511.pbf",
+      "bytes": 138836,
+      "sha256": "90b1714902fa1ff3fa08f155422e603324fb7158d88c8cf6294654a2c23332b5",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/glyphs/Atlas Sans Regular/8192-8447.pbf",
+      "bytes": 119645,
+      "sha256": "059a86550a349fae3d31ce3ebfdde113f45ba6498abc424053d1ec7386561d5d",
+      "mime": "application/x-protobuf"
+    },
+    {
+      "path": "data/world/markers.geojson",
+      "bytes": 17564,
+      "sha256": "52841dde9381366ee7cec7cee2cf0596f9ae477510ce7e4bab69a9da0ef6fe7c",
+      "mime": "application/geo+json"
+    },
+    {
+      "path": "data/world/style.json",
+      "bytes": 4400,
+      "sha256": "eba18fc6d1d9993c26fe1e6ca7285c3054cbb1cce0ce1b5e82d2c719801ccf5c",
+      "mime": "application/json"
+    },
+    {
+      "path": "data/world/world-base.pmtiles",
+      "bytes": 1208359,
+      "sha256": "eec087f1cf8094f7f8c093f13d91984516c16464808b18bfaf384d714fd636e8",
+      "mime": "application/vnd.pmtiles"
+    }
+  ]
+}

@@ -47,6 +47,11 @@ export const PUBLIC_DIRS = Object.freeze(["css", "js", "assets", "data"]);
 // AEG-10: explicit code/style list. Adding a file here is a reviewed change to the public surface.
 export const PUBLIC_CODE_FILES = Object.freeze([
   "css/main.css",
+  "css/vendor/maplibre-gl.css",
+  "js/vendor/maplibre-gl-csp.js",
+  "js/vendor/maplibre-gl-csp-worker.js",
+  "js/vendor/pmtiles.js",
+  "js/world-2d.js",
   "js/region-registry.js",
   "js/app.js",
   "js/cartographia.js",
@@ -76,7 +81,8 @@ export const PUBLIC_CODE_FILES = Object.freeze([
 export const PUBLIC_DATA_FILES = Object.freeze([
   "data/reconciliation/atlas-reconciliation.json",
   "data/cartographia/current.json",
-  "data/pathfinder/current.json"
+  "data/pathfinder/current.json",
+  "data/world/manifest.json"
 ]);
 
 // Never copied and never accepted in an output tree.
@@ -101,7 +107,8 @@ const REQUIRED_FILES = Object.freeze([
   "assets/satellite-source.json",
   "data/reconciliation/atlas-reconciliation.json",
   "data/cartographia/current.json",
-  "data/pathfinder/current.json"
+  "data/pathfinder/current.json",
+  "data/world/manifest.json"
 ]);
 
 function toPosix(value) {
@@ -183,6 +190,20 @@ export function publicDataFiles(root) {
     set.add(pfDir + "/" + name);
   }
   if (fs.existsSync(path.join(root, pfDir, "current.json"))) set.add(pfDir + "/current.json");
+
+  let worldManifest;
+  try {
+    worldManifest = JSON.parse(readFile(root, "data/world/manifest.json").toString("utf8"));
+  } catch (error) {
+    fail("data/world/manifest.json не читается: " + error.message);
+  }
+  if (!worldManifest || !Array.isArray(worldManifest.files) || !worldManifest.files.length)
+    fail("Некорректный data/world/manifest.json");
+  for (const entry of worldManifest.files) {
+    if (!entry || typeof entry.path !== "string" || !entry.path.startsWith("data/world/") || entry.path.includes(".."))
+      fail("Недопустимый путь в data/world/manifest.json: " + (entry && entry.path));
+    set.add(entry.path);
+  }
   return set;
 }
 
@@ -610,6 +631,39 @@ function assertPathfinderPack(root, files) {
   return warnings;
 }
 
+const MAX_WORLD_FILES = 128;
+const MAX_WORLD_FILE_BYTES = 25 * 1024 * 1024;
+const MAX_WORLD_TOTAL_BYTES = 32 * 1024 * 1024;
+
+function assertWorldPack(root, files, expectedBuild = null) {
+  if (!files.includes("data/world/manifest.json")) fail("Отсутствует data/world/manifest.json");
+  const manifest = JSON.parse(readFile(root, "data/world/manifest.json").toString("utf8"));
+  if (!manifest || manifest.schema !== "alatau-world-pack/1" || !Array.isArray(manifest.files) || !manifest.files.length)
+    fail("Некорректный data/world/manifest.json");
+  if (expectedBuild && manifest.build && String(manifest.build) !== String(expectedBuild))
+    fail("Версия data/world/manifest.json не совпадает с BUILD (" + expectedBuild + "): " + manifest.build);
+  if (manifest.files.length > MAX_WORLD_FILES)
+    fail("Слишком много файлов в data/world/manifest.json: " + manifest.files.length);
+  const listed = new Set();
+  let totalBytes = 0;
+  for (const entry of manifest.files) {
+    if (!entry || typeof entry.path !== "string" || !entry.path.startsWith("data/world/") || entry.path.includes(".."))
+      fail("Недопустимый путь в data/world/manifest.json: " + (entry && entry.path));
+    if (listed.has(entry.path)) fail("Дубликат в data/world/manifest.json: " + entry.path);
+    if (!files.includes(entry.path)) fail("Файл data/world отсутствует на диске: " + entry.path);
+    const buf = readFile(root, entry.path);
+    if (buf.length > MAX_WORLD_FILE_BYTES)
+      fail("Файл data/world превышает лимит 25 MiB (Cloudflare Pages): " + entry.path);
+    if (buf.length !== entry.bytes) fail("Размер файла data/world не совпадает: " + entry.path);
+    if (sha256(buf) !== String(entry.sha256).toLowerCase()) fail("SHA-256 файла data/world не совпадает: " + entry.path);
+    listed.add(entry.path);
+    totalBytes += buf.length;
+  }
+  if (totalBytes > MAX_WORLD_TOTAL_BYTES)
+    fail("Суммарный размер data/world превышает 32 MiB: " + totalBytes + " B");
+  return [];
+}
+
 export function validateSource(root = DEFAULT_ROOT) {
   const files = collectSourceFiles(root);
   const manifest = assertAssetManifestMatchesTree(root, files);
@@ -619,6 +673,7 @@ export function validateSource(root = DEFAULT_ROOT) {
   const warnings = [
     ...assertCartographiaPack(root, files),
     ...assertPathfinderPack(root, files),
+    ...assertWorldPack(root, files, build),
     ...assertRegionCartridges(root, files, build),
   ];
   for (const excluded of EXCLUDED_PUBLIC_FILES) {
@@ -813,7 +868,7 @@ function makeFixture() {
   };
   writeFixture(root, "assets-manifest.json", JSON.stringify(manifest, null, 2));
   writeFixture(root, "index.html", "<!doctype html><meta name=\"atlas-build\" content=\"15\" /><link rel=stylesheet href=./css/main.css?v=15><script src=./js/app.js?v=15></script>");
-  writeFixture(root, "sw.js", "const BUILD = \"15\";\nconst APP_SHELL = [\"./index.html\", \"./css/main.css?v=15\", \"./js/region-registry.js?v=15\", \"./js/app.js?v=15\", \"./js/cartographia.js?v=15\", \"./js/cartographia-worker.js?v=15\", \"./js/pathfinder.js?v=15\", \"./js/pathfinder-worker.js?v=15\", \"./assets/ui/brand.svg?v=15\"];\n");
+  writeFixture(root, "sw.js", "const BUILD = \"15\";\nconst APP_SHELL = [\"./index.html\", \"./css/main.css?v=15\", \"./css/vendor/maplibre-gl.css?v=15\", \"./js/vendor/maplibre-gl-csp.js?v=15\", \"./js/vendor/maplibre-gl-csp-worker.js?v=15\", \"./js/vendor/pmtiles.js?v=15\", \"./js/world-2d.js?v=15\", \"./js/region-registry.js?v=15\", \"./js/app.js?v=15\", \"./js/cartographia.js?v=15\", \"./js/cartographia-worker.js?v=15\", \"./js/pathfinder.js?v=15\", \"./js/pathfinder-worker.js?v=15\", \"./assets/ui/brand.svg?v=15\"];\n");
   writeFixture(root, "manifest.json", "{}");
   writeFixture(root, "_headers", "/index.html\n  Cache-Control: public, max-age=0\n");
   writeFixture(root, "robots.txt", "User-agent: *\nAllow: /\n");
@@ -822,6 +877,11 @@ function makeFixture() {
   writeFixture(root, "icon-192.png", "png192");
   writeFixture(root, "icon-512.png", "png512");
   writeFixture(root, "css/main.css", ":root { color-scheme: dark; }");
+  writeFixture(root, "css/vendor/maplibre-gl.css", ".maplibregl-map{}");
+  writeFixture(root, "js/vendor/maplibre-gl-csp.js", "// maplibre csp\n");
+  writeFixture(root, "js/vendor/maplibre-gl-csp-worker.js", "// maplibre worker\n");
+  writeFixture(root, "js/vendor/pmtiles.js", "// pmtiles\n");
+  writeFixture(root, "js/world-2d.js", "// world 2d\n");
   writeFixture(root, "js/region-registry.js", "// region registry\n");
   writeFixture(root, "js/app.js", "const ASSET_BUILD = \"15\";\n");
   writeFixture(root, "js/cartographia.js", "const BUILD = \"15\";\n");
@@ -871,6 +931,18 @@ function makeFixture() {
     generatedFrom: { packManifestSha256: sha256(Buffer.from(packManifest)) },
     links: [], uncertain: [], atlasOnly: []
   }));
+  const worldPmtiles = Buffer.from("PMTiles\x03");
+  writeFixture(root, "data/world/world-base.pmtiles", worldPmtiles);
+  writeFixture(root, "data/world/manifest.json", JSON.stringify({
+    schema: "alatau-world-pack/1",
+    build: "15",
+    files: [{
+      path: "data/world/world-base.pmtiles",
+      bytes: worldPmtiles.length,
+      sha256: sha256(worldPmtiles),
+      mime: "application/vnd.pmtiles"
+    }]
+  }));
   return root;
 }
 
@@ -891,7 +963,7 @@ export function runSelfTest(log = console.log) {
   try {
     check("positive build copies allowlist and preserves bytes", () => {
       const summary = buildPublic({ root, out, log: () => {} });
-      if (summary.files !== 45) throw new Error("unexpected file count " + summary.files);
+      if (summary.files !== 52) throw new Error("unexpected file count " + summary.files);
       if (fs.existsSync(path.join(out, "data/avalanche-zones.geojson"))) {
         throw new Error("excluded avalanche file leaked into dist");
       }
@@ -903,7 +975,7 @@ export function runSelfTest(log = console.log) {
       writeFixture(out, "assets/stale.webp", "stale");
       const summary = buildPublic({ root, out, log: () => {} });
       if (fs.existsSync(path.join(out, "assets/stale.webp"))) throw new Error("stale file survived");
-      if (summary.files !== 45) throw new Error("unexpected file count " + summary.files);
+      if (summary.files !== 52) throw new Error("unexpected file count " + summary.files);
     });
 
     check("symlink in source is rejected", () => {

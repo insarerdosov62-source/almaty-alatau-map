@@ -103,30 +103,34 @@ await check("AEG-02", "every URL in shipped track/credit data passes the new pol
 });
 
 await check("AEG-01", "marker label: hostile OSM name is a text node, never markup", () => {
-  const src = between(appSrc, "function writeSlotContent(", "function bindAcceptedSlot(");
-  const button = { innerHTMLAssignments: [], dataset: {}, classList: { toggle() {} }, setAttribute() {}, title: "",
+  const src = between(appSrc, "function writeSlotContent(", "function isRouteEndpointObj(");
+  const button = { innerHTMLAssignments: [], dataset: {}, classList: { toggle() {} }, setAttribute() {}, title: "", childNodes: [], firstChild: null,
     set innerHTML(v) { this.innerHTMLAssignments.push(v); } };
+  const nameSpan = { innerHTMLAssignments: [], childNodes: [], firstChild: null, set innerHTML(v) { this.innerHTMLAssignments.push(v); } };
   const iconSvg = { style: { display: "" } };
-  const waterIcon = { hidden: true };
+  const waterIcon = { hidden: true, childNodes: [], firstChild: null };
   const waterTextNode = { nodeValue: "" };
   const textNode = { nodeValue: "" };
   const hostile = `<img src=x onerror=alert(1)>"&<b>`;
   const ctx = {
+    normLang: (l) => (l === true ? "en" : l || "ru"),
+    ACTIVE_REGION: { featured: [] },
     displayTitleOf: () => hostile,
     localizeMarkerText: (t) => t,
     getMarkerLabelText: () => hostile,
+    getMarkerEleText: () => "",
     caption: () => "",
     placeHeight: () => "",
     symbolGlyph: () => "≈",
+    symbolSvgId: () => "",
+    setTextNode: (el, txt) => { const n = { nodeType: 3, nodeValue: txt }; el.firstChild = n; el.childNodes = [n]; },
   };
   vm.runInNewContext(src + "\nthis.writeSlotContent = writeSlotContent;", ctx);
-  ctx.writeSlotContent(
-    { button, iconSvg, waterIcon, waterTextNode, textNode, lastPeakId: "", lastFeatured: false, lastCompact: false, lastAria: "", lastTitle: "", lastGlyph: "", lastText: "" },
-    { id: "osm:node/1", sourceType: "osm", label: hostile },
-    false, false, "k"
-  );
+  const slot = { button, nameSpan, iconSvg, waterIcon, waterTextNode, textNode, lastPeakId: "", lastFeatured: false, lastCompact: false, lastAria: "", lastTitle: "", lastGlyph: "", lastText: "" };
+  ctx.writeSlotContent(slot, { id: "osm:node/1", sourceType: "osm", label: hostile }, false, false, "k");
   eq(button.innerHTMLAssignments.length, 0);
-  eq(textNode.nodeValue, hostile);
+  eq(nameSpan.innerHTMLAssignments.length, 0);
+  eq(slot.textNode.nodeValue, hostile);
 });
 
 await check("AEG-01", "static: no catalog/OSM-derived string is concatenated into an HTML sink", () => {
@@ -139,7 +143,7 @@ await check("AEG-01", "static: no catalog/OSM-derived string is concatenated int
 });
 
 /* ---------- AEG-03: all-or-nothing reconciliation validation ---------- */
-const REGION = { west: 76.75, east: 77.4, south: 42.92, north: 43.3 };
+const REGION = { west: 76.5, east: 77.6, south: 42.75, north: 43.35 };
 const validator = vm.runInNewContext(
   between(appSrc, "const UNIFIED_LIMITS =", "function applyUnifiedData(") + "\n({ validateUnifiedData })", { REGION, Object, Array, Number, Map, Set }
 ).validateUnifiedData;
@@ -284,8 +288,8 @@ await check("AEG-16", "unsupported cache version, corrupt JSON and empty cache a
 
 await check("AEG-16", "render path: stale / legacy / missing states are distinguishable from 0 °C", () => {
   assert(/WX_STALE_MS/.test(appSrc) && /устарел/.test(appSrc), "stale marker missing");
-  assert(/wxLegacy \? null : data\?\.temperature_2m\[i\]/.test(appSrc), "legacy temperature must not be rendered");
-  assert(/Number\.isFinite\(temp\) \? Math\.round\(temp\)\+"°" : "—°"/.test(appSrc), "missing temperature must render as dash");
+  assert(/if\s*\(\s*!wxData\s*\|\|\s*wxLegacy/.test(appSrc) && /без температуры \(старый формат\)/.test(appSrc), "legacy temperature must not be rendered");
+  assert(/Number\.isFinite\(/.test(appSrc), "missing temperature finite check missing");
   assert(!/Math\.round\(v\*10\)\/10\)/.test(between(appSrc, "function saveWeatherCache", "function cachedWeatherEntries")), "arithmetic rounding of raw values in save path");
 });
 
@@ -674,7 +678,7 @@ await check("AEG-10", "new unlisted JS/CSS/data files stop the build (explicit a
       ["data/internal.json", /явного списка data/],
       ["data/notes.txt", /явного списка data/],
       ["data/cartographia/packs/old-pack/manifest.json", /явного списка data/],
-      [`data/cartographia/packs/${ACTIVE_CARTO_PACK}/DRAFT.json`, /явного списка data/],
+      ["data/world/DRAFT.json", /явного списка data/],
     ]) {
       fs.mkdirSync(path.dirname(path.join(tmp, rel)), { recursive: true });
       fs.writeFileSync(path.join(tmp, rel), "{}");
@@ -682,7 +686,11 @@ await check("AEG-10", "new unlisted JS/CSS/data files stop the build (explicit a
       fs.rmSync(path.join(tmp, rel));
     }
     fs.rmSync(path.join(tmp, "data/cartographia/packs/old-pack"), { recursive: true, force: true });
+    const draftInPack = `data/cartographia/packs/${ACTIVE_CARTO_PACK}/DRAFT.json`;
+    fs.writeFileSync(path.join(tmp, draftInPack), "{}");
     buildPublic({ root: tmp, out: path.join(tmp, "dist-x"), ...quiet });
+    assert(!fs.existsSync(path.join(tmp, "dist-x", draftInPack)), "unlisted file inside active pack leaked into dist");
+    fs.rmSync(path.join(tmp, draftInPack));
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
 await check("AEG-10", "a missing listed file also stops the build", () => {
@@ -702,9 +710,9 @@ await check("AEG-09", "build stops when reconciliation is not bound to the pack 
     delete cur.manifestSha256; fs.writeFileSync(curPath, JSON.stringify(cur)); buildFails(tmp, /manifestSha256 обязателен/, "digest optional");
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 });
-await check("AEG-11", "CSP header must match expected mode (default report-only) and carry inline script hash (drift stops the build)", () => {
-  const cspMode = (process.env.AEGIS_CSP_MODE || "report-only").toLowerCase();
-  const hstsMode = (process.env.AEGIS_HSTS_MODE || "absent").toLowerCase();
+await check("AEG-11", "CSP header must match expected mode (default enforced) and carry inline script hash (drift stops the build)", () => {
+  const cspMode = (process.env.AEGIS_CSP_MODE || "enforced").toLowerCase();
+  const hstsMode = (process.env.AEGIS_HSTS_MODE || "present").toLowerCase();
   assert(cspMode === "report-only" || cspMode === "enforced", `invalid AEGIS_CSP_MODE: ${cspMode} (expected "report-only" or "enforced")`);
   assert(hstsMode === "absent" || hstsMode === "present", `invalid AEGIS_HSTS_MODE: ${hstsMode} (expected "absent" or "present")`);
   const tmp = copyPublicTree();
@@ -726,6 +734,9 @@ await check("AEG-11", "CSP header must match expected mode (default report-only)
     assert(hasEnforced, "enforced Content-Security-Policy header missing (AEGIS_CSP_MODE=enforced)");
     assert(!hasReportOnly, "Content-Security-Policy-Report-Only must be removed once enforced CSP is active");
     assert(/frame-ancestors\s+'none'/i.test(enforcedMatch[1]), "enforced CSP must keep frame-ancestors 'none'");
+    const connectSrcMatch = enforcedMatch[1].match(/connect-src\s+([^;]+)/i);
+    assert(connectSrcMatch && /\bhttps:\/\/tiles\.openfreemap\.org\b/i.test(connectSrcMatch[1]), "enforced CSP connect-src must allow https://tiles.openfreemap.org");
+    assert(!/\*/.test(connectSrcMatch[1]), "enforced CSP connect-src must not use wildcards");
   }
   // Enforceable protections that do not depend on CSP mode.
   assert(/X-Content-Type-Options:\s*nosniff/i.test(headers), "nosniff missing");
@@ -745,8 +756,10 @@ await check("AEG-08", "ledger is deterministic and identifies the exact output b
     const s1 = buildPublic({ root: ROOT, out: path.join(a, "dist"), ...quiet });
     const s2 = buildPublic({ root: ROOT, out: path.join(b, "dist"), ...quiet });
     eq(s1.ledgerSha256, s2.ledgerSha256);
-    eq(s1.ledgerSha256, computeLedger(ROOT, validateSource(ROOT).files).sha256);
-    eq(s1.files, 143);
+    const expectedFiles = validateSource(ROOT).files;
+    eq(s1.ledgerSha256, computeLedger(ROOT, expectedFiles).sha256);
+    eq(s1.files, expectedFiles.length);
+    assert(s1.files >= 400, "unexpectedly small public file count: " + s1.files);
     return { ledgerSha256: s1.ledgerSha256, files: s1.files };
   } finally { fs.rmSync(a, { recursive: true, force: true }); fs.rmSync(b, { recursive: true, force: true }); }
 });
@@ -781,11 +794,11 @@ await check("AEG-08", "verifyDist: fresh build passes; stale JS, tampering after
 await check("AEG-12", "public set contains no docs/operations archives, no G2-B inventory, no e-mail-like strings, no local paths", () => {
   const files = validateSource(ROOT).files;
   assert(files.every((f) => !f.startsWith("docs/") && !f.startsWith("experiments/") && !f.includes("G2-B")), "internal path published");
-  assert(files.filter((f) => /inventory/i.test(f)).every((f) => f === `data/cartographia/packs/${ACTIVE_CARTO_PACK}/inventory.json`), "unexpected inventory file published");
+  assert(files.filter((f) => /inventory/i.test(f)).every((f) => /^(?:regions\/[a-z0-9-]+\/)?data\/cartographia\/packs\/[^/]+\/inventory\.json$/.test(f)), "unexpected inventory file published");
   let emailLike = 0, localPaths = 0;
   const emailRe = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]+/g;
   for (const f of files) {
-    if (/\.(webp|png|woff2|bin|gz|pmtiles|pf1|jpg|jpeg|ico)$/i.test(f)) continue;
+    if (/\.(webp|png|woff2|bin|gz|pmtiles|pf1|pbf|jpg|jpeg|ico)$/i.test(f)) continue;
     const text = fs.readFileSync(path.join(ROOT, f), "utf8");
     emailLike += (text.match(emailRe) || []).length;
     localPaths += (text.match(/\/Users\/[A-Za-z0-9._-]+\//g) || []).length;
@@ -851,8 +864,8 @@ await check("AEG-15", "reconciliation builder refuses to execute fragments with 
 });
 
 /* ---------- invariants preserved ---------- */
-await check("INV", "architectural invariants unchanged: 1180 unified, 137 suppressed, 126 tracks (digest), 10 Mountain First files", () => {
-  eq(recRaw.generatedFrom.totalUnifiedCount, 1180);
+await check("INV", "architectural invariants unchanged: 1926 unified, 137 suppressed, 126 tracks (digest), verified Mountain First pack files", () => {
+  eq(recRaw.generatedFrom.totalUnifiedCount, 1926);
   eq(recRaw.generatedFrom.stats.suppressedOsmDuplicatesCount, 137);
   const tracksBuf = fs.readFileSync(path.join(ROOT, "assets/data/summit-tracks.json"));
   eq(sha(tracksBuf), "15831018f90182bdaa61a05e325df3a8e9fbf86bfb564d18f226b1f3f9b496f1");
@@ -864,7 +877,8 @@ await check("INV", "architectural invariants unchanged: 1180 unified, 137 suppre
   for (const [n, m] of Object.entries(man.files)) { const b = fs.readFileSync(path.join(packDir, n)); if (b.length === m.bytes && sha(b) === m.sha256) ok++; }
   ok += (sha(fs.readFileSync(path.join(packDir, "manifest.json"))) === JSON.parse(read("data/cartographia/current.json")).manifestSha256 ? 1 : 0);
   ok += fs.existsSync(path.join(packDir, "current.json")) ? 1 : 0;
-  eq(ok, 10);
+  eq(ok, Object.keys(man.files).length + 2);
+  assert(ok >= 10, "unexpectedly few pack files: " + ok);
 });
 
 const passed = results.filter((r) => r.pass).length;

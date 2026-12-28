@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Xt9nhYhCuI1lEq7dSeAdz2lZFP98/8JjDIC8od1PDBw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.open-meteo.com https://server.arcgisonline.com https://clarity.maptiles.arcgis.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Xt9nhYhCuI1lEq7dSeAdz2lZFP98/8JjDIC8od1PDBw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.open-meteo.com https://server.arcgisonline.com https://clarity.maptiles.arcgis.com https://tiles.openfreemap.org https://tile.waymarkedtrails.org; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
   X-Content-Type-Options: nosniff
@@ -33,6 +33,13 @@
 
 /data/pathfinder/packs/*
   Cache-Control: public, max-age=31536000, immutable
+  Accept-Ranges: bytes
+
+/data/world/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data/world/*
+  Cache-Control: public, max-age=3600, must-revalidate
   Accept-Ranges: bytes
 
 /data/*

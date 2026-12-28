@@ -8,7 +8,7 @@ import {
   FLOOR,
   EARTH_CURV_K,
   clamp,
-} from "./elevation-service.js?v=67";
+} from "./elevation-service.js?v=75";
 
 export const PATCH_N = 16;
 export const MAX_QUAD_DEPTH = 7;
@@ -832,5 +832,13 @@ export class TerrainCore {
     gl.bindBuffer(gl.ARRAY_BUFFER, this.instVbo);
     gl.bufferSubData(gl.ARRAY_BUFFER, 0, this.instanceData.subarray(0, nInst * 8));
     return nInst;
+  }
+
+  dispose() {
+    this.clearElevation();
+    if (this.vao) { this.tracker.deleteVertexArray(this.vao); this.vao = null; }
+    if (this.vbo) { this.tracker.deleteBuffer(this.vbo); this.vbo = null; }
+    if (this.ibo) { this.tracker.deleteBuffer(this.ibo); this.ibo = null; }
+    if (this.instVbo) { this.tracker.deleteBuffer(this.instVbo); this.instVbo = null; }
   }
 }
