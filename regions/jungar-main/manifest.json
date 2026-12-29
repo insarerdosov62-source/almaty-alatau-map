@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "jungar-main",
-  "build": "82",
+  "build": "83",
   "generated": "2026-12-24T14:43:40.479Z",
   "bounds": {
     "west": 78.9,
@@ -9,7 +9,7 @@
     "south": 44.55,
     "north": 45.1
   },
-  "base": 1100,
+  "base": 1195,
   "dem": {
     "nx21": 1281,
     "ny21": 1025,

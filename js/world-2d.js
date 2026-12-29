@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const BUILD = "82";
+  const BUILD = "83";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
   const MAX_LAT = 85.05112878;
@@ -439,7 +439,7 @@
           type: "raster",
           tiles: [WMT_TILES_URL],
           tileSize: 256,
-          minzoom: 5,
+          minzoom: 8,
           maxzoom: 17,
           attribution: "Waymarked Trails · © OpenStreetMap contributors"
         });
@@ -449,12 +449,12 @@
           id: WMT_LAYER_ID,
           type: "raster",
           source: WMT_SOURCE_ID,
-          minzoom: 5,
+          minzoom: 8,
           layout: {
             visibility: trailsVisible ? "visible" : "none"
           },
           paint: {
-            "raster-opacity": ["interpolate", ["linear"], ["zoom"], 5, 0.58, 9, 0.78, 13, 0.90]
+            "raster-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0.35, 10, 0.72, 13, 0.90]
           }
         }, beforeId);
       }
