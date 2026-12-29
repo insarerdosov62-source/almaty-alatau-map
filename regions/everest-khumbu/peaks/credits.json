@@ -1,0 +1,383 @@
+{
+  "osm:node/164979149": {
+    "title": "Эверест (Джомолунгма)",
+    "title_en": "Mount Everest (Sagarmatha)",
+    "title_kk": "Эверест (Джомолунгма)",
+    "aliases": ["Эверест", "Джомолунгма", "Сагарматха", "Mount Everest", "Chomolungma", "Sagarmatha"],
+    "eleM": 8849,
+    "eleSource": "Wikipedia / China–Nepal 2020 survey (8 849 м; на модели Copernicus DEM 8 734 м)",
+    "artist": "Rdevany",
+    "alt": "Джомолунгма (Эверест, 8 849 м) с вершины Гокио-Ри",
+    "alt_en": "Mount Everest (8,849 m) viewed from Gokyo Ri",
+    "alt_kk": "Гокио-Ри шыңынан көрінген Эверест (8 849 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "summary": {
+      "ru": "Высочайшая вершина Земли (8 848,86 м / 8 849 м) на границе Непала и Тибета (Китай). Классический маршрут с юга проходит от Базового лагеря Эвереста через ледопад Кхумбу, Западный цирк, стену Лхоцзе и Южное седло.",
+      "en": "Earth's highest mountain above sea level (8,848.86 m / 8,849 m) straddling the Nepal–China border. The classic South Col route ascends from Everest Base Camp via the Khumbu Icefall, Western Cwm, and Lhotse Face.",
+      "kk": "Жер шарындағы ең биік шың (8 849 м), Непал мен Қытай (Тибет) шекарасында орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "South Col Route (классика с юга: EBC → ледопад Кхумбу → Южное седло)",
+        "name_en": "South Col Route (EBC → Khumbu Icefall → South Col)",
+        "name_kk": "Оңтүстік ершік бағыты (EBC → Кхумбу мұзқұламасы → Оңтүстік ершік)",
+        "detail": "Высотный маршрут через четыре лагеря (Camp 1S–4S) с выходом на Южную вершину и ступень Хиллари.",
+        "detail_en": "High-altitude route via Camps 1S–4S, the South Summit, and the Hillary Step.",
+        "detail_kk": "I–IV лагерьлер және Оңтүстік шың арқылы өтетін биік таулы маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+      },
+      {
+        "grade": "5Б",
+        "name": "North Ridge Route (классика с севера через Северное седло)",
+        "name_en": "North Ridge Route (via North Col)",
+        "name_kk": "Солтүстік жота бағыты (Солтүстік ершік арқылы)",
+        "detail": "Маршрут со стороны Тибета через Camp 1N–3N и три скальные ступени.",
+        "detail_en": "Tibetan-side route via Camps 1N–3N and the Three Steps.",
+        "detail_kk": "Тибет жағынан Camp 1N–3N арқылы өтетін маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+      }
+    ]
+  },
+  "osm:node/335376854": {
+    "title": "Лхоцзе",
+    "title_en": "Lhotse",
+    "title_kk": "Лхоцзе",
+    "aliases": ["Лхоцзе", "Lhotse"],
+    "eleM": 8516,
+    "eleSource": "Wikipedia (8 516 м)",
+    "artist": "Uwe Gille",
+    "alt": "Массив Лхоцзе (8 516 м) со стороны Чукхунг-Ри",
+    "alt_en": "Lhotse (8,516 m) seen from Chukhung Ri",
+    "alt_kk": "Чукхунг-Риден көрінген Лхоцзе (8 516 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lhotse-fromChukhungRi.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lhotse-fromChukhungRi.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Lhotse",
+    "summary": {
+      "ru": "Четвёртая по высоте вершина мира (8 516 м), соединённая с Эверестом Южным седлом. Знаменита своей грандиозной Южной стеной высотой более 3 200 м.",
+      "en": "World's fourth-highest mountain (8,516 m), linked to Everest by the South Col and famed for its dramatic 3,200 m South Face.",
+      "kk": "Әлемдегі төртінші ең биік шың (8 516 м), Эверестпен Оңтүстік ершік арқылы жалғасқан."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по кулуару Лхоцзе (через Camp 1S–3S)",
+        "name_en": "West Face / Lhotse Couloir (via Camps 1S–3S)",
+        "name_kk": "Лхоцзе кулуары арқылы классика (Camp 1S–3S)",
+        "detail": "Совпадает с маршрутом на Эверест до лагеря 3, затем прямой крутой кулуар к вершине.",
+        "detail_en": "Shares the Everest route up to Camp 3, then ascends the steep direct couloir.",
+        "detail_kk": "Лагерь 3-ке дейін Эверест маршрутымен ортақ, одан әрі тік кулуар.",
+        "source": "https://en.wikipedia.org/wiki/Lhotse"
+      }
+    ]
+  },
+  "osm:node/565159946": {
+    "title": "Макалу",
+    "title_en": "Makalu",
+    "title_kk": "Макалу",
+    "aliases": ["Макалу", "Makalu", "Mount Makalu"],
+    "eleM": 8485,
+    "eleSource": "Wikipedia (8 485 м)",
+    "artist": "Indra Rai",
+    "alt": "Массив восьмитысячника Макалу (8 485 м) в Непале",
+    "alt_en": "Makalu (8,485 m) massif in eastern Nepal",
+    "alt_kk": "Непалдағы Макалу сегізмыңдығы (8 485 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Makalu_Area%2C_Nepal_38.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Makalu_Area,_Nepal_38.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Makalu",
+    "summary": {
+      "ru": "Пятая по высоте вершина мира (8 485 м), расположенная в 19 км юго-восточнее Эвереста. Изолированная четырёхгранная пирамида с крутыми гребнями.",
+      "en": "Fifth-highest mountain in the world (8,485 m), standing 19 km southeast of Everest as an isolated four-sided pyramid.",
+      "kk": "Эвересттен оңтүстік-шығысқа қарай 19 км жердегі әлемдегі бесінші ең биік шың (8 485 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика через перевал Макалу-Ла (северо-западный гребень)",
+        "name_en": "Classic Northwest Ridge via Makalu La",
+        "name_kk": "Макалу-Ла арқылы солтүстік-батыс жота",
+        "detail": "Длительный технический подъём с выходом на перевал Макалу-Ла (7 400 м).",
+        "detail_en": "Long technical ascent via Makalu La (7,400 m).",
+        "detail_kk": "Макалу-Ла асуы (7 400 м) арқылы ұзақ техникалық өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Makalu"
+      }
+    ]
+  },
+  "osm:node/288180659": {
+    "title": "Чо-Ойю",
+    "title_en": "Cho Oyu",
+    "title_kk": "Чо-Ойю",
+    "aliases": ["Чо-Ойю", "Cho Oyu"],
+    "eleM": 8188,
+    "eleSource": "Wikipedia (8 188 м)",
+    "artist": "Robstar06 at German Wikipedia",
+    "alt": "Восьмитысячник Чо-Ойю (8 188 м)",
+    "alt_en": "Cho Oyu (8,188 m) towering above the Khumbu border",
+    "alt_kk": "Чо-Ойю сегізмыңдығы (8 188 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chooyu.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chooyu.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Cho_Oyu",
+    "summary": {
+      "ru": "Шестая по высоте вершина Земли (8 188 м), замыкающая долину Гокио и ледник Нгозумпа на границе Непала и Тибета.",
+      "en": "World's sixth-highest peak (8,188 m), crowning the head of the Ngozumpa Glacier and Gokyo Valley on the Nepal–Tibet border.",
+      "kk": "Непал мен Тибет шекарасындағы әлемдегі алтыншы ең биік шың (8 188 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классика по западному гребню",
+        "name_en": "Classic West Ridge",
+        "name_kk": "Батыс жота классикасы",
+        "detail": "Считается самым доступным восьмитысячником благодаря пологому западному склону.",
+        "detail_en": "Widely regarded as the most accessible 8,000 m peak via its west ridge.",
+        "detail_kk": "Ең қолжетімді сегізмыңдықтардың бірі.",
+        "source": "https://en.wikipedia.org/wiki/Cho_Oyu"
+      }
+    ]
+  },
+  "osm:node/3696097628": {
+    "title": "Нупцзе",
+    "title_en": "Nuptse I",
+    "title_kk": "Нупцзе",
+    "aliases": ["Нупцзе", "Nuptse", "Nuptse I"],
+    "eleM": 7861,
+    "eleSource": "Wikipedia (7 861 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Гребень Нупцзе (7 861 м) в массиве Эвереста",
+    "alt_en": "Nuptse wall (7,861 m) in the Everest massif",
+    "alt_kk": "Эверест массивіндегі Нупцзе қабырғасы (7 861 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nuptse%2C_Nepal%2C_Himalayas.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuptse,_Nepal,_Himalayas.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Nuptse",
+    "summary": {
+      "ru": "Грандиозная стена (7 861 м), образующая южную часть подковы Эвереста–Лхоцзе–Нупцзе над ледником Кхумбу.",
+      "en": "Towering 7,861 m wall forming the southern rim of the Everest–Lhotse–Nuptse horseshoe above the Khumbu Glacier.",
+      "kk": "Кхумбу мұздығының үстіндегі Эверест–Лхоцзе–Нупцзе массивінің оңтүстік қабырғасы (7 861 м)."
+    }
+  },
+  "osm:node/477904058": {
+    "title": "Ама-Даблам",
+    "title_en": "Ama Dablam",
+    "title_kk": "Ама-Даблам",
+    "aliases": ["Ама-Даблам", "Ama Dablam"],
+    "eleM": 6812,
+    "eleSource": "Wikipedia (6 812 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Острый силуэт Ама-Даблам (6 812 м) над долиной Кхумбу",
+    "alt_en": "Iconic spire of Ama Dablam (6,812 m) in the Khumbu valley",
+    "alt_kk": "Кхумбу аңғарындағы Ама-Даблам шыңы (6 812 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himalayas%2C_Ama_Dablam%2C_Nepal.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ama_Dablam",
+    "summary": {
+      "ru": "Одна из самых узнаваемых и красивых вершин Гималаев (6 812 м), часто называемая «Маттерхорном Гималаев». Классический маршрут проходит по юго-западному гребню.",
+      "en": "One of the most recognizable peaks in the Himalayas (6,812 m), often called the 'Matterhorn of the Himalayas', famously climbed via its southwest ridge.",
+      "kk": "Гималайдың ең әсем әрі танымал шыңдарының бірі (6 812 м), «Гималай Маттерхорны» аталады."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классика по юго-западному гребню (через Camp 1–3)",
+        "name_en": "Classic Southwest Ridge (via Camps 1–3)",
+        "name_kk": "Оңтүстік-батыс жота (Camp 1–3 арқылы)",
+        "detail": "Эффектный комбинированный скально-ледовый маршрут через Жёлтую башню и Серую башню.",
+        "detail_en": "Dramatic mixed rock-and-ice climb via the Yellow Tower and Grey Tower.",
+        "detail_kk": "Сары және Сұр мұнаралар арқылы өтетін аралас маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Ama_Dablam"
+      }
+    ]
+  },
+  "osm:node/2677892533": {
+    "title": "Пумори",
+    "title_en": "Pumori",
+    "title_kk": "Пумори",
+    "aliases": ["Пумори", "Pumori"],
+    "eleM": 7161,
+    "eleSource": "Wikipedia (7 161 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Пирамидальный пик Пумори (7 161 м) над Кала-Паттаром",
+    "alt_en": "Pumori (7,161 m) rising above Kala Patthar",
+    "alt_kk": "Кала-Паттар үстіндегі Пумори шыңы (7 161 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumori%2C_Nepal%2C_Asia.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pumori,_Nepal,_Asia.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Pumori",
+    "summary": {
+      "ru": "Выразительный семитысячник (7 161 м) в 8 км к западу от Эвереста на границе Непала и Тибета. Его южное плечо образует знаменитую обзорную точку Кала-Паттар.",
+      "en": "Striking 7,161 m peak 8 km west of Everest on the Nepal–Tibet border; its lower southern shoulder forms the famed Kala Patthar viewpoint.",
+      "kk": "Эвересттен батысқа қарай 8 км жердегі көрнекті жетімыңдық (7 161 м)."
+    }
+  },
+  "osm:node/477904053": {
+    "title": "Айленд-Пик (Имджа-Цзе)",
+    "title_en": "Island Peak (Imja Tse)",
+    "title_kk": "Айленд-Пик (Имджа-Цзе)",
+    "aliases": ["Айленд-Пик", "Имджа-Цзе", "Island Peak", "Imja Tse"],
+    "eleM": 6165,
+    "eleSource": "Wikipedia (6 165 м)",
+    "artist": "Kogo",
+    "alt": "Восхождение на Айленд-Пик (Имджа-Цзе, 6 165 м)",
+    "alt_en": "Island Peak (Imja Tse, 6,165 m) above Chhukung",
+    "alt_kk": "Айленд-Пик (Имджа-Цзе, 6 165 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ImjaTse.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:ImjaTse.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "refUrl": "https://en.wikipedia.org/wiki/Island_Peak",
+    "summary": {
+      "ru": "Самый популярный шеститысячник долины Кхумбу (6 165 м), поднимающийся словно остров среди моря ледников у подножия Южной стены Лхоцзе.",
+      "en": "The most popular 6,000 m trekking peak in the Khumbu region (6,165 m), rising like an island in a sea of ice beneath Lhotse's South Face.",
+      "kk": "Кхумбу аңғарындағы ең танымал алтымыңдық (6 165 м)."
+    },
+    "climbs": [
+      {
+        "grade": "3Б",
+        "name": "Классика с юга (от High Camp)",
+        "name_en": "Classic South Ridge (from High Camp)",
+        "name_kk": "Оңтүстіктен классика (High Camp арқылы)",
+        "detail": "Треккинговый шеститысячник с выходом на ледник и крутую вершинную стенку.",
+        "detail_en": "Classic trekking peak with glacier travel and a steep summit headwall.",
+        "detail_kk": "Мұздық пен тік шың алды қабырғасы бар алтымыңдық.",
+        "source": "https://en.wikipedia.org/wiki/Island_Peak"
+      }
+    ]
+  },
+  "osm:node/564117511": {
+    "title": "Кала-Паттар",
+    "title_en": "Kala Patthar",
+    "title_kk": "Кала-Паттар",
+    "aliases": ["Кала-Паттар", "Kala Patthar"],
+    "eleM": 5644,
+    "eleSource": "Wikipedia (5 644 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Панорамная точка Кала-Паттар (5 644 м) с видом на Эверест",
+    "alt_en": "Kala Patthar (5,644 m) viewpoint overlooking Mount Everest",
+    "alt_kk": "Эверестке көрініс ашатын Кала-Паттар (5 644 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kala_Patthar_Mountain%2C_Nepal%2C_Asia.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kala_Patthar_Mountain,_Nepal,_Asia.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kala_Patthar",
+    "summary": {
+      "ru": "Главная панорамная точка трека к Базовому лагерю Эвереста (5 644 м), откуда открывается лучший прямой вид на вершину Джомолунгмы, Нупцзе и ледник Кхумбу.",
+      "en": "Premier viewpoint on the Everest Base Camp trek (5,644 m), providing the closest accessible panorama of Mount Everest, Nuptse, and the Khumbu Glacier.",
+      "kk": "Эверест базалық лагері трегіндегі басты панорамалық нүкте (5 644 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Треккинговый подъём от Горакшепа",
+        "name_en": "Non-technical hike from Gorak Shep",
+        "name_kk": "Горакшептен треккинг өрлеуі",
+        "detail": "Популярный пеший подъём без спецснаряжения (5 164 → 5 644 м).",
+        "detail_en": "Popular non-technical scramble (5,164 → 5,644 m).",
+        "detail_kk": "Арнайы жабдықсыз жаяу өрлеу (5 164 → 5 644 м).",
+        "source": "https://en.wikipedia.org/wiki/Kala_Patthar"
+      }
+    ]
+  },
+  "osm:node/5225912921": {
+    "title": "Базовый лагерь Эвереста (EBC)",
+    "title_en": "Everest Base Camp (South)",
+    "title_kk": "Эверест базалық лагері (EBC)",
+    "aliases": ["Базовый лагерь Эвереста", "EBC", "Everest Base Camp"],
+    "eleM": 5364,
+    "eleSource": "Wikipedia (5 364 м)",
+    "artist": "Peellden",
+    "alt": "Район Базового лагеря Эвереста и вершины Кхумбуцзе",
+    "alt_en": "Khumbutse rising above Everest Base Camp and the Khumbu Icefall",
+    "alt_kk": "Эверест базалық лагері маңындағы Кхумбуцзе",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khumbutse.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Khumbutse.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Everest_base_camps",
+    "summary": {
+      "ru": "Легендарный Южный базовый лагерь Эвереста (5 364 м) на леднике Кхумбу — кульминация классического гималайского трека из Луклы.",
+      "en": "Iconic South Everest Base Camp (5,364 m) perched on the Khumbu Glacier — the classic culmination of the Himalayan trek from Lukla.",
+      "kk": "Кхумбу мұздығындағы әйгілі Оңтүстік Эверест базалық лагері (5 364 м)."
+    }
+  },
+  "osm:node/425189343": {
+    "title": "Гокио-Ри и озёра Гокио",
+    "title_en": "Gokyo Ri & Gokyo Lakes",
+    "title_kk": "Гокио-Ри және Гокио көлдері",
+    "aliases": ["Гокио", "Гокио-Ри", "Озёра Гокио", "Gokyo Ri", "Gokyo Lakes"],
+    "eleM": 5357,
+    "eleSource": "Wikipedia (5 357 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Бирюзовые озёра Гокио с вершины Гокио-Ри (5 357 м)",
+    "alt_en": "Turquoise Gokyo Lakes viewed from Gokyo Ri (5,357 m)",
+    "alt_kk": "Гокио-Ри шыңынан көрінген Гокио көлдері (5 357 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gokyo_Ri_summit%2C_Gokyo_Lake%2C_Nepal%2C_Himalayas.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gokyo_Ri_summit,_Gokyo_Lake,_Nepal,_Himalayas.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Gokyo_Lakes",
+    "summary": {
+      "ru": "Одна из самых высокогорных систем пресных озёр мира (4 700–5 000 м). С вершины Гокио-Ри (5 357 м) одновременно видны четыре восьмитысячника: Эверест, Лхоцзе, Макалу и Чо-Ойю.",
+      "en": "One of the world's highest freshwater lake systems (4,700–5,000 m). From Gokyo Ri (5,357 m), four eight-thousanders are visible at once: Everest, Lhotse, Makalu, and Cho Oyu.",
+      "kk": "Әлемдегі ең биік тұщы көлдер жүйесі (4 700–5 000 м). Гокио-Риден төрт сегізмыңдық бірден көрінеді."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Радиальный подъём на Гокио-Ри от озёр Гокио",
+        "name_en": "Day hike from Gokyo village to Gokyo Ri",
+        "name_kk": "Гокио ауылынан Гокио-Риге радиалды шығу",
+        "detail": "Панорамный треккинговый маршрут (~600 м набора высоты).",
+        "detail_en": "Panoramic trekking ascent (~600 m gain).",
+        "detail_kk": "Панорамалық треккинг бағыты (~600 м биіктік).",
+        "source": "https://en.wikipedia.org/wiki/Gokyo_Lakes"
+      }
+    ]
+  },
+  "osm:node/428552946": {
+    "title": "Намче-Базар (обзор Эвереста)",
+    "title_en": "Namche Bazaar / Everest View",
+    "title_kk": "Намче-Базар (Эверест панорамасы)",
+    "aliases": ["Намче-Базар", "Namche Bazaar", "Everest View"],
+    "eleM": 3440,
+    "eleSource": "Wikipedia (3 440 м)",
+    "artist": "stevehicks",
+    "alt": "Столица шерпов Намче-Базар (3 440 м) в Гималаях",
+    "alt_en": "Sherpa capital Namche Bazaar (3,440 m) in the Himalayas",
+    "alt_kk": "Гималайдағы шерптер астанасы Намче-Базар (3 440 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Namche_Bazaar_Nepal.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Namche_Bazaar_Nepal.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Namche_Bazaar",
+    "summary": {
+      "ru": "Амфитеатр шерпов на высоте 3 440 м — главная акклиматизационная база и торговый центр на пути к Базовому лагерю Эвереста и озёрам Гокио.",
+      "en": "Sherpa town nestled in a natural amphitheater at 3,440 m, serving as the primary acclimatization hub en route to Everest Base Camp and Gokyo.",
+      "kk": "3 440 м биіктіктегі шерптер қаласы — Эверест базалық лагері жолындағы басты акклиматизация орталығы."
+    }
+  }
+}

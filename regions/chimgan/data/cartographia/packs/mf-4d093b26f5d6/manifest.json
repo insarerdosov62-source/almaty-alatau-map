@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 704500000,
+    "northE7": 419500000,
+    "southE7": 413200000,
+    "westE7": 698000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 4731163,
+      "sha256": "12fed548dc80db4561e56bff85b621bc6cf3c47afcacea38855ff0c9f318519a"
+    },
+    "catalog.json": {
+      "bytes": 245708,
+      "sha256": "6c33fbf0b7a75feb6ba48be1eeb863c87e14c53885ed17f558c766acf58f2139"
+    },
+    "inventory.json": {
+      "bytes": 5217,
+      "sha256": "d419e83aeda9651ac0715c2eb133212ce052935af79fd261f145d3b99b359793"
+    },
+    "provenance.json": {
+      "bytes": 2085,
+      "sha256": "0c35e080a86ff73fe9c9966ec7d1bceb51ec6e7c7b68430c90679551f98e095f"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-4d093b26f5d6",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "30766c3ff67900568aa08a05d784483ee138e74a13f55a0fa4a982df09a8a160",
+  "territory": "alatau-region-chimgan/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

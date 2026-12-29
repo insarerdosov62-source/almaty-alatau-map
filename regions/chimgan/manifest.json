@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "chimgan",
+  "build": "83",
+  "generated": "2026-12-29T10:40:09.496Z",
+  "bounds": {
+    "west": 69.8,
+    "east": 70.45,
+    "south": 41.32,
+    "north": 41.95
+  },
+  "base": 685,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1561,
+    "ny1s": 1513
+  },
+  "totalBytes": 19727055,
+  "files": [
+    {
+      "path": "regions/chimgan/data/cartographia/current.json",
+      "bytes": 255,
+      "sha256": "f1c0bac14ae273e600ef44fcd1880d9b8d650ca436dee5de0bb7ee8ecfba84a1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/base.pmtiles",
+      "bytes": 4731163,
+      "sha256": "12fed548dc80db4561e56bff85b621bc6cf3c47afcacea38855ff0c9f318519a",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/catalog.json",
+      "bytes": 245708,
+      "sha256": "6c33fbf0b7a75feb6ba48be1eeb863c87e14c53885ed17f558c766acf58f2139",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/current.json",
+      "bytes": 255,
+      "sha256": "f1c0bac14ae273e600ef44fcd1880d9b8d650ca436dee5de0bb7ee8ecfba84a1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/inventory.json",
+      "bytes": 5217,
+      "sha256": "d419e83aeda9651ac0715c2eb133212ce052935af79fd261f145d3b99b359793",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/manifest.json",
+      "bytes": 2349,
+      "sha256": "d5ff003722a104d5d6ba10d0370a6531bc049b0b4f23136711bbf0f82ff21cb4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/provenance.json",
+      "bytes": 2085,
+      "sha256": "0c35e080a86ff73fe9c9966ec7d1bceb51ec6e7c7b68430c90679551f98e095f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/cartographia/packs/mf-4d093b26f5d6/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/current.json",
+      "bytes": 263,
+      "sha256": "6e2688a5d4b94a60b8751fbb5cdeb900e21d1ae31c0c7d800dc4193e64beea5a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/current.json",
+      "bytes": 263,
+      "sha256": "6e2688a5d4b94a60b8751fbb5cdeb900e21d1ae31c0c7d800dc4193e64beea5a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/graph.pf1",
+      "bytes": 1297962,
+      "sha256": "2cb295a788847d022a96d70726947ed5fc28e381d29ebaa64e4cfdeed4cb01e8",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/manifest.json",
+      "bytes": 1485,
+      "sha256": "5ae2471b11d261ace34ef9c14de16ec177e025ee40553e8ad7e1fba0714275b0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/provenance.json",
+      "bytes": 1458,
+      "sha256": "86ed75c657370b6d2242e617efc82b31f2537b3fa705aa47c649cb2fba9e5279",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/routes-geom.pf1",
+      "bytes": 502203,
+      "sha256": "7be632e398c184194c72d667481812f0f8e277a341e280dacbfc736e9cd0e7f9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/routes-index.json",
+      "bytes": 98552,
+      "sha256": "91df3af2a48d1d18a268daf4e404616e9e5c3df4f3ec54dec8beecd319012a5b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/routes-ways.json",
+      "bytes": 131761,
+      "sha256": "66f8263faa25703daf1b840041bbca7eba74638f66e09a63b199c18aecb6e975",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/pathfinder/packs/pf-db89cf8522b2/trailheads.json",
+      "bytes": 8503,
+      "sha256": "2b93cd97c67711447121538cb37ed976f9309dfae7565768f5322cc319e3859f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 296,
+      "sha256": "bf78240e8c12415c1d84d110b2148c09c87cb9dfbd3195c998d8c7ebf0172f75",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/dem-source.json",
+      "bytes": 1387,
+      "sha256": "8a04b25ff0de0c8f2b7556bd27a420249afca469261add69dfaa08c5e057d8a8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/heights.bin",
+      "bytes": 2626050,
+      "sha256": "c93acd317af8f3a0884cde80f9d366f71ee625ad0607b94c07a5540f82206d41",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/chimgan/peaks/credits.json",
+      "bytes": 17041,
+      "sha256": "67809d993d3397723fe728da4f5e06fe02bd3149911b4dbb5324a2b72915fd50",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/satellite-source.json",
+      "bytes": 1421,
+      "sha256": "1a401429e7103c1bc299b445382cca8a598d5e2531d7e3ebe972e311dff3d753",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/terraform/ao-shadow.png",
+      "bytes": 2107059,
+      "sha256": "1ccf8ed26b9381592a0cd68cbe6d2e238ac6473fcb99a8207da9a84f8c3e5309",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/chimgan/terraform/ATTRIBUTION.txt",
+      "bytes": 1082,
+      "sha256": "7252f7b90d2ffed603fca5837e70c065fed652e23dc94ad2ab11df660c546065",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/chimgan/terraform/biome-atlas.webp",
+      "bytes": 1389020,
+      "sha256": "5247a5134f9582e024a853b03c149ed6449aeee57bf5f6fcb9d19bdc6f9228e1",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2654047,
+      "sha256": "2a0f5695c6a39eede8dd5389c5be8b2d15eb5b95438f58bd0c37a34504f25683",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/chimgan/terraform/horizon-east-15km.bin.gz",
+      "bytes": 132807,
+      "sha256": "aac79fe0d1a64f3e06989c2445e3153c4a11f359ef033797051a4962c5dbde93",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/chimgan/terraform/provenance.json",
+      "bytes": 4301,
+      "sha256": "b8c7a2251ebea2a448ef313e364fe326c54a8d649b6ea13cd623ef78df270938",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/chimgan/terraform/satellite-4k.webp",
+      "bytes": 3375532,
+      "sha256": "86b8b6b6ecaba7bc3c39ad895e8293f1c74e0e4321f7d8e1b7ba0491f8d09453",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/chimgan/terraform/surface-masks.png",
+      "bytes": 142920,
+      "sha256": "aae7639f003c81882c42c9be82681173d65598044a0bc577bba40d13acc89f25",
+      "mime": "image/png"
+    }
+  ]
+}

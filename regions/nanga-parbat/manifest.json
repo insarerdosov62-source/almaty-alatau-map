@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "nanga-parbat",
+  "build": "83",
+  "generated": "2026-12-29T16:03:38.290Z",
+  "bounds": {
+    "west": 74.22,
+    "east": 74.98,
+    "south": 35.02,
+    "north": 35.6
+  },
+  "base": 1100,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1601,
+    "ny1s": 1201
+  },
+  "totalBytes": 15306868,
+  "files": [
+    {
+      "path": "regions/nanga-parbat/data/cartographia/current.json",
+      "bytes": 260,
+      "sha256": "62bf82cbac92480b434a3a424a01c96ccc9b9f3d1d2146ec51a1d9e75381515c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/base.pmtiles",
+      "bytes": 1496198,
+      "sha256": "f1f6f9864e69191173f4e15df738fea58167f225573541ff8285d65d9cad3fbe",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/catalog.json",
+      "bytes": 55179,
+      "sha256": "33ef2600692162b85b2675cc846f4a135398cabe295ad3169e9b1900a8888031",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/current.json",
+      "bytes": 260,
+      "sha256": "62bf82cbac92480b434a3a424a01c96ccc9b9f3d1d2146ec51a1d9e75381515c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/inventory.json",
+      "bytes": 4216,
+      "sha256": "0322dae38efa2af0b2d7fce4100fd81c4e470fcc35f290018689bceac1f915d9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/manifest.json",
+      "bytes": 2353,
+      "sha256": "64d6ad7d0522bb796516e2ab758a7129229768e80fd444632af6a8119e3a8a18",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/provenance.json",
+      "bytes": 2089,
+      "sha256": "56785caaa2c7f21cbe7324c0df0c310a657a81efcedd2b65784413b4baf3fa34",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/cartographia/packs/mf-a4200d0ad759/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/current.json",
+      "bytes": 266,
+      "sha256": "7c3118702e53b0492b7af7f193a9e66f3d03011bc5022868e242b0e6fb98acd5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/current.json",
+      "bytes": 266,
+      "sha256": "7c3118702e53b0492b7af7f193a9e66f3d03011bc5022868e242b0e6fb98acd5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/graph.pf1",
+      "bytes": 146811,
+      "sha256": "861c1a36c21ff15e13eff20fd1fbcb31a25147043f3428f190307c68d22fe370",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/manifest.json",
+      "bytes": 1478,
+      "sha256": "8699713fd1af30eb73c8d5f838491483d53543d4a7e1abc49992fd08ba579b6d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/provenance.json",
+      "bytes": 1451,
+      "sha256": "3636b38330136fe28b7adc00dc10fd46dbaba8877dd3e4abec4840abbaa5d12f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/routes-geom.pf1",
+      "bytes": 48404,
+      "sha256": "3723daee0638425ba067b25bdfdf05a2decf38313798cca73e2aa84da636ee3f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/routes-index.json",
+      "bytes": 11592,
+      "sha256": "73e905a9295c753fcb05ea475949fd9f8632b3c79cf9388eec03614f9ac17c24",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/routes-ways.json",
+      "bytes": 4013,
+      "sha256": "d03b544f635c32f4f25ed7b95cef6aa17a161d3ef5c02d7bbc17515e8422f3d1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/pathfinder/packs/pf-bee050944d9e/trailheads.json",
+      "bytes": 294,
+      "sha256": "b30c5fb151fc5aa4f901f6908fb1c8955da3055343201f6eb7f0eb66f20b9b83",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 301,
+      "sha256": "caa13c3fb22494d547ddc447d7572cb72df8d1e23589cce414f2dd4393e61dbb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/data/summit-tracks.json",
+      "bytes": 139290,
+      "sha256": "b8c750e25448de72955c3ebf4d24c57450c11619bf125441c75824c7398c6b6e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/dem-source.json",
+      "bytes": 1385,
+      "sha256": "c2038fb3c9a3e89e3d466d01d9c4532fdceba63e916a312727a4258c3c392456",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/heights.bin",
+      "bytes": 2626050,
+      "sha256": "ec069a7f133883d9508c22a5403396ee4ecc47f3c2b8d36fa3527cdf5806a830",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/nanga-parbat/peaks/credits.json",
+      "bytes": 27412,
+      "sha256": "52603a00a11b6034119ce2e20307c22604e6ad3de2c037c46f29ec1bf196f42b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/satellite-source.json",
+      "bytes": 1340,
+      "sha256": "2603f77b28d17daa5224ec812446a70edb25a30960c10225107ef11557534bef",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/ao-shadow.png",
+      "bytes": 1754008,
+      "sha256": "ce510fee7c9dd02d7afe42d8a71ae4f0792a64b63fc128e7abe73c0387d286b8",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/ATTRIBUTION.txt",
+      "bytes": 929,
+      "sha256": "85f2f4ea83ceca93f61d26740c3f4a51548c5fef3c1ba7d45f4dae77291564c2",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/biome-atlas.webp",
+      "bytes": 1623970,
+      "sha256": "17a160a785393c5b8008f494cc7e1d48fe0e95241540e323a79b39a4166e2dfd",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2210083,
+      "sha256": "02266749d2b25e2575c850cce5afbfbeff7657b4410bd07e67cdb5876faeba28",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/horizon-east-15km.bin.gz",
+      "bytes": 110097,
+      "sha256": "d6db0ed8fb55aef86150c9a87fda587e323d853129be1101f94da6fa82f00529",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/provenance.json",
+      "bytes": 4072,
+      "sha256": "8528e7ed7f0ed6d8356d017f948c6aed2b1b435beb6b08465dc2a6d6786e08b0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/satellite-4k.webp",
+      "bytes": 4318784,
+      "sha256": "2732f3884a8dae3cbf42680c9714760d3c07aa197dd91e8a5b454a72d130672f",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/nanga-parbat/terraform/surface-masks.png",
+      "bytes": 469410,
+      "sha256": "104fe3915185f566fb3c1201190da80b633345ddcf0c606cfe66e48c85ca62ff",
+      "mime": "image/png"
+    }
+  ]
+}

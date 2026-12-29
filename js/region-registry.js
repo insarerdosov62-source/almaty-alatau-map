@@ -56,6 +56,7 @@
     cn: Object.freeze({ code: "cn", flag: "🇨🇳", ru: "Китай", en: "China", kk: "Қытай" }),
     pk: Object.freeze({ code: "pk", flag: "🇵🇰", ru: "Пакистан", en: "Pakistan", kk: "Пәкістан" }),
     np: Object.freeze({ code: "np", flag: "🇳🇵", ru: "Непал", en: "Nepal", kk: "Непал" }),
+    in: Object.freeze({ code: "in", flag: "🇮🇳", ru: "Индия", en: "India", kk: "Үндістан" }),
   });
 
   function countryCodeToFlag(code) {
@@ -1008,6 +1009,606 @@
         }),
       }),
       paths: makePlaceholderPaths("altai-belukha"),
+    }),
+
+    "kamchatka-klyuchevskaya": Object.freeze({
+      id: "kamchatka-klyuchevskaya",
+      country: "ru",
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 160.0,
+        east: 160.95,
+        south: 55.65,
+        north: 56.35,
+      }),
+      base: 10,
+      maxElevation: 4754,
+      areaKm2: 4606,
+      estimatedOfflineMb: 16,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2281,
+        ny1s: 1681,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 160.95,
+        east: 161.15,
+        south: 55.65,
+        north: 56.35,
+        nx: 241,
+        ny: 537,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([160.1, 160.3, 160.5, 160.7, 160.9]),
+        lat: Object.freeze([55.7, 55.9, 56.1, 56.3]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/244373306",
+          badge: Object.freeze({
+            ru: "Высшая точка · 4 754 м",
+            en: "Highest volcano · 4,754 m",
+            kk: "Ең биік жанартау · 4 754 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1238728773",
+          badge: Object.freeze({
+            ru: "Вулкан Камень · 4 585 м",
+            en: "Kamen · 4,585 m",
+            kk: "Камень · 4 585 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/4923709875",
+          badge: Object.freeze({
+            ru: "Кальдера Толбачик",
+            en: "Tolbachik Caldera",
+            kk: "Толбачик кальдерасы",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/282049754",
+          badge: Object.freeze({
+            ru: "Кратер Безымянный",
+            en: "Bezymianny Crater",
+            kk: "Безымянный кратері",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Камчатка · Ключевская группа",
+          range: "Вулканы Камчатки · Толбачик · Камень",
+          locationLabel: "Камчатский край, Россия",
+          description:
+            "Высочайший действующий вулкан Евразии — Ключевская сопка (4 754 м), вулканы Камень, Безымянный, Острый и Плоский Толбачик, Ушковский, Крестовский, Зимина и Удина, лавовые поля, Мёртвый лес и пос. Ключи.",
+        }),
+        en: Object.freeze({
+          title: "Kamchatka · Klyuchevskaya Group",
+          range: "Kamchatka Volcanoes · Tolbachik · Kamen",
+          locationLabel: "Kamchatka Krai, Russia",
+          description:
+            "Highest active volcano in Eurasia — Klyuchevskaya Sopka (4,754 m), Kamen, Bezymianny, Ostry and Plosky Tolbachik, Ushkovsky, Krestovsky, Zimina and Udina volcanoes, lava fields, Dead Forest, and Klyuchi.",
+        }),
+        kk: Object.freeze({
+          title: "Камчатка · Ключевская тобы",
+          range: "Камчатка жанартаулары · Толбачик · Камень",
+          locationLabel: "Камчатка өлкесі, Ресей",
+          description:
+            "Еуразияның ең биік әрекеттегі жанартауы — Ключевская шоқысы (4 754 м), Камень, Безымянный, Острый және Плоский Толбачик, Ушковский, Крестовский, Зимина мен Удина жанартаулары, лава алқаптары, Өлі орман және Ключи ауылы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("kamchatka-klyuchevskaya"),
+    }),
+
+    chimgan: Object.freeze({
+      id: "chimgan",
+      country: "uz",
+      status: "ready",
+      rgiRegion: "13_central_asia",
+      bounds: Object.freeze({
+        west: 69.8,
+        east: 70.45,
+        south: 41.32,
+        north: 41.95,
+      }),
+      base: 685,
+      maxElevation: 3876,
+      areaKm2: 3793,
+      estimatedOfflineMb: 19,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1561,
+        ny1s: 1513,
+        offsetM: 500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 70.45,
+        east: 70.63,
+        south: 41.32,
+        north: 41.95,
+        nx: 217,
+        ny: 481,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([69.9, 70.1, 70.3]),
+        lat: Object.freeze([41.4, 41.6, 41.8]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/3328009998",
+          badge: Object.freeze({
+            ru: "Символ района · 3 309 м",
+            en: "Iconic peak · 3,309 m",
+            kk: "Басты шың · 3 309 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/2979229",
+          badge: Object.freeze({
+            ru: "Чарвакское море",
+            en: "Charvak Reservoir",
+            kk: "Шарвақ су қоймасы",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/186635342",
+          badge: Object.freeze({
+            ru: "Нефритовое озеро",
+            en: "Jade Lake",
+            kk: "Нефрит көлі",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1253707837",
+          badge: Object.freeze({
+            ru: "Плато Пулатхан",
+            en: "Pulatkhan Plateau",
+            kk: "Пулатхан үстірті",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Чимган и Чарвак",
+          range: "Западный Тянь-Шань · Амирсой · Урунгач",
+          locationLabel: "Ташкентская область, Узбекистан",
+          description:
+            "Большой Чимган (3 309 м), курорты Амирсой и Бельдерсай, Чарвакское водохранилище, плато Пулатхан, Кызылнура, Гулькамские теснины и Нефритовые озёра Урунгач.",
+        }),
+        en: Object.freeze({
+          title: "Chimgan & Charvak",
+          range: "Western Tian Shan · Amirsoy · Urungach",
+          locationLabel: "Tashkent Region, Uzbekistan",
+          description:
+            "Greater Chimgan (3,309 m), Amirsoy and Beldersay resorts, Charvak Reservoir, Pulatkhan Plateau, Kyzylnura, Gulkam Gorges, and the Urungach Jade Lakes.",
+        }),
+        kk: Object.freeze({
+          title: "Шымған және Шарвақ",
+          range: "Батыс Тянь-Шань · Әмірсай · Урунгач",
+          locationLabel: "Ташкент облысы, Өзбекстан",
+          description:
+            "Үлкен Шымған (3 309 м), Әмірсай және Бельдерсай курорттары, Шарвақ су қоймасы, Пулатхан үстірті, Қызылнұра, Гүлқам шатқалдары және Урунгач нефрит көлдері.",
+        }),
+      }),
+      paths: makePlaceholderPaths("chimgan"),
+    }),
+
+    "everest-khumbu": Object.freeze({
+      id: "everest-khumbu",
+      country: Object.freeze(["np", "cn"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 86.58,
+        east: 87.18,
+        south: 27.64,
+        north: 28.16,
+      }),
+      base: 1788,
+      maxElevation: 8849,
+      areaKm2: 3417,
+      estimatedOfflineMb: 14,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1441,
+        ny1s: 1249,
+        offsetM: 500,
+        scaleM: 0.14,
+      }),
+      horizonEast: Object.freeze({
+        west: 87.18,
+        east: 87.36,
+        south: 27.64,
+        north: 28.16,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([86.6, 86.8, 87.0]),
+        lat: Object.freeze([27.7, 27.9, 28.1]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/164979149",
+          badge: Object.freeze({
+            ru: "Крыша мира · 8 849 м",
+            en: "Roof of the World · 8,849 m",
+            kk: "Әлем шатыры · 8 849 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/335376854",
+          badge: Object.freeze({
+            ru: "Лхоцзе · 8 516 м",
+            en: "Lhotse · 8,516 m",
+            kk: "Лхоцзе · 8 516 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/565159946",
+          badge: Object.freeze({
+            ru: "Макалу · 8 485 м",
+            en: "Makalu · 8,485 m",
+            kk: "Макалу · 8 485 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/288180659",
+          badge: Object.freeze({
+            ru: "Чо-Ойю · 8 188 м",
+            en: "Cho Oyu · 8,188 m",
+            kk: "Чо-Ойю · 8 188 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Эверест и Кхумбу",
+          range: "Гималаи · 4 восьмитысячника · EBC",
+          locationLabel: "Солукхумбу, Непал / Китай",
+          description:
+            "Джомолунгма / Эверест (8 849 м), Лхоцзе (8 516 м), Макалу (8 485 м), Чо-Ойю (8 188 м), Ама-Даблам, Нупцзе, Пумори, Кала-Паттар, озёра Гокио, Намче-Базар, Лукла и трек к Базовому лагерю Эвереста.",
+        }),
+        en: Object.freeze({
+          title: "Everest & Khumbu",
+          range: "Himalayas · 4 Eight-Thousanders · EBC",
+          locationLabel: "Solukhumbu, Nepal / China",
+          description:
+            "Mount Everest (8,849 m), Lhotse (8,516 m), Makalu (8,485 m), Cho Oyu (8,188 m), Ama Dablam, Nuptse, Pumori, Kala Patthar, Gokyo Lakes, Namche Bazaar, Lukla, and the Everest Base Camp trek.",
+        }),
+        kk: Object.freeze({
+          title: "Эверест және Кхумбу",
+          range: "Гималай · 4 сегізмыңдық · EBC",
+          locationLabel: "Солукхумбу, Непал / Қытай",
+          description:
+            "Эверест / Джомолунгма (8 849 м), Лхоцзе (8 516 м), Макалу (8 485 м), Чо-Ойю (8 188 м), Ама-Даблам, Нупцзе, Пумори, Кала-Паттар, Гокио көлдері, Намче-Базар, Лукла және Эверест базалық лагеріне трек.",
+        }),
+      }),
+      paths: makePlaceholderPaths("everest-khumbu"),
+    }),
+
+    "annapurna-dhaulagiri": Object.freeze({
+      id: "annapurna-dhaulagiri",
+      country: Object.freeze(["np"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 83.38,
+        east: 84.18,
+        south: 28.36,
+        north: 28.86,
+      }),
+      base: 850,
+      maxElevation: 8167,
+      areaKm2: 4345,
+      estimatedOfflineMb: 18,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1601,
+        ny1s: 1001,
+        offsetM: 400,
+        scaleM: 0.13,
+      }),
+      horizonEast: Object.freeze({
+        west: 84.18,
+        east: 84.36,
+        south: 28.36,
+        north: 28.86,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([83.5, 83.8, 84.1]),
+        lat: Object.freeze([28.45, 28.6, 28.75]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/530579647",
+          badge: Object.freeze({
+            ru: "Дхаулагири I · 8 167 м",
+            en: "Dhaulagiri I · 8,167 m",
+            kk: "Дхаулагири I · 8 167 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/289923681",
+          badge: Object.freeze({
+            ru: "Аннапурна I · 8 091 м",
+            en: "Annapurna I · 8,091 m",
+            kk: "Аннапурна I · 8 091 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/727108156",
+          badge: Object.freeze({
+            ru: "Мачапучаре · 6 993 м",
+            en: "Machapuchare · 6,993 m",
+            kk: "Мачапучаре · 6 993 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1345507422",
+          badge: Object.freeze({
+            ru: "Торонг-Ла · 5 416 м",
+            en: "Thorong La · 5,416 m",
+            kk: "Торонг-Ла · 5 416 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Аннапурна и Дхаулагири",
+          range: "Гималаи · Кали-Гандаки · Торонг-Ла",
+          locationLabel: "Гандаки, Непал",
+          description:
+            "Дхаулагири I (8 167 м), Аннапурна I (8 091 м), Аннапурна II (7 937 м), Мачапучаре (6 993 м), перевал Торонг-Ла (5 416 м), озеро Тиличо (4 919 м), ABC, Муктинатх, Джомсом, Мананг, Пун-Хилл и Марди-Химал.",
+        }),
+        en: Object.freeze({
+          title: "Annapurna & Dhaulagiri",
+          range: "Himalayas · Kali Gandaki · Thorong La",
+          locationLabel: "Gandaki, Nepal",
+          description:
+            "Dhaulagiri I (8,167 m), Annapurna I (8,091 m), Annapurna II (7,937 m), Machapuchare (6,993 m), Thorong La Pass (5,416 m), Tilicho Lake (4,919 m), Annapurna Base Camp, Muktinath, Jomsom, Manang, Poon Hill, and Mardi Himal.",
+        }),
+        kk: Object.freeze({
+          title: "Аннапурна және Дхаулагири",
+          range: "Гималай · Кали-Гандаки · Торонг-Ла",
+          locationLabel: "Гандаки, Непал",
+          description:
+            "Дхаулагири I (8 167 м), Аннапурна I (8 091 м), Аннапурна II (7 937 м), Мачапучаре (6 993 м), Торонг-Ла асуы (5 416 м), Тиличо көлі (4 919 м), ABC, Муктинатх, Джомсом, Мананг, Пун-Хилл және Марди-Химал.",
+        }),
+      }),
+      paths: makePlaceholderPaths("annapurna-dhaulagiri"),
+    }),
+
+    kangchenjunga: Object.freeze({
+      id: "kangchenjunga",
+      country: Object.freeze(["np", "in"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 87.84,
+        east: 88.42,
+        south: 27.46,
+        north: 27.94,
+      }),
+      base: 1108,
+      maxElevation: 8586,
+      areaKm2: 3050,
+      estimatedOfflineMb: 13,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1441,
+        ny1s: 1201,
+        offsetM: 500,
+        scaleM: 0.14,
+      }),
+      horizonEast: Object.freeze({
+        west: 88.42,
+        east: 88.6,
+        south: 27.46,
+        north: 27.94,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([87.95, 88.15, 88.35]),
+        lat: Object.freeze([27.55, 27.7, 27.85]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/4462458037",
+          badge: Object.freeze({
+            ru: "Канченджанга · 8 586 м",
+            en: "Kangchenjunga · 8,586 m",
+            kk: "Канченджанга · 8 586 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3530571951",
+          badge: Object.freeze({
+            ru: "Жанну · 7 710 м",
+            en: "Jannu · 7,710 m",
+            kk: "Жанну · 7 710 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/11694774373",
+          badge: Object.freeze({
+            ru: "Гоэча-Ла · 4 940 м",
+            en: "Goecha La · 4,940 m",
+            kk: "Гоэча-Ла · 4 940 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1477924972",
+          badge: Object.freeze({
+            ru: "Синиолчу · 6 888 м",
+            en: "Siniolchu · 6,888 m",
+            kk: "Синиолчу · 6 888 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Канченджанга",
+          range: "Восточные Гималаи · Жанну · Гоэча-Ла",
+          locationLabel: "Тапледжунг, Непал / Сикким, Индия",
+          description:
+            "Третья по высоте вершина мира — Канченджанга (8 586 м), Ялунг-Канг (8 505 м), Жанну / Кумбхакарна (7 710 м), Кабру, Синиолчу, Пандим, Северный БЛ Пангпема, Южный БЛ Октанг, перевал Гоэча-Ла (4 940 м) и ледник Зему.",
+        }),
+        en: Object.freeze({
+          title: "Kangchenjunga",
+          range: "Eastern Himalayas · Jannu · Goecha La",
+          locationLabel: "Taplejung, Nepal / Sikkim, India",
+          description:
+            "World's third-highest peak — Kangchenjunga (8,586 m), Yalung Kang (8,505 m), Jannu / Kumbhakarna (7,710 m), Kabru, Siniolchu, Pandim, Pangpema North BC, Oktang South BC, Goecha La Pass (4,940 m), and Zemu Glacier.",
+        }),
+        kk: Object.freeze({
+          title: "Канченджанга",
+          range: "Шығыс Гималай · Жанну · Гоэча-Ла",
+          locationLabel: "Тапледжунг, Непал / Сикким, Үндістан",
+          description:
+            "Әлемдегі үшінші ең биік шың — Канченджанга (8 586 м), Ялунг-Канг (8 505 м), Жанну / Кумбхакарна (7 710 м), Кабру, Синиолчу, Пандим, Пангпема Солтүстік БЛ, Октанг Оңтүстік БЛ, Гоэча-Ла асуы (4 940 м) және Зему мұздығы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("kangchenjunga"),
+    }),
+
+    "nanga-parbat": Object.freeze({
+      id: "nanga-parbat",
+      country: Object.freeze(["pk"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 74.22,
+        east: 74.98,
+        south: 35.02,
+        north: 35.6,
+      }),
+      base: 1023,
+      maxElevation: 8126,
+      areaKm2: 4448,
+      estimatedOfflineMb: 15,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1601,
+        ny1s: 1201,
+        offsetM: 500,
+        scaleM: 0.13,
+      }),
+      horizonEast: Object.freeze({
+        west: 74.98,
+        east: 75.16,
+        south: 35.02,
+        north: 35.6,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([74.35, 74.6, 74.85]),
+        lat: Object.freeze([35.15, 35.31, 35.47]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/290594790",
+          badge: Object.freeze({
+            ru: "Нанга-Парбат · 8 126 м",
+            en: "Nanga Parbat · 8,126 m",
+            kk: "Нанга-Парбат · 8 126 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/5006126725",
+          badge: Object.freeze({
+            ru: "БЛ Херлигкоффера · Рупал",
+            en: "Herrligkoffer BC · Rupal",
+            kk: "Херлигкоффер БЛ · Рупал",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/346592485",
+          badge: Object.freeze({
+            ru: "Озеро Рама · Астор",
+            en: "Rama Lake · Astore",
+            kk: "Рама көлі · Астор",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/2678783915",
+          badge: Object.freeze({
+            ru: "Перевал Мазено · 5 377 м",
+            en: "Mazeno Pass · 5,377 m",
+            kk: "Мазено асуы · 5 377 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Нанга-Парбат",
+          range: "Западные Гималаи · Фейри-Медоуз · Стена Рупал",
+          locationLabel: "Гилгит-Балтистан, Пакистан",
+          description:
+            "Девятая по высоте вершина мира — Нанга-Парбат (8 126 м), гигантская стена Рупал и БЛ Херлигкоффера, Фейри-Медоуз, Бейал-Кэмп, Северный БЛ Рахиот, Западный БЛ Диамир, перевал Мазено (5 377 м), пик Рахиот (7 070 м), озеро Рама, Астор и Тарашинг.",
+        }),
+        en: Object.freeze({
+          title: "Nanga Parbat",
+          range: "Western Himalayas · Fairy Meadows · Rupal Face",
+          locationLabel: "Gilgit-Baltistan, Pakistan",
+          description:
+            "World's ninth-highest peak — Nanga Parbat (8,126 m), the towering Rupal Face and Herrligkoffer BC, Fairy Meadows, Beyal Camp, Raikhot North BC, Diamir West BC, Mazeno Pass (5,377 m), Rakhiot Peak (7,070 m), Rama Lake, Astore, and Tarashing.",
+        }),
+        kk: Object.freeze({
+          title: "Нанга-Парбат",
+          range: "Батыс Гималай · Фейри-Медоуз · Рупал қабырғасы",
+          locationLabel: "Гилгит-Балтистан, Пәкістан",
+          description:
+            "Әлемдегі тоғызыншы ең биік шың — Нанга-Парбат (8 126 м), Рупал қабырғасы мен Херлигкоффер БЛ, Фейри-Медоуз, Бейал-Кэмп, Рахиот Солтүстік БЛ, Диамир Батыс БЛ, Мазено асуы (5 377 м), Рахиот шыңы (7 070 м), Рама көлі, Астор және Тарашинг.",
+        }),
+      }),
+      paths: makePlaceholderPaths("nanga-parbat"),
     }),
   });
 

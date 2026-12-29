@@ -1,0 +1,432 @@
+{
+  "osm:node/290594790": {
+    "title": "Нанга-Парбат",
+    "title_en": "Nanga Parbat",
+    "title_kk": "Нанга-Парбат",
+    "aliases": ["Нанга-Парбат", "Nanga Parbat", "Diamir", "نانگا پربت"],
+    "eleM": 8126,
+    "eleSource": "Wikipedia (8 126 м; на модели Copernicus DEM 8 097 м)",
+    "artist": "Imrankhakwani",
+    "alt": "Вид на массив Нанга-Парбат (8 126 м) со стороны Фейри-Медоуз",
+    "alt_en": "Nanga Parbat (8,126 m) viewed from Fairy Meadows",
+    "alt_kk": "Фейри-Медоуздан көрінген Нанга-Парбат (8 126 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+    "summary": {
+      "ru": "Девятая по высоте вершина Земли (8 126 м) и самый западный восьмитысячник Гималаев в Гилгит-Балтистане, Пакистан. Знаменита огромной южной стеной Рупал (перепад ~4 600 м) и суровым маршрутом Диамир.",
+      "en": "World's ninth-highest mountain (8,126 m) and the westernmost anchor of the Himalayas in Gilgit-Baltistan, Pakistan, famed for the ~4,600 m Rupal Face and the Kinshofer route on the Diamir Face.",
+      "kk": "Әлемдегі тоғызыншы ең биік шың (8 126 м) және Гималайдың ең батыс сегізмыңдығы, Пәкістанның Гилгит-Балтистан өңірінде орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Диамир (маршрут Кинсхофера)",
+        "name_en": "Diamir Face (Kinshofer Route)",
+        "name_kk": "Диамир қабырғасы (Кинсхофер бағыты)",
+        "detail": "Классический маршрут восхождения с западной стороны через ледник Диамир и четыре высотных лагеря.",
+        "detail_en": "Standard ascent on the west face via Diamir Glacier and four high camps.",
+        "detail_kk": "Диамир мұздығы арқылы батыс қабырғадан өтетін классикалық бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Nanga_Parbat"
+      },
+      {
+        "grade": "6А",
+        "name": "Стена Рупал (маршрут Месснера / Шелля)",
+        "name_en": "Rupal Face (Schell / Messner Route)",
+        "name_kk": "Рупал қабырғасы (Месснер / Шелль бағыты)",
+        "detail": "Высочайшая горная стена мира (~4 600 м перепада) над долиной Рупал.",
+        "detail_en": "The highest mountain face on Earth (~4,600 m vertical relief) above Rupal Valley.",
+        "detail_kk": "Әлемдегі ең биік тау қабырғасы (~4 600 м).",
+        "source": "https://en.wikipedia.org/wiki/Nanga_Parbat"
+      }
+    ]
+  },
+  "osm:node/2678663045": {
+    "title": "Пик Рахиот",
+    "title_en": "Rakhiot Peak",
+    "title_kk": "Рахиот шыңы",
+    "aliases": ["Рахиот", "Rakhiot Peak"],
+    "eleM": 7070,
+    "eleSource": "Wikipedia (7 070 м)",
+    "artist": "Atif Gulzar",
+    "alt": "Пик Рахиот (7 070 м) над ледником Рахиот",
+    "alt_en": "Rakhiot Peak (7,070 m) above Rakhiot Glacier",
+    "alt_kk": "Рахиот мұздығы үстіндегі Рахиот шыңы (7 070 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakhiot_Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Rakhiot_Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Copyrighted free use",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rakhiot_Peak.jpg",
+    "refUrl": "https://en.wikipedia.org/wiki/Rakhiot_Peak",
+    "summary": {
+      "ru": "Семитысячник (7 070 м) в восточном отроге Нанга-Парбат над ледником Рахиот.",
+      "en": "A 7,070 m peak on the eastern ridge of Nanga Parbat overlooking Rakhiot Glacier.",
+      "kk": "Рахиот мұздығы үстіндегі Нанга-Парбаттың шығыс жотасындағы 7 070 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Северо-восточный гребень с ледника Рахиот",
+        "name_en": "Northeast Ridge via Rakhiot Glacier",
+        "name_kk": "Рахиот мұздығы арқылы солтүстік-шығыс жота",
+        "detail": "Комбинированный снежно-ледовый маршрут через верхние поля ледника Рахиот.",
+        "detail_en": "Mixed snow-and-ice climb via upper Rakhiot Glacier.",
+        "detail_kk": "Рахиот мұздығының жоғарғы бөлігі арқылы аралас маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Rakhiot_Peak"
+      }
+    ]
+  },
+  "osm:node/2678662923": {
+    "title": "Пик Мазено",
+    "title_en": "Mazeno Peak",
+    "title_kk": "Мазено шыңы",
+    "aliases": ["Мазено", "Mazeno Ridge", "Mazeno Peak"],
+    "eleM": 7120,
+    "eleSource": "Wikipedia (Mazeno Ridge)",
+    "artist": "Guilhem Vellut (*_*) on Flickr",
+    "alt": "Гребень Мазено и массив Нанга-Парбат с воздуха",
+    "alt_en": "Mazeno Ridge and Nanga Parbat massif from the air",
+    "alt_kk": "Әуеден көрінген Мазено жотасы мен Нанга-Парбат",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanga_Parbat_from_air.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_from_air.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mazeno_Ridge",
+    "summary": {
+      "ru": "Один из самых длинных гребней среди восьмитысячников Земли (~10 км) к западу от главной вершины Нанга-Парбат.",
+      "en": "One of the longest ridges on any 8,000 m peak (~10 km), stretching west of Nanga Parbat's main summit.",
+      "kk": "Нанга-Парбаттың басты шыңынан батысқа қарай созылған әлемдегі ең ұзын жоталардың бірі (~10 км)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Траверс гребня Мазено",
+        "name_en": "Mazeno Ridge Traverse",
+        "name_kk": "Мазено жотасының траверсі",
+        "detail": "Длинный техничный высотный гребень с серией жандармов выше 6 800 м.",
+        "detail_en": "Sustained technical ridge traverse over multiple pinnacles above 6,800 m.",
+        "detail_kk": "6 800 м-ден жоғары биік техникалық жота траверсі.",
+        "source": "https://en.wikipedia.org/wiki/Mazeno_Ridge"
+      }
+    ]
+  },
+  "osm:node/2678662921": {
+    "title": "Пик Чонгра",
+    "title_en": "Chongra Peak",
+    "title_kk": "Чонгра шыңы",
+    "aliases": ["Чонгра", "Chongra Peak", "Chongra"],
+    "eleM": 6830,
+    "eleSource": "Wikipedia (6 830 м)",
+    "artist": "Daniel Martin (Eleutherosmartin at en.wikipedia)",
+    "alt": "Восточные вершины массива Нанга-Парбат со стороны Астора",
+    "alt_en": "Eastern peaks of the Nanga Parbat massif from Astore",
+    "alt_kk": "Астор жағынан көрінген Нанга-Парбаттың шығыс шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AstorePeak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:AstorePeak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chongra_Peak",
+    "summary": {
+      "ru": "Высокий скально-ледовый пик (6 830 м) в восточной части массива Нанга-Парбат над долиной Астор.",
+      "en": "A steep rock-and-ice summit (6,830 m) on the eastern flank of the Nanga Parbat massif above Astore Valley.",
+      "kk": "Астор аңғары үстіндегі Нанга-Парбат массивінің шығыс бөлігіндегі 6 830 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Снежно-ледовый гребень с ледника Чонгра",
+        "name_en": "Ridge route from Chongra Glacier",
+        "name_kk": "Чонгра мұздығы арқылы жота бағыты",
+        "detail": "Серьёзное высотное восхождение в восточном секторе массива.",
+        "detail_en": "Serious high-altitude climb in the eastern sector of the massif.",
+        "detail_kk": "Массивтің шығыс бөлігіндегі күрделі биік таулы бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Chongra_Peak"
+      }
+    ]
+  },
+  "osm:node/2679423208": {
+    "title": "Фейри-Медоуз (Райкот-Серай)",
+    "title_en": "Fairy Meadows (Raikot Serai)",
+    "title_kk": "Фейри-Медоуз (Райкот-Серай)",
+    "aliases": ["Фейри-Медоуз", "Fairy Meadows", "Raikot Serai"],
+    "eleM": 3300,
+    "eleSource": "Wikipedia (~3 300 м)",
+    "artist": "Tahsin Anwar Ali",
+    "alt": "Фейри-Медоуз на фоне северной стены Нанга-Парбат",
+    "alt_en": "Fairy Meadows with the north face of Nanga Parbat",
+    "alt_kk": "Нанга-Парбаттың солтүстік қабырғасы алдындағы Фейри-Медоуз",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanga_Parbat_The_Killer_Mountain.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_The_Killer_Mountain.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Fairy_Meadows",
+    "summary": {
+      "ru": "Знаменитое высокогорное плато (~3 300 м) с панорамой на Нанга-Парбат. Старт пешего трека к Бейал-Кэмпу и Северному базовому лагерю Рахиот.",
+      "en": "Iconic alpine meadow (~3,300 m) with sweeping views of Nanga Parbat, serving as the gateway to Beyal Camp and Raikhot North Base Camp.",
+      "kk": "Нанга-Парбатқа ашылатын панорамасы бар әйгілі биік таулы жазық (~3 300 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Трек Тато → Фейри-Медоуз",
+        "name_en": "Tato → Fairy Meadows Trail",
+        "name_kk": "Тато → Фейри-Медоуз соқпағы",
+        "detail": "Популярная тропа от конечной джипов в Тато (~5 км, набор ~700 м).",
+        "detail_en": "Popular footpath from the Tato jeep terminus (~5 km, ~700 m gain).",
+        "detail_kk": "Тато ауылынан Фейри-Медоузға апаратын танымал соқпақ.",
+        "source": "https://en.wikipedia.org/wiki/Fairy_Meadows"
+      }
+    ]
+  },
+  "osm:node/4151701597": {
+    "title": "Бейал-Кэмп",
+    "title_en": "Beyal Camp",
+    "title_kk": "Бейал-Кэмп",
+    "aliases": ["Бейал", "Behal Campsite", "Beyal Camp"],
+    "eleM": 3500,
+    "eleSource": "OSM / трекинговые карты (~3 500 м)",
+    "artist": "Imrankhakwani",
+    "alt": "Лесная долина на пути к Бейал-Кэмпу и БЛ Рахиот",
+    "alt_en": "Alpine forest valley leading to Beyal Camp",
+    "alt_kk": "Бейал-Кэмпке апаратын орманды аңғар",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Fairy_Meadows",
+    "summary": {
+      "ru": "Уютная поляна в хвойном лесу (~3 500 м) выше Фейри-Медоуз на классической тропе к леднику Рахиот и Северному БЛ.",
+      "en": "Forested alpine camp (~3,500 m) above Fairy Meadows on the classic trail toward Rakhiot Glacier and North Base Camp.",
+      "kk": "Фейри-Медоуздан жоғары орналасқан орманды лагерь (~3 500 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Фейри-Медоуз → Бейал-Кэмп → БЛ Рахиот",
+        "name_en": "Fairy Meadows → Beyal Camp → Raikhot BC",
+        "name_kk": "Фейри-Медоуз → Бейал-Кэмп → Рахиот БЛ",
+        "detail": "Классический акклиматизационный выход вдоль морены ледника Рахиот.",
+        "detail_en": "Classic acclimatization trek along the Rakhiot Glacier moraine.",
+        "detail_kk": "Рахиот мұздығының моренасы бойымен өтетін трек.",
+        "source": "https://en.wikipedia.org/wiki/Fairy_Meadows"
+      }
+    ]
+  },
+  "osm:node/6332718653": {
+    "title": "Западный БЛ Диамир",
+    "title_en": "Diamir Base Camp",
+    "title_kk": "Диамир Батыс БЛ",
+    "aliases": ["БЛ Диамир", "Diamir Base Camp", "Nanga Parbat Basecamp Diamir"],
+    "eleM": 4200,
+    "eleSource": "OSM / экспедиционные данные (~4 200 м)",
+    "artist": "Nikky77777",
+    "alt": "Базовый лагерь у ледника Диамир",
+    "alt_en": "Nanga Parbat Base Camp at Diamir Glacier",
+    "alt_kk": "Диамир мұздығындағы базалық лагерь",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanga_Parbat_Base_Camp_Diamir_glacier.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_Base_Camp_Diamir_glacier.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+    "summary": {
+      "ru": "Экспедиционный базовый лагерь под западной (Диамирской) стеной Нанга-Парбат на высоте ~4 200 м.",
+      "en": "Expedition base camp beneath the western (Diamir) face of Nanga Parbat at ~4,200 m.",
+      "kk": "Нанга-Парбаттың батыс (Диамир) қабырғасы түбіндегі базалық лагерь (~4 200 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Подход по долине Диамир",
+        "name_en": "Diamir Valley Approach",
+        "name_kk": "Диамир аңғарымен жақындау",
+        "detail": "Длинный трекинговый подход из долины Диамир к леднику.",
+        "detail_en": "Trekking approach up Diamir Valley to the glacier camp.",
+        "detail_kk": "Диамир аңғарымен мұздыққа дейінгі жаяу маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Nanga_Parbat"
+      }
+    ]
+  },
+  "osm:node/5006126725": {
+    "title": "БЛ Херлигкоффера (Стена Рупал)",
+    "title_en": "Herrligkoffer Base Camp (Rupal Face)",
+    "title_kk": "Херлигкоффер БЛ (Рупал қабырғасы)",
+    "aliases": ["Херлигкоффер", "Herrligkoffer Base Camp", "Rupal Base Camp"],
+    "eleM": 3600,
+    "eleSource": "OSM / экспедиционные данные (~3 600 м)",
+    "artist": "Daniel Martin",
+    "alt": "Верхняя часть долины Рупал и южная стена Нанга-Парбат",
+    "alt_en": "Upper Rupal Valley and the Rupal Face",
+    "alt_kk": "Жоғарғы Рупал аңғары мен Рупал қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Upper_Rupal_Valley.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Upper_Rupal_Valley.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Rupal_Valley",
+    "summary": {
+      "ru": "Исторический базовый лагерь экспедиций Карла Херлигкоффера (~3 600 м) на травянистых террасах прямо под 4,6-километровой стеной Рупал.",
+      "en": "Historic expedition base camp (~3,600 m) named after Karl Herrligkoffer, perched directly beneath the 4.6 km Rupal Face.",
+      "kk": "4,6 км биіктіктегі Рупал қабырғасының дәл түбінде орналасқан тарихи базалық лагерь (~3 600 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Тарашинг → БЛ Херлигкоффера → Латобо",
+        "name_en": "Tarashing → Herrligkoffer BC → Latbo",
+        "name_kk": "Тарашинг → Херлигкоффер БЛ → Латобо",
+        "detail": "Панорамный трек через ледник Тарашинг к подножию южной стены.",
+        "detail_en": "Scenic trek across Tarashing Glacier to the foot of the Rupal Face.",
+        "detail_kk": "Тарашинг мұздығы арқылы оңтүстік қабырғаға дейінгі трек.",
+        "source": "https://en.wikipedia.org/wiki/Rupal_Valley"
+      }
+    ]
+  },
+  "osm:node/2678783915": {
+    "title": "Перевал Мазено",
+    "title_en": "Mazeno Pass",
+    "title_kk": "Мазено асуы",
+    "aliases": ["Мазено", "Mazeno Pass", "Mazeno Gali"],
+    "eleM": 5377,
+    "eleSource": "Wikipedia / трекинговые карты (5 377 м)",
+    "artist": "Clara Kulich",
+    "alt": "Западная стена Нанга-Парбат и подходы к перевалу Мазено",
+    "alt_en": "Diamir face of Nanga Parbat near Mazeno Pass",
+    "alt_kk": "Мазено асуы маңындағы Нанга-Парбаттың батыс қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanga_Parbat_Diamir_face.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_Diamir_face.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mazeno_Pass",
+    "summary": {
+      "ru": "Высокий ледово-осыпной перевал (5 377 м), соединяющий долину Рупал и западную долину Диамир в обход гребня Мазено.",
+      "en": "High glaciated pass (5,377 m) linking Rupal Valley on the south with Diamir Valley on the west.",
+      "kk": "Рупал мен Диамир аңғарларын жалғайтын биік мұзды асу (5 377 м)."
+    },
+    "climbs": [
+      {
+        "grade": "2А",
+        "name": "Траверс Рупал → Мазено → Диамир",
+        "name_en": "Rupal → Mazeno Pass → Diamir",
+        "name_kk": "Рупал → Мазено асуы → Диамир",
+        "detail": "Серьёзный высотный переход через ледники и крутые осыпи (5 377 м).",
+        "detail_en": "Demanding high-altitude glacier and scree crossing (5,377 m).",
+        "detail_kk": "Мұздықтар мен тік тасқұламалар арқылы өтетін күрделі асу (5 377 м).",
+        "source": "https://en.wikipedia.org/wiki/Mazeno_Pass"
+      }
+    ]
+  },
+  "osm:way/346592485": {
+    "title": "Озеро Рама",
+    "title_en": "Rama Lake",
+    "title_kk": "Рама көлі",
+    "aliases": ["Рама", "Rama Lake"],
+    "eleM": 3300,
+    "eleSource": "Wikipedia (~3 300 м)",
+    "artist": "Jane Mohsin",
+    "alt": "Бирюзовое озеро Рама в долине Астор",
+    "alt_en": "Turquoise Rama Lake in Astore Valley",
+    "alt_kk": "Астор аңғарындағы Рама көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rama_Lake_Astore_valley.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Rama_Lake_Astore_valley.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Rama_Lake",
+    "summary": {
+      "ru": "Живописное ледниковое озеро (~3 300 м) выше посёлка Астор с видами на восточные склоны массива Нанга-Парбат.",
+      "en": "Scenic glacial lake (~3,300 m) above Astore offering dramatic views toward the eastern flanks of Nanga Parbat.",
+      "kk": "Астор ауылынан жоғары орналасқан көркем мұздық көл (~3 300 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Астор → луга Рама → озеро Рама",
+        "name_en": "Astore → Rama Meadows → Rama Lake",
+        "name_kk": "Астор → Рама жазығы → Рама көлі",
+        "detail": "Доступная однодневная прогулка выше хвойного леса над долиной Астор.",
+        "detail_en": "Accessible day walk above the pine forests of Astore Valley.",
+        "detail_kk": "Астор аңғарының қарағайлы орманынан жоғары біркүндік серуен.",
+        "source": "https://en.wikipedia.org/wiki/Rama_Lake"
+      }
+    ]
+  },
+  "osm:way/548180294": {
+    "title": "Ледник Тарашинг",
+    "title_en": "Tarashing Glacier",
+    "title_kk": "Тарашинг мұздығы",
+    "aliases": ["Тарашинг", "Tarashing", "ترشینگ گلیشیر"],
+    "eleM": 2900,
+    "eleSource": "Wikipedia (~2 900 м у деревни Тарашинг)",
+    "artist": "Daniel Martin",
+    "alt": "Ледник и долина Рупал у деревни Тарашинг",
+    "alt_en": "Tarashing Glacier approach in Rupal Valley",
+    "alt_kk": "Тарашинг ауылы маңындағы мұздық",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Upper_Rupal_Valley.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Upper_Rupal_Valley.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tarashing",
+    "summary": {
+      "ru": "Крупный долинный ледник у деревни Тарашинг, через который проходит тропа из долины Астор в Рупал и к БЛ Херлигкоффера.",
+      "en": "Major valley glacier near Tarashing village crossed by the main footpath from Astore into Rupal Valley.",
+      "kk": "Астордан Рупал аңғарына апаратын негізгі соқпақ өтетін Тарашинг ауылы маңындағы ірі мұздық."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Переход через деревню Тарашинг",
+        "name_en": "Tarashing village trailhead",
+        "name_kk": "Тарашинг ауылынан басталатын соқпақ",
+        "detail": "Начальная точка пеших маршрутов к южной стене Нанга-Парбат.",
+        "detail_en": "Trailhead village for routes to the Rupal Face.",
+        "detail_kk": "Рупал қабырғасына апаратын жаяу маршруттардың бастапқы нүктесі.",
+        "source": "https://en.wikipedia.org/wiki/Tarashing"
+      }
+    ]
+  },
+  "osm:way/548850834": {
+    "title": "Ледник Базин",
+    "title_en": "Bazhin Glacier",
+    "title_kk": "Базин мұздығы",
+    "aliases": ["Базин", "Bazhin Glacier", "Bazhīn Glacier"],
+    "eleM": 3700,
+    "eleSource": "OSM (~3 700 м у языка ледника)",
+    "artist": "Daniel Martin",
+    "alt": "Ледниковый цирк Базин под стеной Рупал",
+    "alt_en": "Bazhin Glacier beneath the Rupal Face",
+    "alt_kk": "Рупал қабырғасы түбіндегі Базин мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Upper_Rupal_Valley.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Upper_Rupal_Valley.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Bazhin_Glacier",
+    "summary": {
+      "ru": "Крутой ледник, стекающий прямо с южной стены Нанга-Парбат к БЛ Херлигкоффера и лагерю Латобо.",
+      "en": "Steep glacier descending directly from the Rupal Face of Nanga Parbat toward Herrligkoffer BC and Latbo.",
+      "kk": "Нанга-Парбаттың оңтүстік қабырғасынан Херлигкоффер БЛ-не қарай ағатын тік мұздық."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Трек вдоль морены ледника Базин",
+        "name_en": "Bazhin Glacier Moraine Walk",
+        "name_kk": "Базин мұздығының моренасы бойымен трек",
+        "detail": "Панорамный переход по долине Рупал с выходом к ледовому языку.",
+        "detail_en": "Scenic valley walk along the moraine to the glacier snout.",
+        "detail_kk": "Рупал аңғарымен мұздық тіліне дейінгі панорамалық трек.",
+        "source": "https://en.wikipedia.org/wiki/Bazhin_Glacier"
+      }
+    ]
+  }
+}

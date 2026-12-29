@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "kangchenjunga",
+  "build": "83",
+  "generated": "2026-12-29T15:48:22.418Z",
+  "bounds": {
+    "west": 87.84,
+    "east": 88.42,
+    "south": 27.46,
+    "north": 27.94
+  },
+  "base": 1000,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1441,
+    "ny1s": 1201
+  },
+  "totalBytes": 13516144,
+  "files": [
+    {
+      "path": "regions/kangchenjunga/data/cartographia/current.json",
+      "bytes": 261,
+      "sha256": "c94d5954bb78b082fcbfb3b2b0ae8afa57f88b80270878e1da6d3d5dd44967bd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/base.pmtiles",
+      "bytes": 1386775,
+      "sha256": "b62a91befd8719aeae45db38aeb1a09063f01f494736a02e55c03549e9c8647d",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/catalog.json",
+      "bytes": 119172,
+      "sha256": "c9fe734b5719cac16548177c6adc53ae150932e852746dbd1da29b4dd1b200fd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/current.json",
+      "bytes": 261,
+      "sha256": "c94d5954bb78b082fcbfb3b2b0ae8afa57f88b80270878e1da6d3d5dd44967bd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/inventory.json",
+      "bytes": 3485,
+      "sha256": "711e4c375521044acd3b72ec7c3d752545e4c11e58e3b8ca86ee3b54f5326f38",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/manifest.json",
+      "bytes": 2355,
+      "sha256": "fd35a7d746103f9a842873a1a64c9005d333a263243cca611344d5c01b9c49e2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/provenance.json",
+      "bytes": 2090,
+      "sha256": "6a4b6c9bf95b21ae429c03f714a5a22704e66008ca9f8e2fe788f95cb2fc03ae",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/cartographia/packs/mf-ebb79e4bc9d1/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/current.json",
+      "bytes": 267,
+      "sha256": "980f9dd4869582fc6222ba04e02917033d394f180d8dbe06d8a200824afc9fa3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/current.json",
+      "bytes": 267,
+      "sha256": "980f9dd4869582fc6222ba04e02917033d394f180d8dbe06d8a200824afc9fa3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/graph.pf1",
+      "bytes": 73622,
+      "sha256": "550619593c199977995854f12def64a5caebf87e9e36d5139a7cafc5b388e928",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/manifest.json",
+      "bytes": 1470,
+      "sha256": "6a38f23ebe5a6950669714565ef655e0d18288201acbf40fad41e4b6aefcd549",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/provenance.json",
+      "bytes": 1388,
+      "sha256": "3a3f78bfa88da61389f94833fa8de4bd6a30e6e16433716ed70a6d08ea5ab3d8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/routes-geom.pf1",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/routes-index.json",
+      "bytes": 20137,
+      "sha256": "b29bec5033cfc2d7a702ac5a22e00f0f93d4cc0dfa4cc68b4b33cabab9e5458d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/routes-ways.json",
+      "bytes": 61,
+      "sha256": "1dd510a2d156017c46a60ca0f30fe1df73ccd24a6a9db69e5baeda06e3a9d687",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/pathfinder/packs/pf-96d90877b915/trailheads.json",
+      "bytes": 59,
+      "sha256": "000f9359f5d02bab1d4840198cadfcb51ce9dd9c278dd71b86e539bb6eea687c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 302,
+      "sha256": "6d492ab39af8297c4b32d5758e7d4858c26d0ad9319ff8b1cb46fb15b82819b6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/data/summit-tracks.json",
+      "bytes": 91739,
+      "sha256": "ea2e09079e45f82ef3e5ab90af0b5eeb1ef21fca3977adc567d163ca592f82e9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/dem-source.json",
+      "bytes": 1388,
+      "sha256": "37e224ba4cf6c1dc2f3db36a22c627441cb335a7acf6efed7a21adab6db02df8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/heights.bin",
+      "bytes": 2626050,
+      "sha256": "fff08755d703e083b9b95b5b27a5a7d88c83fa897fcf6b88e24609d616610072",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kangchenjunga/peaks/credits.json",
+      "bytes": 26323,
+      "sha256": "0acd5b830d4f84382c865f115f825732dbfd2739d508eae0d5c4d5c64b22971c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/satellite-source.json",
+      "bytes": 1372,
+      "sha256": "4c76258c5bf84dcf88b93d73c0acc6d718a7ac9f220624c4469c03c302afdf06",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/ao-shadow.png",
+      "bytes": 1492183,
+      "sha256": "e370ac27cc20eb62ce2e2d9d4997ebe9432f19ad304815e337f84b551e21861d",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/ATTRIBUTION.txt",
+      "bytes": 980,
+      "sha256": "667624335c4e8ce0b60fb8e57682e2e64eb4fc6556def7957e806a59d7233393",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/biome-atlas.webp",
+      "bytes": 1161880,
+      "sha256": "40f5e98e554941c418a8be62101a1e2cb0a774d9ec34c1d62e7a875456248437",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1951098,
+      "sha256": "50a3eca0c0538bedf3d5604bc4131d53414b473abc89a81c7762ca9090d8ec19",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/horizon-east-15km.bin.gz",
+      "bytes": 111174,
+      "sha256": "493d6515c97f0921affbd90071dac9d4008586d055a723a62ee8319973a034a5",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/provenance.json",
+      "bytes": 4119,
+      "sha256": "b2def059ae66596298b393932c07fe4973b7a37dfb826c1e55156efb028a32da",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/satellite-4k.webp",
+      "bytes": 3864400,
+      "sha256": "4881dac56c2fdfda66184e8e66b430a9e1cb63cc1175d91470342ab849800c42",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kangchenjunga/terraform/surface-masks.png",
+      "bytes": 326859,
+      "sha256": "d44d61f7a78522da7732c0adfbc3c652df3e0a193f7c64bdbd5b23ce5c382e97",
+      "mime": "image/png"
+    }
+  ]
+}

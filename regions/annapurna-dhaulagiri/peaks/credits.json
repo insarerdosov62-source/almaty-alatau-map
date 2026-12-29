@@ -1,0 +1,422 @@
+{
+  "osm:node/530579647": {
+    "title": "Дхаулагири I",
+    "title_en": "Dhaulagiri I",
+    "title_kk": "Дхаулагири I",
+    "aliases": ["Дхаулагири", "Dhaulagiri", "Dhaulagiri I"],
+    "eleM": 8167,
+    "eleSource": "Wikipedia (8 167 м; на модели Copernicus DEM 8 129 м)",
+    "artist": "Sergey Ashmarin",
+    "alt": "Массив Дхаулагири I (8 167 м) с воздуха",
+    "alt_en": "Dhaulagiri I massif (8,167 m) aerial view",
+    "alt_kk": "Әуеден көрінген Дхаулагири I массиві (8 167 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dhaulagiri_-_view_from_aircraft.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhaulagiri_-_view_from_aircraft.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dhaulagiri",
+    "summary": {
+      "ru": "Седьмая по высоте вершина Земли (8 167 м), возвышающаяся над самым глубоким в мире ущельем реки Кали-Гандаки. Классический маршрут проходит по северо-восточному гребню от базового лагеря Дхаулагири.",
+      "en": "Seventh-highest mountain on Earth (8,167 m), towering over the Kali Gandaki Gorge — the deepest canyon on Earth. The classic route ascends the northeast ridge from Dhaulagiri Base Camp.",
+      "kk": "Әлемдегі жетінші ең биік шың (8 167 м), Кали-Гандаки шатқалының үстінде асқақтайды."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по северо-восточному гребню (через БЛ Дхаулагири)",
+        "name_en": "Classic Northeast Ridge (from Dhaulagiri Base Camp)",
+        "name_kk": "Солтүстік-шығыс жота классикасы (Дхаулагири БЛ арқылы)",
+        "detail": "Высотный маршрут через три промежуточных лагеря с выходом на открытый ветрам гребень.",
+        "detail_en": "High-altitude climb via three upper camps along the exposed northeast ridge.",
+        "detail_kk": "Үш аралық лагерь арқылы өтетін желді жота маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Dhaulagiri"
+      }
+    ]
+  },
+  "osm:node/289923681": {
+    "title": "Аннапурна I",
+    "title_en": "Annapurna I",
+    "title_kk": "Аннапурна I",
+    "aliases": ["Аннапурна", "Аннапурна I", "Annapurna", "Annapurna I"],
+    "eleM": 8091,
+    "eleSource": "Wikipedia (8 091 м)",
+    "artist": "PrajwalMohan",
+    "alt": "Южная стена Аннапурны I (8 091 м)",
+    "alt_en": "South Face of Annapurna I (8,091 m)",
+    "alt_kk": "Аннапурна I-дің оңтүстік қабырғасы (8 091 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Face_of_Annapurna_I_(Main).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Annapurna",
+    "summary": {
+      "ru": "Десятая по высоте вершина мира (8 091 м) и первый восьмитысячник, покорённый человеком (1950 г., экспедиция Мориса Эрцога). Известна высокой лавиноопасностью.",
+      "en": "World's tenth-highest peak (8,091 m) and the first eight-thousander ever climbed (1950, Maurice Herzog's French expedition). Renowned for serious objective avalanche hazard.",
+      "kk": "Әлемдегі оныншы ең биік шың (8 091 м) және адам бағындырған алғашқы сегізмыңдық (1950)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по северному склону (маршрут первопроходцев 1950 г.)",
+        "name_en": "Classic North Face (1950 French route)",
+        "name_kk": "Солтүстік беткей классикасы (1950 ж. бағыты)",
+        "detail": "Длинный снежно-ледовый маршрут от северного БЛ через серраки и ледовые полки.",
+        "detail_en": "Long snow-and-ice ascent from North Base Camp across serac-threatened slopes.",
+        "detail_kk": "Солтүстік БЛ-дан өтетін күрделі қар-мұз маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Annapurna"
+      }
+    ]
+  },
+  "osm:node/3588473785": {
+    "title": "Аннапурна II",
+    "title_en": "Annapurna II",
+    "title_kk": "Аннапурна II",
+    "aliases": ["Аннапурна II", "Annapurna II"],
+    "eleM": 7937,
+    "eleSource": "Wikipedia (7 937 м)",
+    "artist": "Lev Yakupov",
+    "alt": "Северная стена Аннапурны II (7 937 м)",
+    "alt_en": "North face of Annapurna II (7,937 m)",
+    "alt_kk": "Аннапурна II-нің солтүстік қабырғасы (7 937 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annapurna_II_north.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Annapurna_II_north.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Annapurna_II",
+    "summary": {
+      "ru": "Восточный бастион массива Аннапурны (7 937 м) — одна из самых трудных и редко посещаемых вершин Непала, возвышающаяся над долиной Марсъянди.",
+      "en": "Eastern anchor of the Annapurna massif (7,937 m), a seldom-climbed giant rising above the Marsyangdi Valley.",
+      "kk": "Аннапурна массивінің шығыс шыңы (7 937 м), Непалдың ең күрделі шыңдарының бірі."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Западный гребень со стороны Аннапурны IV",
+        "name_en": "West Ridge via Annapurna IV",
+        "name_kk": "Аннапурна IV арқылы батыс жота",
+        "detail": "Длинный высотный траверс с большой экспозицией.",
+        "detail_en": "Long high-altitude ridge traverse with sustained exposure.",
+        "detail_kk": "Ұзақ биік таулы траверс.",
+        "source": "https://en.wikipedia.org/wiki/Annapurna_II"
+      }
+    ]
+  },
+  "osm:node/727090665": {
+    "title": "Аннапурна Южная",
+    "title_en": "Annapurna South",
+    "title_kk": "Оңтүстік Аннапурна",
+    "aliases": ["Аннапурна Южная", "Annapurna South", "Moditse"],
+    "eleM": 7219,
+    "eleSource": "Wikipedia (7 219 м)",
+    "artist": "Bijay Chaurasia",
+    "alt": "Аннапурна Южная (7 219 м) над долиной Покхары",
+    "alt_en": "Annapurna South (7,219 m) overlooking the foothills",
+    "alt_kk": "Оңтүстік Аннапурна (7 219 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annapurna_South-4588.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Annapurna_South-4588.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Annapurna_South",
+    "summary": {
+      "ru": "Эффектная доминанта (7 219 м) на юго-западной окраине массива Аннапурны, хорошо видимая с Пун-Хилла и из Базового лагеря Аннапурны.",
+      "en": "Dramatic 7,219 m peak forming the southwestern corner of the Annapurna massif, dominating views from Poon Hill and ABC.",
+      "kk": "Аннапурна массивінің оңтүстік-батыс бұрышындағы әсем шың (7 219 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Северо-восточный гребень (от святилища Аннапурны)",
+        "name_en": "Northeast Ridge from Annapurna Sanctuary",
+        "name_kk": "Солтүстік-шығыс жота (ABC жағынан)",
+        "detail": "Комбинированный маршрут по гребню и снежным склонам.",
+        "detail_en": "Mixed ridge and snow-face climb.",
+        "detail_kk": "Аралас жота және қарлы беткей маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Annapurna_South"
+      }
+    ]
+  },
+  "osm:node/2642085739": {
+    "title": "Нилгири Северная",
+    "title_en": "Nilgiri North",
+    "title_kk": "Нилгири Солтүстік",
+    "aliases": ["Нилгири", "Nilgiri", "Nilgiri North"],
+    "eleM": 7061,
+    "eleSource": "Wikipedia (7 061 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Массив Нилгири над долиной Кали-Гандаки у Джомсома",
+    "alt_en": "Nilgiri Himal rising above Jomsom and Kali Gandaki Valley",
+    "alt_kk": "Кали-Гандаки аңғарындағы Нилгири массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nilgiri_Himal%2C_Kali_Gandaki_Valley%2C_Mustang%2C_Nepal%2C_Himalaya.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilgiri_Himal,_Kali_Gandaki_Valley,_Mustang,_Nepal,_Himalaya.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Nilgiri_Himal",
+    "summary": {
+      "ru": "Мощный семитысячник (7 061 м), возвышающийся прямо над Джомсомом и Мустангом в долине Кали-Гандаки.",
+      "en": "Imposing 7,061 m peak towering directly above Jomsom and Lower Mustang in the Kali Gandaki Valley.",
+      "kk": "Джомсом мен Кали-Гандаки аңғарының үстіндегі жетімыңдық (7 061 м)."
+    },
+    "climbs": [
+      {
+        "grade": "4Б",
+        "name": "Западная стена / северный гребень",
+        "name_en": "West Face / North Ridge",
+        "name_kk": "Батыс қабырға / солтүстік жота",
+        "detail": "Высотное восхождение со стороны долины Кали-Гандаки.",
+        "detail_en": "High-altitude ascent above the Kali Gandaki Valley.",
+        "detail_kk": "Кали-Гандаки жағынан биік таулы өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Nilgiri_Himal"
+      }
+    ]
+  },
+  "osm:node/727108156": {
+    "title": "Мачапучаре (Рыбий хвост)",
+    "title_en": "Machapuchare (Fishtail)",
+    "title_kk": "Мачапучаре (Балық құйрығы)",
+    "aliases": ["Мачапучаре", "Рыбий хвост", "Machapuchare", "Machhapuchhre", "Fishtail"],
+    "eleM": 6993,
+    "eleSource": "Wikipedia (6 993 м)",
+    "artist": "Carsten.nebel",
+    "alt": "Двуглавый гребень священной горы Мачапучаре (6 993 м)",
+    "alt_en": "Twin-pronged summit ridge of sacred Machapuchare (6,993 m)",
+    "alt_kk": "Қасиетті Мачапучаре шыңы (6 993 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Machapuchare_close-up_of_summit_ridge.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Machapuchare_close-up_of_summit_ridge.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Machapuchare",
+    "summary": {
+      "ru": "Одна из самых узнаваемых вершин Гималаев (6 993 м). Считается священной обителью бога Шивы и официально закрыта для восхождений.",
+      "en": "One of the most iconic peaks in the Himalayas (6,993 m). Revered as sacred to Lord Shiva and officially closed to climbing.",
+      "kk": "Гималайдың ең танымал шыңдарының бірі (6 993 м). Қасиетті тау ретінде ресми түрде өрлеуге жабық."
+    },
+    "climbs": [
+      {
+        "grade": "Закрыта",
+        "name": "Священная вершина — восхождения запрещены",
+        "name_en": "Sacred peak — climbing prohibited",
+        "name_kk": "Қасиетті шың — өрлеуге тыйым салынған",
+        "detail": "Гора официально закрыта властями Непала с 1957 года; лучший вид открывается с треков ABC и Марди-Химал.",
+        "detail_en": "Officially closed to climbers since 1957; best viewed from the ABC and Mardi Himal treks.",
+        "detail_kk": "1957 жылдан бері өрлеуге жабық; ең жақсы көрініс ABC мен Марди-Химал тректерінен ашылады.",
+        "source": "https://en.wikipedia.org/wiki/Machapuchare"
+      }
+    ]
+  },
+  "osm:node/1345507422": {
+    "title": "Перевал Торонг-Ла",
+    "title_en": "Thorong La Pass",
+    "title_kk": "Торонг-Ла асуы",
+    "aliases": ["Торонг-Ла", "Thorong La", "Thorung La"],
+    "eleM": 5416,
+    "eleSource": "Wikipedia (5 416 м)",
+    "artist": "Vyacheslav Argenberg",
+    "alt": "Перевал Торонг-Ла (5 416 м) над долиной Муктинатха",
+    "alt_en": "Thorong La Pass (5,416 m) above Muktinath Valley",
+    "alt_kk": "Муктинатх аңғары үстіндегі Торонг-Ла асуы (5 416 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Muktinath_Valley%2C_View_of_Thorong_La_Pass%2C_Mountains%2C_Nepal.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Muktinath_Valley,_View_of_Thorong_La_Pass,_Mountains,_Nepal.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Thorong_La",
+    "summary": {
+      "ru": "Кульминация знаменитого Кольца Аннапурны — один из самых высоких пешеходных перевалов мира (5 416 м), соединяющий долину Мананга с Муктинатхом и Нижним Мустангом.",
+      "en": "High point of the classic Annapurna Circuit (5,416 m), linking the Manang valley with sacred Muktinath and Lower Mustang.",
+      "kk": "Әйгілі Аннапурна сақинасының ең биік нүктесі (5 416 м), Мананг пен Муктинатхты байланыстырады."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классический переход: Мананг → High Camp → Торонг-Ла → Муктинатх",
+        "name_en": "Classic traverse: Manang → High Camp → Thorong La → Muktinath",
+        "name_kk": "Классикалық өту: Мананг → Торонг-Ла → Муктинатх",
+        "detail": "Длинный высокогорный день с подъёмом от 4 850 м до 5 416 м и спуском в Муктинатх (3 800 м).",
+        "detail_en": "Big alpine crossing from High Camp (4,850 m) over 5,416 m down to Muktinath (3,800 m).",
+        "detail_kk": "4 850 м-ден 5 416 м-ге көтеріліп, Муктинатхқа (3 800 м) түсетін биік таулы күн.",
+        "source": "https://en.wikipedia.org/wiki/Thorong_La"
+      }
+    ]
+  },
+  "osm:way/26772994": {
+    "title": "Озеро Тиличо",
+    "title_en": "Tilicho Lake",
+    "title_kk": "Тиличо көлі",
+    "aliases": ["Тиличо", "Озеро Тиличо", "Tilicho Lake"],
+    "eleM": 4919,
+    "eleSource": "Wikipedia (4 919 м)",
+    "artist": "Solundir",
+    "alt": "Бирюзовое озеро Тиличо (4 919 м) у подножия Тиличо-Пик",
+    "alt_en": "Turquoise Tilicho Lake (4,919 m) beneath Tilicho Peak",
+    "alt_kk": "Тиличо шыңы етегіндегі Тиличо көлі (4 919 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peak_Tilicho_and_Lake_Tilicho.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Peak_Tilicho_and_Lake_Tilicho.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tilicho_Lake",
+    "summary": {
+      "ru": "Одно из самых высокогорных крупных озёр мира (4 919 м) в массиве Аннапурны — популярное радиальное ответвление Кольца Аннапурны из Мананга.",
+      "en": "One of the highest large lakes on Earth (4,919 m), a celebrated side trek off the Annapurna Circuit from Manang.",
+      "kk": "Әлемдегі ең биік ірі көлдердің бірі (4 919 м), Манангтан жасалатын танымал радиалды трек."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Трек от Мананга через Tilicho Base Camp",
+        "name_en": "Trek from Manang via Tilicho Base Camp",
+        "name_kk": "Манангтан Tilicho Base Camp арқылы трек",
+        "detail": "Панорамная тропа по осыпному траверсу над долиной Кхангсар.",
+        "detail_en": "Scenic scree traverse above the Khangsar valley.",
+        "detail_kk": "Кхангсар аңғарының үстімен өтетін панорамалық соқпақ.",
+        "source": "https://en.wikipedia.org/wiki/Tilicho_Lake"
+      }
+    ]
+  },
+  "osm:node/14047993101": {
+    "title": "Базовый лагерь Аннапурны (ABC)",
+    "title_en": "Annapurna Base Camp (Sanctuary)",
+    "title_kk": "Аннапурна базалық лагері (ABC)",
+    "aliases": ["ABC", "Annapurna Base Camp", "Базовый лагерь Аннапурны"],
+    "eleM": 4130,
+    "eleSource": "Wikipedia (4 130 м)",
+    "artist": "Nancy Collins",
+    "alt": "Ледовый амфитеатр святилища Аннапурны",
+    "alt_en": "Amphitheater of peaks above the Annapurna Sanctuary",
+    "alt_kk": "Аннапурна қасиетті аңғарының шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Machapuchre-wow.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Machapuchre-wow.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Annapurna_Sanctuary",
+    "summary": {
+      "ru": "Знаменитый ледниковый цирк (Annapurna Sanctuary) на северном и южном подступах к Аннапурне I — один из самых красивых классических треков Непала.",
+      "en": "Famed glacial amphitheater encircling the approaches to Annapurna I, one of Nepal's most iconic trekking destinations.",
+      "kk": "Аннапурна I-ге барар жолдағы әйгілі мұздық циркі, Непалдың ең әсем тректерінің бірі."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Треккинг в святилище Аннапурны (ABC)",
+        "name_en": "Annapurna Sanctuary (ABC) trek",
+        "name_kk": "Аннапурна базалық лагеріне (ABC) трек",
+        "detail": "Классический многодневный пеший маршрут без спецснаряжения.",
+        "detail_en": "Classic multi-day teahouse trek requiring no technical gear.",
+        "detail_kk": "Арнайы жабдықсыз классикалық көпкүндік трек.",
+        "source": "https://en.wikipedia.org/wiki/Annapurna_Sanctuary"
+      }
+    ]
+  },
+  "osm:node/316997699": {
+    "title": "Пун-Хилл (Горепани)",
+    "title_en": "Poon Hill (Ghorepani)",
+    "title_kk": "Пун-Хилл (Горепани)",
+    "aliases": ["Пун-Хилл", "Горепани", "Poon Hill", "Ghorepani"],
+    "eleM": 3210,
+    "eleSource": "Wikipedia (3 210 м)",
+    "artist": "Thapaliyashreeram",
+    "alt": "Рассвет над Гималаями с обзорной площадки Пун-Хилл (3 210 м)",
+    "alt_en": "Sunrise over the Annapurna and Dhaulagiri ranges from Poon Hill",
+    "alt_kk": "Пун-Хилл (3 210 м) төбесінен Гималайдағы таң ату",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poon_hill_sunrise.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Poon_hill_sunrise.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Poon_Hill",
+    "summary": {
+      "ru": "Самая популярная рассветная смотровая площадка Непала (3 210 м) над посёлком Горепани с панорамой на Дхаулагири, Аннапурну Южную и Мачапучаре.",
+      "en": "Nepal's most beloved sunrise viewpoint (3,210 m) above Ghorepani, framing Dhaulagiri, Annapurna South, and Machapuchare.",
+      "kk": "Горепани үстіндегі Непалдың ең танымал таңды қарсы алу нүктесі (3 210 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Утренний подъём от Горепани (Ghorepani → Poon Hill)",
+        "name_en": "Sunrise walk from Ghorepani",
+        "name_kk": "Горепаниден таңғы серуен",
+        "detail": "Короткий оборудованный подъём по ступеням (~350 м набора).",
+        "detail_en": "Short stepped trail climb (~350 m elevation gain).",
+        "detail_kk": "Баспалдақты қысқа өрлеу (~350 м).",
+        "source": "https://en.wikipedia.org/wiki/Poon_Hill"
+      }
+    ]
+  },
+  "osm:node/5612192705": {
+    "title": "Марди-Химал",
+    "title_en": "Mardi Himal",
+    "title_kk": "Марди-Химал",
+    "aliases": ["Марди-Химал", "Mardi Himal"],
+    "eleM": 5587,
+    "eleSource": "Wikipedia (5 587 м)",
+    "artist": "Wojciech Kocot",
+    "alt": "Гребневая тропа трека Марди-Химал",
+    "alt_en": "High ridge trail on the Mardi Himal trek",
+    "alt_kk": "Марди-Химал трегінің жота соқпағы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poh092-Treking_na_Mardi_Himal.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Poh092-Treking_na_Mardi_Himal.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mardi_Himal",
+    "summary": {
+      "ru": "Живописная вершина (5 587 м) и один из самых популярных гребневых треков вблизи Покхары прямо напротив стены Мачапучаре.",
+      "en": "Scenic ridge peak (5,587 m) and one of Pokhara's finest high-ridge treks directly opposite Machapuchare.",
+      "kk": "Мачапучаре қабырғасына қарсы орналасқан әсем жота шыңы (5 587 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Трек по гребню до Mardi Himal Base Camp (4 500 м)",
+        "name_en": "Ridge trek to Mardi Himal Base Camp (4,500 m)",
+        "name_kk": "Марди-Химал БЛ-ға (4 500 м) жота трегі",
+        "detail": "Панорамный выход по гребню через High Camp (3 550 м).",
+        "detail_en": "Panoramic ridge hike via High Camp (3,550 m).",
+        "detail_kk": "High Camp (3 550 м) арқылы панорамалық жота бағыты.",
+        "source": "https://en.wikipedia.org/wiki/Mardi_Himal"
+      }
+    ]
+  },
+  "osm:node/3493062146": {
+    "title": "Базовый лагерь Дхаулагири",
+    "title_en": "Dhaulagiri Base Camp",
+    "title_kk": "Дхаулагири базалық лагері",
+    "aliases": ["Dhaulagiri Base Camp", "БЛ Дхаулагири", "Dhaulagiri Circuit"],
+    "eleM": 4748,
+    "eleSource": "Справочные данные (~4 748 м)",
+    "artist": "Michał Sałaban",
+    "alt": "Ущелье реки Кали-Гандаки под массивом Дхаулагири",
+    "alt_en": "Kali Gandaki Gorge beneath the Dhaulagiri massif",
+    "alt_kk": "Дхаулагири массиві етегіндегі Кали-Гандаки шатқалы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaligandaki_ghasa.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaligandaki_ghasa.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Kali_Gandaki_Gorge",
+    "summary": {
+      "ru": "Суровый ледниковый базовый лагерь (4 748 м) на маршруте Dhaulagiri Circuit — у северного подножия Дхаулагири I перед переходом через French Pass.",
+      "en": "Remote glacial base camp (4,748 m) on the Dhaulagiri Circuit beneath the north face of Dhaulagiri I.",
+      "kk": "Дхаулагири I солтүстік беткейінің етегіндегі шалғай мұздық базалық лагері (4 748 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Подход через Italian Base Camp по леднику Чонбардан",
+        "name_en": "Approach via Italian Base Camp and Chhonbardan Glacier",
+        "name_kk": "Italian Base Camp арқылы мұздық тәсіл",
+        "detail": "Автономный многодневный трек с ночёвками в палатках на морене и леднике.",
+        "detail_en": "Autonomous multi-day camping trek across moraine and glacier.",
+        "detail_kk": "Морена мен мұздық үстімен өтетін автономды көпкүндік трек.",
+        "source": "https://en.wikipedia.org/wiki/Dhaulagiri"
+      }
+    ]
+  }
+}

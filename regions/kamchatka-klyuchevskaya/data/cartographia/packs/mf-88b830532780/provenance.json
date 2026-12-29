@@ -1,0 +1,57 @@
+{
+  "chain": {
+    "g2bExtractSha256": "be1f09d568f3003dd92a1902a29c67a2bea613a3922fd2daa8e8f10f55b13c03",
+    "g3CanonicalBytes": 3634496,
+    "g3CanonicalSha256": "e5f5089f68a9626ff334c52d4b0bbaac8f20c12b5d2d2b9393749ee3fd2d9bf4",
+    "g3ReconciliationResidualDelta": 0,
+    "g4BasePmtilesSha256": "60df7fb36ce052cf053840be67e5c46741d83f47532b8daf9b14042e115a4d84",
+    "g4CatalogSha256": "e6b6723ff7aae5e802305434e05d5396ea84296486157a5b6b7cf756470f0725"
+  },
+  "g2bExtractSha256": "be1f09d568f3003dd92a1902a29c67a2bea613a3922fd2daa8e8f10f55b13c03",
+  "odbl": {
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL-1.0",
+    "licenseFile": "LICENSE-ODbL-1.0.txt",
+    "licenseSha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+    "producedWorkPolicy": "OD-G4-05: permanent visible OSM attribution required in C3+; do not assume Produced Work-only exemption."
+  },
+  "packId": "mf-88b830532780",
+  "reproducibility": "FULL",
+  "schema": "alatau.cartographia.g4-provenance/1",
+  "terrainContract": {
+    "boundsE7": {
+      "eastE7": 1609500000,
+      "northE7": 563500000,
+      "southE7": 556500000,
+      "westE7": 1600000000
+    },
+    "crs": "EPSG:4326",
+    "demSha256": "cd40779445d9ea0c97f67d421a018638971d93ed6f5a1ff8b6567c46d37e9c58",
+    "id": "alatau-region-kamchatka-klyuchevskaya/1"
+  },
+  "tooling": {
+    "python": "3.13.13",
+    "tippecanoe": {
+      "binary": "/opt/homebrew/bin/tippecanoe",
+      "installSource": "homebrew/core (bottle)",
+      "version": "tippecanoe v2.79.0"
+    },
+    "tippecanoeArgs": [
+      "--force",
+      "--minimum-zoom=10",
+      "--maximum-zoom=15",
+      "--full-detail=12",
+      "--low-detail=10",
+      "--buffer=8",
+      "--no-feature-limit",
+      "--no-tile-size-limit",
+      "--no-tiny-polygon-reduction-at-maximum-zoom",
+      "--simplification=10",
+      "--simplification-at-maximum-zoom=2",
+      "--preserve-input-order",
+      "--name=alatau-cartographia-p0",
+      "--attribution=© OpenStreetMap contributors"
+    ]
+  }
+}

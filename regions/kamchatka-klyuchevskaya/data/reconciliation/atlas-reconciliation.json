@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "980e091e07a2b74008d653563a2c70e5a8f43f852f2c4f8faad24a252f730024"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-88b830532780",
+  "regionId": "kamchatka-klyuchevskaya",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

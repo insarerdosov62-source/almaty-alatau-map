@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "annapurna-dhaulagiri",
+  "build": "83",
+  "generated": "2026-12-29T14:10:03.030Z",
+  "bounds": {
+    "west": 83.38,
+    "east": 84.18,
+    "south": 28.36,
+    "north": 28.86
+  },
+  "base": 800,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1601,
+    "ny1s": 1001
+  },
+  "totalBytes": 18762485,
+  "files": [
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/current.json",
+      "bytes": 268,
+      "sha256": "f6f41ae969bfa21300e42b85f94e5dd4ab27cf7bac50cee96a9f160a50b2188a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/base.pmtiles",
+      "bytes": 3447211,
+      "sha256": "6fbd9375a459d1a627715384830f8a5d89b611dbf91d82357b3a4c5dd1ca0f2b",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/catalog.json",
+      "bytes": 215904,
+      "sha256": "c654665a897e216051f3fc6668da7cb3fade99d7d4ba996d6d6d48f70fa494da",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/current.json",
+      "bytes": 268,
+      "sha256": "f6f41ae969bfa21300e42b85f94e5dd4ab27cf7bac50cee96a9f160a50b2188a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/inventory.json",
+      "bytes": 4629,
+      "sha256": "9c09afe4741b29cf6343f0787c12b5620d374a5c055bf50a213c3c18dc2440e8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/manifest.json",
+      "bytes": 2362,
+      "sha256": "bcf36b53cdf91b68c4e0f07f1e5bcf26a41ffb7d7852819e27359e98a8d3a968",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/provenance.json",
+      "bytes": 2098,
+      "sha256": "69e88b78a1e21ca018c34a7cf21073d657e5664d5fceacf29fcd92e1fb527fb0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/cartographia/packs/mf-5ced3abef999/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/current.json",
+      "bytes": 277,
+      "sha256": "86ce076736e69d4293dbf5cab28e4aebd209892e3d3cfcc5e2909bf8d26878be",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/current.json",
+      "bytes": 277,
+      "sha256": "86ce076736e69d4293dbf5cab28e4aebd209892e3d3cfcc5e2909bf8d26878be",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/graph.pf1",
+      "bytes": 797080,
+      "sha256": "ffb5a9be4fe6418db8134983677cbcb7b5cfe738c3641832ff800ad6618a6e19",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/manifest.json",
+      "bytes": 1487,
+      "sha256": "bcdf3f2720b2a7769baf777c552c0f1035bb06db1dbce3dee1c538a04963a6d0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/provenance.json",
+      "bytes": 1486,
+      "sha256": "0d09d6f5188a91e93d91cd01fbdd2d3e60cbe008e67844b7957c1c57975a0895",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/routes-geom.pf1",
+      "bytes": 1156957,
+      "sha256": "8ac711a5d7ea56782aa8d698185fd78f2c5b985adb0d66c2d5801e760c16f5d1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/routes-index.json",
+      "bytes": 145387,
+      "sha256": "8cea31a145c155a9a1d005a2214ddfa3d86692f98c96cafbdb18477e3941e81f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/routes-ways.json",
+      "bytes": 178581,
+      "sha256": "38bf4cb78d982fb90d6a9e45e7a88e0edadb7e41748c06fc8f9998d0fca1ef5e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/pathfinder/packs/pf-a41a4978d2c4/trailheads.json",
+      "bytes": 5114,
+      "sha256": "5787eb27355b2794b0e6b057e0498f6e460b7977cd35e772007b8874a4325a6b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 309,
+      "sha256": "500982134849197dfd3c6aef399a9e06e0ece8a2629d3a00d9f4285b5a39aa8f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/data/summit-tracks.json",
+      "bytes": 537282,
+      "sha256": "bbfb9e8452b390aab68eef6b25023da6c18425511f824adbbad26fd3e52ef697",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/dem-source.json",
+      "bytes": 1384,
+      "sha256": "f51be9164d026c339771dffae9da89299836cab46475c8a4fbff8e4f2454c9ce",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/heights.bin",
+      "bytes": 2626050,
+      "sha256": "8578663c0da97dcc6494db32c41f573845dc7d6bbdd1489c529c082c1388fa64",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/peaks/credits.json",
+      "bytes": 27723,
+      "sha256": "77f3d75d1e4b94a50c2e93870ebd89712c014e1d11ba706f5daba695e893ed2d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/satellite-source.json",
+      "bytes": 1332,
+      "sha256": "78b00fbc7210400f8335842efd6e3080cf17169cec7a27fa94333a749d1d833c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/ao-shadow.png",
+      "bytes": 1490829,
+      "sha256": "4d3c89a3739b85f5e49b8a1fa49d73bef15086c30f46514735c7699b3e56d319",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/ATTRIBUTION.txt",
+      "bytes": 937,
+      "sha256": "56fe899dcfb2d8488ab28630814b2d7208743b4c99f0aee7488b740de01e0f14",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/biome-atlas.webp",
+      "bytes": 1283726,
+      "sha256": "168fab70b148a25f4e069b6f0ac795108e38fa07017f64bb5240dc3477600b2a",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1877255,
+      "sha256": "be2222375922a9bfc46f4c371ed5781b653ff374c69065182dbf01397ae98be6",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/horizon-east-15km.bin.gz",
+      "bytes": 112151,
+      "sha256": "1d1f1d1ffa4c4d35b8b2ff91695125ff94eede770579ade1eefceff08bbceaa1",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/provenance.json",
+      "bytes": 4258,
+      "sha256": "53560d5e42c5aab1a0ed7e3c8ab7a5f1b7a5d9ce6f3acd2175774ef69060cd2d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/satellite-4k.webp",
+      "bytes": 4226352,
+      "sha256": "a5de697b3f758d83ff97c23f735576a0471da34f4afb844f9ef9b195530b8b11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/annapurna-dhaulagiri/terraform/surface-masks.png",
+      "bytes": 368904,
+      "sha256": "cc5c5e83bf3199b1d868f2231726ed8ca65937c29bcf9bef547d4af191a0511c",
+      "mime": "image/png"
+    }
+  ]
+}

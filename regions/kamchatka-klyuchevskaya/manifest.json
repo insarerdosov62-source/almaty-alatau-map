@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "kamchatka-klyuchevskaya",
+  "build": "83",
+  "generated": "2026-12-29T09:55:08.806Z",
+  "bounds": {
+    "west": 160,
+    "east": 160.95,
+    "south": 55.65,
+    "north": 56.35
+  },
+  "base": 10,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2281,
+    "ny1s": 1681
+  },
+  "totalBytes": 16431305,
+  "files": [
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/current.json",
+      "bytes": 271,
+      "sha256": "4997b4f7836ce29348f11bd6878d4b6c4676d239aa88193f7020c7f607eee54f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/base.pmtiles",
+      "bytes": 3500133,
+      "sha256": "60df7fb36ce052cf053840be67e5c46741d83f47532b8daf9b14042e115a4d84",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/catalog.json",
+      "bytes": 53334,
+      "sha256": "e6b6723ff7aae5e802305434e05d5396ea84296486157a5b6b7cf756470f0725",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/current.json",
+      "bytes": 271,
+      "sha256": "4997b4f7836ce29348f11bd6878d4b6c4676d239aa88193f7020c7f607eee54f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/inventory.json",
+      "bytes": 3695,
+      "sha256": "77bf11ca2e90cff2bf5e9ca5cb3640f634c580d7f19f8018abda1c18a402c133",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/manifest.json",
+      "bytes": 2366,
+      "sha256": "980e091e07a2b74008d653563a2c70e5a8f43f852f2c4f8faad24a252f730024",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/provenance.json",
+      "bytes": 2102,
+      "sha256": "03708c4012905978faa4efb5c60cd147872b6bd30231d486bac424220d36f6dd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/cartographia/packs/mf-88b830532780/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/current.json",
+      "bytes": 278,
+      "sha256": "ed00169cb7c23404eef70f373a736c907cbb4c257e7c7c19ff70ef0c40c32837",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/current.json",
+      "bytes": 278,
+      "sha256": "ed00169cb7c23404eef70f373a736c907cbb4c257e7c7c19ff70ef0c40c32837",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/graph.pf1",
+      "bytes": 81107,
+      "sha256": "8ef35a55b0b9c47aaa8b8dce5526b6ef4211100b180444d91f1b9f0a717768cb",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/manifest.json",
+      "bytes": 1479,
+      "sha256": "2420b330388b7a06893e9ef8d20ca5dd72450e5d72a17eb1a2d771b1b92d9e99",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/provenance.json",
+      "bytes": 1447,
+      "sha256": "f95040c8d33507594fda4213e2e993d2997fa58d388eb4d6b7dc0e103f70225e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/routes-geom.pf1",
+      "bytes": 68703,
+      "sha256": "a637e3b8a98b472eadf597e8e1d50b8c145a7479b1442106e08f79c14d8f6b7c",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/routes-index.json",
+      "bytes": 18007,
+      "sha256": "e9af2159689593e6db2b223cef2e05c0505411faa44b5885f0d2f7e83ac7c058",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/routes-ways.json",
+      "bytes": 5586,
+      "sha256": "abb215da0642fe506ef46fb64965f15af075d61d4533fe4b85058c566b957d92",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/pathfinder/packs/pf-819b10ea1509/trailheads.json",
+      "bytes": 1949,
+      "sha256": "28b4a633d2a15ee409daa6877489c01c0f0c9b24ff991aeeb15e0e1f70ef6353",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 312,
+      "sha256": "9790614dc09fb81294aeb33ad775733102ebf200b11a4e6c0866b362e3c4e3c8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/dem-source.json",
+      "bytes": 1670,
+      "sha256": "d80301a8051c728b94fdcc0d8e143bc1bbeafdf7275e098f74cb9e2d30f0abd4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/heights.bin",
+      "bytes": 2626050,
+      "sha256": "cd40779445d9ea0c97f67d421a018638971d93ed6f5a1ff8b6567c46d37e9c58",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/peaks/credits.json",
+      "bytes": 21157,
+      "sha256": "dee8859034a22b8365eb35243e604a444fcfbb126a9f877cc25f2d882dd503f2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/satellite-source.json",
+      "bytes": 1437,
+      "sha256": "659885e3ebba3f79f547f729807c5f3eff6052b6457dfc93a3e71a95af94962a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/ao-shadow.png",
+      "bytes": 2439545,
+      "sha256": "01767c5fc577b763f4a55a7d0aad68ea4d60b07df6d4e6ef7ac144817f8015b7",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/ATTRIBUTION.txt",
+      "bytes": 1015,
+      "sha256": "5f87723b11eb9cb603eb40e6518f82519848f4f6310165e0dddbf0d7f3cd7e4e",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/biome-atlas.webp",
+      "bytes": 964276,
+      "sha256": "cfa57429fe69c3f2ea7cba3e87e5f1c631e1c6a7bc78b7941f73783894388d5f",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/heights-1arcsec.bin.gz",
+      "bytes": 3841496,
+      "sha256": "e56b938b807a1cbc35c3be021e156fbc81b3eff9f65c20e1ff653998eddcfac0",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/horizon-east-15km.bin.gz",
+      "bytes": 127808,
+      "sha256": "6035c8005890cb4283539296a414051611ae7b00974f18b4d0a5f358982508cc",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/provenance.json",
+      "bytes": 4435,
+      "sha256": "8b2cee5cb3bb5161e135651ffdcacb798166d8608ce69de53ca058c5dbd77ff9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/satellite-4k.webp",
+      "bytes": 2270010,
+      "sha256": "136738d78c182534b9c35faf9b8469cc2bd8a07f21d9dc5a9d9b47e7bb14e84f",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/kamchatka-klyuchevskaya/terraform/surface-masks.png",
+      "bytes": 146478,
+      "sha256": "0146d27d9dc7b593da073c5d9368c343736511072f1f4800e4f6a6cdbd80f88f",
+      "mime": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "osm:node/244373306": {
+    "title": "Ключевская сопка",
+    "title_en": "Klyuchevskaya Sopka",
+    "title_kk": "Ключевская шоқысы",
+    "aliases": ["Ключевская сопка", "Ключевской", "Ключевская", "Klyuchevskaya Sopka", "Klyuchevskoy"],
+    "eleM": 4754,
+    "eleSource": "Wikipedia / ИВиС ДВО РАН (4 754 м; высота меняется после извержений)",
+    "artist": "Tamten at cs.wikipedia",
+    "alt": "Ключевская сопка (4 754 м) на рассвете",
+    "alt_en": "Klyuchevskaya Sopka (4,754 m) at sunrise",
+    "alt_kk": "Таң атардағы Ключевская шоқысы (4 754 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klju%C4%8Devskaja_za_v%C3%BDchodu_slunce.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Klju%C4%8Devskaja_za_v%C3%BDchodu_slunce.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Klyuchevskaya_Sopka",
+    "summary": {
+      "ru": "Высочайший действующий вулкан Евразии (4 754 м) и один из самых активных стратовулканов мира. Входит в объект Всемирного наследия ЮНЕСКО «Вулканы Камчатки». Идеальный шлаковый конус, высота которого меняется после вершинных извержений.",
+      "en": "Highest active volcano in Eurasia (4,754 m) and one of the most active stratovolcanoes on Earth. Part of the UNESCO World Heritage 'Volcanoes of Kamchatka' site, featuring a classic steep volcanic cone whose elevation shifts with eruptions.",
+      "kk": "Еуразиядағы ең биік әрекеттегі жанартау (4 754 м) және әлемдегі ең белсенді стратожанартаулардың бірі. ЮНЕСКО-ның «Камчатка жанартаулары» Бүкіләлемдік мұра нысанына кіреді."
+    },
+    "climbs": [
+      {
+        "grade": "2Б",
+        "name": "Классика по северо-восточному склону от домика вулканологов (перевал Вулканологов)",
+        "name_en": "Classic northeast ascent via Vulkanologov Pass",
+        "name_kk": "Вулканологтар асуы арқылы солтүстік-шығыс классикалық бағыты",
+        "detail": "Затяжной осыпной и снежно-ледовый подъём с высоким риском камнепада и вулканической активности.",
+        "detail_en": "Long scree, snow, and ice climb with elevated rockfall and volcanic hazard.",
+        "detail_kk": "Тас құлауы мен жанартау белсенділігі қаупі жоғары ұзақ қар-мұз және қорымды өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Klyuchevskaya_Sopka"
+      }
+    ]
+  },
+  "osm:node/1238728773": {
+    "title": "Камень",
+    "title_en": "Kamen Volcano",
+    "title_kk": "Камень жанартауы",
+    "aliases": ["Камень", "Вулкан Камень", "Kamen", "Kamen Volcano"],
+    "eleM": 4585,
+    "eleSource": "Wikipedia (4 585 м)",
+    "artist": "Игорь Шпиленок",
+    "alt": "Ключевская сопка и потухший вулкан Камень (4 585 м)",
+    "alt_en": "Klyuchevskaya Sopka and extinct Kamen volcano (4,585 m)",
+    "alt_kk": "Ключевская шоқысы және сөнген Камень жанартауы (4 585 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kluchevskaya_sopka_and_Kamen.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kluchevskaya_sopka_and_Kamen.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kamen_(volcano)",
+    "summary": {
+      "ru": "Потухший стратовулкан (4 585 м) — вторая по высоте вершина Камчатки, расположенная между Ключевской сопкой и Безымянным. Отличается крутыми обрывистыми ледовыми стенами.",
+      "en": "Extinct stratovolcano (4,585 m) and the second-highest peak on Kamchatka, standing between Klyuchevskaya Sopka and Bezymianny with steep ice-draped faces.",
+      "kk": "Сөнген стратожанартау (4 585 м) — Ключевская шоқысы мен Безымянный арасында орналасқан Камчаткадағы екінші ең биік шың."
+    }
+  },
+  "osm:node/282049754": {
+    "title": "Безымянный",
+    "title_en": "Bezymianny Volcano",
+    "title_kk": "Безымянный жанартауы",
+    "aliases": ["Безымянный", "Вулкан Безымянный", "Bezymianny", "Bezymianny Volcano"],
+    "eleM": 2882,
+    "eleSource": "Wikipedia (2 882 м)",
+    "artist": "Jesse Allen, NASA Earth Observatory",
+    "alt": "Ключевская сопка, Камень и кратер вулкана Безымянный из космоса",
+    "alt_en": "Klyuchevskaya Sopka, Kamen, and Bezymianny crater from space",
+    "alt_kk": "Ғарыштан Ключевская шоқысы, Камень және Безымянный кратері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamchatka_Bezy_Kliyu_Kamen.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Bezy_Kliyu_Kamen.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Bezymianny",
+    "summary": {
+      "ru": "Действующий андезитовый вулкан (2 882 м), прославившийся катастрофическим направленным взрывом 30 марта 1956 года. В образовавшейся подковообразной кальдере продолжает расти активный лавовый купол.",
+      "en": "Active andesite volcano (2,882 m) famous for its catastrophic lateral blast on March 30, 1956. An active lava dome continues to grow inside its horseshoe-shaped crater.",
+      "kk": "1956 жылғы 30 наурыздағы апатты жарылысымен танымал әрекеттегі андезит жанартауы (2 882 м). Таға тәрізді кальдерасында белсенді лава күмбезі өсіп келеді."
+    }
+  },
+  "osm:node/4923709875": {
+    "title": "Плоский Толбачик",
+    "title_en": "Plosky Tolbachik",
+    "title_kk": "Плоский Толбачик",
+    "aliases": ["Плоский Толбачик", "Толбачик", "Plosky Tolbachik", "Tolbachik"],
+    "eleM": 3085,
+    "eleSource": "Wikipedia (3 085 м)",
+    "artist": "Leo Palkovics",
+    "alt": "Массив Толбачика (Плоский и Острый Толбачик) с юго-запада",
+    "alt_en": "Tolbachik volcanic massif (Plosky and Ostry Tolbachik) from the southwest",
+    "alt_kk": "Оңтүстік-батыстан Толбачик жанартау массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolbatschik_aus_S%C3%BCdwesten.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolbatschik_aus_S%C3%BCdwesten.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tolbachik",
+    "summary": {
+      "ru": "Действующий щитовой вулкан (3 085 м) с огромной вершинной кальдерой диаметром около 1,8 км. Один из самых доступных и посещаемых вулканов Ключевской группы; известен трещинными извержениями 1975–1976 и 2012–2013 годов.",
+      "en": "Active shield volcano (3,085 m) crowned by a 1.8 km wide summit caldera. One of the most accessible volcanoes in the Klyuchevskaya group, famous for the 1975–1976 and 2012–2013 fissure eruptions.",
+      "kk": "Диаметрі шамамен 1,8 км үлкен кальдерасы бар әрекеттегі қалқанды жанартау (3 085 м). 1975–1976 және 2012–2013 жылдардағы жарықшақтық атқылауларымен танымал."
+    }
+  },
+  "osm:node/1238728881": {
+    "title": "Острый Толбачик",
+    "title_en": "Ostry Tolbachik",
+    "title_kk": "Острый Толбачик",
+    "aliases": ["Острый Толбачик", "Ostry Tolbachik"],
+    "eleM": 3682,
+    "eleSource": "Wikipedia (3 682 м)",
+    "artist": "Original: Anton Korablev Derivative work: Aristeas",
+    "alt": "Вулкан Толбачик на закате",
+    "alt_en": "Tolbachik massif at sunset",
+    "alt_kk": "Күн батардағы Толбачик массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolbachik_(cropped).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolbachik_(cropped).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tolbachik",
+    "summary": {
+      "ru": "Потухший стратовулкан (3 682 м), образующий вместе с Плоским Толбачиком единый массив. Его острый заснеженный гребень и крутые ледовые склоны заметны за десятки километров.",
+      "en": "Extinct stratovolcano (3,682 m) forming a twin massif with Plosky Tolbachik. Its sharp glaciated summit ridge is visible for tens of kilometers.",
+      "kk": "Плоский Толбачикпен біртұтас массив құрайтын сөнген стратожанартау (3 682 м). Үшкір қарлы жотасы алыстан көрінеді."
+    }
+  },
+  "osm:node/1238791353": {
+    "title": "Крестовский",
+    "title_en": "Krestovsky (Dalniy Plosky)",
+    "title_kk": "Крестовский жанартауы",
+    "aliases": ["Крестовский", "Дальний Плоский", "Ушковский", "Krestovsky", "Ushkovsky"],
+    "eleM": 4057,
+    "eleSource": "Wikipedia (4 057 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Ushkovsky",
+    "summary": {
+      "ru": "Высокий потухший вулкан (4 057 м) в северо-западной части Ключевской группы, образующий вместе с вершиной Дальний Плоский (Ушковский, 3 943 м) крупнейший ледниковый массив района.",
+      "en": "High extinct volcano (4,057 m) in the northwestern Klyuchevskaya group, forming the region's largest glaciated massif together with Ushkovsky (Dalniy Plosky, 3,943 m).",
+      "kk": "Ключевская тобының солтүстік-батысындағы биік сөнген жанартау (4 057 м), Ушковскиймен бірге ауданның ең ірі мұздықты массивін құрайды."
+    }
+  },
+  "osm:node/1238728750": {
+    "title": "Овальная Зимина",
+    "title_en": "Ovalnaya Zimina",
+    "title_kk": "Овальная Зимина",
+    "aliases": ["Овальная Зимина", "Зимина", "Ovalnaya Zimina", "Zimina"],
+    "eleM": 3081,
+    "eleSource": "Wikipedia (3 081 м)",
+    "artist": "",
+    "alt": "Вулканический массив Зимина в Ключевской группе",
+    "alt_en": "Zimina volcanic massif in the Klyuchevskaya group",
+    "alt_kk": "Ключевская тобындағы Зимина жанартау массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zimina_volcano.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Zimina_volcano.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Zimina_(volcano)",
+    "summary": {
+      "ru": "Потухший стратовулкан (3 081 м) в южной части Ключевской группы. Вместе с Острой Зиминой образует живописный двойной массив между Толбачиком и Безымянным.",
+      "en": "Extinct stratovolcano (3,081 m) in the southern Klyuchevskaya group, forming a twin massif with Ostraya Zimina between Tolbachik and Bezymianny.",
+      "kk": "Ключевская тобының оңтүстік бөлігіндегі сөнген стратожанартау (3 081 м). Острая Зиминамен бірге қос массив құрайды."
+    }
+  },
+  "osm:node/1238728783": {
+    "title": "Острая Зимина",
+    "title_en": "Ostraya Zimina",
+    "title_kk": "Острая Зимина",
+    "aliases": ["Острая Зимина", "Ostraya Zimina"],
+    "eleM": 2742,
+    "eleSource": "Wikipedia (2 742 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Zimina_(volcano)",
+    "summary": {
+      "ru": "Восточная вершина вулканического массива Зимина (2 742 м), представляющая собой крутой эродированный конус над долиной реки Студёная.",
+      "en": "Eastern peak of the Zimina volcanic massif (2,742 m), a steep eroded cone rising above the Studenaya River valley.",
+      "kk": "Зимина жанартау массивінің шығыс шыңы (2 742 м), Студёная өзені аңғарының үстінде орналасқан."
+    }
+  },
+  "osm:node/512302943": {
+    "title": "Большая Удина",
+    "title_en": "Bolshaya Udina",
+    "title_kk": "Большая Удина",
+    "aliases": ["Большая Удина", "Удина", "Bolshaya Udina", "Udina"],
+    "eleM": 2923,
+    "eleSource": "Wikipedia (2 923 м)",
+    "artist": "Aysa t",
+    "alt": "Правильный конус стратовулкана Большая Удина (2 923 м)",
+    "alt_en": "Symmetrical cone of Bolshaya Udina stratovolcano (2,923 m)",
+    "alt_kk": "Большая Удина стратожанартауының симметриялы конусы (2 923 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%A3%D0%B4%D0%B8%D0%BD%D0%B0_1.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%A3%D0%B4%D0%B8%D0%BD%D0%B0_1.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Udina",
+    "summary": {
+      "ru": "Самый южный стратовулкан Ключевской группы (2 923 м). Долгое время считался потухшим, однако в 2017–2019 годах учёные зафиксировали под ним выраженную сейсмическую активность.",
+      "en": "Southernmost stratovolcano of the Klyuchevskaya group (2,923 m). Long considered extinct, it exhibited renewed seismic unrest monitored between 2017 and 2019.",
+      "kk": "Ключевская тобының ең оңтүстік стратожанартауы (2 923 м). Ұзақ уақыт сөнген деп саналғанымен, 2017–2019 жылдары сейсмикалық белсенділік байқалған."
+    }
+  },
+  "osm:node/5069564877": {
+    "title": "Северный прорыв (БТТИ)",
+    "title_en": "North Breakout (1975 Tolbachik Cones)",
+    "title_kk": "Солтүстік жарылыс (БТТИ)",
+    "aliases": ["Северный прорыв", "БТТИ", "Мёртвый лес", "Конусы Толбачика", "Dead Forest"],
+    "eleM": 1000,
+    "eleSource": "OSM / полевые данные (~1 000 м)",
+    "artist": "Ted.ns",
+    "alt": "Радуга над шлаковыми конусами Толбачика",
+    "alt_en": "Rainbow over the cinder cones of Tolbachik",
+    "alt_kk": "Толбачик қож конустарының үстіндегі кемпірқосақ",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4_%D0%B2%D1%83%D0%BB%D0%BA%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8_%D0%BA%D0%BE%D0%BD%D1%83%D1%81%D0%B0%D0%BC%D0%B8.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4_%D0%B2%D1%83%D0%BB%D0%BA%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%D0%B8_%D0%BA%D0%BE%D0%BD%D1%83%D1%81%D0%B0%D0%BC%D0%B8.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tolbachik",
+    "summary": {
+      "ru": "Шлаковые конусы и лавовые поля Большого трещинного Толбачинского извержения (1975–1976 гг.). Рядом расположен знаменитый «Мёртвый лес» — пустошь из обугленных деревьев, засыпанных горячим пеплом и шлаком.",
+      "en": "Cinder cones and lava fields created by the Great Tolbachik Fissure Eruption (1975–1976), adjacent to the iconic Dead Forest of charred trees buried in ash and scoria.",
+      "kk": "1975–1976 жылдардағы Үлкен Толбачик жарықшақтық атқылауынан пайда болған қож конустары мен лава алқаптары, әйгілі «Өлі орманның» маңында орналасқан."
+    }
+  },
+  "osm:node/7834493286": {
+    "title": "Лавовый поток 2012 года",
+    "title_en": "2012–2013 Tolbachik Lava Field",
+    "title_kk": "2012 жылғы лава ағыны",
+    "aliases": ["Лавовый поток 2012", "Tolbachik lava flow"],
+    "artist": "Ted.ns",
+    "alt": "Застывший лавовый язык в районе Толбачика",
+    "alt_en": "Solidified lava tongue near Tolbachik",
+    "alt_kk": "Толбачик маңындағы қатып қалған лава тілі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9B%D0%B0%D0%B2%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D0%BE%D0%B2%D1%8B%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tolbachik",
+    "summary": {
+      "ru": "Застывшие базальтовые поля и лавовые пещеры извержения 2012–2013 годов у южного подножия Плоского Толбачика.",
+      "en": "Solidified basaltic lava fields and lava tubes formed during the 2012–2013 eruption on the southern flanks of Plosky Tolbachik.",
+      "kk": "Плоский Толбачиктің оңтүстік етегіндегі 2012–2013 жылдардағы атқылаудан қалған базальт лава алқаптары."
+    }
+  },
+  "osm:relation/7192527": {
+    "title": "Ледник Богдановича",
+    "title_en": "Bogdanovich Glacier",
+    "title_kk": "Богданович мұздығы",
+    "aliases": ["Ледник Богдановича", "Богданович", "Bogdanovich Glacier"],
+    "refUrl": "https://en.wikipedia.org/wiki/Klyuchevskaya_Sopka",
+    "summary": {
+      "ru": "Один из крупнейших ледников Ключевской группы, стекающий между вулканами Ушковский, Камень и Ключевская сопка; покрыт тёмным слоем вулканического пепла и шлака.",
+      "en": "One of the largest glaciers in the Klyuchevskaya group, flowing between Ushkovsky, Kamen, and Klyuchevskaya Sopka and mantled with dark volcanic ash and scoria.",
+      "kk": "Ушковский, Камень және Ключевская шоқысы арасында орналасқан ауданның ең ірі мұздықтарының бірі; жанартау күлімен және қожбен жабылған."
+    }
+  }
+}

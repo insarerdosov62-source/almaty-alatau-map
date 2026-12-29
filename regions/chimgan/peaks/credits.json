@@ -1,0 +1,239 @@
+{
+  "osm:node/3328009998": {
+    "title": "Большой Чимган",
+    "title_en": "Greater Chimgan",
+    "title_kk": "Үлкен Шымған",
+    "aliases": ["Большой Чимган", "Чимган", "Katta Chimyon", "Greater Chimgan"],
+    "eleM": 3309,
+    "eleSource": "Wikipedia (3 309 м)",
+    "artist": "Jabez at English Wikipedia",
+    "alt": "Вершина Большой Чимган (3 309 м) в Западном Тянь-Шане",
+    "alt_en": "Greater Chimgan peak (3,309 m) in the Western Tian Shan",
+    "alt_kk": "Батыс Тянь-Шаньдағы Үлкен Шымған шыңы (3 309 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greater_Chimgan_Mountain.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Greater_Chimgan_Mountain.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Greater_Chimgan",
+    "summary": {
+      "ru": "Культовая доминанта Чаткальского хребта (3 309 м) в Западном Тянь-Шане, популярнейшая вершина Ташкентской области. Классический маршрут проходит по западному гребню от курорта Чимган.",
+      "en": "Iconic peak of the Chatkal Range (3,309 m) in the Western Tian Shan and the premier summit of the Tashkent Region. The classic route follows the west ridge from Chimgan.",
+      "kk": "Батыс Тянь-Шаньдағы Шатқал жотасының әйгілі шыңы (3 309 м), Ташкент облысының басты тау символы."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классика по западному гребню от Чимгана",
+        "name_en": "Classic west ridge route from Chimgan",
+        "name_kk": "Шымғаннан батыс жота арқылы классикалық маршрут",
+        "detail": "Популярный однодневный треккингово-альпинистский подъём с перепадом более 1 600 м.",
+        "detail_en": "Popular full-day climb with over 1,600 m of elevation gain.",
+        "detail_kk": "1 600 м-ден астам биіктік айырмасы бар танымал бір күндік өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Greater_Chimgan"
+      }
+    ]
+  },
+  "osm:node/2571061593": {
+    "title": "Малый Чимган",
+    "title_en": "Lesser Chimgan",
+    "title_kk": "Кіші Шымған",
+    "aliases": ["Малый Чимган", "Kichik Chimyon", "Lesser Chimgan"],
+    "eleM": 2097,
+    "eleSource": "OSM / справочные данные (2 097 м)",
+    "artist": "TwoWings",
+    "alt": "Горнолыжный район Чимган в Западном Тянь-Шане",
+    "alt_en": "Chimgan ski area in the Western Tian Shan",
+    "alt_kk": "Батыс Тянь-Шаньдағы Шымған тау-шаңғы аймағы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chimgan_ski.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimgan_ski.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Chimgan",
+    "summary": {
+      "ru": "Живописная панорамная вершина (2 097 м) над Чарвакским водохранилищем и Гулькамскими теснинами. Популярный маршрут выходного дня из посёлка Чимган.",
+      "en": "Scenic panoramic peak (2,097 m) overlooking Charvak Reservoir and the Gulkam Gorges, a favorite day hike from Chimgan.",
+      "kk": "Шарвақ су қоймасы мен Гүлқам шатқалдарына көрініс ашатын панорамалық шың (2 097 м)."
+    }
+  },
+  "osm:relation/2979229": {
+    "title": "Чарвакское водохранилище",
+    "title_en": "Charvak Reservoir",
+    "title_kk": "Шарвақ су қоймасы",
+    "aliases": ["Чарвак", "Чарвакское водохранилище", "Chorvoq", "Charvak"],
+    "eleM": 890,
+    "eleSource": "Wikipedia (~890 м)",
+    "artist": "Atilin at French Wikipedia",
+    "alt": "Бирюзовые воды Чарвакского водохранилища",
+    "alt_en": "Turquoise waters of Lake Charvak",
+    "alt_kk": "Шарвақ су қоймасының көгілдір суы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lac_Tcharvak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lac_Tcharvak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Charvak",
+    "summary": {
+      "ru": "Крупное высокогорное водохранилище в окружении Угамского, Пскемского и Чаткальского хребтов, образованное каменно-набросной плотиной высотой 168 м на реке Чирчик.",
+      "en": "Major alpine reservoir surrounded by the Ugam, Pskem, and Chatkal ranges, impounded by the 168 m tall Charvak Dam on the Chirchik River.",
+      "kk": "Өгем, Піскем және Шатқал жоталарының ортасындағы ірі таулы су қоймасы."
+    }
+  },
+  "osm:way/186635342": {
+    "title": "Верхний Урунгач",
+    "title_en": "Upper Urungach Jade Lake",
+    "title_kk": "Жоғарғы Урунгач көлі",
+    "aliases": ["Урунгач", "Нефритовые озёра", "Верхний Урунгач", "Urungach"],
+    "eleM": 1590,
+    "eleSource": "Справочные данные (~1 590 м)",
+    "artist": "Quatchenerlo",
+    "alt": "Горы Угам-Чаткальского национального парка",
+    "alt_en": "Mountains of Ugam-Chatkal National Park",
+    "alt_kk": "Өгем-Шатқал ұлттық паркінің таулары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugam_Range.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ugam_Range.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ugam-Chatkal_National_Park",
+    "summary": {
+      "ru": "Знаменитые Нефритовые озёра на территории Угам-Чаткальского национального парка в долине Пскема, отличающиеся насыщенным изумрудно-бирюзовым цветом воды.",
+      "en": "Famous jade-colored alpine lakes in Ugam-Chatkal National Park in the Pskem valley, renowned for their vivid emerald water.",
+      "kk": "Өгем-Шатқал ұлттық паркіндегі Піскем аңғарында орналасқан әйгілі нефрит түстес таулы көл."
+    }
+  },
+  "osm:node/1253707837": {
+    "title": "Плато Пулатхан",
+    "title_en": "Pulatkhan Plateau",
+    "title_kk": "Пулатхан үстірті",
+    "aliases": ["Пулатхан", "Плато Пулатхан", "Po'latxon", "Pulatkhan"],
+    "eleM": 2823,
+    "eleSource": "Справочные данные (~2 823 м)",
+    "artist": "Marat Nadjibaev",
+    "alt": "Отвесные стены и просторы высокогорного плато Пулатхан",
+    "alt_en": "Cliffs and broad summit tableland of Pulatkhan Plateau",
+    "alt_kk": "Пулатхан биік таулы үстіртінің тік жартастары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pulatkhan_Plateau.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pulatkhan_Plateau.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ugam-Chatkal_National_Park",
+    "summary": {
+      "ru": "Легендарное высокогорное столовое плато (2 700–2 823 м) с отвесными скальными обрывами над долиной Чаткала. Один из самых впечатляющих многодневных маршрутов Западного Тянь-Шаня.",
+      "en": "Legendary high-altitude tableland (2,700–2,823 m) bounded by dramatic sheer cliffs above the Chatkal valley — a classic multi-day trek in the Western Tian Shan.",
+      "kk": "Шатқал аңғарының үстіндегі тік жартасты биік үстірт (2 700–2 823 м), Батыс Тянь-Шаньдағы ең әсерлі маршруттардың бірі."
+    }
+  },
+  "osm:node/1720415819": {
+    "title": "Кумбель (Бельдерсай)",
+    "title_en": "Kumbel (Beldersay)",
+    "title_kk": "Құмбел (Бельдерсай)",
+    "aliases": ["Кумбель", "Бельдерсай", "Амирсой", "Kumbel", "Beldersay"],
+    "eleM": 2300,
+    "eleSource": "Справочные данные (~2 300 м)",
+    "artist": "German Stimban",
+    "alt": "Долина и склоны Бельдерсая",
+    "alt_en": "Beldersay valley and alpine ridges",
+    "alt_kk": "Бельдерсай аңғары мен тау жоталары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beldersay_right_valley.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Beldersay_right_valley.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chimgan",
+    "summary": {
+      "ru": "Популярная панорамная вершина над курортами Бельдерсай и Амирсой. От верхней станции канатной дороги гребень ведёт к смотровым точкам на Большой Чимган.",
+      "en": "Popular ridge summit above the Beldersay and Amirsoy mountain resorts, offering sweeping views toward Greater Chimgan.",
+      "kk": "Бельдерсай және Әмірсай курорттарының үстіндегі танымал панорамалық шың."
+    }
+  },
+  "osm:node/2602017101": {
+    "title": "Гулькамские теснины (водопад)",
+    "title_en": "Gulkam Gorges Waterfall",
+    "title_kk": "Гүлқам шатқалы сарқырамасы",
+    "aliases": ["Гулькам", "Гулькамские теснины", "Gulkam"],
+    "refUrl": "https://en.wikipedia.org/wiki/Chimgan",
+    "summary": {
+      "ru": "Узкий скальный каньон с каскадами и водопадом между Малым и Большим Чимганом — один из самых популярных пеших маршрутов района.",
+      "en": "Narrow limestone canyon with cascades and waterfalls nestled between Lesser and Greater Chimgan — a classic day hike.",
+      "kk": "Кіші және Үлкен Шымған арасындағы сарқырамалы тар жартас шатқалы."
+    }
+  },
+  "osm:node/2344277972": {
+    "title": "Водопад Пальтау",
+    "title_en": "Paltau Waterfall",
+    "title_kk": "Пальтау сарқырамасы",
+    "aliases": ["Пальтау", "Paltau"],
+    "refUrl": "https://en.wikipedia.org/wiki/Chatkal",
+    "summary": {
+      "ru": "Живописный 38-метровый водопад в ущелье Пальтау неподалёку от впадения Чаткала в Чарвакское водохранилище, окружённый рощей реликтовой берёзы.",
+      "en": "Scenic 38 m waterfall in Paltau Gorge near the Chatkal River, tucked within a relict birch grove.",
+      "kk": "Шатқал өзенінің маңындағы Пальтау шатқалында орналасқан биік сарқырама."
+    }
+  },
+  "osm:way/869138389": {
+    "title": "Чарвакская плотина",
+    "title_en": "Charvak Dam",
+    "title_kk": "Шарвақ бөгеті",
+    "aliases": ["Чарвакская плотина", "Чарвакская ГЭС", "Charvak Dam"],
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Charvak",
+    "summary": {
+      "ru": "168-метровая каменно-набросная плотина Чарвакской ГЭС на реке Чирчик, образующая Чарвакское водохранилище.",
+      "en": "168 m tall rockfill dam of the Charvak Hydroelectric Station on the Chirchik River.",
+      "kk": "Шаршық өзеніндегі 168 метрлік Шарвақ СЭС бөгеті."
+    }
+  },
+  "osm:relation/15640272": {
+    "title": "Пскемское водохранилище",
+    "title_en": "Pskem Reservoir",
+    "title_kk": "Піскем су қоймасы",
+    "aliases": ["Пскем", "Пскемское водохранилище", "Pskem"],
+    "artist": "Jabez at English Wikipedia",
+    "alt": "Долина реки Пскем в Западном Тянь-Шане",
+    "alt_en": "Pskem River valley in the Western Tian Shan",
+    "alt_kk": "Батыс Тянь-Шаньдағы Піскем өзені аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bog-i_Ston.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Bog-i_Ston.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Pskem",
+    "summary": {
+      "ru": "Горное водохранилище в узкой долине реки Пскем между Пскемским и Угамским хребтами.",
+      "en": "Mountain reservoir in the steep valley of the Pskem River between the Pskem and Ugam ranges.",
+      "kk": "Піскем мен Өгем жоталары арасындағы Піскем өзені аңғарындағы су қоймасы."
+    }
+  },
+  "osm:node/2190188208": {
+    "title": "Грот Оби-Рахмат",
+    "title_en": "Obi-Rakhmat Grotto",
+    "title_kk": "Оби-Рахмат үңгірі",
+    "aliases": ["Оби-Рахмат", "Obi-Rakhmat"],
+    "artist": "Elvina Veliyeva",
+    "alt": "Нижнее течение реки Чаткал у грота Оби-Рахмат",
+    "alt_en": "Lower Chatkal River near Obi-Rakhmat Grotto",
+    "alt_kk": "Оби-Рахмат үңгірі маңындағы Шатқал өзені",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A7%D0%B0%D1%82%D0%BA%D0%B0%D0%BB,_%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B5_%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A7%D0%B0%D1%82%D0%BA%D0%B0%D0%BB,_%D0%BD%D0%B8%D0%B6%D0%BD%D0%B5%D0%B5_%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chatkal",
+    "summary": {
+      "ru": "Всемирно известная археологическая стоянка среднего палеолита в ущелье Пальтау над долиной реки Чаткал.",
+      "en": "World-renowned Middle Paleolithic archaeological cave site in Paltau Gorge above the Chatkal River.",
+      "kk": "Шатқал өзені аңғарындағы Пальтау шатқалында орналасқан орта палеолит дәуірінің әлемге әйгілі археологиялық ескерткіші."
+    }
+  },
+  "osm:node/1423927913": {
+    "title": "Майдантал",
+    "title_en": "Maydantal Peak",
+    "title_kk": "Майдантал шыңы",
+    "aliases": ["Майдантал", "Maydontol", "Maydantal"],
+    "refUrl": "https://en.wikipedia.org/wiki/Ugam-Chatkal_National_Park",
+    "summary": {
+      "ru": "Выразительная вершина в южной части Чаткальского хребта на границе Башкызылсайского и Майдантальского участков Чаткальского биосферного заповедника.",
+      "en": "Prominent peak in the southern Chatkal Range bordering the Bashkyzylsay and Maydantal sections of Chatkal Biosphere Reserve.",
+      "kk": "Шатқал биосфералық қорығының оңтүстік бөлігіндегі көрнекті шың."
+    }
+  }
+}

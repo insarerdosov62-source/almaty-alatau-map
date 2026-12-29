@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "everest-khumbu",
+  "build": "83",
+  "generated": "2026-12-29T13:26:24.540Z",
+  "bounds": {
+    "west": 86.58,
+    "east": 87.18,
+    "south": 27.64,
+    "north": 28.16
+  },
+  "base": 1788,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1441,
+    "ny1s": 1249
+  },
+  "totalBytes": 14650551,
+  "files": [
+    {
+      "path": "regions/everest-khumbu/data/cartographia/current.json",
+      "bytes": 262,
+      "sha256": "3dabaf4ebb612317aced1ccdf89436b0605fd20f2444793eefe51abd5aa94d92",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/base.pmtiles",
+      "bytes": 2313683,
+      "sha256": "ca23afac225af1f39523b6061dca80a6bc4d02890ffc55853a29d6e871aacd4c",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/catalog.json",
+      "bytes": 216839,
+      "sha256": "2faf600963e69c5f76985d72166a92042bdb68351aca9fa8af39aee3d6bcb47f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/current.json",
+      "bytes": 262,
+      "sha256": "3dabaf4ebb612317aced1ccdf89436b0605fd20f2444793eefe51abd5aa94d92",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/inventory.json",
+      "bytes": 3843,
+      "sha256": "faca5459f34fba8ef8b0f2406102befd9dada55623a711974b2b22268fcf7d08",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/manifest.json",
+      "bytes": 2356,
+      "sha256": "5f29db81e3bfaaabe4b00501570820f54cb06f58996c9988a4ee5b9079fe54c6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/provenance.json",
+      "bytes": 2092,
+      "sha256": "4404b39828252485be9d6068f35c7b9766be0d022d1889c62462dd9aaace2cb4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/cartographia/packs/mf-5c62a8ee3139/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/current.json",
+      "bytes": 268,
+      "sha256": "aa93fde35021830939997eb4ae0c59d8e2c5dd4a3c428c2dcdefe9242cc4dd0a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/current.json",
+      "bytes": 268,
+      "sha256": "aa93fde35021830939997eb4ae0c59d8e2c5dd4a3c428c2dcdefe9242cc4dd0a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/graph.pf1",
+      "bytes": 217713,
+      "sha256": "acf734f75e55a15c429b11b0e7c60473f6e57f233e724837396fe4eb49aab05e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/manifest.json",
+      "bytes": 1471,
+      "sha256": "e8c3e37bffc3cc9ad3995632e6c1275f47bd226329e814c0deea3971426db26c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/provenance.json",
+      "bytes": 1391,
+      "sha256": "ba084afe2e066d610f5f01b9bcc6f5b5826f7c9c41a46ba43aee9be0c6a27d68",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/routes-geom.pf1",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/routes-index.json",
+      "bytes": 35408,
+      "sha256": "acc79e310351694686141432eb41122152f5e39354a98ad0299ed42f598ec088",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/routes-ways.json",
+      "bytes": 61,
+      "sha256": "1dd510a2d156017c46a60ca0f30fe1df73ccd24a6a9db69e5baeda06e3a9d687",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/pathfinder/packs/pf-1d744ec7f5b0/trailheads.json",
+      "bytes": 59,
+      "sha256": "000f9359f5d02bab1d4840198cadfcb51ce9dd9c278dd71b86e539bb6eea687c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 303,
+      "sha256": "c416209926aedfbca18db96c6b5063ba00c1d7a90e02097d94d816d5739d0300",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/data/summit-tracks.json",
+      "bytes": 160349,
+      "sha256": "011829744e8ec45a630163062f06cb819860cc06ab0c931d7e2ceb7bff8d8879",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/dem-source.json",
+      "bytes": 1671,
+      "sha256": "bb2b96c881abc078a3015fb5bec275878474b553186c03cec0814642e9325e22",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/heights.bin",
+      "bytes": 2626050,
+      "sha256": "c0a60ef68a7bdabe918087f1371c837c58672989c532e8ca3b5735cb61580ab4",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/everest-khumbu/peaks/credits.json",
+      "bytes": 25442,
+      "sha256": "84bf80c60400e76198f178e5c7b781354f34f14670c3bb12d627f9f3f0f0758e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/satellite-source.json",
+      "bytes": 1403,
+      "sha256": "c95c417215980fd4c7a83719c9cab2989ebeeb3a24146fcffde69f78a13017fe",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/ao-shadow.png",
+      "bytes": 1557508,
+      "sha256": "44bda31543550d12021a7a201364304e4e7c8416e83bfc3a097470fe13e355ec",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/ATTRIBUTION.txt",
+      "bytes": 981,
+      "sha256": "6296acc4b465f52b31c8b9529c52cc8a087be5e9af18d5643ca8507c90cdb041",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/biome-atlas.webp",
+      "bytes": 1052750,
+      "sha256": "380059605efc5c064e0e4ed3355eb33e0047e7a25293823fbdd34234a8aca89a",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2038763,
+      "sha256": "7fd07869201a3301dda43baecc308433c0b6ddb079c8ba054c309cff6a526a70",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/horizon-east-15km.bin.gz",
+      "bytes": 110042,
+      "sha256": "15a2971cd6d1dfa5eda18827750a985e23e8475f064a35158c4ea04dfab4bdc2",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/provenance.json",
+      "bytes": 4589,
+      "sha256": "208b7dc278ab3d6a94ba37f25bc417bc599b6640139e874873f8595a8f188fee",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/satellite-4k.webp",
+      "bytes": 3697268,
+      "sha256": "5aa86ddbf1fae8e01367024ba889cecb0254741b61a473726fafd32102bb3ba4",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/everest-khumbu/terraform/surface-masks.png",
+      "bytes": 332849,
+      "sha256": "d542714a25eb755d07aa2f2aed9582b24479f8523d3fb4d384f2bb8e4d82b90c",
+      "mime": "image/png"
+    }
+  ]
+}

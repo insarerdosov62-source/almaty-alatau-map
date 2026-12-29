@@ -1,0 +1,128 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "kangchenjunga",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 87.84,
+    "east": 88.42,
+    "south": 27.46,
+    "north": 27.94
+  },
+  "demGrid": {
+    "nx": 1441,
+    "ny": 1201,
+    "offsetM": 500,
+    "scaleM": 0.14,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 397,
+    "offsetM": 500,
+    "scaleM": 0.14,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2B_45RWM_20260116_0_L2A+S2B_45RWL_20260116_0_L2A+S2C_45RXM_20260118_0_L2A+S2B_45RXL_20260113_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N27_E087.tif": {
+      "bytes": 42535701,
+      "sha256": "66e9fb86f48e82b4d4338a130fcc170e282814f5f454ad1f6c0de88ea2fdc6a4"
+    },
+    "copdem/N27_E088.tif": {
+      "bytes": 41974783,
+      "sha256": "c4ef75c1130c2c7e8e81f6afac5acfb2255a3fec134fafbf8decf5a48980d82e"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N27E087_Map.tif": {
+      "bytes": 88835880,
+      "sha256": "d0f9b21302fbf6b1f9c33b52d7357604753614756acce809174479a7bf90eaa7"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "b32c890b4cc376ce94ec2df5862ab19d0de69efa709a85aa333b5637d80dea2e"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "54b55b7d3ba3585efbc3004417d72a143bce9d466ef647d84724c9f479e06cf6"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "50e96434b800f292240a62155465f575547dde1b9e0b5a1feb144e63d0ef1c48"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "42e1751dd09f23dea4c16c0dd0ddb31e93efe6b3c469da8c1f173205013dcfda"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "e4acbdeb336abb5fbd22fb631b62607aeb6384d4f2cd0d1fb1e1ec9cdfb56745"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 980,
+      "sha256": "667624335c4e8ce0b60fb8e57682e2e64eb4fc6556def7957e806a59d7233393"
+    },
+    "ao-shadow.png": {
+      "bytes": 1492183,
+      "sha256": "e370ac27cc20eb62ce2e2d9d4997ebe9432f19ad304815e337f84b551e21861d"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1161880,
+      "sha256": "40f5e98e554941c418a8be62101a1e2cb0a774d9ec34c1d62e7a875456248437"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 1951098,
+      "sha256": "50a3eca0c0538bedf3d5604bc4131d53414b473abc89a81c7762ca9090d8ec19"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 111174,
+      "sha256": "493d6515c97f0921affbd90071dac9d4008586d055a723a62ee8319973a034a5"
+    },
+    "satellite-4k.webp": {
+      "bytes": 3864400,
+      "sha256": "4881dac56c2fdfda66184e8e66b430a9e1cb63cc1175d91470342ab849800c42"
+    },
+    "surface-masks.png": {
+      "bytes": 326859,
+      "sha256": "d44d61f7a78522da7732c0adfbc3c652df3e0a193f7c64bdbd5b23ce5c382e97"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "attribution": "Contains modified Copernicus Sentinel data",
+    "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 3864400,
+    "sha256": "4881dac56c2fdfda66184e8e66b430a9e1cb63cc1175d91470342ab849800c42"
+  }
+}

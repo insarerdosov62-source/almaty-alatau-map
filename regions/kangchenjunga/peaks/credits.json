@@ -1,0 +1,403 @@
+{
+  "osm:node/4462458037": {
+    "title": "Канченджанга Главная",
+    "title_en": "Kangchenjunga",
+    "title_kk": "Канченджанга",
+    "aliases": ["Канченджанга", "Kangchenjunga", "Khangchendzonga"],
+    "eleM": 8586,
+    "eleSource": "Wikipedia (8 586 м; на модели Copernicus DEM 8 559 м)",
+    "artist": "Tomabarker",
+    "alt": "Северная стена Канченджанги (8 586 м) от лагеря Пангпема",
+    "alt_en": "North face of Kangchenjunga (8,586 m) from Pangpema",
+    "alt_kk": "Пангпемадан көрінген Канченджанга (8 586 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kangchenjunga_PangPema.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_PangPema.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kangchenjunga",
+    "summary": {
+      "ru": "Третья по высоте вершина Земли (8 586 м) на границе Непала и Сиккима (Индия). Из уважения к местным традициям альпинисты часто останавливаются в нескольких метрах ниже самой высокой точки.",
+      "en": "World's third-highest peak (8,586 m) straddling the Nepal–Sikkim (India) border. Out of respect for local beliefs, climbers traditionally stop just short of the very summit.",
+      "kk": "Непал мен Сикким (Үндістан) шекарасындағы әлемдегі үшінші ең биік шың (8 586 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по юго-западной стене (ледник Ялунг)",
+        "name_en": "Classic Southwest Face (Yalung Glacier)",
+        "name_kk": "Оңтүстік-батыс қабырға (Ялунг мұздығы)",
+        "detail": "Длительный высотный маршрут через четыре лагеря и снежно-ледовые кулуары.",
+        "detail_en": "Sustained high-altitude ascent via four camps and steep snow-and-ice couloirs.",
+        "detail_kk": "Төрт лагерь арқылы өтетін ұзақ биік таулы маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Kangchenjunga"
+      }
+    ]
+  },
+  "osm:node/11867698454": {
+    "title": "Ялунг-Канг (Канченджанга Западная)",
+    "title_en": "Yalung Kang",
+    "title_kk": "Ялунг-Канг",
+    "aliases": ["Ялунг-Канг", "Yalung Kang", "Kangchenjunga West"],
+    "eleM": 8505,
+    "eleSource": "Wikipedia (8 505 м)",
+    "artist": "Carsten.nebel",
+    "alt": "Южная стена массива Канченджанги и Ялунг-Канга",
+    "alt_en": "South face of Kangchenjunga and Yalung Kang (8,505 m)",
+    "alt_kk": "Канченджанга мен Ялунг-Канг оңтүстік қабырғасы (8 505 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kangchenjunga_South_Face.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_South_Face.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Yalung_Kang",
+    "summary": {
+      "ru": "Западная вершина массива Канченджанги (8 505 м), нередко выделяемая в самостоятельный восьмитысячник.",
+      "en": "Western satellite peak of the Kangchenjunga massif (8,505 m), often considered a separate 8,000 m peak.",
+      "kk": "Канченджанга массивінің батыс шыңы (8 505 м), жиі жеке сегізмыңдық ретінде саналады."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по юго-западному гребню",
+        "name_en": "Classic Southwest Ridge",
+        "name_kk": "Оңтүстік-батыс жота",
+        "detail": "Высотный технический маршрут со стороны ледника Ялунг.",
+        "detail_en": "Technical high-altitude route above the Yalung Glacier.",
+        "detail_kk": "Ялунг мұздығы жағынан техникалық биік таулы маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Yalung_Kang"
+      }
+    ]
+  },
+  "osm:node/3530571951": {
+    "title": "Жанну (Кумбхакарна)",
+    "title_en": "Jannu (Kumbhakarna)",
+    "title_kk": "Жанну (Кумбхакарна)",
+    "aliases": ["Жанну", "Кумбхакарна", "Jannu", "Kumbhakarna"],
+    "eleM": 7710,
+    "eleSource": "Wikipedia (7 710 м)",
+    "artist": "Jankovoy",
+    "alt": "Грозная стена Жанну (Кумбхакарна, 7 710 м) с перевала Синелапче",
+    "alt_en": "Formidable face of Jannu (Kumbhakarna, 7,710 m) from Sinelapche Pass",
+    "alt_kk": "Синелапче асуынан көрінген Жанну шыңы (7 710 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jannu_from_the_Sinelapche_Pass.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Jannu_from_the_Sinelapche_Pass.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kumbhakarna_Mountain",
+    "summary": {
+      "ru": "Одна из самых сложных и впечатляющих стен мира — Жанну (7 710 м). Её знаменитая Северная стена высотой более 3 000 м считается эталоном технического высотного альпинизма.",
+      "en": "One of the world's most formidable alpine walls (7,710 m). Its towering North Face is a benchmark of extreme high-altitude climbing.",
+      "kk": "Әлемдегі ең күрделі әрі әсерлі тау қабырғаларының бірі — Жанну (7 710 м)."
+    },
+    "climbs": [
+      {
+        "grade": "6А",
+        "name": "Северная стена / диретиссима",
+        "name_en": "North Face direct",
+        "name_kk": "Солтүстік қабырға",
+        "detail": "Экстремальное техническое восхождение с отвесными ледово-скальными участками.",
+        "detail_en": "Extreme technical wall climb with steep mixed and ice pitches.",
+        "detail_kk": "Тік мұз-жартас учаскелері бар экстремалды техникалық өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Kumbhakarna_Mountain"
+      }
+    ]
+  },
+  "osm:node/4537877594": {
+    "title": "Кабру Северная",
+    "title_en": "Kabru North",
+    "title_kk": "Кабру Солтүстік",
+    "aliases": ["Кабру", "Kabru", "Kabru North"],
+    "eleM": 7412,
+    "eleSource": "Wikipedia (7 412 м)",
+    "artist": "Abhishek.ghosh1984",
+    "alt": "Гребень Кабру и Канченджанги на границе Непала и Сиккима",
+    "alt_en": "Kabru and Kangchenjunga ridge along the Nepal–Sikkim border",
+    "alt_kk": "Непал мен Сикким шекарасындағы Кабру жотасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanchenjungha.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanchenjungha.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kabru",
+    "summary": {
+      "ru": "Мощный снежно-ледовый гребень (7 412 м) к югу от Канченджанги на границе Непала и Индии — один из самых южных семитысячников мира.",
+      "en": "Massive glaciated ridge (7,412 m) south of Kangchenjunga on the Nepal–India border, among the southernmost 7,000 m peaks on Earth.",
+      "kk": "Канченджанганың оңтүстігіндегі қуатты мұздықты жота (7 412 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Западный склон со стороны ледника Ялунг",
+        "name_en": "West Face from Yalung Glacier",
+        "name_kk": "Ялунг мұздығы жағынан батыс беткей",
+        "detail": "Длинный снежно-ледовый маршрут по крутому гребню.",
+        "detail_en": "Sustained snow-and-ice climb along the west flank.",
+        "detail_kk": "Тік жота бойымен өтетін қар-мұз маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Kabru"
+      }
+    ]
+  },
+  "osm:node/1477924972": {
+    "title": "Синиолчу",
+    "title_en": "Siniolchu",
+    "title_kk": "Синиолчу",
+    "aliases": ["Синиолчу", "Siniolchu"],
+    "eleM": 6888,
+    "eleSource": "Wikipedia (6 888 м)",
+    "artist": "Vittorio Sella",
+    "alt": "Ледяной шпиль Синиолчу (6 888 м) над ледником Зему",
+    "alt_en": "Siniolchu (6,888 m) towering above Zemu Glacier",
+    "alt_kk": "Зему мұздығы үстіндегі Синиолчу шыңы (6 888 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Siniolchu_vu_depuis_le_Glacier_de_Zemu._Photo_de_Vittorio_Sella_(1859-1943).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Siniolchu_vu_depuis_le_Glacier_de_Zemu._Photo_de_Vittorio_Sella_(1859-1943).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Siniolchu",
+    "summary": {
+      "ru": "Одна из красивейших вершин мира (6 888 м) в Сиккиме над ледником Зему, знаменитая своими острыми ледяными гранями и ребристыми стенами.",
+      "en": "Widely acclaimed as one of the most beautiful mountains on Earth (6,888 m), rising in icy flutes above Sikkim's Zemu Glacier.",
+      "kk": "Зему мұздығы үстінде асқақтаған әлемнің ең әсем шыңдарының бірі (6 888 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Северо-западный гребень (от ледника Зему)",
+        "name_en": "Northwest Ridge (from Zemu Glacier)",
+        "name_kk": "Солтүстік-батыс жота (Зему мұздығынан)",
+        "detail": "Сложный ледово-фирновый маршрут с острыми ножевыми гребнями.",
+        "detail_en": "Complex ice-and-névé climb featuring razor-sharp ridges.",
+        "detail_kk": "Үшкір мұзды жоталары бар күрделі маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Siniolchu"
+      }
+    ]
+  },
+  "osm:node/1477924370": {
+    "title": "Пандим",
+    "title_en": "Pandim",
+    "title_kk": "Пандим",
+    "aliases": ["Пандим", "Pandim"],
+    "eleM": 6691,
+    "eleSource": "Wikipedia (6 691 м)",
+    "artist": "Eric Ansanelli",
+    "alt": "Крутые снежно-ледовые стены пика Пандим (6 691 м)",
+    "alt_en": "Steep glaciated face of Mount Pandim (6,691 m)",
+    "alt_kk": "Пандим шыңының тік мұзды қабырғалары (6 691 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Pandim.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Pandim.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Pandim",
+    "summary": {
+      "ru": "Выразительный шеститысячник (6 691 м) прямо над перевалом Гоэча-Ла и озером Самити в национальном парке Канченджанга (Сикким).",
+      "en": "Dramatic 6,691 m peak soaring directly above Goecha La Pass and Samiti Lake in Sikkim's Khangchendzonga National Park.",
+      "kk": "Сиккимдегі Гоэча-Ла асуы мен Самити көлі үстіндегі көрнекті алтымыңдық (6 691 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Северо-восточная стена",
+        "name_en": "Northeast Face",
+        "name_kk": "Солтүстік-шығыс қабырға",
+        "detail": "Техническое ледово-скальное восхождение в охраняемом парке.",
+        "detail_en": "Technical alpine climb inside Khangchendzonga National Park.",
+        "detail_kk": "Қорғалатын парк аумағындағы техникалық өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Pandim"
+      }
+    ]
+  },
+  "osm:node/11694774373": {
+    "title": "Перевал Гоэча-Ла",
+    "title_en": "Goecha La Pass",
+    "title_kk": "Гоэча-Ла асуы",
+    "aliases": ["Гоэча-Ла", "Goecha La", "Goechala"],
+    "eleM": 4940,
+    "eleSource": "Wikipedia (4 940 м)",
+    "artist": "blackseav",
+    "alt": "Перевал Гоэча-Ла (4 940 м) с панорамой на юго-восточную стену Канченджанги",
+    "alt_en": "Goecha La Pass (4,940 m) overlooking Kangchenjunga's southeast face",
+    "alt_kk": "Канченджангаға көрініс ашатын Гоэча-Ла асуы (4 940 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goechala_pass_-_panoramio.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Goechala_pass_-_panoramio.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Goecha_La",
+    "summary": {
+      "ru": "Самый знаменитый треккинговый перевал Сиккима (4 940 м), откуда на рассвете открывается монументальный вид на юго-восточную стену Канченджанги и Пандим.",
+      "en": "Sikkim's most iconic trekking pass (4,940 m), offering dramatic sunrise views of Kangchenjunga's southeast face and Mount Pandim.",
+      "kk": "Сиккимнің ең әйгілі треккинг асуы (4 940 м), Канченджанга мен Пандимге тамаша көрініс ашады."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классический трек: Дзонгри → озеро Самити → Гоэча-Ла",
+        "name_en": "Classic trek: Dzongri → Samiti Lake → Goecha La",
+        "name_kk": "Классикалық трек: Дзонгри → Самити көлі → Гоэча-Ла",
+        "detail": "Высокогорный выход из лагеря Ламуни к смотровой точке и перевалу.",
+        "detail_en": "High-altitude sunrise hike from Lamuney via Samiti Lake.",
+        "detail_kk": "Ламуниден Самити көлі арқылы таңғы өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Goecha_La"
+      }
+    ]
+  },
+  "osm:node/6017307399": {
+    "title": "Северный БЛ Пангпема",
+    "title_en": "Pangpema (Kangchenjunga North BC)",
+    "title_kk": "Пангпема (Солтүстік БЛ)",
+    "aliases": ["Пангпема", "Pangpema", "Kangchenjunga North Base Camp"],
+    "eleM": 5143,
+    "eleSource": "Справочные данные (~5 143 м)",
+    "artist": "Nikeshparajuli",
+    "alt": "Заповедник Канченджанга на пути к Северному базовому лагерю",
+    "alt_en": "Kanchenjunga Conservation Area en route to North Base Camp",
+    "alt_kk": "Солтүстік базалық лагерь жолындағы Канченджанга қорығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanchenjunga_Conservation_Area.jpeg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_Conservation_Area.jpeg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kanchenjunga_Conservation_Area",
+    "summary": {
+      "ru": "Кульминация северного трека Канченджанги (5 143 м) над гигантским ледником Канченджанга — грандиозная панорама на главную северную стену восьмитысячника.",
+      "en": "Culmination of the Kangchenjunga North trek (5,143 m) overlooking the Kangchenjunga Glacier and the immense north face of the massif.",
+      "kk": "Канченджанга солтүстік трегінің шарықтау шегі (5 143 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Треккинг: Гхунса → Кхамбачен → Лонак → Пангпема",
+        "name_en": "Trek: Ghunsa → Khambachen → Lhonak → Pangpema",
+        "name_kk": "Трек: Гхунса → Кхамбачен → Лонак → Пангпема",
+        "detail": "Последовательный набор высоты по живописной долине вдоль ледника.",
+        "detail_en": "Gradual valley trek along the northern glacier moraines.",
+        "detail_kk": "Мұздық бойымен өтетін биік таулы аңғар трегі.",
+        "source": "https://en.wikipedia.org/wiki/Kanchenjunga_Conservation_Area"
+      }
+    ]
+  },
+  "osm:node/6017307397": {
+    "title": "Южный БЛ Октанг",
+    "title_en": "Oktang (South Base Camp)",
+    "title_kk": "Октанг (Оңтүстік БЛ)",
+    "aliases": ["Октанг", "Oktang", "Kangchenjunga South Base Camp"],
+    "eleM": 4730,
+    "eleSource": "Справочные данные (~4 730 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Kangchenjunga",
+    "summary": {
+      "ru": "Смотровая точка и Южный базовый лагерь Канченджанги (4 730 м) над ледником Ялунг — открывает вид на южную стену массива, Ялунг-Канг и Кабру.",
+      "en": "Viewpoint and South Base Camp (4,730 m) above the Yalung Glacier, facing Kangchenjunga's south wall, Yalung Kang, and Kabru.",
+      "kk": "Ялунг мұздығы үстіндегі Канченджанганың Оңтүстік базалық лагері (4 730 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Треккинг: Церам → Рамче → Октанг",
+        "name_en": "Trek: Tseram → Ramche → Oktang",
+        "name_kk": "Трек: Церам → Рамче → Октанг",
+        "detail": "Панорамный переход вдоль боковой морены ледника Ялунг.",
+        "detail_en": "Scenic hike along the lateral moraine of the Yalung Glacier.",
+        "detail_kk": "Ялунг мұздығының мореналары бойымен өтетін трек.",
+        "source": "https://en.wikipedia.org/wiki/Kangchenjunga"
+      }
+    ]
+  },
+  "osm:node/4873208621": {
+    "title": "Дзонгри",
+    "title_en": "Dzongri",
+    "title_kk": "Дзонгри",
+    "aliases": ["Дзонгри", "Dzongri"],
+    "eleM": 3950,
+    "eleSource": "OSM / справочные данные (~3 950 м)",
+    "artist": "Ashinpt at enwiki",
+    "alt": "Панорама Восточных Гималаев из национального парка Канченджанга",
+    "alt_en": "Eastern Himalayas panorama in Khangchendzonga National Park",
+    "alt_kk": "Канченджанга ұлттық паркіндегі Шығыс Гималай панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kangch-Goechala.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Khangchendzonga_National_Park",
+    "summary": {
+      "ru": "Высокогорное пастбище и ключевой акклиматизационный лагерь (3 950 м) на треке к перевалу Гоэча-Ла в Сиккиме.",
+      "en": "High alpine meadow and key acclimatization camp (3,950 m) on Sikkim's Goecha La trek.",
+      "kk": "Сиккимдегі Гоэча-Ла трегіндегі басты акклиматизация лагері (3 950 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Рассветный подъём на Dzongri Top (4 200 м)",
+        "name_en": "Sunrise walk to Dzongri Top (4,200 m)",
+        "name_kk": "Dzongri Top (4 200 м) таңғы серуені",
+        "detail": "Короткий панорамный подъём без спецснаряжения.",
+        "detail_en": "Short panoramic walk requiring no technical gear.",
+        "detail_kk": "Арнайы жабдықсыз қысқа панорамалық өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Goecha_La"
+      }
+    ]
+  },
+  "osm:way/25020181": {
+    "title": "Ледник Зему (Грин-Лейк)",
+    "title_en": "Zemu Glacier (Green Lake)",
+    "title_kk": "Зему мұздығы (Грин-Лейк)",
+    "aliases": ["Ледник Зему", "Грин-Лейк", "Zemu Glacier", "Green Lake"],
+    "eleM": 5050,
+    "eleSource": "Wikipedia (~5 050 м у Грин-Лейк)",
+    "artist": "Carsten.nebel",
+    "alt": "Восточная стена Канченджанги с ледника Зему",
+    "alt_en": "East face of Kangchenjunga viewed from Zemu Glacier",
+    "alt_kk": "Зему мұздығынан көрінген Канченджанганың шығыс қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kangchenjunga_East_Face_from_Zemu_Glacier.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_East_Face_from_Zemu_Glacier.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Zemu_Glacier",
+    "summary": {
+      "ru": "Крупнейший ледник Восточных Гималаев длиной около 26 км у восточного подножия Канченджанги и Синиолчу в Сиккиме.",
+      "en": "Largest glacier in the Eastern Himalayas (~26 km long), draining the eastern flanks of Kangchenjunga and Siniolchu in Sikkim.",
+      "kk": "Шығыс Гималайдағы ең ірі мұздық (ұзындығы ~26 км), Канченджанга мен Синиолчу етегінде орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Трек к озеру Грин-Лейк вдоль ледника Зему",
+        "name_en": "Green Lake trek along Zemu Glacier",
+        "name_kk": "Зему мұздығы бойымен Грин-Лейк трегі",
+        "detail": "Экспедиционный маршрут по моренам в охраняемой зоне Сиккима.",
+        "detail_en": "Remote moraine trek inside restricted Sikkim wilderness.",
+        "detail_kk": "Сиккимнің қорғалатын аймағындағы шалғай трек.",
+        "source": "https://en.wikipedia.org/wiki/Zemu_Glacier"
+      }
+    ]
+  },
+  "osm:node/598632848": {
+    "title": "Перевал Селе-Ле",
+    "title_en": "Sele La Pass",
+    "title_kk": "Селе-Ле асуы",
+    "aliases": ["Селе-Ле", "Sele La", "Selele"],
+    "eleM": 4290,
+    "eleSource": "OSM / справочные данные (~4 290 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Kanchenjunga_Conservation_Area",
+    "summary": {
+      "ru": "Ключевой перевал (4 290 м) на связке между северной и южной ветками трека Канченджанга (Гхунса ↔ Церам).",
+      "en": "Key pass (4,290 m) linking the North and South Base Camp valleys of the Kangchenjunga trek (Ghunsa ↔ Tseram).",
+      "kk": "Канченджанганың Солтүстік және Оңтүстік базалық лагерьлерін байланыстыратын негізгі асу (4 290 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Связка Север–Юг: Гхунса → Селе-Ле → Миргин-Ла → Церам",
+        "name_en": "North–South link: Ghunsa → Sele La → Mirgin La → Tseram",
+        "name_kk": "Солтүстік–Оңтүстік байланыс: Гхунса → Селе-Ле → Церам",
+        "detail": "Треккинговый переход через цепочку панорамных перевалов с видом на Жанну и Макалу.",
+        "detail_en": "Panoramic high-pass link with views toward Jannu and Makalu.",
+        "detail_kk": "Жанну мен Макалуға көрініс ашатын панорамалық асулар тізбегі.",
+        "source": "https://en.wikipedia.org/wiki/Kanchenjunga_Conservation_Area"
+      }
+    ]
+  }
+}

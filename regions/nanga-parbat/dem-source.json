@@ -1,0 +1,32 @@
+{
+  "file": "heights.bin",
+  "regionId": "nanga-parbat",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 74.22,
+  "east": 74.98,
+  "south": 35.02,
+  "north": 35.6,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.000593750000000004,
+    "latitude": 0.0005664062499999983
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 1023,
+  "maximum": 8087,
+  "maxGridPoint": {
+    "lon": 74.5893125,
+    "lat": 35.2386328125
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E074_00_DEM/Copernicus_DSM_COG_10_N35_00_E074_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E075_00_DEM/Copernicus_DSM_COG_10_N35_00_E075_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-29",
+  "sha256": "ec069a7f133883d9508c22a5403396ee4ecc47f3c2b8d36fa3527cdf5806a830"
+}

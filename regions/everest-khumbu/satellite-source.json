@@ -1,0 +1,29 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "everest-khumbu",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 86.58,
+    "east": 87.18,
+    "south": 27.64,
+    "north": 28.16
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2A_45RVL_20260205_0_L2A+S2A_45RVM_20260205_0_L2A+S2A_45RWL_20260205_0_L2A+S2C_45RWM_20260411_0_L2A",
+  "time_utc": "2026-02-05T05:01:26.935000Z",
+  "sun_azimuth_deg": 151.695098290436,
+  "sun_elevation_deg": 41.775359076666,
+  "full_tile_cloud_percent": 0.186187,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45RVL_20260205_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VL/2026/2/S2A_45RVL_20260205_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VL/2026/2/S2A_45RVL_20260205_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/R/VL/2026/2/S2A_45RVL_20260205_0_L2A/B02.tif"
+  },
+  "sha256": "5aa86ddbf1fae8e01367024ba889cecb0254741b61a473726fafd32102bb3ba4"
+}

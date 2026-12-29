@@ -1,0 +1,132 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "annapurna-dhaulagiri",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 83.38,
+    "east": 84.18,
+    "south": 28.36,
+    "north": 28.86
+  },
+  "demGrid": {
+    "nx": 1601,
+    "ny": 1001,
+    "offsetM": 400,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 397,
+    "offsetM": 400,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2C_44RQS_20251026_0_L2A+S2C_45RTM_20251026_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N28_E083.tif": {
+      "bytes": 42265817,
+      "sha256": "964c1708a96bd8437de439b5eaf6e659eda85f6b70a3563de5fbd02d1fdf9bbe"
+    },
+    "copdem/N28_E084.tif": {
+      "bytes": 41688284,
+      "sha256": "4df89793d0dc6373deb9c27536a1d7039ec4a9962a699a2312f57c935fbbe6dc"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N27E081_Map.tif": {
+      "bytes": 104848806,
+      "sha256": "53ec713abf379327c053e255d0d5936f81c3ad491ba3b89954c81ba8fa5ee053"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N27E084_Map.tif": {
+      "bytes": 104225123,
+      "sha256": "43dd6237600f5a36b8dcd92228ee12fce3db386a07ac7f95defb90e806a21847"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "66a0c1e0699d3021fde3a57343dfffcf49fcfd871bcd2e7dbc145cef6ef5dfc1"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "d1852c9076344e358cb284e8ab0bc0c0c8881c3c77cc0d76a372ee84d459f348"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "5fbebfaf088ed01e90b8f08d38f091c89fc7dbc1ec80c77a4aec0c0e78d4981b"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "60b1ba1f444911e3030dc2c0375ebb28fcd70af82dbfb005c80965a73ec5f8d6"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "6ca6e6356311b1be14662b1177c8dfed94ba65f1396677250a2acb64bcf4968e"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 937,
+      "sha256": "56fe899dcfb2d8488ab28630814b2d7208743b4c99f0aee7488b740de01e0f14"
+    },
+    "ao-shadow.png": {
+      "bytes": 1490829,
+      "sha256": "4d3c89a3739b85f5e49b8a1fa49d73bef15086c30f46514735c7699b3e56d319"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1283726,
+      "sha256": "168fab70b148a25f4e069b6f0ac795108e38fa07017f64bb5240dc3477600b2a"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 1877255,
+      "sha256": "be2222375922a9bfc46f4c371ed5781b653ff374c69065182dbf01397ae98be6"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 112151,
+      "sha256": "1d1f1d1ffa4c4d35b8b2ff91695125ff94eede770579ade1eefceff08bbceaa1"
+    },
+    "satellite-4k.webp": {
+      "bytes": 4226352,
+      "sha256": "a5de697b3f758d83ff97c23f735576a0471da34f4afb844f9ef9b195530b8b11"
+    },
+    "surface-masks.png": {
+      "bytes": 368904,
+      "sha256": "cc5c5e83bf3199b1d868f2231726ed8ca65937c29bcf9bef547d4af191a0511c"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "attribution": "Contains modified Copernicus Sentinel data",
+    "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 4226352,
+    "sha256": "a5de697b3f758d83ff97c23f735576a0471da34f4afb844f9ef9b195530b8b11"
+  }
+}

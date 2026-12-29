@@ -1,0 +1,185 @@
+{
+  "baseLayers": {
+    "aerialway": {
+      "canonicalVertices": 0,
+      "features": 0,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "cliffs_ridges": {
+      "canonicalVertices": 425,
+      "features": 14,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "dam": {
+      "canonicalVertices": 0,
+      "features": 0,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "ice": {
+      "canonicalVertices": 23269,
+      "features": 296,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "landcover": {
+      "canonicalVertices": 17502,
+      "features": 182,
+      "maxZoom": 13,
+      "minZoom": 10
+    },
+    "mountain_paths": {
+      "canonicalVertices": 9152,
+      "features": 177,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "protected": {
+      "canonicalVertices": 0,
+      "features": 0,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "roads": {
+      "canonicalVertices": 29136,
+      "features": 526,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "settlements": {
+      "canonicalVertices": 124,
+      "features": 124,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_area": {
+      "canonicalVertices": 9921,
+      "features": 59,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_line": {
+      "canonicalVertices": 18505,
+      "features": 197,
+      "maxZoom": 15,
+      "minZoom": 10
+    }
+  },
+  "catalogClasses": {
+    "camp": 12,
+    "glacier": 19,
+    "hut": 1,
+    "lake": 11,
+    "pass": 8,
+    "ruins": 3,
+    "shelter": 9,
+    "spring": 1,
+    "summit": 40,
+    "unnamed_peak": 16,
+    "viewpoint": 3
+  },
+  "deferredAndRetained": {
+    "note": "Preserved externally in G3 canonical-features.ndjson (OD-G4-04).",
+    "p1Vertices": 12188,
+    "retainedVertices": 37679
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "networkRestoration": {
+    "filteredOutBelowThreshold": {
+      "roads:highway=service": 1
+    },
+    "layers": {
+      "mountain_paths": {
+        "bySubclass": {
+          "highway=footway": {
+            "features": 5,
+            "lengthKm": 37.11
+          },
+          "highway=path": {
+            "features": 171,
+            "lengthKm": 182.87
+          },
+          "highway=steps": {
+            "features": 1,
+            "lengthKm": 0.01
+          }
+        },
+        "features": 177,
+        "lengthKm": 219.99,
+        "vertices": 9152
+      },
+      "roads": {
+        "bySubclass": {
+          "highway=primary": {
+            "features": 30,
+            "lengthKm": 85.21
+          },
+          "highway=residential": {
+            "features": 35,
+            "lengthKm": 7.48
+          },
+          "highway=secondary": {
+            "features": 8,
+            "lengthKm": 19.19
+          },
+          "highway=service": {
+            "features": 10,
+            "lengthKm": 2.09
+          },
+          "highway=tertiary": {
+            "features": 66,
+            "lengthKm": 142.27
+          },
+          "highway=track": {
+            "features": 118,
+            "lengthKm": 126.5
+          },
+          "highway=unclassified": {
+            "features": 259,
+            "lengthKm": 241.27
+          }
+        },
+        "features": 526,
+        "lengthKm": 624.02,
+        "vertices": 29136
+      }
+    }
+  },
+  "p0Summary": {
+    "baseFeatures": 1575,
+    "baseVertices": 108034,
+    "catalogFeatures": 123,
+    "totalP0Features": 1473
+  },
+  "packId": "mf-a4200d0ad759",
+  "profile": "mountain-first-restored-v2",
+  "quarantine": {
+    "holeCrossesAoiBoundaryDisclosures": {
+      "affectedCatalogGlacierPct": 0.0,
+      "affectedIceGlaciers": 0,
+      "affectedIcePct": 0.0,
+      "affectedLandcover": 0,
+      "affectedLandcoverPct": 0.0,
+      "count": 0,
+      "policy": "OD-G4-02: strict quarantine retained; no silent repair."
+    },
+    "reasons": {
+      "invalid_hole_nesting": 4,
+      "missing_outer_member": 4,
+      "nested_outer_relation": 2,
+      "no_outer_role": 1,
+      "open_ring_chain": 1
+    },
+    "totalQuarantined": 12
+  },
+  "schema": "alatau.cartographia.g4-inventory/1"
+}

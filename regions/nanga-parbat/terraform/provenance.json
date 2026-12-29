@@ -1,0 +1,126 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "nanga-parbat",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 74.22,
+    "east": 74.98,
+    "south": 35.02,
+    "north": 35.6
+  },
+  "demGrid": {
+    "nx": 1601,
+    "ny": 1201,
+    "offsetM": 500,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 397,
+    "offsetM": 500,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2B_43SDU_20261031_0_L2A+S2B_43SDV_20261031_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N35_E074.tif": {
+      "bytes": 41317496,
+      "sha256": "f38f288d6e239aec2842b8c6aed18a14e470735c481f04ef6b44e72b70f965fe"
+    },
+    "copdem/N35_E075.tif": {
+      "bytes": 40320670,
+      "sha256": "8424c3c2cd9edc5a3f9cb9bbf4e738d79548440606a21a43813ea2b46c700cfd"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N33E072_Map.tif": {
+      "bytes": 153200236,
+      "sha256": "86b1d0251d60669c49b57bef06593da1896774fd7334bdb596f16bb20c8af239"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "c1fb4629ee220cdf5749fd9e61570b6ef3db2b659be0910704a5bd4a4a067907"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "82b4eca1858a585e37c15e8ea6bb72948a57adf852745f9f36d3a5b3e70ed235"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "06abc79978f959e591c21af32c91d7d83fc3b7f51432412369669b2141182aa3"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "89beca8872d88649fdd935d950067d609360d4ef493ad13485c4c5d9c0ed075b"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "46ba6770b41051af81d309b455ab72e4869e1ab3f21719d1ab6331b948ffca67"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 929,
+      "sha256": "85f2f4ea83ceca93f61d26740c3f4a51548c5fef3c1ba7d45f4dae77291564c2"
+    },
+    "ao-shadow.png": {
+      "bytes": 1754008,
+      "sha256": "ce510fee7c9dd02d7afe42d8a71ae4f0792a64b63fc128e7abe73c0387d286b8"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1623970,
+      "sha256": "17a160a785393c5b8008f494cc7e1d48fe0e95241540e323a79b39a4166e2dfd"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 2210083,
+      "sha256": "02266749d2b25e2575c850cce5afbfbeff7657b4410bd07e67cdb5876faeba28"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 110097,
+      "sha256": "d6db0ed8fb55aef86150c9a87fda587e323d853129be1101f94da6fa82f00529"
+    },
+    "satellite-4k.webp": {
+      "bytes": 4318784,
+      "sha256": "2732f3884a8dae3cbf42680c9714760d3c07aa197dd91e8a5b454a72d130672f"
+    },
+    "surface-masks.png": {
+      "bytes": 469410,
+      "sha256": "104fe3915185f566fb3c1201190da80b633345ddcf0c606cfe66e48c85ca62ff"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "bytes": 4318784,
+    "sha256": "2732f3884a8dae3cbf42680c9714760d3c07aa197dd91e8a5b454a72d130672f",
+    "scene": "S2B_43SDU_20261031_0_L2A+S2B_43SDV_20261031_0_L2A",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_43SDU_20261031_0_L2A"
+  }
+}

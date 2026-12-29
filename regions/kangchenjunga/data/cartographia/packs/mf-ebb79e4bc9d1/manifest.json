@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 884200000,
+    "northE7": 279400000,
+    "southE7": 274600000,
+    "westE7": 878400000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 1386775,
+      "sha256": "b62a91befd8719aeae45db38aeb1a09063f01f494736a02e55c03549e9c8647d"
+    },
+    "catalog.json": {
+      "bytes": 119172,
+      "sha256": "c9fe734b5719cac16548177c6adc53ae150932e852746dbd1da29b4dd1b200fd"
+    },
+    "inventory.json": {
+      "bytes": 3485,
+      "sha256": "711e4c375521044acd3b72ec7c3d752545e4c11e58e3b8ca86ee3b54f5326f38"
+    },
+    "provenance.json": {
+      "bytes": 2090,
+      "sha256": "6a4b6c9bf95b21ae429c03f714a5a22704e66008ca9f8e2fe788f95cb2fc03ae"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-ebb79e4bc9d1",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "251a7697e377dae019a45134dd2e559c5cf7dd4a8d87164b62c6bf9064830346",
+  "territory": "alatau-region-kangchenjunga/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

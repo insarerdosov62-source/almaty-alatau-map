@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "fd35a7d746103f9a842873a1a64c9005d333a263243cca611344d5c01b9c49e2"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-ebb79e4bc9d1",
+  "regionId": "kangchenjunga",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}
