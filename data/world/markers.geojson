@@ -27,29 +27,6 @@
     {
       "type": "Feature",
       "properties": {
-        "id": "region:almaty-east",
-        "kind": "region",
-        "regionId": "almaty-east",
-        "status": "ready",
-        "countries": "kz",
-        "name_ru": "Восточный Заилийский Алатау",
-        "name_en": "East Zailiysky Alatau",
-        "name_kk": "Шығыс Іле Алатауы",
-        "area_km2": 3230,
-        "offline_mb": 15,
-        "rank": 1
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.925,
-          43.075
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "id": "region:kolsay-kaindy",
         "kind": "region",
         "regionId": "kolsay-kaindy",
@@ -146,7 +123,7 @@
         "kind": "region",
         "regionId": "lenin-peak",
         "status": "ready",
-        "countries": "kg",
+        "countries": "kg,tj",
         "name_ru": "Пик Ленина",
         "name_en": "Lenin Peak",
         "name_kk": "Ленин шыңы",
@@ -159,6 +136,29 @@
         "coordinates": [
           72.925,
           39.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:pamir-central",
+        "kind": "region",
+        "regionId": "pamir-central",
+        "status": "ready",
+        "countries": "tj",
+        "name_ru": "Центральный Памир",
+        "name_en": "Central Pamir",
+        "name_kk": "Орталық Памир",
+        "area_km2": 1924,
+        "offline_mb": 11,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.0,
+          39.0
         ]
       }
     },

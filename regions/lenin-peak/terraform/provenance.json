@@ -118,5 +118,15 @@
       "bytes": 388628,
       "sha256": "861f956e7e3dfebb3d98255e967139e3ff4453a619fe6602873e9de528bf2284"
     }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "attribution": "Contains modified Copernicus Sentinel data",
+    "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 2718970,
+    "sha256": "d3053fea429a4169f62f1506126b7c6e7dd1efd73405f1d43bf4c8c9f0aed2d3"
   }
 }

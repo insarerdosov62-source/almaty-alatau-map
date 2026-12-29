@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "a9ecb78951354e8d16120cda8cfc21a47be1eeded8123fa54a8913a97657ea82"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-21d2d66cc639",
+  "regionId": "pamir-central",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

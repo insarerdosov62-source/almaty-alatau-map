@@ -24,5 +24,6 @@
     "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/CD/2026/7/S2B_43SCD_20260716_0_L2A/B04.tif",
     "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/CD/2026/7/S2B_43SCD_20260716_0_L2A/B03.tif",
     "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/CD/2026/7/S2B_43SCD_20260716_0_L2A/B02.tif"
-  }
+  },
+  "sha256": "d3053fea429a4169f62f1506126b7c6e7dd1efd73405f1d43bf4c8c9f0aed2d3"
 }

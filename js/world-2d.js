@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const BUILD = "81";
+  const BUILD = "82";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
   const MARKERS_URL = "./data/world/markers.geojson?v=" + BUILD;

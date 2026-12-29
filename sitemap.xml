@@ -16,11 +16,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://almaty-alatau-map.pages.dev/places/region/almaty-east/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://almaty-alatau-map.pages.dev/places/region/kolsay-kaindy/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
@@ -37,6 +32,16 @@
   </url>
   <url>
     <loc>https://almaty-alatau-map.pages.dev/places/region/ala-archa/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/lenin-peak/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/pamir-central/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
@@ -222,11 +227,6 @@
   </url>
   <url>
     <loc>https://almaty-alatau-map.pages.dev/places/baskol/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://almaty-alatau-map.pages.dev/places/zhasylkol-turgen/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>

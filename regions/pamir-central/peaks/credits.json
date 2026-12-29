@@ -1,0 +1,294 @@
+{
+  "osm:node/2501236146": {
+    "title": "Пик Исмоила Сомони (Коммунизма)",
+    "title_en": "Ismoil Somoni Peak (Communism Peak)",
+    "title_kk": "Исмоил Сомони шыңы (Коммунизм шыңы)",
+    "aliases": [
+      "Пик Исмоила Сомони",
+      "Пик Коммунизма",
+      "Исмоила Сомони",
+      "Пик Сталина",
+      "Ismoil Somoni Peak",
+      "Communism Peak"
+    ],
+    "eleM": 7495,
+    "eleSource": "Wikipedia / ФАР (7 495 м; на модели Copernicus DEM 7 403 м)",
+    "artist": "Amestramgram",
+    "alt": "Пик Исмоила Сомони (7 495 м) на Центральном Памире",
+    "alt_en": "Ismoil Somoni Peak (7,495 m) in the Central Pamirs",
+    "alt_kk": "Орталық Памирдегі Исмоил Сомони шыңы (7 495 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B8%D0%BA_%D0%98%D1%81%D0%BC%D0%B0%D0%B8%D0%BB%D0%B0_%D0%A1%D0%BE%D0%BC%D0%BE%D0%BD%D0%B8._%D0%9F%D0%B0%D0%BC%D0%B8%D1%80.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D0%BA_%D0%98%D1%81%D0%BC%D0%B0%D0%B8%D0%BB%D0%B0_%D0%A1%D0%BE%D0%BC%D0%BE%D0%BD%D0%B8._%D0%9F%D0%B0%D0%BC%D0%B8%D1%80.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "summary": {
+      "ru": "Высшая точка Таджикистана, Памира и всего бывшего СССР (7 495 м). Один из пяти семитысячников программы «Снежный барс». Классическое восхождение стартует с поляны Москвина (4 300 м) через ребро Бородкина и Памирское фирновое плато.",
+      "en": "Highest summit of Tajikistan, the Pamir Mountains, and the former USSR (7,495 m). One of the five Snow Leopard Award peaks. The classic route climbs from Moskvina Meadow (4,300 m) via the Borodkin Spur and the Pamir Firn Plateau.",
+      "kk": "Тәжікстанның, Памир тауларының және бұрынғы КСРО-ның ең биік шыңы (7 495 м). «Қар барысы» бағдарламасының бес жетімыңдығының бірі. Классикалық маршрут Москвин алаңынан (4 300 м) Бородкин қыры мен Памир фирн үстірті арқылы өтеді."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классика с севера по ребру Бородкина и Памирскому фирновому плато",
+        "name_en": "Classic north route via Borodkin Spur and Pamir Firn Plateau",
+        "name_kk": "Бородкин қыры мен Памир фирн үстірті арқылы классикалық маршрут",
+        "detail": "Основной маршрут с поляны Москвина: ребро Бородкина → Памирское фирновое плато (~6 000 м) → пик Душанбе (6 985 м) → вершина.",
+        "detail_en": "Main route from Moskvina Meadow: Borodkin Spur → Pamir Firn Plateau (~6,000 m) → Dushanbe Peak (6,985 m) → summit.",
+        "detail_kk": "Москвин алаңынан негізгі жол: Бородкин қыры → Памир фирн үстірті (~6 000 м) → Душанбе шыңы (6 985 м) → шың.",
+        "source": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "С востока через пик Буревестник / маршрут Абалакова",
+        "name_en": "East route via Burevestnik / Abalakov line",
+        "name_kk": "Шығыс бағыт / Абалаков маршруты",
+        "detail": "Исторически первый маршрут восхождения (1933 г.) со стороны ледника Федченко.",
+        "detail_en": "Historic first ascent line (1933) approached from the Fedchenko Glacier.",
+        "detail_kk": "Федченко мұздығы жағынан тарихи алғашқы өрлеу бағыты (1933 ж.).",
+        "source": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak"
+      },
+      {
+        "grade": "6Б",
+        "name": "Стенные маршруты по юго-западной стене",
+        "name_en": "Southwest face big-wall routes",
+        "name_kk": "Оңтүстік-батыс қабырға маршруттары",
+        "detail": "Легендарные высотные стены с ледника Беляева, относящиеся к сложнейшим в мировом альпинизме.",
+        "detail_en": "Legendary big-wall lines above the Belyaev Glacier, among the hardest in high-altitude alpinism.",
+        "detail_kk": "Беляев мұздығынан көтерілетін әлемдік альпинизмдегі ең күрделі биік қабырға маршруттары.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/3986092540": {
+    "title": "Пик Корженевской (Озоди)",
+    "title_en": "Korzhenevskaya Peak (Ozodi Peak)",
+    "title_kk": "Корженевская шыңы (Озоди шыңы)",
+    "aliases": [
+      "Пик Корженевской",
+      "Озоди",
+      "Қуллаи Озодӣ",
+      "Korzhenevskaya Peak",
+      "Ozodi Peak"
+    ],
+    "eleM": 7105,
+    "eleSource": "Wikipedia / ФАР (7 105 м)",
+    "artist": "AlpenEast",
+    "alt": "Пик Корженевской на закате с ребра Бородкина",
+    "alt_en": "Korzhenevskaya Peak at sunset from the Borodkin Spur",
+    "alt_kk": "Бородкин қырынан күн батқандағы Корженевская шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peak_Korzhenevskoi_Pamir_from_Borodkina_ridge_at_sunset.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Peak_Korzhenevskoi_Pamir_from_Borodkina_ridge_at_sunset.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Peak_Ozodi",
+    "summary": {
+      "ru": "Третья по высоте вершина Памира и бывшего СССР (7 105 м), входящая в программу «Снежный барс». Расположена в 13 км севернее пика Исмоила Сомони. Классический маршрут Цетлина (5А) стартует с поляны Москвина и часто используется как акклиматизация перед Сомони.",
+      "en": "Third-highest peak of the Pamirs and the former USSR (7,105 m) and a Snow Leopard Award summit. Located 13 km north of Ismoil Somoni Peak. The classic Tsetlin route (5A) starts from Moskvina Meadow and often serves as acclimatization for Somoni.",
+      "kk": "Памир мен бұрынғы КСРО-ның биіктігі бойынша үшінші шыңы (7 105 м), «Қар барысы» бағдарламасының шыңы. Исмоил Сомони шыңынан 13 км солтүстікте орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Классический маршрут Цетлина (южный гребень)",
+        "name_en": "Classic Tsetlin route (south ridge)",
+        "name_kk": "Цетлин классикалық маршруты (оңтүстік жота)",
+        "detail": "Подъём от поляны Москвина через ледник Москвина и лагеря на 5 100 м, 5 800 м и 6 300 м.",
+        "detail_en": "Ascent from Moskvina Meadow via Moskvina Glacier and camps at 5,100 m, 5,800 m, and 6,300 m.",
+        "detail_kk": "Москвин алаңынан Москвин мұздығы және 5 100 м, 5 800 м, 6 300 м лагерьлері арқылы өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Peak_Ozodi",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5Б",
+        "name": "Маршрут Романова (юго-восточный гребень)",
+        "name_en": "Romanov route (southeast ridge)",
+        "name_kk": "Романов маршруты (оңтүстік-шығыс жота)",
+        "detail": "Более крутой комбинированный вариант со стороны перевала Корженевской.",
+        "detail_en": "Steeper mixed variant approached from Korzhenevskaya Pass.",
+        "detail_kk": "Корженевская асуы жағынан тік аралас бағыт.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/3148834712": {
+    "title": "Поляна Москвина (Базовый лагерь)",
+    "title_en": "Moskvina Meadow (Base Camp)",
+    "title_kk": "Москвин алаңы (Базалық лагерь)",
+    "aliases": [
+      "Поляна Москвина",
+      "Москвина",
+      "БЛ Москвина",
+      "Moskvina Meadow",
+      "Ismoil Somoni Base Camp"
+    ],
+    "eleM": 4300,
+    "eleSource": "Wikipedia (~4 200–4 300 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D0%BD%D0%B0",
+    "summary": {
+      "ru": "Легендарная высокогорная поляна (~4 300 м) между ледниками Москвина и Вальтера у слияния массивов пиков Исмоила Сомони и Корженевской. Главный международный базовый лагерь Центрального Памира (доставка преимущественно вертолётом Ми-8 из Джиргиталя).",
+      "en": "Iconic high-altitude meadow (~4,300 m) nestled between the Moskvina and Walter glaciers beneath Ismoil Somoni and Korzhenevskaya peaks. Serves as the main international base camp for the Central Pamirs (typically reached by Mi-8 helicopter).",
+      "kk": "Исмоил Сомони және Корженевская шыңдарының етегіндегі, Москвин мен Вальтер мұздықтарының арасындағы әйгілі биік таулы алаң (~4 300 м). Орталық Памирдің басты халықаралық базалық лагері."
+    }
+  },
+  "osm:node/3986092251": {
+    "title": "Пик Четырёх",
+    "title_en": "Four Peaks (Pik Chetyrekh)",
+    "title_kk": "Төрттік шыңы (Пик Четырёх)",
+    "aliases": [
+      "Пик Четырёх",
+      "Пик Четырех",
+      "Four Peaks"
+    ],
+    "eleM": 6299,
+    "eleSource": "Открытые топографические карты / ФАР (6 299 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "summary": {
+      "ru": "Вершина (6 299 м) в хребте между ледниками Москвина и Фортамбек, восточнее поляны Москвина. Классический учебно-акклиматизационный шеститысячник района.",
+      "en": "6,299 m peak on the ridge between the Moskvina and Fortambek glaciers east of Moskvina Meadow. Classic acclimatization 6,000-meter peak in the area.",
+      "kk": "Москвин алаңынан шығысқа қарай, Москвин және Фортамбек мұздықтарының арасындағы жотада орналасқан алтымыңдық (6 299 м)."
+    }
+  },
+  "osm:node/3986092203": {
+    "title": "Пик Ахмади Дониша (Ворошилова)",
+    "title_en": "Ahmadi Donish Peak (Voroshilov Peak)",
+    "title_kk": "Ахмади Дониш шыңы (Ворошилов шыңы)",
+    "aliases": [
+      "Пик Ворошилова",
+      "Ахмади Дониша",
+      "Voroshilov Peak"
+    ],
+    "eleM": 6645,
+    "eleSource": "Открытые топографические карты",
+    "refUrl": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "summary": {
+      "ru": "Крупный шеститысячник (6 645 м, ранее пик Ворошилова) в хребте Академии Наук над одноимённым ледником к северо-востоку от пика Исмоила Сомони.",
+      "en": "Major 6,645 m peak (formerly Voroshilov Peak) in the Academy of Sciences Range northeast of Ismoil Somoni Peak.",
+      "kk": "Исмоил Сомони шыңынан солтүстік-шығысқа қарай Ғылым академиясы жотасында орналасқан ірі алтымыңдық (6 645 м, бұрынғы Ворошилов шыңы)."
+    }
+  },
+  "osm:node/3063382104": {
+    "title": "Пик Душанбе",
+    "title_en": "Dushanbe Peak",
+    "title_kk": "Душанбе шыңы",
+    "aliases": [
+      "Пик Душанбе",
+      "Душанбе",
+      "Dushanbe Peak"
+    ],
+    "eleM": 6985,
+    "eleSource": "Открытые топографические карты / ФАР (6 985 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "summary": {
+      "ru": "Предвершина пика Исмоила Сомони (6 985 м) на северо-западном гребне над Памирским фирновым плато. Проходится на классическом маршруте восхождения на Сомони.",
+      "en": "Prominent 6,985 m sub-peak on the northwest ridge of Ismoil Somoni Peak above the Pamir Firn Plateau, traversed on the classic Somoni ascent.",
+      "kk": "Памир фирн үстіртінің үстінде, Исмоил Сомони шыңының солтүстік-батыс жотасында орналасқан алтымыңдық (6 985 м)."
+    }
+  },
+  "osm:relation/4134822": {
+    "title": "Ледник Фортамбек",
+    "title_en": "Fortambek Glacier",
+    "title_kk": "Фортамбек мұздығы",
+    "aliases": [
+      "Ледник Фортамбек",
+      "Фортамбек",
+      "Fortambek Glacier"
+    ],
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA_%D0%A4%D0%BE%D1%80%D1%82%D0%B0%D0%BC%D0%B1%D0%B5%D0%BA",
+    "summary": {
+      "ru": "Крупный долинный ледник длиной около 26 км на северном склоне хребта Петра Первого. Собирает лёд со склонов пика Исмоила Сомони и Памирского фирнового плато.",
+      "en": "Major ~26 km valley glacier on the north flank of the Peter the First Range, draining Ismoil Somoni Peak and the Pamir Firn Plateau.",
+      "kk": "Петр I жотасының солтүстік беткейіндегі ұзындығы ~26 км ірі аңғарлық мұздық."
+    }
+  },
+  "osm:relation/7652156": {
+    "title": "Памирское фирновое плато",
+    "title_en": "Pamir Firn Plateau",
+    "title_kk": "Памир фирн үстірті",
+    "aliases": [
+      "Памирское фирновое плато",
+      "Ганджи Памир",
+      "Pamir Firn Plateau"
+    ],
+    "artist": "Irene2005",
+    "alt": "Высокогорный ландшафт Памира в Таджикистане",
+    "alt_en": "High-altitude Pamir massif landscape in Tajikistan",
+    "alt_kk": "Тәжікстандағы Памир тауларының биік таулы ландшафты",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamir_Mountains,_Tajikistan,_06-04-2008.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pamir_Mountains,_Tajikistan,_06-04-2008.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BD%D0%B4%D0%B6%D0%B8_%D0%9F%D0%B0%D0%BC%D0%B8%D1%80",
+    "summary": {
+      "ru": "Уникальное высокогорное ледово-фирновое плато (около 5 800–6 100 м, длина ~12 км) на северном плече пика Исмоила Сомони. Место ключевого высотного лагеря на классическом маршруте.",
+      "en": "Unique high-altitude firn plateau (~5,800–6,100 m, ~12 km long) on the north shoulder of Ismoil Somoni Peak, hosting a key high camp on the classic route.",
+      "kk": "Исмоил Сомони шыңының солтүстік иығындағы бірегей биік таулы фирн үстірті (~5 800–6 100 м, ұзындығы ~12 км)."
+    }
+  },
+  "osm:relation/4016775": {
+    "title": "Ледник Федченко (Ванджях)",
+    "title_en": "Fedchenko Glacier (Vanch-Yakh)",
+    "title_kk": "Федченко мұздығы (Ванджях)",
+    "aliases": [
+      "Ледник Федченко",
+      "Ванджях",
+      "Пиряхи Ванҷях",
+      "Fedchenko Glacier",
+      "Vanjyakh Glacier"
+    ],
+    "artist": "NASA",
+    "alt": "Спутниковый снимок ледника Федченко (NASA)",
+    "alt_en": "Satellite view of Fedchenko Glacier (NASA)",
+    "alt_kk": "Федченко мұздығының спутниктік суреті (NASA)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fedchenko_Glacier.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Fedchenko_Glacier.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Vanch-Yakh_Glacier",
+    "summary": {
+      "ru": "Самый длинный ледник в мире за пределами полярных регионов (около 77 км). В юго-восточной части картриджа видна его верхняя область у ГМС имени Горбунова.",
+      "en": "The longest glacier in the world outside the polar regions (~77 km). Its upper basin near the Gorbunov Weather Station appears in the southeastern corner of this region.",
+      "kk": "Полярлық аймақтардан тыс әлемдегі ең ұзын мұздық (~77 км). Оңтүстік-шығыс бөлігінде Горбунов атындағы метеостанция маңындағы жоғарғы ағысы көрінеді."
+    }
+  },
+  "osm:node/2502648689": {
+    "title": "Пик Гармо",
+    "title_en": "Garmo Peak",
+    "title_kk": "Гармо шыңы",
+    "aliases": [
+      "Пик Гармо",
+      "Гармо",
+      "Garmo Peak"
+    ],
+    "eleM": 6595,
+    "eleSource": "Wikipedia (6 595 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Garmo",
+    "summary": {
+      "ru": "Мощный шеститысячник (6 595 м) южнее пика Исмоила Сомони, давший название одноимённому леднику. В 1920-е годы ошибочно считался высшей точкой СССР.",
+      "en": "Prominent 6,595 m summit south of Ismoil Somoni Peak above Garmo Glacier; briefly mistaken in the 1920s for the highest peak of the USSR.",
+      "kk": "Исмоил Сомони шыңынан оңтүстікте орналасқан қуатты алтымыңдық (6 595 м)."
+    }
+  },
+  "osm:node/3063381851": {
+    "title": "Пик Россия (Молотова)",
+    "title_en": "Russia Peak (Molotov Peak)",
+    "title_kk": "Ресей шыңы (Молотов шыңы)",
+    "aliases": [
+      "Пик Россия",
+      "Пик Молотова",
+      "Russia Peak"
+    ],
+    "eleM": 6875,
+    "eleSource": "Открытые топографические карты (6 875 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Ismoil_Somoni_Peak",
+    "summary": {
+      "ru": "Высокий шеститысячник (6 875 м) на южном отроге пика Исмоила Сомони над ледниками Гармо и Беляева.",
+      "en": "Towering 6,875 m summit on the south ridge of Ismoil Somoni Peak above the Garmo and Belyaev glaciers.",
+      "kk": "Гармо және Беляев мұздықтарының үстінде, Исмоил Сомони шыңының оңтүстік сілеміндегі биік алтымыңдық (6 875 м)."
+    }
+  }
+}

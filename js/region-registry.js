@@ -150,69 +150,6 @@
       }),
     }),
 
-    "almaty-east": Object.freeze({
-      id: "almaty-east",
-      country: "kz",
-      status: "ready",
-      bounds: Object.freeze({
-        west: 77.6,
-        east: 78.25,
-        south: 42.8,
-        north: 43.35,
-      }),
-      base: 1050,
-      maxElevation: 4289,
-      areaKm2: 3230,
-      estimatedOfflineMb: 15,
-      dem: Object.freeze({
-        nx21: 1281,
-        ny21: 1025,
-        nx1s: 1561,
-        ny1s: 1321,
-      }),
-      horizonEast: Object.freeze({
-        west: 78.25,
-        east: 78.43,
-        south: 42.8,
-        north: 43.35,
-        nx: 217,
-        ny: 421,
-      }),
-      weatherGrid: Object.freeze({
-        cols: 9,
-        rows: 7,
-      }),
-      coordTicks: Object.freeze({
-        lon: Object.freeze([77.7, 77.9, 78.1]),
-        lat: Object.freeze([42.9, 43.1, 43.3]),
-      }),
-      satelliteTiles: makeTileConfig(),
-      meta: Object.freeze({
-        ru: Object.freeze({
-          title: "Восточный Заилийский Алатау",
-          range: "Иссык · Тургень · Ассы",
-          locationLabel: "Тургень, Казахстан",
-          description:
-            "Иссыкское и Тургеньское ущелья, водопады и высокогорное плато Ассы.",
-        }),
-        en: Object.freeze({
-          title: "East Zailiysky Alatau",
-          range: "Issyk · Turgen · Assy",
-          locationLabel: "Turgen, Kazakhstan",
-          description:
-            "Issyk and Turgen gorges, waterfalls, and the high-altitude Assy plateau.",
-        }),
-        kk: Object.freeze({
-          title: "Шығыс Іле Алатауы",
-          range: "Есік · Түрген · Асы",
-          locationLabel: "Түрген, Қазақстан",
-          description:
-            "Есік пен Түрген шатқалдары, сарқырамалар және биік таулы Асы үстірті.",
-        }),
-      }),
-      paths: makePlaceholderPaths("almaty-east"),
-    }),
-
     "kolsay-kaindy": Object.freeze({
       id: "kolsay-kaindy",
       country: "kz",
@@ -525,7 +462,7 @@
 
     "lenin-peak": Object.freeze({
       id: "lenin-peak",
-      country: "kg",
+      country: Object.freeze(["kg", "tj"]),
       status: "ready",
       bounds: Object.freeze({
         west: 72.4,
@@ -592,26 +529,117 @@
         ru: Object.freeze({
           title: "Пик Ленина",
           range: "Заалайский хребет · Памир",
-          locationLabel: "Алайская долина, Кыргызстан",
+          locationLabel: "Алайская долина, Кыргызстан / Таджикистан",
           description:
             "Семитысячник пик Ленина / Абу Али ибн Сины (7 134 м), пики Раздельная, Дзержинского, Октябрьский и Юхина, базовый лагерь Ачик-Таш, озеро Тулпар-Кёль, Сары-Могол, Сары-Таш и перевал Кызыл-Арт.",
         }),
         en: Object.freeze({
           title: "Lenin Peak",
           range: "Trans-Alay Range · Pamir",
-          locationLabel: "Alay Valley, Kyrgyzstan",
+          locationLabel: "Alay Valley, Kyrgyzstan / Tajikistan",
           description:
             "7,134 m Lenin / Ibn Sina Peak, Razdelnaya, Dzerzhinsky, Oktyabrsky, and Yukhin peaks, Achik-Tash Base Camp, Tulpar-Kol Lakes, Sary-Mogol, Sary-Tash, and Kyzyl-Art Pass.",
         }),
         kk: Object.freeze({
           title: "Ленин шыңы",
           range: "Алай арты жотасы · Памир",
-          locationLabel: "Алай аңғары, Қырғызстан",
+          locationLabel: "Алай аңғары, Қырғызстан / Тәжікстан",
           description:
             "7 134 м Ленин / Ибн Сина шыңы, Раздельная, Дзержинский, Октябрь және Юхин шыңдары, Ашық-Таш базалық лагері, Тұлпар-Көл көлі, Сары-Могол, Сары-Таш және Қызыл-Арт асуы.",
         }),
       }),
       paths: makePlaceholderPaths("lenin-peak"),
+    }),
+
+    "pamir-central": Object.freeze({
+      id: "pamir-central",
+      country: "tj",
+      status: "ready",
+      bounds: Object.freeze({
+        west: 71.75,
+        east: 72.25,
+        south: 38.8,
+        north: 39.2,
+      }),
+      base: 2223,
+      maxElevation: 7495,
+      areaKm2: 1924,
+      estimatedOfflineMb: 11,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1201,
+        ny1s: 961,
+        offsetM: 1500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 72.25,
+        east: 72.43,
+        south: 38.8,
+        north: 39.2,
+        nx: 217,
+        ny: 305,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([71.8, 71.9, 72.0, 72.1, 72.2]),
+        lat: Object.freeze([38.9, 39.0, 39.1]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/2501236146",
+          badge: Object.freeze({
+            ru: "Высшая точка · 7 495 м",
+            en: "Highest peak · 7,495 m",
+            kk: "Ең биік шың · 7 495 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3986092540",
+          badge: Object.freeze({
+            ru: "Семитысячник · 7 105 м",
+            en: "7,000 m peak · 7,105 m",
+            kk: "Жетімыңдық · 7 105 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3148834712",
+          badge: Object.freeze({
+            ru: "Базовый лагерь",
+            en: "Base camp",
+            kk: "Базалық лагерь",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Центральный Памир",
+          range: "Пики Сомони и Корженевской",
+          locationLabel: "Центральный Памир, Таджикистан",
+          description:
+            "Высшие семитысячники Памира: пик Исмоила Сомони (7 495 м), пик Корженевской (7 105 м), поляна Москвина, ледник Фортамбек и Памирское фирновое плато.",
+        }),
+        en: Object.freeze({
+          title: "Central Pamir",
+          range: "Somoni & Korzhenevskaya Peaks",
+          locationLabel: "Central Pamir, Tajikistan",
+          description:
+            "Highest 7,000-meter peaks of the Pamirs: Ismoil Somoni Peak (7,495 m), Korzhenevskaya Peak (7,105 m), Moskvina Meadow, Fortambek Glacier, and the Pamir Firn Plateau.",
+        }),
+        kk: Object.freeze({
+          title: "Орталық Памир",
+          range: "Сомони және Корженевская шыңдары",
+          locationLabel: "Орталық Памир, Тәжікстан",
+          description:
+            "Памирдің ең биік жетімыңдықтары: Исмоил Сомони шыңы (7 495 м), Корженевская шыңы (7 105 м), Москвин алаңы, Фортамбек мұздығы және Памир фирн үстірті.",
+        }),
+      }),
+      paths: makePlaceholderPaths("pamir-central"),
     }),
   });
 
