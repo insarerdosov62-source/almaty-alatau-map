@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "fann-mountains",
+  "build": "82",
+  "generated": "2026-12-29T05:53:42.772Z",
+  "bounds": {
+    "west": 67.75,
+    "east": 68.55,
+    "south": 38.95,
+    "north": 39.42
+  },
+  "base": 1101,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1921,
+    "ny1s": 1129
+  },
+  "totalBytes": 18210444,
+  "files": [
+    {
+      "path": "regions/fann-mountains/data/cartographia/current.json",
+      "bytes": 262,
+      "sha256": "2eff075a54ef7e9486157a5374ae4841b2b84a1886cf98d5bb3d1643380eb7e0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/base.pmtiles",
+      "bytes": 3365586,
+      "sha256": "0a1633eb8187e77e76ce323d0e7c0fb84f36558959a78a361acf70c3d5d57674",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/catalog.json",
+      "bytes": 253663,
+      "sha256": "555f5bbc3ba22fe3fb87bdfdce8d42a5def23515762cd80f64c210d1c94b921f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/current.json",
+      "bytes": 262,
+      "sha256": "2eff075a54ef7e9486157a5374ae4841b2b84a1886cf98d5bb3d1643380eb7e0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/inventory.json",
+      "bytes": 4290,
+      "sha256": "1dcfd8d691e67fa4f209a3a4fed75a22939f4f5c1f7073eb604c2e0a29ce0d8b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/manifest.json",
+      "bytes": 2356,
+      "sha256": "17248b2ec2ef7644bed33d590525b6cad0995f9b5002a7c3df724cf3bfed9908",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/provenance.json",
+      "bytes": 2092,
+      "sha256": "d0e34293f392b62a2c678e2aaad46cbd7fa60f6023b9f9e737a6486bf572483c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/cartographia/packs/mf-8007d20ddb73/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/current.json",
+      "bytes": 271,
+      "sha256": "944396878cfb684d24c489ba15b5fc0ba627448742540c298e2820f1e59ff766",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/current.json",
+      "bytes": 271,
+      "sha256": "944396878cfb684d24c489ba15b5fc0ba627448742540c298e2820f1e59ff766",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/graph.pf1",
+      "bytes": 543769,
+      "sha256": "d14ce8586dcd20090122d9d38bf1843d92c376c3b4a95f90b9587263b4100468",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/manifest.json",
+      "bytes": 1486,
+      "sha256": "540641b0412fee93d0f045b5e6f3ea9f81416fb2fb9a3b4bc38189dcd455d977",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/provenance.json",
+      "bytes": 1487,
+      "sha256": "199d588770ec48666d3a990e076e1e6231011a274e44e6a3831530ae3e7b9137",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/routes-geom.pf1",
+      "bytes": 972940,
+      "sha256": "5582e08b16f1f3bdfc669bff99dd7065dc5f093ace22d8bcb4c360cde487cfca",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/routes-index.json",
+      "bytes": 109129,
+      "sha256": "1f7c386f908d0f2d3c36355c6cddc764a9ce85d00ed0b16c1028ac69313e1ec4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/routes-ways.json",
+      "bytes": 171631,
+      "sha256": "50618d531ec74ec513d41a7eefea4d74cfc71ec09e1e105f2a72bb37de7bb02b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/pathfinder/packs/pf-8db158c774d1/trailheads.json",
+      "bytes": 1783,
+      "sha256": "849772b8fcd94f6274876644146cd844109191ecda4bbc2f71fd461ebc2de7be",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 303,
+      "sha256": "9efd265f3807e1df400420f782d9f452fbb4929a74295b789199dba87da54a3e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/dem-source.json",
+      "bytes": 1661,
+      "sha256": "7473e443764b5efec0170138bc0c82562414080ba8deb97e85b71c1cad4755cc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/heights.bin",
+      "bytes": 2626050,
+      "sha256": "a06a2340da8d68f6390f9be9dcfb54c1bca2914becb6df5d863ca0b21a0b7fa0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fann-mountains/peaks/credits.json",
+      "bytes": 17720,
+      "sha256": "f6a1f1e7708dfe4d2dbcb5425669960ba51b05b57c36e4dfa3a34d4f8940cf6b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/satellite-source.json",
+      "bytes": 1354,
+      "sha256": "54ce5457af99f255d9067f7a2f39a6761e93a6665893af7ca252356a8f7ca59f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/ao-shadow.png",
+      "bytes": 1973668,
+      "sha256": "236e56da7d7db531f6c99fcc54565a8f2607fdcca72e5cd9ffc95627daec953d",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/ATTRIBUTION.txt",
+      "bytes": 1014,
+      "sha256": "71cc313c6558dfcbf65d3dea01ef3757740a1d287e18155fdccf1bf87b1ec73d",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/biome-atlas.webp",
+      "bytes": 1494600,
+      "sha256": "c31e07f2ec4f106d695541ddf3d4e7e91ec5e89da8b01eaf8255cb643ada6c04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2489048,
+      "sha256": "56b56690f3fc0b5efe637a0b0bc15452c77d9bf28bc2c810210ced93e1f2d8aa",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/horizon-east-15km.bin.gz",
+      "bytes": 102436,
+      "sha256": "8247e696047a3a376652cdfe12bb5c54781858a099cc92b32969090e92dce4c2",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/provenance.json",
+      "bytes": 4704,
+      "sha256": "6004cb2a47cfa0f98d46563274529ff88cc0fcb09c4379e4b02e83ca2868d1f5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/satellite-4k.webp",
+      "bytes": 3375734,
+      "sha256": "cdc38fe9ea626ffb2c7755ed84bafe3bfe0d952a00535f332917ef7e596d0972",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fann-mountains/terraform/surface-masks.png",
+      "bytes": 446264,
+      "sha256": "61c5a8dd9502b52d85a44771fff1c91ac666b9cbe3b75cc93cd20d1a2f187705",
+      "mime": "image/png"
+    }
+  ]
+}

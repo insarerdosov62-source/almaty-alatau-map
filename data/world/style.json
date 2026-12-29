@@ -69,6 +69,7 @@
       "minzoom": 1.5,
       "maxzoom": 8,
       "layout": {
+        "symbol-sort-key": 20,
         "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
         "text-font": ["Atlas Sans Regular"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 13],
@@ -87,9 +88,10 @@
       "type": "circle",
       "source": "world-markers",
       "filter": ["==", ["get", "kind"], "city"],
-      "minzoom": 5,
+      "minzoom": 2,
       "paint": {
-        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 2.0, 6, 3.5],
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 1.8, 6, 3.2],
+        "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, 0.55, 6, 0.85],
         "circle-color": "#c9ded1",
         "circle-stroke-color": "#0e1412",
         "circle-stroke-width": 1.2
@@ -100,17 +102,21 @@
       "type": "symbol",
       "source": "world-markers",
       "filter": ["==", ["get", "kind"], "city"],
-      "minzoom": 5,
+      "minzoom": 2,
       "layout": {
+        "symbol-sort-key": ["+", 10, ["coalesce", ["get", "rank"], 3]],
         "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
         "text-font": ["Atlas Sans Regular"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 12.5],
         "text-offset": [0, 0.75],
         "text-anchor": "top",
-        "text-optional": true
+        "text-allow-overlap": false,
+        "text-optional": true,
+        "text-padding": 6
       },
       "paint": {
         "text-color": "#d5e4db",
+        "text-opacity": ["interpolate", ["linear"], ["zoom"], 2, 0.72, 6, 0.92],
         "text-halo-color": "rgba(12, 18, 16, 0.88)",
         "text-halo-width": 1.2
       }
@@ -121,7 +127,7 @@
       "source": "world-markers",
       "filter": ["==", ["get", "kind"], "region"],
       "paint": {
-        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 4.5, 6, 6.5],
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 4.8, 6, 6.8],
         "circle-color": [
           "match", ["get", "status"],
           "active", "#f1925b",
@@ -139,7 +145,9 @@
       "type": "symbol",
       "source": "world-markers",
       "filter": ["==", ["get", "kind"], "region"],
+      "minzoom": 4.8,
       "layout": {
+        "symbol-sort-key": 0,
         "text-field": ["coalesce", ["get", "name_ru"], ["get", "name_en"]],
         "text-font": ["Atlas Sans Medium"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 2, 11, 6, 13.5],
@@ -149,6 +157,7 @@
       },
       "paint": {
         "text-color": "#f5e3d6",
+        "text-opacity": ["interpolate", ["linear"], ["zoom"], 4.8, 0, 5.4, 1],
         "text-halo-color": "rgba(12, 18, 16, 0.92)",
         "text-halo-width": 1.5
       }

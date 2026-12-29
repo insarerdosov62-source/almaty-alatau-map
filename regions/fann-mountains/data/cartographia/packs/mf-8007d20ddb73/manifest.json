@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 685500000,
+    "northE7": 394200000,
+    "southE7": 389500000,
+    "westE7": 677500000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 3365586,
+      "sha256": "0a1633eb8187e77e76ce323d0e7c0fb84f36558959a78a361acf70c3d5d57674"
+    },
+    "catalog.json": {
+      "bytes": 253663,
+      "sha256": "555f5bbc3ba22fe3fb87bdfdce8d42a5def23515762cd80f64c210d1c94b921f"
+    },
+    "inventory.json": {
+      "bytes": 4290,
+      "sha256": "1dcfd8d691e67fa4f209a3a4fed75a22939f4f5c1f7073eb604c2e0a29ce0d8b"
+    },
+    "provenance.json": {
+      "bytes": 2092,
+      "sha256": "d0e34293f392b62a2c678e2aaad46cbd7fa60f6023b9f9e737a6486bf572483c"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-8007d20ddb73",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "e80adba1dd372ef2fee0ec7d535c0c972680ccd362b85e50c3812954b196eda8",
+  "territory": "alatau-region-fann-mountains/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

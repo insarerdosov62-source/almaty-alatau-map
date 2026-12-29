@@ -1,0 +1,236 @@
+{
+  "osm:node/283190622": {
+    "title": "Белуха (Восточная вершина)",
+    "title_en": "Belukha Mountain (East Summit)",
+    "title_kk": "Мұзтау / Белуха (Шығыс шыңы)",
+    "aliases": ["Белуха", "Мұзтау", "Кадын-Бажы", "Уч-Сюмер", "Belukha", "Belukha Mountain"],
+    "eleM": 4506,
+    "eleSource": "Wikipedia / ФАР (4 506 м; на модели Copernicus DEM 4 448 м)",
+    "artist": "Ondřej Žváček",
+    "alt": "Аккемская стена и массив горы Белуха (4 506 м)",
+    "alt_en": "Akkem Wall and the Belukha massif (4,506 m)",
+    "alt_kk": "Ақкем қабырғасы мен Мұзтау (Белуха) массиві (4 506 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezero_Akkem_a_mas%C3%ADv_B%C4%9Bluchy.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Jezero_Akkem_a_mas%C3%ADv_B%C4%9Bluchy.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Belukha_Mountain",
+    "summary": {
+      "ru": "Высшая точка Алтайских гор, Сибири и Восточного Казахстана (4 506 м), объект Всемирного наследия ЮНЕСКО. Находится на границе Республики Алтай (РФ) и Казахстана.",
+      "en": "Highest peak of the Altai Mountains, Siberia, and Eastern Kazakhstan (4,506 m), part of a UNESCO World Heritage Site straddling the Russia–Kazakhstan border.",
+      "kk": "Алтай тауларының, Сібір мен Шығыс Қазақстанның ең биік нүктесі (4 506 м), ЮНЕСКО Бүкіләлемдік мұра нысаны."
+    },
+    "climbs": [
+      {
+        "grade": "4А",
+        "name": "Классика через перевал Делоне и перемычку (с Аккема)",
+        "name_en": "Classic route via Delone Pass from Akkem",
+        "name_kk": "Ақкемнен Делоне асуы арқылы классикалық маршрут",
+        "detail": "Снежно-ледовый маршрут от Томских стоянок (3 000 м) через перевал Делоне и ледник Менсу.",
+        "detail_en": "Snow-and-ice ascent from Tomsk Camps (3,000 m) over Delone Pass and the Mensu Glacier.",
+        "detail_kk": "Томск тұрағынан (3 000 м) Делоне асуы мен Менсу мұздығы арқылы қар-мұз маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Belukha_Mountain",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "5А–5Б",
+        "name": "Стенные маршруты по Аккемской стене",
+        "name_en": "Technical north-face routes up the Akkem Wall",
+        "name_kk": "Ақкем қабырғасының техникалық маршруттары",
+        "detail": "Серьёзные лавиноопасные ледовые стены с севера от Аккемского ледника.",
+        "detail_en": "Serious ice faces rising above the Akkem Glacier on the north side.",
+        "detail_kk": "Ақкем мұздығының солтүстігінен көтерілетін күрделі мұзды қабырғалар.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/2321565872": {
+    "title": "Белуха (Западная вершина)",
+    "title_en": "Belukha (West Summit)",
+    "title_kk": "Мұзтау / Белуха (Батыс шыңы)",
+    "aliases": ["Белуха Западная", "West Belukha"],
+    "eleM": 4435,
+    "eleSource": "Wikipedia / ФАР (4 435 м)",
+    "artist": "Vitecek~commonswiki",
+    "alt": "Массив Белухи на Катунском хребте",
+    "alt_en": "Belukha massif on the Katun Range",
+    "alt_kk": "Қатын жотасындағы Мұзтау массиві",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2006-07_altaj_belucha.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:2006-07_altaj_belucha.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Belukha_Mountain",
+    "summary": {
+      "ru": "Западная вершина двуглавой Белухи (4 435 м), отделённая от Восточной знаменитым «Седлом Белухи» (4 000 м).",
+      "en": "West Summit of twin-peaked Belukha (4,435 m), separated from the East Summit by the famous 4,000 m Belukha Saddle.",
+      "kk": "Қос басты Мұзтаудың (Белуха) Батыс шыңы (4 435 м), Шығыс шыңнан 4 000 м ершікпен бөлінген."
+    }
+  },
+  "osm:node/1536246884": {
+    "title": "Пик Делоне",
+    "title_en": "Delone Peak",
+    "title_kk": "Делоне шыңы",
+    "aliases": ["Пик Делоне", "Делоне", "Delone Peak"],
+    "eleM": 4260,
+    "eleSource": "Wikipedia / ФАР (4 260 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%94%D0%B5%D0%BB%D0%BE%D0%BD%D0%B5",
+    "summary": {
+      "ru": "Снежно-ледовый четырёхтысячник (4 260 м) восточнее Белухи над одноимённым перевалом Делоне, названный в честь выдающегося математика и альпиниста Б. Н. Делоне.",
+      "en": "4,260 m snow-and-ice peak east of Belukha above Delone Pass, named after mathematician and mountaineer Boris Delone.",
+      "kk": "Белухадан шығысқа қарай Делоне асуының үстінде орналасқан төртмыңдық шың (4 260 м)."
+    }
+  },
+  "osm:way/25958644": {
+    "title": "Аккемское озеро",
+    "title_en": "Akkem Lake",
+    "title_kk": "Ақкем көлі",
+    "aliases": ["Аккемское озеро", "Аккем", "Akkem Lake"],
+    "eleM": 2050,
+    "eleSource": "Wikipedia (~2 050 м)",
+    "artist": "Ondřej Žváček",
+    "alt": "Вид через Аккемское озеро на Аккемскую стену Белухи",
+    "alt_en": "View across Akkem Lake toward the Akkem Wall of Belukha",
+    "alt_kk": "Ақкем көлі арқылы Мұзтаудың Ақкем қабырғасына көрініс",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezero_Akkem_a_mas%C3%ADv_B%C4%9Bluchy.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Jezero_Akkem_a_mas%C3%ADv_B%C4%9Bluchy.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B5%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+    "summary": {
+      "ru": "Знаменитое высокогорное озеро (~2 050 м) у северного подножия Белухи. Главное место стоянки туристов и база для радиальных выходов в долину Ярлу, к Семи озёрам и к Аккемскому леднику.",
+      "en": "Iconic alpine lake (~2,050 m) at the northern foot of Belukha, serving as the hub for treks into Yarlu Valley, Seven Lakes, and Akkem Glacier.",
+      "kk": "Мұзтаудың солтүстік етегіндегі әйгілі биік таулы көл (~2 050 м). Ярлу аңғарына, Жеті көлге және Ақкем мұздығына жорықтардың негізгі базасы."
+    }
+  },
+  "osm:relation/9902740": {
+    "title": "Кучерлинское озеро",
+    "title_en": "Kucherlinskoe Lake",
+    "title_kk": "Кучерла көлі",
+    "aliases": ["Кучерлинское озеро", "Кучерла", "Kucherlinskoe"],
+    "eleM": 1790,
+    "eleSource": "Wikipedia (~1 790 м)",
+    "artist": "Dmitry A. Mottl",
+    "alt": "Закат над бирюзовым Кучерлинским озером",
+    "alt_en": "Sunset over turquoise Kucherlinskoe Lake",
+    "alt_kk": "Көгілдір Кучерла көліндегі күн батуы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Kucherla_lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Kucherla_lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%87%D0%B5%D1%80%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5",
+    "summary": {
+      "ru": "Одно из крупнейших моренных озёр Катунского хребта (1 790 м, длина ~5.2 км) с насыщенной бирюзовой водой, окружённое лиственнично-кедровой тайгой.",
+      "en": "One of the largest moraine-dammed lakes of the Katun Range (1,790 m, ~5.2 km long), famed for its vibrant turquoise water framed by Siberian taiga.",
+      "kk": "Қатын жотасының ең ірі мореналық көлдерінің бірі (1 790 м, ұзындығы ~5.2 км)."
+    }
+  },
+  "osm:relation/21428472": {
+    "title": "Озеро Дарашколь",
+    "title_en": "Darashkol Lake",
+    "title_kk": "Дарашкөл көлі",
+    "aliases": ["Дарашколь", "Darashkol"],
+    "eleM": 2136,
+    "eleSource": "Wikipedia (~2 136 м)",
+    "artist": "Dmitry A. Mottl",
+    "alt": "Высокогорное озеро Дарашколь в долине реки Иолдоайры",
+    "alt_en": "High-altitude Darashkol Lake in the Ioldoairy valley",
+    "alt_kk": "Иолдоайры аңғарындағы биік таулы Дарашкөл көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darashkol.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Darashkol.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%80%D0%B0%D1%88%D0%BA%D0%BE%D0%BB%D1%8C",
+    "summary": {
+      "ru": "Живописное ледниковое озеро (~2 136 м) в труднодоступной долине западнее Белухи, название которого переводится как «Прекрасное озеро».",
+      "en": "Remote glacial lake (~2,136 m) west of Belukha whose name translates as 'Beautiful Lake'.",
+      "kk": "Белухадан батысқа қарай орналасқан «Сұлу көл» деген мағына беретін мұздық көл (~2 136 м)."
+    }
+  },
+  "osm:node/729678782": {
+    "title": "Перевал Кара-Тюрек",
+    "title_en": "Kara-Tyurek Pass",
+    "title_kk": "Қара-Түрек асуы",
+    "aliases": ["Кара-Тюрек", "Каратюрек", "Kara-Tyurek"],
+    "eleM": 3060,
+    "eleSource": "Wikipedia (3 060 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D1%82%D1%8E%D1%80%D0%B5%D0%BA",
+    "summary": {
+      "ru": "Классический перевал (3 060 м, 1А) между Кучерлинской и Аккемской долинами с лучшей обзорной панорамой на Белуху и Аккемское озеро.",
+      "en": "Classic trekking pass (3,060 m, 1A) linking the Kucherla and Akkem valleys with the premier panoramic view of Belukha and Akkem Lake.",
+      "kk": "Кучерла мен Ақкем аңғарларын байланыстыратын классикалық асу (3 060 м, 1А), Мұзтауға ең әдемі панорама ашылады."
+    }
+  },
+  "osm:node/729678833": {
+    "title": "Перевал Делоне",
+    "title_en": "Delone Pass",
+    "title_kk": "Делоне асуы",
+    "aliases": ["Перевал Делоне", "Делоне", "Delone Pass"],
+    "eleM": 3400,
+    "refUrl": "https://en.wikipedia.org/wiki/Belukha_Mountain",
+    "summary": {
+      "ru": "Ключевой ледово-снежный перевал (3 400 м, 2А) между Аккемским ледником и ледником Менсу на классическом маршруте восхождения на Белуху.",
+      "en": "Key snow-and-ice pass (3,400 m, 2A) linking Akkem Glacier and Mensu Glacier along the classic Belukha ascent route.",
+      "kk": "Мұзтауға классикалық өрлеу бағытындағы Ақкем және Менсу мұздықтарын жалғайтын негізгі асу (3 400 м, 2А)."
+    }
+  },
+  "osm:node/5741487823": {
+    "title": "Водопад Кокколь",
+    "title_en": "Kokkol Waterfall",
+    "title_kk": "Көккөл сарқырамасы",
+    "aliases": ["Кокколь", "Коккольский водопад", "Kokkol Waterfall"],
+    "eleM": 2150,
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BA%D0%BA%D0%BE%D0%BB%D1%8C_(%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4)",
+    "summary": {
+      "ru": "Крупнейший водопад Казахстанского Алтая (высота около 80 м) в Катон-Карагайском национальном парке, недалеко от южных склонов Белухи.",
+      "en": "Largest waterfall in the Kazakh Altai (~80 m tall) inside Katon-Karagay National Park near the southern flank of Belukha.",
+      "kk": "Қатон-Қарағай ұлттық паркіндегі, Мұзтаудың оңтүстік беткейі маңындағы Қазақстан Алтайының ең ірі сарқырамасы (~80 м)."
+    }
+  },
+  "osm:way/117813624": {
+    "title": "Рахмановское озеро (Рахмановские ключи)",
+    "title_en": "Rakhmanov Lake (Rakhmanov Springs)",
+    "title_kk": "Рахман көлі (Рахман қайнары)",
+    "aliases": ["Рахмановское озеро", "Рахмановские ключи", "Рахман қайнары"],
+    "eleM": 1760,
+    "artist": "Picasso.dm",
+    "alt": "Рахмановские ключи и озеро в Казахстанском Алтае",
+    "alt_en": "Rakhmanov Springs and lake in the Kazakh Altai",
+    "alt_kk": "Қазақстан Алтайындағы Рахман қайнары мен көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakhmanovskie_Klyuchi.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Rakhmanovskie_Klyuchi.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%85%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%9A%D0%BB%D1%8E%D1%87%D0%B8",
+    "summary": {
+      "ru": "Знаменитое термально-курортное озеро (1 760 м) в Восточном Казахстане, откуда начинаются маршруты к Коккольскому водопаду и южным подходам к Белухе.",
+      "en": "Famed alpine lake and hot-springs resort (1,760 m) in East Kazakhstan, serving as the trailhead for Kokkol Waterfall and Belukha's southern approaches.",
+      "kk": "Шығыс Қазақстандағы әйгілі шипажайлы тау көлі (1 760 м), Көккөл сарқырамасы мен Мұзтаудың оңтүстік бағыттарының бастауы."
+    }
+  },
+  "osm:relation/4717671": {
+    "title": "Аккемский ледник",
+    "title_en": "Akkem Glacier",
+    "title_kk": "Ақкем мұздығы",
+    "aliases": ["Аккемский ледник", "Akkem Glacier"],
+    "artist": "Almeewar",
+    "alt": "Язык Аккемского ледника под северной стеной Белухи",
+    "alt_en": "Akkem Glacier beneath the north face of Belukha",
+    "alt_kk": "Мұзтаудың солтүстік қабырғасы етегіндегі Ақкем мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BA%D0%BA%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%BA%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B5%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA",
+    "summary": {
+      "ru": "Крупнейший долинный ледник северного склона Белухи длиной около 8 км, дающий начало реке Аккем.",
+      "en": "Major ~8 km valley glacier descending Belukha's north flank and feeding the Akkem River.",
+      "kk": "Мұзтаудың солтүстік беткейінен ағатын ұзындығы ~8 км ең ірі мұздық, Ақкем өзенінің бастауы."
+    }
+  }
+}

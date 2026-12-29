@@ -54,7 +54,7 @@
         "kind": "region",
         "regionId": "khan-tengri",
         "status": "ready",
-        "countries": "kz,kg",
+        "countries": "kz,kg,cn",
         "name_ru": "Хан-Тенгри и Победа",
         "name_en": "Khan Tengri & Pobeda",
         "name_kk": "Хан Тәңірі және Жеңіс",
@@ -159,6 +159,98 @@
         "coordinates": [
           72.0,
           39.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:fann-mountains",
+        "kind": "region",
+        "regionId": "fann-mountains",
+        "status": "ready",
+        "countries": "tj",
+        "name_ru": "Фанские горы",
+        "name_en": "Fann Mountains",
+        "name_kk": "Фан таулары",
+        "area_km2": 3608,
+        "offline_mb": 18,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.15,
+          39.185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:karakoram-k2",
+        "kind": "region",
+        "regionId": "karakoram-k2",
+        "status": "ready",
+        "countries": "pk,cn",
+        "name_ru": "Каракорум и К2",
+        "name_en": "Karakoram & K2",
+        "name_kk": "Қарақорым және К2",
+        "area_km2": 4695,
+        "offline_mb": 14,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.425,
+          35.775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:elbrus",
+        "kind": "region",
+        "regionId": "elbrus",
+        "status": "ready",
+        "countries": "ru,ge",
+        "name_ru": "Приэльбрусье и Эльбрус",
+        "name_en": "Elbrus & Prielbrusye",
+        "name_kk": "Эльбрус және Приэльбрусье",
+        "area_km2": 2973,
+        "offline_mb": 18,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.525,
+          43.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:altai-belukha",
+        "kind": "region",
+        "regionId": "altai-belukha",
+        "status": "ready",
+        "countries": "ru,kz",
+        "name_ru": "Алтай и Белуха",
+        "name_en": "Altai & Belukha",
+        "name_kk": "Алтай және Мұзтау (Белуха)",
+        "area_km2": 4614,
+        "offline_mb": 22,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.525,
+          49.84
         ]
       }
     },

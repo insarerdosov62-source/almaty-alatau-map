@@ -1,0 +1,34 @@
+{
+  "file": "heights.bin",
+  "regionId": "karakoram-k2",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 76,
+  "east": 76.85,
+  "south": 35.5,
+  "north": 36.05,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.0006640624999999956,
+    "latitude": 0.0005371093749999972
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 3148,
+  "maximum": 8569,
+  "maxGridPoint": {
+    "lon": 76.51265624999999,
+    "lat": 35.880810546875
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E076_00_DEM/Copernicus_DSM_COG_10_N35_00_E076_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N35_00_E077_00_DEM/Copernicus_DSM_COG_10_N35_00_E077_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N36_00_E076_00_DEM/Copernicus_DSM_COG_10_N36_00_E076_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N36_00_E077_00_DEM/Copernicus_DSM_COG_10_N36_00_E077_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-29",
+  "sha256": "9a4e5d3e7c427da4ce37e4042d3bf3a115418caed0691a0455be1542ca25bfa6"
+}

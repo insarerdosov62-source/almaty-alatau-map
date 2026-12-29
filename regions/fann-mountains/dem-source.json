@@ -1,0 +1,34 @@
+{
+  "file": "heights.bin",
+  "regionId": "fann-mountains",
+  "nx": 1281,
+  "ny": 1025,
+  "west": 67.75,
+  "east": 68.55,
+  "south": 38.95,
+  "north": 39.42,
+  "crs": "EPSG:4326",
+  "sampleRegistration": "Inclusive node positions. Longitude increases west to east in columns. Latitude decreases north to south in rows.",
+  "nodeStepDegrees": {
+    "longitude": 0.0006249999999999977,
+    "latitude": 0.0004589843749999989
+  },
+  "values": "Little-endian unsigned 16-bit integer metres, no header, packed 1281 columns per row, top to bottom, no NODATA.",
+  "heightDatum": "Orthometric elevation in metres, EGM2008.",
+  "minimum": 1101,
+  "maximum": 5455,
+  "maxGridPoint": {
+    "lon": 68.195,
+    "lat": 39.198310546875
+  },
+  "sources": [
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E067_00_DEM/Copernicus_DSM_COG_10_N38_00_E067_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N38_00_E068_00_DEM/Copernicus_DSM_COG_10_N38_00_E068_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N39_00_E067_00_DEM/Copernicus_DSM_COG_10_N39_00_E067_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N39_00_E068_00_DEM/Copernicus_DSM_COG_10_N39_00_E068_00_DEM.tif"
+  ],
+  "sourceDataset": "Copernicus DEM GLO-30 Public.",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "dateAccessed": "2026-12-29",
+  "sha256": "a06a2340da8d68f6390f9be9dcfb54c1bca2914becb6df5d863ca0b21a0b7fa0"
+}

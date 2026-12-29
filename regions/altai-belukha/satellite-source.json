@@ -1,0 +1,29 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "altai-belukha",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 86.1,
+    "east": 86.95,
+    "south": 49.5,
+    "north": 50.18
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2B_45UVR_20260912_0_L2A+S2B_45UVQ_20260912_1_L2A",
+  "time_utc": "2026-09-12T05:24:50.268000Z",
+  "sun_azimuth_deg": 164.184728744259,
+  "sun_elevation_deg": 43.0832274336207,
+  "full_tile_cloud_percent": 0,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45UVR_20260912_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/U/VR/2026/9/S2B_45UVR_20260912_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/U/VR/2026/9/S2B_45UVR_20260912_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/U/VR/2026/9/S2B_45UVR_20260912_0_L2A/B02.tif"
+  },
+  "sha256": "a07d3b8d829f65d5b7c0b9c9d264758cb501040bfa277dc5bb2b42f24b1b847d"
+}

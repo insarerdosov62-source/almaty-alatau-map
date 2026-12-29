@@ -1,0 +1,29 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "elbrus",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 42.15,
+    "east": 42.9,
+    "south": 43.08,
+    "north": 43.52
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2B_37TGJ_20260913_0_L2A+S2B_37TGH_20260913_0_L2A+S2B_38TLN_20260913_0_L2A+S2A_38TLP_20260910_1_L2A",
+  "time_utc": "2026-09-13T08:17:47.360000Z",
+  "sun_azimuth_deg": 161.148172590939,
+  "sun_elevation_deg": 48.542960278561,
+  "full_tile_cloud_percent": 0.000299,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_37TGJ_20260913_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/T/GJ/2026/9/S2B_37TGJ_20260913_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/T/GJ/2026/9/S2B_37TGJ_20260913_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/T/GJ/2026/9/S2B_37TGJ_20260913_0_L2A/B02.tif"
+  },
+  "sha256": "fb12dc829c84988692824d7760c1e95af7cb5c6654ba0d9c5c20eb39c58c411b"
+}

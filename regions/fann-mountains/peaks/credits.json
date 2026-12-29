@@ -1,0 +1,245 @@
+{
+  "osm:node/366184519": {
+    "title": "Пик Чимтарга",
+    "title_en": "Chimtarga Peak",
+    "title_kk": "Чимтарга шыңы",
+    "aliases": ["Чимтарга", "Пик Чимтарга", "Chimtarga", "Chimtarga Peak"],
+    "eleM": 5489,
+    "eleSource": "Wikipedia / ФАР (5 489 м; на модели Copernicus DEM 5 455 м)",
+    "artist": "Dmitriy A. Pitirimov (Jabez)",
+    "alt": "Пик Чимтарга — высшая точка Фанских гор",
+    "alt_en": "Chimtarga Peak — highest summit of the Fann Mountains",
+    "alt_kk": "Фан тауларының ең биік шыңы — Чимтарга",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chimtarga_Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimtarga_Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D0%BC%D1%82%D0%B0%D1%80%D0%B3%D0%B0",
+    "summary": {
+      "ru": "Высшая точка Фанских гор и Зеравшанского хребта (5 489 м). Популярнейший пятитысячник Таджикистана над Мутными озёрами и перевалом Чимтарга.",
+      "en": "Highest summit of the Fann Mountains and Zarafshan Range (5,489 m), rising dramatically above the Mutnye Lakes and Chimtarga Pass.",
+      "kk": "Фан таулары мен Зеравшан жотасының ең биік нүктесі (5 489 м). Мутные көлдері мен Чимтарга асуының үстінде орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "2Б",
+        "name": "Классика по западному гребню с перевала Чимтарга",
+        "name_en": "Classic west ridge from Chimtarga Pass",
+        "name_kk": "Чимтарга асуынан батыс жота арқылы классикалық маршрут",
+        "detail": "Доступный снежно-осыпной гребень с перевала Чимтарга (4 740 м).",
+        "detail_en": "Accessible snow-and-scree ridge rising from Chimtarga Pass (4,740 m).",
+        "detail_kk": "Чимтарга асуынан (4 740 м) көтерілетін қар-қорымды жота.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D0%BC%D1%82%D0%B0%D1%80%D0%B3%D0%B0"
+      },
+      {
+        "grade": "5А–5Б",
+        "name": "Стенные маршруты по северо-восточной стене",
+        "name_en": "Northeast face technical routes",
+        "name_kk": "Солтүстік-шығыс қабырға маршруттары",
+        "detail": "Технические ледово-скальные линии со стороны Мутных озёр.",
+        "detail_en": "Technical ice-and-rock lines approached from Mutnye Lakes.",
+        "detail_kk": "Мутные көлдері жағынан техникалық мұз-жартас маршруттары.",
+        "source": "https://www.alpfederation.ru/"
+      }
+    ]
+  },
+  "osm:node/2029123576": {
+    "title": "Пик Большая Ганза",
+    "title_en": "Bolshaya Ganza Peak",
+    "title_kk": "Үлкен Ганза шыңы",
+    "aliases": ["Большая Ганза", "Ганза", "Bolshaya Ganza"],
+    "eleM": 5306,
+    "eleSource": "Wikipedia / ФАР (5 306 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%93%D0%B0%D0%BD%D0%B7%D0%B0",
+    "summary": {
+      "ru": "Вторая по высоте вершина Фанских гор (5 306 м), возвышающаяся мощным снежно-ледовым куполом восточнее Чимтарги и севернее озера Искандеркуль.",
+      "en": "Second-highest peak of the Fann Mountains (5,306 m), crowned by a massive snow-and-ice dome east of Chimtarga and north of Iskanderkul.",
+      "kk": "Фан тауларының биіктігі бойынша екінші шыңы (5 306 м), Чимтаргадан шығысқа және Искандеркөлден солтүстікке қарай орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "3А–5А",
+        "name": "Классика и гребневые маршруты массива Ганза",
+        "name_en": "Classic and ridge routes on the Ganza massif",
+        "name_kk": "Ганза массивінің классикалық және жота маршруттары",
+        "detail": "Комбинированные снежно-ледовые маршруты с перевалов КС и Малая Ганза.",
+        "detail_en": "Mixed snow-and-ice routes above the Malaya Ganza glacier basin.",
+        "detail_kk": "Кіші Ганза мұздығы жағынан аралас қар-мұз маршруттары.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%93%D0%B0%D0%BD%D0%B7%D0%B0"
+      }
+    ]
+  },
+  "osm:node/5005206611": {
+    "title": "Пик Бодхона",
+    "title_en": "Bodkhona Peak",
+    "title_kk": "Бодхона шыңы",
+    "aliases": ["Бодхона", "Пик Бодхона", "Bodkhona"],
+    "eleM": 5138,
+    "eleSource": "Wikipedia / ФАР (5 138 м)",
+    "artist": "Jabez Dmitriy A. Pitirimov",
+    "alt": "Пики Чапдара и Бодхона в Фанских горах",
+    "alt_en": "Chapdara and Bodkhona peaks in the Fann Mountains",
+    "alt_kk": "Фан тауларындағы Чапдара мен Бодхона шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chapdara_and_Bodhona_Peaks.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chapdara_and_Bodhona_Peaks.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B4%D1%85%D0%BE%D0%BD%D0%B0",
+    "summary": {
+      "ru": "Знаменитый скальный пятитысячник (5 138 м) над Алаудинскими озёрами. Один из культовых стенных полигонов альпинизма с маршрутами от 5А до 6А.",
+      "en": "Iconic 5,138 m rock spire above Alaudin Lakes, famous for big-wall alpine climbs graded 5A to 6A.",
+      "kk": "Алаудин көлдерінің үстіндегі әйгілі жартасты бесмыңдық (5 138 м). 5А–6А санатындағы қабырға маршруттарымен танымал."
+    }
+  },
+  "osm:node/2386843254": {
+    "title": "Пик Энергия",
+    "title_en": "Energiya Peak",
+    "title_kk": "Энергия шыңы",
+    "aliases": ["Энергия", "Пик Энергия", "Energia"],
+    "eleM": 5120,
+    "eleSource": "Wikipedia / ФАР (5 120 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8F_(%D0%B3%D0%BE%D1%80%D0%B0)",
+    "summary": {
+      "ru": "Ледово-скальный пятитысячник (5 120 м) рядом с перевалом Чимтарга и пиком Чимтарга. Часто ходится в связке с восхождением на Чимтаргу.",
+      "en": "Snow-and-rock 5,120 m peak right beside Chimtarga Pass and Chimtarga Peak, frequently paired with a Chimtarga ascent.",
+      "kk": "Чимтарга асуы мен Чимтарга шыңының жанындағы мұз-жартасты бесмыңдық (5 120 м)."
+    }
+  },
+  "osm:node/3633440692": {
+    "title": "Пик Замок",
+    "title_en": "Zamok Peak",
+    "title_kk": "Замок шыңы",
+    "aliases": ["Замок", "Пик Замок", "Zamok"],
+    "eleM": 5070,
+    "eleSource": "Открытые топографические карты / ФАР (5 070 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Fann_Mountains",
+    "summary": {
+      "ru": "Выразительная скальная вершина (5 070 м) в центральном цирке Фанских гор над ледником Замок и долиной Алаудин.",
+      "en": "Striking 5,070 m rock peak in the central cirque of the Fann Mountains above the Zamok Glacier and Alaudin Valley.",
+      "kk": "Замок мұздығы мен Алаудин аңғарының үстіндегі Фан тауларының орталық циркіндегі жартасты шың (5 070 м)."
+    }
+  },
+  "osm:node/5610389358": {
+    "title": "Пик Чапдара",
+    "title_en": "Chapdara Peak",
+    "title_kk": "Чапдара шыңы",
+    "aliases": ["Чапдара", "Пик Чапдара", "Chapdara"],
+    "eleM": 5050,
+    "eleSource": "Открытые топографические карты / ФАР (5 050 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Fann_Mountains",
+    "summary": {
+      "ru": "Мощный бастион (5 050 м) с легендарными стенами прямо над Алаудинскими озёрами и альплагерем «Вертикаль».",
+      "en": "Formidable 5,050 m rock bastion rising directly above Alaudin Lakes and Vertikal Alaudin Camp.",
+      "kk": "Алаудин көлдерінің үстіндегі әйгілі тік қабырғалы бесмыңдық (5 050 м)."
+    }
+  },
+  "osm:relation/9489167": {
+    "title": "Озеро Искандеркуль",
+    "title_en": "Iskanderkul Lake",
+    "title_kk": "Искандеркөл көлі",
+    "aliases": ["Искандеркуль", "Искандаркӯл", "Iskanderkul", "Iskandarkul"],
+    "eleM": 2195,
+    "eleSource": "Wikipedia (2 195 м)",
+    "artist": "Rjruiziii",
+    "alt": "Бирюзовое озеро Искандеркуль в Фанских горах",
+    "alt_en": "Turquoise Iskanderkul Lake in the Fann Mountains",
+    "alt_kk": "Фан тауларындағы көгілдір Искандеркөл көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iskander-kul,_Tajikistan.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Iskander-kul,_Tajikistan.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Iskanderkul",
+    "summary": {
+      "ru": "Крупнейшее и самое известное озеро Фанских гор (2 195 м, площадь ~3.4 км²), названное в честь Александра Македонского. Окружено отвесными стенами и водопадом «Фанская Ниагара».",
+      "en": "Largest and best-known lake of the Fann Mountains (2,195 m, ~3.4 km²), named after Alexander the Great, famed for its turquoise waters and nearby waterfall.",
+      "kk": "Фан тауларындағы ең ірі әрі ең танымал көл (2 195 м, ауданы ~3.4 км²), Ескендір Зұлқарнайынның құрметіне аталған."
+    }
+  },
+  "osm:way/218701429": {
+    "title": "Алаудинские озёра",
+    "title_en": "Alauddin Lakes",
+    "title_kk": "Алаудин көлдері",
+    "aliases": ["Алаудинские озёра", "Алаудинское озеро", "Alauddin Lake"],
+    "eleM": 2770,
+    "eleSource": "Wikipedia (~2 770 м)",
+    "artist": "Oleg Brovko from Halle (Saale), Germany",
+    "alt": "Бирюзовые высокогорные озёра Фанских гор",
+    "alt_en": "Turquoise alpine lakes in the Fann Mountains",
+    "alt_kk": "Фан тауларындағы биік таулы көгілдір көлдер",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fann_Mountains_-_lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Fann_Mountains_-_lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B0%D1%83%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D0%B7%D1%91%D1%80%D0%B0",
+    "summary": {
+      "ru": "Каскад удивительно прозрачных бирюзовых озёр в долине реки Чапдара на высоте ~2 770 м — визитная карточка Фанских гор и отправная точка к Мутным озёрам.",
+      "en": "Cascade of crystal-clear turquoise lakes at ~2,770 m in the Chapdara valley — the signature postcard view of the Fann Mountains and gateway to Mutnye Lakes.",
+      "kk": "Чапдара өзені аңғарында ~2 770 м биіктіктегі мөлдір көгілдір көлдер каскады — Фан тауларының символы."
+    }
+  },
+  "osm:relation/9488731": {
+    "title": "Куликалонские озёра",
+    "title_en": "Kulikalon Lakes",
+    "title_kk": "Құлиқалон көлдері",
+    "aliases": ["Куликалон", "Куликалонские озёра", "Kuli Kalon"],
+    "eleM": 2830,
+    "eleSource": "Wikipedia (~2 830 м)",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%B0%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D0%B7%D1%91%D1%80%D0%B0",
+    "summary": {
+      "ru": "Обширная котловина с четырнадцатью высокогорными озёрами (~2 830 м) под знаменитой стеной Куликалон. Популярное место стоянки на классическом треке от Артуча.",
+      "en": "Broad alpine basin holding fourteen lakes (~2,830 m) beneath the towering Kulikalon Wall — a centerpiece camp on the classic trek from Artuch.",
+      "kk": "Құлиқалон қабырғасының етегіндегі он төрт биік таулы көлдер жүйесі (~2 830 м). Артучтан басталатын тректің негізгі нүктесі."
+    }
+  },
+  "osm:way/32558007": {
+    "title": "Озеро Большое Алло",
+    "title_en": "Big Allo Lake (Buzurg Allo)",
+    "title_kk": "Үлкен Алло көлі",
+    "aliases": ["Большое Алло", "Бузургаъло", "Big Allo", "Buzurg Alo"],
+    "eleM": 3140,
+    "eleSource": "Wikipedia (~3 140 м)",
+    "artist": "Ольга Федак",
+    "alt": "Высокогорное завальное озеро Большое Алло",
+    "alt_en": "High-altitude dammed lake Big Allo",
+    "alt_kk": "Биік таулы Үлкен Алло көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5_%D0%90%D0%BB%D0%BB%D0%BE.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5_%D0%90%D0%BB%D0%BB%D0%BE.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%B7%D1%83%D1%80%D0%B3%D0%B0%D0%BB%D0%BE",
+    "summary": {
+      "ru": "Суровое высокогорное завальное озеро (3 140 м) с насыщенным сапфировым цветом воды в ущелье Зиндон, западнее перевала Чимтарга.",
+      "en": "Dramatic high-altitude rockslide-dammed lake (3,140 m) with deep sapphire waters tucked in the Zindon gorge west of Chimtarga Pass.",
+      "kk": "Чимтарга асуынан батысқа қарай Зиндон шатқалындағы қою көк түсті биік таулы көл (3 140 м)."
+    }
+  },
+  "osm:way/149015599": {
+    "title": "Маргузор (Семь озёр)",
+    "title_en": "Marguzor (Seven Lakes)",
+    "title_kk": "Марғұзор (Жеті көл)",
+    "aliases": ["Маргузор", "Семь озёр", "Marguzor", "Seven Lakes"],
+    "refUrl": "https://en.wikipedia.org/wiki/Seven_Lakes,_Tajikistan",
+    "summary": {
+      "ru": "Самое крупное из знаменитых Семи озёр (Хафткул) в ущелье реки Шинг на западе Фанских гор.",
+      "en": "Largest of the famous Seven Lakes (Haftkul) stepping up the Shing valley on the western side of the Fann Mountains.",
+      "kk": "Фан тауларының батысындағы Шинг аңғарындағы әйгілі Жеті көлдің (Хафткул) ең ірісі."
+    }
+  },
+  "osm:relation/13417764": {
+    "title": "Мутные озёра",
+    "title_en": "Mutnye Lakes",
+    "title_kk": "Мутные көлдері",
+    "aliases": ["Мутные озёра", "Мутные", "Mutnye Lake"],
+    "eleM": 3519,
+    "refUrl": "https://en.wikipedia.org/wiki/Fann_Mountains",
+    "summary": {
+      "ru": "Ледниковые озёра на высоте ~3 519 м под стенами Чимтарги, Энергии и Замка — главный высотный лагерь перед перевалом Чимтарга.",
+      "en": "Glacial lakes at ~3,519 m cradled beneath Chimtarga, Energiya, and Zamok — the classic staging camp for Chimtarga Pass.",
+      "kk": "Чимтарга, Энергия және Замок қабырғаларының етегіндегі мұздық көлдер (~3 519 м) — Чимтарга асуы алдындағы басты лагерь."
+    }
+  }
+}

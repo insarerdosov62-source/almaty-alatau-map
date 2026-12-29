@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 768500000,
+    "northE7": 360500000,
+    "southE7": 355000000,
+    "westE7": 760000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 1799939,
+      "sha256": "68b6d819da3d27f14f3abbd7a0bc559db514f0d9a7ad21843745572411afed5f"
+    },
+    "catalog.json": {
+      "bytes": 71806,
+      "sha256": "30e5ed08954dda2ca3340ed9afddec4f23a5363a970d8fd49173198cd204fd08"
+    },
+    "inventory.json": {
+      "bytes": 3387,
+      "sha256": "4241d377c82153d936866216e431d202ba3c46b1993918817f291f9a86b10228"
+    },
+    "provenance.json": {
+      "bytes": 2089,
+      "sha256": "0bff5cc916a7bc45b41216f442da120de9bb9f58f9d0c9650db7d8d6a3bd5151"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-ff77f560a649",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "0d9c4707006b011f2bab444ec9838a050cb06aba00dff8147cc0de24d72b6d02",
+  "territory": "alatau-region-karakoram-k2/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

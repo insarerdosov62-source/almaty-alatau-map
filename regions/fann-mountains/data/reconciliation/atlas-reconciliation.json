@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "17248b2ec2ef7644bed33d590525b6cad0995f9b5002a7c3df724cf3bfed9908"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-8007d20ddb73",
+  "regionId": "fann-mountains",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

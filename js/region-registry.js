@@ -54,6 +54,7 @@
     ru: Object.freeze({ code: "ru", flag: "🇷🇺", ru: "Россия", en: "Russia", kk: "Ресей" }),
     ge: Object.freeze({ code: "ge", flag: "🇬🇪", ru: "Грузия", en: "Georgia", kk: "Грузия" }),
     cn: Object.freeze({ code: "cn", flag: "🇨🇳", ru: "Китай", en: "China", kk: "Қытай" }),
+    pk: Object.freeze({ code: "pk", flag: "🇵🇰", ru: "Пакистан", en: "Pakistan", kk: "Пәкістан" }),
     np: Object.freeze({ code: "np", flag: "🇳🇵", ru: "Непал", en: "Nepal", kk: "Непал" }),
   });
 
@@ -215,7 +216,7 @@
 
     "khan-tengri": Object.freeze({
       id: "khan-tengri",
-      country: Object.freeze(["kz", "kg"]),
+      country: Object.freeze(["kz", "kg", "cn"]),
       status: "ready",
       bounds: Object.freeze({
         west: 79.6,
@@ -274,21 +275,21 @@
         ru: Object.freeze({
           title: "Хан-Тенгри и Победа",
           range: "Центральный Тянь-Шань",
-          locationLabel: "Иныльчек, Казахстан / Кыргызстан",
+          locationLabel: "Иныльчек, Казахстан / Кыргызстан / Китай",
           description:
             "Высочайший узел Тянь-Шаня: ледник Иныльчек, Хан-Тенгри (7 010 м) и пик Победы (7 439 м).",
         }),
         en: Object.freeze({
           title: "Khan Tengri & Pobeda",
           range: "Central Tian Shan",
-          locationLabel: "Enylchek, Kazakhstan / Kyrgyzstan",
+          locationLabel: "Enylchek, Kazakhstan / Kyrgyzstan / China",
           description:
             "Highest massif of the Tian Shan: Inylchek Glacier, Khan Tengri (7,010 m), and Jengish Chokusu (7,439 m).",
         }),
         kk: Object.freeze({
           title: "Хан Тәңірі және Жеңіс",
           range: "Орталық Тянь-Шань",
-          locationLabel: "Еңілшек, Қазақстан / Қырғызстан",
+          locationLabel: "Еңілшек, Қазақстан / Қырғызстан / Қытай",
           description:
             "Тянь-Шаньның ең биік торабы: Еңілшек мұздығы, Хан Тәңірі (7 010 м) және Жеңіс шыңы (7 439 м).",
         }),
@@ -640,6 +641,373 @@
         }),
       }),
       paths: makePlaceholderPaths("pamir-central"),
+    }),
+
+    "fann-mountains": Object.freeze({
+      id: "fann-mountains",
+      country: "tj",
+      status: "ready",
+      bounds: Object.freeze({
+        west: 67.75,
+        east: 68.55,
+        south: 38.95,
+        north: 39.42,
+      }),
+      base: 1101,
+      maxElevation: 5489,
+      areaKm2: 3608,
+      estimatedOfflineMb: 18,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1921,
+        ny1s: 1129,
+        offsetM: 1000,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 68.55,
+        east: 68.73,
+        south: 38.95,
+        north: 39.42,
+        nx: 217,
+        ny: 359,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([67.8, 68.0, 68.2, 68.4]),
+        lat: Object.freeze([39.0, 39.2, 39.4]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/366184519",
+          badge: Object.freeze({
+            ru: "Высшая точка · 5 489 м",
+            en: "Highest peak · 5,489 m",
+            kk: "Ең биік шың · 5 489 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/2029123576",
+          badge: Object.freeze({
+            ru: "Вторая вершина · 5 306 м",
+            en: "2nd summit · 5,306 m",
+            kk: "Екінші шың · 5 306 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/9489167",
+          badge: Object.freeze({
+            ru: "Знаменитое озеро",
+            en: "Iconic lake",
+            kk: "Әйгілі көл",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Фанские горы",
+          range: "Гиссаро-Алай · Таджикистан",
+          locationLabel: "Фанские горы, Таджикистан",
+          description:
+            "Высочайший пик Чимтарга (5 489 м), вершины Большая Ганза, Бодхона, Энергия, Замок и Чапдара, озёра Искандеркуль, Алаудинские, Куликалонские, Мутные, Большое Алло, Маргузорские озёра и альплагерь Артуч.",
+        }),
+        en: Object.freeze({
+          title: "Fann Mountains",
+          range: "Hissar-Alay · Tajikistan",
+          locationLabel: "Fann Mountains, Tajikistan",
+          description:
+            "Chimtarga Peak (5,489 m), Bolshaya Ganza, Bodkhona, Energiya, Zamok, and Chapdara peaks, Iskanderkul, Alaudin, Kulikalon, Mutnye, Big Allo, Marguzor (Seven) Lakes, and Artuch Base Camp.",
+        }),
+        kk: Object.freeze({
+          title: "Фан таулары",
+          range: "Гиссар-Алай · Тәжікстан",
+          locationLabel: "Фан таулары, Тәжікстан",
+          description:
+            "Ең биік Чимтарга шыңы (5 489 м), Үлкен Ганза, Бодхона, Энергия, Замок және Чапдара шыңдары, Искандеркөл, Алаудин, Құлиқалон, Мутные, Үлкен Алло, Марғұзор көлдері және Артуч альплагері.",
+        }),
+      }),
+      paths: makePlaceholderPaths("fann-mountains"),
+    }),
+
+    "karakoram-k2": Object.freeze({
+      id: "karakoram-k2",
+      country: Object.freeze(["pk", "cn"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 76.0,
+        east: 76.85,
+        south: 35.5,
+        north: 36.05,
+      }),
+      base: 3148,
+      maxElevation: 8611,
+      areaKm2: 4695,
+      estimatedOfflineMb: 14,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2041,
+        ny1s: 1321,
+        offsetM: 1500,
+        scaleM: 0.12,
+      }),
+      horizonEast: Object.freeze({
+        west: 76.85,
+        east: 77.03,
+        south: 35.5,
+        north: 36.05,
+        nx: 217,
+        ny: 420,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([76.1, 76.3, 76.5, 76.7]),
+        lat: Object.freeze([35.6, 35.8, 36.0]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/13681846534",
+          badge: Object.freeze({
+            ru: "2-я вершина мира · 8 611 м",
+            en: "World #2 · 8,611 m",
+            kk: "Әлемде 2-ші · 8 611 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/565159951",
+          badge: Object.freeze({
+            ru: "Восьмитысячник · 8 051 м",
+            en: "8,000 m peak · 8,051 m",
+            kk: "Сегізмыңдық · 8 051 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/271971145",
+          badge: Object.freeze({
+            ru: "Восьмитысячник · 8 080 м",
+            en: "8,000 m peak · 8,080 m",
+            kk: "Сегізмыңдық · 8 080 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Каракорум и К2",
+          range: "Балторо · Конкордия · Чогори",
+          locationLabel: "Балторо, Пакистан / Китай",
+          description:
+            "Высочайший узел Каракорума: К2 / Чогори (8 611 м), Броуд-Пик (8 051 м), Гашербрум I и II, Машербрум, башни Транго, ледник Балторо и Конкордия.",
+        }),
+        en: Object.freeze({
+          title: "Karakoram & K2",
+          range: "Baltoro · Concordia · Chogori",
+          locationLabel: "Baltoro, Pakistan / China",
+          description:
+            "Heart of the Karakoram: K2 (8,611 m), Broad Peak (8,051 m), Gasherbrum I & II, Masherbrum, Trango Towers, Baltoro Glacier, and Concordia.",
+        }),
+        kk: Object.freeze({
+          title: "Қарақорым және К2",
+          range: "Балторо · Конкордия · Чогори",
+          locationLabel: "Балторо, Пәкістан / Қытай",
+          description:
+            "Қарақорымның ең биік торабы: К2 / Чогори (8 611 м), Броуд-Пик (8 051 м), Гашербрум I және II, Машербрум, Транго мұнаралары, Балторо мұздығы және Конкордия.",
+        }),
+      }),
+      paths: makePlaceholderPaths("karakoram-k2"),
+    }),
+
+    "elbrus": Object.freeze({
+      id: "elbrus",
+      country: Object.freeze(["ru", "ge"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 42.15,
+        east: 42.9,
+        south: 43.08,
+        north: 43.52,
+      }),
+      base: 1042,
+      maxElevation: 5642,
+      areaKm2: 2973,
+      estimatedOfflineMb: 18,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1801,
+        ny1s: 1057,
+        offsetM: 500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 42.9,
+        east: 43.08,
+        south: 43.08,
+        north: 43.52,
+        nx: 217,
+        ny: 337,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([42.2, 42.4, 42.6, 42.8]),
+        lat: Object.freeze([43.1, 43.3, 43.5]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/281936304",
+          badge: Object.freeze({
+            ru: "Высшая точка · 5 642 м",
+            en: "Highest peak · 5,642 m",
+            kk: "Ең биік шың · 5 642 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/281936405",
+          badge: Object.freeze({
+            ru: "Восточный конус · 5 621 м",
+            en: "East summit · 5,621 m",
+            kk: "Шығыс шың · 5 621 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3603876755",
+          badge: Object.freeze({
+            ru: "Легенда Кавказа · 4 710 м",
+            en: "Caucasus icon · 4,710 m",
+            kk: "Кавказ аңызы · 4 710 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Приэльбрусье и Эльбрус",
+          range: "Большой Кавказ · Баксан · Джилы-Су",
+          locationLabel: "Кабардино-Балкария, Россия / Грузия",
+          description:
+            "Высочайшая вершина Европы и Кавказа — Эльбрус (5 642 м), Азау, Терскол, Чегет, Джилы-Су, ущелья Адыл-Су и Адыр-Су, Ушба (4 710 м) и Шхельда.",
+        }),
+        en: Object.freeze({
+          title: "Elbrus & Prielbrusye",
+          range: "Greater Caucasus · Baksan · Dzhily-Su",
+          locationLabel: "Kabardino-Balkaria, Russia / Georgia",
+          description:
+            "Highest peak of Europe and the Caucasus — Mount Elbrus (5,642 m), Azau, Terskol, Cheget, Dzhily-Su, Adyl-Su and Adyr-Su gorges, Ushba (4,710 m), and Shkhelda.",
+        }),
+        kk: Object.freeze({
+          title: "Эльбрус және Приэльбрусье",
+          range: "Үлкен Кавказ · Бақсан · Жылы-Су",
+          locationLabel: "Қабарда-Балқария, Ресей / Грузия",
+          description:
+            "Еуропа мен Кавказдың ең биік шыңы — Эльбрус (5 642 м), Азау, Терскол, Чегет, Жылы-Су, Адыл-Су және Адыр-Су шатқалдары, Ушба (4 710 м) және Шхельда.",
+        }),
+      }),
+      paths: makePlaceholderPaths("elbrus"),
+    }),
+
+    "altai-belukha": Object.freeze({
+      id: "altai-belukha",
+      country: Object.freeze(["ru", "kz"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 86.1,
+        east: 86.95,
+        south: 49.5,
+        north: 50.18,
+      }),
+      base: 787,
+      maxElevation: 4506,
+      areaKm2: 4614,
+      estimatedOfflineMb: 22,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2041,
+        ny1s: 1633,
+        offsetM: 500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 86.95,
+        east: 87.13,
+        south: 49.5,
+        north: 50.18,
+        nx: 217,
+        ny: 521,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([86.2, 86.4, 86.6, 86.8]),
+        lat: Object.freeze([49.6, 49.8, 50.0]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/283190622",
+          badge: Object.freeze({
+            ru: "Высшая точка · 4 506 м",
+            en: "Highest peak · 4,506 m",
+            kk: "Ең биік шың · 4 506 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/25958644",
+          badge: Object.freeze({
+            ru: "Главное озеро",
+            en: "Iconic lake",
+            kk: "Басты көл",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/9902740",
+          badge: Object.freeze({
+            ru: "Бирюзовая жемчужина",
+            en: "Alpine lake",
+            kk: "Көгілдір көл",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Алтай и Белуха",
+          range: "Катунский хребет · Аккем · Кучерла",
+          locationLabel: "Республика Алтай, Россия / Казахстан",
+          description:
+            "Высшая точка Сибири и Алтая — гора Белуха (4 506 м), Аккемское и Кучерлинское озёра, долина Ярлу, Семь озёр, перевал Кара-Тюрек, Тюнгур, Рахмановские ключи и Коккольский водопад.",
+        }),
+        en: Object.freeze({
+          title: "Altai & Belukha",
+          range: "Katun Range · Akkem · Kucherla",
+          locationLabel: "Altai Republic, Russia / Kazakhstan",
+          description:
+            "Highest peak of Siberia and the Altai — Belukha Mountain (4,506 m), Akkem and Kucherla Lakes, Yarlu Valley, Seven Lakes, Kara-Tyurek Pass, Tyungur, Rakhmanov Springs, and Kokkol Waterfall.",
+        }),
+        kk: Object.freeze({
+          title: "Алтай және Мұзтау (Белуха)",
+          range: "Қатын жотасы · Ақкем · Көккөл",
+          locationLabel: "Алтай, Ресей / Қазақстан",
+          description:
+            "Сібір мен Алтайдың ең биік шыңы — Мұзтау / Белуха (4 506 м), Ақкем және Кучерла көлдері, Ярлу аңғары, Қара-Түрек асуы, Тюнгур, Рахман қайнары және Көккөл сарқырамасы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("altai-belukha"),
     }),
   });
 

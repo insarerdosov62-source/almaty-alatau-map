@@ -1,0 +1,29 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "karakoram-k2",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 76,
+    "east": 76.85,
+    "south": 35.5,
+    "north": 36.05
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2B_43SFV_20260630_0_L2A+S2B_43SEV_20260630_0_L2A",
+  "time_utc": "2026-06-30T05:49:03.861000Z",
+  "sun_azimuth_deg": 125.745958721766,
+  "sun_elevation_deg": 70.7350076760163,
+  "full_tile_cloud_percent": 0.73379,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_43SFV_20260630_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/FV/2026/6/S2B_43SFV_20260630_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/FV/2026/6/S2B_43SFV_20260630_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/S/FV/2026/6/S2B_43SFV_20260630_0_L2A/B02.tif"
+  },
+  "sha256": "e26d723b146bd3151b83be4803485a2d05b41a808c7250955ef2326e922c2bb6"
+}

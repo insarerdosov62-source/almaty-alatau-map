@@ -1,0 +1,187 @@
+{
+  "baseLayers": {
+    "aerialway": {
+      "canonicalVertices": 0,
+      "features": 0,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "cliffs_ridges": {
+      "canonicalVertices": 31695,
+      "features": 3526,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "dam": {
+      "canonicalVertices": 5,
+      "features": 1,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "ice": {
+      "canonicalVertices": 20871,
+      "features": 463,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "landcover": {
+      "canonicalVertices": 40279,
+      "features": 609,
+      "maxZoom": 13,
+      "minZoom": 10
+    },
+    "mountain_paths": {
+      "canonicalVertices": 46554,
+      "features": 2537,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "protected": {
+      "canonicalVertices": 171,
+      "features": 1,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "roads": {
+      "canonicalVertices": 21413,
+      "features": 1192,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "settlements": {
+      "canonicalVertices": 83,
+      "features": 83,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_area": {
+      "canonicalVertices": 7712,
+      "features": 184,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_line": {
+      "canonicalVertices": 38714,
+      "features": 1435,
+      "maxZoom": 15,
+      "minZoom": 10
+    }
+  },
+  "catalogClasses": {
+    "camp": 28,
+    "glacier": 29,
+    "hut": 1,
+    "lake": 51,
+    "pass": 222,
+    "protected_area": 1,
+    "ruins": 4,
+    "shelter": 4,
+    "spring": 4,
+    "summit": 144,
+    "unnamed_peak": 25,
+    "unnamed_saddle": 43,
+    "valley": 17,
+    "viewpoint": 7,
+    "waterfall": 3
+  },
+  "deferredAndRetained": {
+    "note": "Preserved externally in G3 canonical-features.ndjson (OD-G4-04).",
+    "p1Vertices": 82926,
+    "retainedVertices": 84462
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "networkRestoration": {
+    "filteredOutBelowThreshold": {
+      "roads:highway=residential": 32
+    },
+    "layers": {
+      "mountain_paths": {
+        "bySubclass": {
+          "highway=footway": {
+            "features": 74,
+            "lengthKm": 8.74
+          },
+          "highway=path": {
+            "features": 2463,
+            "lengthKm": 1605.91
+          }
+        },
+        "features": 2537,
+        "lengthKm": 1614.65,
+        "vertices": 46554
+      },
+      "roads": {
+        "bySubclass": {
+          "highway=living_street": {
+            "features": 24,
+            "lengthKm": 5.03
+          },
+          "highway=primary": {
+            "features": 75,
+            "lengthKm": 9.96
+          },
+          "highway=residential": {
+            "features": 520,
+            "lengthKm": 105.25
+          },
+          "highway=secondary": {
+            "features": 23,
+            "lengthKm": 16.68
+          },
+          "highway=service": {
+            "features": 45,
+            "lengthKm": 13.89
+          },
+          "highway=tertiary": {
+            "features": 91,
+            "lengthKm": 126.08
+          },
+          "highway=tertiary_link": {
+            "features": 1,
+            "lengthKm": 0.01
+          },
+          "highway=track": {
+            "features": 219,
+            "lengthKm": 176.54
+          },
+          "highway=unclassified": {
+            "features": 194,
+            "lengthKm": 230.24
+          }
+        },
+        "features": 1192,
+        "lengthKm": 683.68,
+        "vertices": 21413
+      }
+    }
+  },
+  "p0Summary": {
+    "baseFeatures": 10031,
+    "baseVertices": 207497,
+    "catalogFeatures": 583,
+    "totalP0Features": 4316
+  },
+  "packId": "mf-8007d20ddb73",
+  "profile": "mountain-first-restored-v2",
+  "quarantine": {
+    "holeCrossesAoiBoundaryDisclosures": {
+      "affectedCatalogGlacierPct": 0.0,
+      "affectedIceGlaciers": 0,
+      "affectedIcePct": 0.0,
+      "affectedLandcover": 0,
+      "affectedLandcoverPct": 0.0,
+      "count": 0,
+      "policy": "OD-G4-02: strict quarantine retained; no silent repair."
+    },
+    "reasons": {},
+    "totalQuarantined": 0
+  },
+  "schema": "alatau.cartographia.g4-inventory/1"
+}

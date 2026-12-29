@@ -8,7 +8,6 @@
   const BUILD = "82";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
-  const MARKERS_URL = "./data/world/markers.geojson?v=" + BUILD;
   const MAX_LAT = 85.05112878;
   const MIN_ZOOM = 1.0;
   const MAX_ZOOM = 14.0;
@@ -21,11 +20,7 @@
   const REGION_DOT_ID = "world-regions-dot";
   const REGION_LABEL_ID = "world-regions-label";
   const CITY_LABEL_ID = "world-cities-label";
-  const CITY_UNCLUSTERED_DOT_ID = "world-cities-unclustered-dot";
-  const CITY_UNCLUSTERED_LABEL_ID = "world-cities-unclustered-label";
   const RANGE_LABEL_ID = "world-ranges-label";
-  const CLUSTER_ID = "world-markers-cluster";
-  const CLUSTER_COUNT_ID = "world-markers-cluster-count";
   const CATALOG_SOURCE_ID = "world-catalog-places";
   const CATALOG_CLUSTER_ID = "world-catalog-cluster";
   const CATALOG_CLUSTER_COUNT_ID = "world-catalog-cluster-count";
@@ -37,8 +32,7 @@
     CATALOG_CLUSTER_ID,
     ZONE_FILL_ID,
     REGION_DOT_ID,
-    REGION_LABEL_ID,
-    CLUSTER_ID
+    REGION_LABEL_ID
   ];
   const OFM_SOURCE_ID = "openfreemap-planet";
   const OFM_TILEJSON_URL = "https://tiles.openfreemap.org/planet";
@@ -81,7 +75,6 @@
   let pendingGpx = null;
   let pendingSelectedPlace = null;
   let pendingCatalogPlaces = null;
-  let baseMarkersGeojson = null;
   const REGION_DETAIL_ATTACH_Z = 9.0;
   const REGION_DETAIL_DETACH_Z = 8.4;
   const attachedRegionPacks = new Map();
@@ -685,88 +678,6 @@
       }, beforeDot);
     }
 
-    // Clustered city markers source for hundreds of markers without crowding at low zoom
-    if (!m.getSource("world-cities-clustered")) {
-      m.addSource("world-cities-clustered", {
-        type: "geojson",
-        data: baseMarkersGeojson || { type: "FeatureCollection", features: [] },
-        cluster: true,
-        clusterRadius: 34,
-        clusterMaxZoom: 4
-      });
-    }
-    if (!m.getLayer(CLUSTER_ID)) {
-      m.addLayer({
-        id: CLUSTER_ID,
-        type: "circle",
-        source: "world-cities-clustered",
-        filter: ["has", "point_count"],
-        maxzoom: 5,
-        paint: {
-          "circle-color": "#263630",
-          "circle-stroke-color": "#94baa2",
-          "circle-stroke-width": 1.3,
-          "circle-radius": ["step", ["get", "point_count"], 11, 5, 14, 15, 17]
-        }
-      });
-    }
-    if (!m.getLayer(CLUSTER_COUNT_ID)) {
-      m.addLayer({
-        id: CLUSTER_COUNT_ID,
-        type: "symbol",
-        source: "world-cities-clustered",
-        filter: ["has", "point_count"],
-        maxzoom: 5,
-        layout: {
-          "text-field": ["get", "point_count_abbreviated"],
-          "text-font": ["Atlas Sans Medium"],
-          "text-size": 10.5
-        },
-        paint: {
-          "text-color": "#e2efe6"
-        }
-      });
-    }
-    if (!m.getLayer(CITY_UNCLUSTERED_DOT_ID)) {
-      m.addLayer({
-        id: CITY_UNCLUSTERED_DOT_ID,
-        type: "circle",
-        source: "world-cities-clustered",
-        filter: ["!", ["has", "point_count"]],
-        minzoom: 2,
-        maxzoom: 5,
-        paint: {
-          "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 2.0, 5, 3.2],
-          "circle-color": "#c9ded1",
-          "circle-stroke-color": "#0e1412",
-          "circle-stroke-width": 1.2
-        }
-      });
-    }
-    if (!m.getLayer(CITY_UNCLUSTERED_LABEL_ID)) {
-      m.addLayer({
-        id: CITY_UNCLUSTERED_LABEL_ID,
-        type: "symbol",
-        source: "world-cities-clustered",
-        filter: ["!", ["has", "point_count"]],
-        minzoom: 2,
-        maxzoom: 5,
-        layout: {
-          "text-field": langField(currentLang),
-          "text-font": ["Atlas Sans Regular"],
-          "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 5, 12],
-          "text-offset": [0, 0.75],
-          "text-anchor": "top",
-          "text-optional": true
-        },
-        paint: {
-          "text-color": "#d5e4db",
-          "text-halo-color": "rgba(12, 18, 16, 0.88)",
-          "text-halo-width": 1.2
-        }
-      });
-    }
-
     if (!m.getSource(CATALOG_SOURCE_ID)) {
       m.addSource(CATALOG_SOURCE_ID, {
         type: "geojson",
@@ -1013,7 +924,7 @@
 
   function applyLanguageToMap(m, lang) {
     const expr = langField(lang);
-    for (const id of [RANGE_LABEL_ID, CITY_LABEL_ID, CITY_UNCLUSTERED_LABEL_ID, REGION_LABEL_ID]) {
+    for (const id of [RANGE_LABEL_ID, CITY_LABEL_ID, REGION_LABEL_ID]) {
       if (m.getLayer(id)) m.setLayoutProperty(id, "text-field", expr);
     }
     const ofmExpr = ofmLangField(lang);
@@ -1270,8 +1181,6 @@
       (f) => f.layer && (f.layer.id === REGION_DOT_ID || f.layer.id === REGION_LABEL_ID) && f.properties && f.properties.regionId
     );
     if (dotOrLabel) return { type: "region", regionId: String(dotOrLabel.properties.regionId), feature: dotOrLabel };
-    const cluster = feats.find((f) => f.layer && f.layer.id === CLUSTER_ID);
-    if (cluster) return { type: "cluster", feature: cluster };
     const zone = feats.find((f) => f.properties && f.properties.regionId);
     if (zone) return { type: "region", regionId: String(zone.properties.regionId), feature: zone };
     return null;
@@ -1280,21 +1189,9 @@
   function loadStyleAndMarkers() {
     if (!cachedStylePromise) {
       cachedStylePromise = (async () => {
-        const [styleRes, markersRes] = await Promise.all([
-          fetch(absUrl(STYLE_URL)),
-          fetch(absUrl(MARKERS_URL)).catch(() => null)
-        ]);
+        const styleRes = await fetch(absUrl(STYLE_URL));
         if (!styleRes.ok) throw new Error("Failed to load world style.json: HTTP " + styleRes.status);
         const rawStyle = await styleRes.json();
-        if (markersRes && markersRes.ok) {
-          try {
-            const fc = await markersRes.json();
-            const cityFeats = Array.isArray(fc.features)
-              ? fc.features.filter((f) => f && f.properties && f.properties.kind === "city")
-              : [];
-            baseMarkersGeojson = { type: "FeatureCollection", features: cityFeats };
-          } catch {}
-        }
         return normalizeStyle(rawStyle);
       })().catch((err) => {
         cachedStylePromise = null;
@@ -1463,16 +1360,6 @@
         }
         if (hit && hit.type === "catalog-cluster") {
           const src = m.getSource(CATALOG_SOURCE_ID);
-          const clusterId = hit.feature.properties.cluster_id;
-          if (src && typeof src.getClusterExpansionZoom === "function") {
-            src.getClusterExpansionZoom(clusterId).then((z) => {
-              m.easeTo({ center: hit.feature.geometry.coordinates, zoom: z, duration: 320 });
-            }).catch(() => {});
-          }
-          return;
-        }
-        if (hit && hit.type === "cluster") {
-          const src = m.getSource("world-cities-clustered");
           const clusterId = hit.feature.properties.cluster_id;
           if (src && typeof src.getClusterExpansionZoom === "function") {
             src.getClusterExpansionZoom(clusterId).then((z) => {

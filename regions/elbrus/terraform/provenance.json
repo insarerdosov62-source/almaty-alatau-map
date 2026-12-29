@@ -1,0 +1,128 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "elbrus",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 42.15,
+    "east": 42.9,
+    "south": 43.08,
+    "north": 43.52
+  },
+  "demGrid": {
+    "nx": 1801,
+    "ny": 1057,
+    "offsetM": 500,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 337,
+    "offsetM": 500,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2B_37TGJ_20260913_0_L2A+S2B_37TGH_20260913_0_L2A+S2B_38TLN_20260913_0_L2A+S2A_38TLP_20260910_1_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N43_E042.tif": {
+      "bytes": 41375641,
+      "sha256": "c21e795d4e769850be0bccac480f742ab00abe8f36202be3dd8583e1ff0c7eba"
+    },
+    "copdem/N43_E043.tif": {
+      "bytes": 40988125,
+      "sha256": "59f61fca957896fd38e208026c02cb9193540de89c847338c703a9e046f85ec1"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N42E042_Map.tif": {
+      "bytes": 66035601,
+      "sha256": "3bcfc9075e1a9ffeeb0f7e5d9f63151f8b4e966ee2bbed0fc0d685c1924af93b"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "29197c1422f9cf033d1fb54aca8f499f5bea83a314b54106c3f4f89d9841a608"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "cb90c04fcca43bad30e4898dbc12ad88560eca3006deffcd46b5dd1dddf93f25"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "6ca955e61787b0e6aa4988cb26571457943cc2e44bbc6d10065dda6e6768b6f2"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "b16cbcb1a37d4e36ba9d0d30b5509c79bac1c5560e152bc0f9e61df8d37943d2"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "9b56e88ee13c3840d017a0ede8fb6a475a91b4db342abae7bdf96863027eff58"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 973,
+      "sha256": "443463d6a9de295bf8624c48e262657c0c1ca782608907eb82b3bd668c4dcc85"
+    },
+    "ao-shadow.png": {
+      "bytes": 1610654,
+      "sha256": "16f1dcc9c6345dc12f8b7518e473847a35c398b3105ab2e27afb7d21e859fa5c"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1351654,
+      "sha256": "c4232537d791d03fcedcd4f05704eaed4a8a314a74e98de9234e1440ff368ad0"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 2137865,
+      "sha256": "76cf9ac82da26338baff3bae65f4f9c9004cd201c9249fa407da0d0ae44cd690"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 94778,
+      "sha256": "a6c681ec70d87bb3089e3a82a2f2d0589ab08037350ed7dc01f415c05eb51d04"
+    },
+    "satellite-4k.webp": {
+      "bytes": 3195106,
+      "sha256": "fb12dc829c84988692824d7760c1e95af7cb5c6654ba0d9c5c20eb39c58c411b"
+    },
+    "surface-masks.png": {
+      "bytes": 319907,
+      "sha256": "3a729faafd0d057ae86c2eb2d9b126f4b86b19227a4d6c1aa964428c3cb5cdb7"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "attribution": "Contains modified Copernicus Sentinel data",
+    "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 3195106,
+    "sha256": "fb12dc829c84988692824d7760c1e95af7cb5c6654ba0d9c5c20eb39c58c411b"
+  }
+}

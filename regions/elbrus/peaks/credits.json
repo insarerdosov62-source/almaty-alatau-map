@@ -1,0 +1,239 @@
+{
+  "osm:node/281936304": {
+    "title": "Эльбрус (Западная вершина)",
+    "title_en": "Mount Elbrus (West Summit)",
+    "title_kk": "Эльбрус (Батыс шыңы)",
+    "aliases": ["Эльбрус", "Эльбрус Западный", "Минги-Тау", "Mount Elbrus", "Elbrus West"],
+    "eleM": 5642,
+    "eleSource": "Wikipedia / ФАР (5 642 м; на модели Copernicus DEM 5 623 м)",
+    "artist": "JukoFF",
+    "alt": "Двуглавый массив Эльбруса (5 642 м) на Большом Кавказе",
+    "alt_en": "Twin-domed Mount Elbrus (5,642 m) in the Greater Caucasus",
+    "alt_kk": "Үлкен Кавказдағы қос басты Эльбрус (5 642 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Elbrus_May_2008.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Elbrus_May_2008.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "summary": {
+      "ru": "Высочайшая вершина России, Кавказа и Европы (5 642 м), входящая в программу «Семь вершин». Потухший двуглавый стратовулкан. Классический маршрут с юга проходит от канатных дорог Азау и приюта Гарабаши через скалы Пастухова и седловину.",
+      "en": "Highest summit of Russia, the Caucasus, and Europe (5,642 m), and one of the Seven Summits. A dormant twin-cone stratovolcano whose classic south route climbs from Azau and Garabashi via Pastukhov Rocks and the saddle.",
+      "kk": "Ресейдің, Кавказдың және Еуропаның ең биік шыңы (5 642 м), «Жеті шың» бағдарламасына кіреді. Оңтүстіктен классикалық бағыт Азау мен Гарабаши арқылы өтеді."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Классический маршрут с юга (Азау → Гарабаши → Седловина)",
+        "name_en": "Classic south route (Azau → Garabashi → Saddle)",
+        "name_kk": "Оңтүстік классикалық маршрут (Азау → Гарабаши → Ершік)",
+        "detail": "Самый популярный подъём: от Гарабаши (3 780 м) и Дизель Хата (4 050 м) через скалы Пастухова и Косую полку.",
+        "detail_en": "Most popular ascent from Garabashi (3,780 m) and Diesel Hut (4,050 m) via Pastukhov Rocks and the traverse.",
+        "detail_kk": "Гарабаши (3 780 м) мен Дизель Хаттан (4 050 м) Пастухов жартастары арқылы ең танымал маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+        "gradeSource": "https://www.alpfederation.ru/"
+      },
+      {
+        "grade": "2А",
+        "name": "Восхождение с севера (Джилы-Су → Поляна Эммануэля → скалы Ленца)",
+        "name_en": "North route (Dzhily-Su → Emmanuel Meadow → Lenz Rocks)",
+        "name_kk": "Солтүстік маршрут (Жылы-Су → Эммануэль алаңы → Ленц жартастары)",
+        "detail": "Автономный классический маршрут без канатных дорог со стороны Джилы-Су.",
+        "detail_en": "Autonomous classic ascent without cable cars starting from Dzhily-Su.",
+        "detail_kk": "Жылы-Су жағынан арқанжолсыз автономды классикалық өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Elbrus"
+      }
+    ]
+  },
+  "osm:node/281936405": {
+    "title": "Эльбрус (Восточная вершина)",
+    "title_en": "Mount Elbrus (East Summit)",
+    "title_kk": "Эльбрус (Шығыс шыңы)",
+    "aliases": ["Эльбрус Восточный", "Elbrus East"],
+    "eleM": 5621,
+    "eleSource": "Wikipedia (5 621 м)",
+    "artist": "Aleksandr Markin",
+    "alt": "Восточный и Западный конусы Эльбруса",
+    "alt_en": "East and West volcanic cones of Mount Elbrus",
+    "alt_kk": "Эльбрустың Шығыс және Батыс конустары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Elbrus_(cropped).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Elbrus_(cropped).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "summary": {
+      "ru": "Восточная вершина Эльбруса (5 621 м), отделённая от Западной широкой седловиной (5 416 м). Часто проходится при траверсе с севера на юг или в рамках «Креста Эльбруса».",
+      "en": "East Summit of Mount Elbrus (5,621 m), separated from the West Summit by the broad 5,416 m saddle. Frequently climbed via the north route or as a two-summit traverse.",
+      "kk": "Эльбрустың Шығыс шыңы (5 621 м), Батыс шыңнан 5 416 м биіктіктегі кең ершікпен бөлінген."
+    }
+  },
+  "osm:node/3603876755": {
+    "title": "Ушба (Южная вершина)",
+    "title_en": "Ushba (South Summit)",
+    "title_kk": "Ушба (Оңтүстік шыңы)",
+    "aliases": ["Ушба", "Ушба Южная", "Ushba", "Southern Ushba"],
+    "eleM": 4710,
+    "eleSource": "Wikipedia / ФАР (4 710 м)",
+    "artist": "MaxBenidze",
+    "alt": "Двуглавая вершина Ушба в Сванетии (Грузия)",
+    "alt_en": "Twin-spired Ushba rising above Svaneti, Georgia",
+    "alt_kk": "Сванетиядағы қос басты Ушба шыңы (Грузия)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ushba_mountain,_Svaneti_region,_Georgia_2018.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ushba_mountain,_Svaneti_region,_Georgia_2018.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ushba",
+    "summary": {
+      "ru": "Одна из самых грозных и красивых вершин Кавказа (4 710 м) в Верхней Сванетии, известная как «Кавказский Маттерхорн». На Южную Ушбу ведут исключительно сложные маршруты от 5А до 6Б.",
+      "en": "One of the most dramatic and formidable peaks of the Caucasus (4,710 m) in Upper Svaneti, often called the 'Matterhorn of the Caucasus'. South Ushba features serious alpine routes graded 5A to 6B.",
+      "kk": "Жоғарғы Сванетиядағы Кавказдың ең әсем әрі күрделі шыңдарының бірі (4 710 м), «Кавказ Маттерхорны» аталады."
+    },
+    "climbs": [
+      {
+        "grade": "5А–6А",
+        "name": "Классика по южному гребню / маршруты Габриэля Хергиани и Мышляева",
+        "name_en": "South ridge classic / Khergiani and Myshlyaev wall routes",
+        "name_kk": "Оңтүстік жота классикасы / Хергиани және Мышляев маршруттары",
+        "detail": "Сложные комбинированные и стенные маршруты на Южную вершину со стороны Ушбинского ледника.",
+        "detail_en": "Demanding mixed and big-wall routes to the South Summit from the Ushba Glacier.",
+        "detail_kk": "Ушба мұздығы жағынан Оңтүстік шыңға күрделі аралас және қабырға маршруттары.",
+        "source": "https://en.wikipedia.org/wiki/Ushba"
+      }
+    ]
+  },
+  "osm:node/3603876780": {
+    "title": "Ушба (Северная вершина)",
+    "title_en": "Ushba (North Summit)",
+    "title_kk": "Ушба (Солтүстік шыңы)",
+    "aliases": ["Ушба Северная", "North Ushba"],
+    "eleM": 4694,
+    "eleSource": "Wikipedia (4 694 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Ushba",
+    "summary": {
+      "ru": "Северная вершина двуглавой Ушбы (4 694 м). Классический подъём (4А) проходит через Ушбинское плато и северный гребень со стороны ледника Шхельда.",
+      "en": "North Summit of twin-peaked Ushba (4,694 m), traditionally climbed (4A) via the Ushba Plateau and north ridge from Shkhelda Glacier.",
+      "kk": "Қос басты Ушбаның Солтүстік шыңы (4 694 м), Ушба үстірті мен солтүстік жота арқылы өтеді."
+    }
+  },
+  "osm:node/4402349634": {
+    "title": "Главная Шхельда",
+    "title_en": "Main Shkhelda",
+    "title_kk": "Бас Шхельда",
+    "aliases": ["Шхельда", "Главная Шхельда", "Shkhelda"],
+    "eleM": 4368,
+    "eleSource": "Wikipedia / ФАР (4 368 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Shkhelda",
+    "summary": {
+      "ru": "Протяжённый скально-ледовый гребень (4 368 м) на границе России и Грузии над ущельем Адыл-Су — знаменитая «Пила Шхельды» с маршрутами до 5Б–6А.",
+      "en": "Long serrated rock-and-ice ridge (4,368 m) on the Russia–Georgia border above Adyl-Su valley, famous for its classic alpine traverse.",
+      "kk": "Ресей мен Грузия шекарасындағы Адыл-Су шатқалының үстіндегі созылған жартас-мұз жотасы (4 368 м)."
+    }
+  },
+  "osm:node/427960778": {
+    "title": "Донгуз-Орун Главный",
+    "title_en": "Donguz-Orun (Babis Mta)",
+    "title_kk": "Донгуз-Орун Бас шыңы",
+    "aliases": ["Донгуз-Орун", "Бабисмта", "Donguzorun", "Babis Mta"],
+    "eleM": 4454,
+    "eleSource": "Wikipedia (4 454 м)",
+    "artist": "Vladimir Yu. Arkhipov",
+    "alt": "Северная стена Донгуз-Оруна с «Семёркой» на леднике",
+    "alt_en": "North face of Donguz-Orun showing the famous snow '7' figure",
+    "alt_kk": "Мұздықтағы әйгілі «7» бейнесі бар Донгуз-Орунның солтүстік қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donguz-Orunbashi.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Donguz-Orunbashi.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Babis_Mta",
+    "summary": {
+      "ru": "Один из самых узнаваемых силуэтов Приэльбрусья (4 454 м) напротив поляны Чегет, знаменитый гигантской ледовой «семёркой» на северной стене.",
+      "en": "One of the most recognizable silhouettes of Prielbrusye (4,454 m) facing Cheget, famous for the giant snow '7' pattern across its north face.",
+      "kk": "Чегетке қарсы орналасқан Приэльбрусьенің ең танымал шыңдарының бірі (4 454 м)."
+    }
+  },
+  "osm:node/995954766": {
+    "title": "Гора Чегет",
+    "title_en": "Mount Cheget",
+    "title_kk": "Чегет тауы",
+    "aliases": ["Чегет", "Cheget"],
+    "eleM": 3769,
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "summary": {
+      "ru": "Знаменитая обзорная и горнолыжная вершина Приэльбрусья (~3 769 м) напротив Эльбруса и ледника «Семёрка» на Донгуз-Оруне. Канатная дорога поднимает к кафе «Ай» и верхней станции.",
+      "en": "Famed panoramic and freeride peak (~3,769 m) facing Mount Elbrus and Donguz-Orun across the Baksan valley, served by chairlifts.",
+      "kk": "Эльбрус пен Донгуз-Орунға қарсы орналасқан әйгілі шолу және тау шаңғысы шыңы (~3 769 м)."
+    }
+  },
+  "osm:node/4398608907": {
+    "title": "Дизель Хат (Новый Приют 11)",
+    "title_en": "Diesel Hut (Priut 11)",
+    "title_kk": "Дизель Хат (11-пана)",
+    "aliases": ["Приют 11", "Дизель Хат", "Diesel Hut", "Priut 11"],
+    "eleM": 4050,
+    "artist": "Jaan Künnap",
+    "alt": "Исторический «Приют одиннадцати» на склоне Эльбруса",
+    "alt_en": "Historic Priut 11 high-altitude refuge on Mount Elbrus",
+    "alt_kk": "Эльбрус беткейіндегі тарихи «Он бір панасы»",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elbrus_76_(10)_%D0%9F%D1%80%D0%B8%D1%8E%D1%82_11.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Elbrus_76_(10)_%D0%9F%D1%80%D0%B8%D1%8E%D1%82_11.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Diesel_Hut",
+    "summary": {
+      "ru": "Высокогорный приют на высоте ~4 050 м на южном склоне Эльбруса на месте легендарного «Приюта одиннадцати» — ключевой штурмовой лагерь.",
+      "en": "High-altitude refuge at ~4,050 m on Elbrus's south slope standing at the site of the historic Priut 11 — the key staging camp for summit pushes.",
+      "kk": "Эльбрустың оңтүстік беткейінде, тарихи «Он бір панасы» орнындағы биік таулы пана (~4 050 м)."
+    }
+  },
+  "osm:node/7678079406": {
+    "title": "Приют Гарабаши",
+    "title_en": "Garabashi Refuge (Barrels)",
+    "title_kk": "Гарабаши панасы",
+    "aliases": ["Гарабаши", "Бочки", "Garabashi"],
+    "eleM": 3780,
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "summary": {
+      "ru": "Верхняя станция канатной дороги на Эльбрусе (3 780–3 847 м) и комплекс высокогорных приютов, от которого начинаются акклиматизационные выходы к скалам Пастухова.",
+      "en": "Upper Elbrus gondola terminal (3,780–3,847 m) and base camp huts where acclimatization hikes toward Pastukhov Rocks begin.",
+      "kk": "Эльбрустағы арқанжолдың жоғарғы станциясы (3 780 м) және акклиматизация шығулары басталатын паналар кешені."
+    }
+  },
+  "osm:node/2305876240": {
+    "title": "Водопад Султан-Су (Джилы-Су)",
+    "title_en": "Sultan Waterfall (Dzhily-Su)",
+    "title_kk": "Сұлтан-Су сарқырамасы (Жылы-Су)",
+    "aliases": ["Султан", "Султан-Су", "Джилы-Су", "Sultan Waterfall", "Dzhily-Su"],
+    "eleM": 2400,
+    "artist": "DmitryFadeev",
+    "alt": "Долина реки Малка и урочище Джилы-Су к северу от Эльбруса",
+    "alt_en": "Malka River valley and Dzhily-Su north of Mount Elbrus",
+    "alt_kk": "Эльбрустан солтүстіктегі Малка өзені мен Жылы-Су шатқалы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D1%80.%D0%9C%D0%B0%D0%BB%D0%BA%D0%B0.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D1%80.%D0%9C%D0%B0%D0%BB%D0%BA%D0%B0.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B8%D0%BB%D1%8B-%D0%A1%D1%83",
+    "summary": {
+      "ru": "Мощный 40-метровый водопад на реке Кызыл-Кол у термальных источников Джилы-Су на северном склоне Эльбруса.",
+      "en": "Powerful 40-meter waterfall on the Kyzyl-Kol River beside the Dzhily-Su mineral springs on the northern flank of Mount Elbrus.",
+      "kk": "Эльбрустың солтүстік беткейіндегі Жылы-Су минералды бұлақтарының жанындағы 40 метрлік қуатты сарқырама."
+    }
+  },
+  "osm:relation/7038329": {
+    "title": "Озеро Донгуз-Орун-Кёль",
+    "title_en": "Donguz-Orun-Kol Lake",
+    "title_kk": "Донгуз-Орун-Көл көлі",
+    "aliases": ["Донгуз-Орун-Кёль", "Донгуз-Орункёль", "Donguz-Orun-Kol"],
+    "eleM": 2530,
+    "refUrl": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B3%D1%83%D0%B7-%D0%9E%D1%80%D1%83%D0%BD-%D0%9A%D1%91%D0%BB%D1%8C",
+    "summary": {
+      "ru": "Бирюзовое ледниково-моренное озеро (~2 530 м) в ущелье у подножия Донгуз-Оруна и Когутая. Один из самых популярных треккинговых маршрутов с поляны Чегет.",
+      "en": "Glacial moraine lake (~2,530 m) below Donguz-Orun and Kogutai — a classic day hike from Cheget meadow.",
+      "kk": "Донгуз-Орун мен Қоғұтай етегіндегі мұздық-мореналық көл (~2 530 м), Чегеттен танымал треккинг бағыты."
+    }
+  }
+}

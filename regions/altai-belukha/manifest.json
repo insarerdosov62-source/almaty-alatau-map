@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "altai-belukha",
+  "build": "82",
+  "generated": "2026-12-29T08:38:54.564Z",
+  "bounds": {
+    "west": 86.1,
+    "east": 86.95,
+    "south": 49.5,
+    "north": 50.18
+  },
+  "base": 787,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2041,
+    "ny1s": 1633
+  },
+  "totalBytes": 22453162,
+  "files": [
+    {
+      "path": "regions/altai-belukha/data/cartographia/current.json",
+      "bytes": 261,
+      "sha256": "cf2c34517f20a3ee176885d97014b7a7912ec6d6452026cb5cacc5faec91218c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/base.pmtiles",
+      "bytes": 6252397,
+      "sha256": "c329990ebf5c577289413bfc5c91e66528e4ba8faba920992fef484ddc8beb64",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/catalog.json",
+      "bytes": 236348,
+      "sha256": "9791fbb1c66d361b84acee8c65344273f97d8b179bbb009ffd7da31c2eecfe02",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/current.json",
+      "bytes": 261,
+      "sha256": "cf2c34517f20a3ee176885d97014b7a7912ec6d6452026cb5cacc5faec91218c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/inventory.json",
+      "bytes": 4426,
+      "sha256": "de5f80abf65f5944541d898aa441365188e4c92e51796de6fb667b42890ece10",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/manifest.json",
+      "bytes": 2355,
+      "sha256": "c9f653970c0890f6cf9005e3707522e021aab8147b24ce74e99f5f5af55b3e4e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/provenance.json",
+      "bytes": 2091,
+      "sha256": "494144eb64d979c8a70557a4323a29077b0ade1d643368ead55d0a5131475cd6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/cartographia/packs/mf-f316bf8cf0ca/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/current.json",
+      "bytes": 269,
+      "sha256": "d730e0d4e1bc802e5076f03dc055888dd11828d0ed4a572aa5ee040d4f5645ba",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/current.json",
+      "bytes": 269,
+      "sha256": "d730e0d4e1bc802e5076f03dc055888dd11828d0ed4a572aa5ee040d4f5645ba",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/graph.pf1",
+      "bytes": 188884,
+      "sha256": "66802e4b7a468bdbac63856ae3e50932f9c9e8a1b0b47c95c8d6fa9e8d61e965",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/manifest.json",
+      "bytes": 1483,
+      "sha256": "6dbe2b1d2e6af0968f60be97f4c1360db9e15687b6511203eaf10739d2a7fc91",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/provenance.json",
+      "bytes": 1483,
+      "sha256": "c6c1ea1fa1658f77bbbffc17ebf68dd7dfa51d25c9ee8b24712db55a39d3f095",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/routes-geom.pf1",
+      "bytes": 639298,
+      "sha256": "4960a0712ccfbfd4d8726a3f3915b5c5b1edb552d52ff803656fed498b51a113",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/routes-index.json",
+      "bytes": 81894,
+      "sha256": "9f446ae14944fa0a11e1a5a2d8406fbcf5f928bd11d12a6d83bf1a72bb699b77",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/routes-ways.json",
+      "bytes": 76652,
+      "sha256": "3f817e61f39eaa9d63a3a3a48720db506420db076fbaaed60f0fa8680d926924",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/pathfinder/packs/pf-ae42ca9b414b/trailheads.json",
+      "bytes": 1105,
+      "sha256": "9b5a3878d158eb1bbe0d2258a6d3818ec7f5d696c0d8346675892af16c9fb924",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 302,
+      "sha256": "b7c4f5ccc079f69cfb7c9dc39f53c0de591203b257812aa4bf394bcdceda5348",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/dem-source.json",
+      "bytes": 1661,
+      "sha256": "21fe93380805eea409351975e097fd90fd3f99450df7bff7f35c8b3480e6423f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/heights.bin",
+      "bytes": 2626050,
+      "sha256": "5a3ed4074c17abe1870b6e9e575c2006d70b5256dda8a5a279f09256e167bdd0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/altai-belukha/peaks/credits.json",
+      "bytes": 17598,
+      "sha256": "424164dc23ba1d40576c993e57ad20bcbf409f6e31fb5f63964efefce8803089",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/satellite-source.json",
+      "bytes": 1344,
+      "sha256": "948d074d8a838e8362e1abe8ebea025fafb5269ba49456ac0d8bde6eb29096c0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/ao-shadow.png",
+      "bytes": 2546866,
+      "sha256": "7a2a5e2b3863ca0a73e3b5efa367524b1a7296bf52431ef7648c83258218379e",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/ATTRIBUTION.txt",
+      "bytes": 930,
+      "sha256": "d831b75987eadb020e557a0bb2b4ef9f12fb0617ab00c82ba35cdab37e025fd8",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/biome-atlas.webp",
+      "bytes": 1607446,
+      "sha256": "b806f9fc248dc15fe5026134cbbd0675a75d36f314c958dfdcc47da91db6e269",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/heights-1arcsec.bin.gz",
+      "bytes": 3645328,
+      "sha256": "f133b5c7776d1411809e28a3d4266fe7156fb62dfbc4a90883896e059c48fdc5",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/horizon-east-15km.bin.gz",
+      "bytes": 138943,
+      "sha256": "014b6f5f262894d4a6df6a63c8c303e37eacc5f839ae1f8d49cd908bf0ef79cb",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/provenance.json",
+      "bytes": 4353,
+      "sha256": "ad63f6e639654193c356fdae77ef4b99917c48fca7f8d22436aebc9f878ee7cc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/satellite-4k.webp",
+      "bytes": 3896610,
+      "sha256": "a07d3b8d829f65d5b7c0b9c9d264758cb501040bfa277dc5bb2b42f24b1b847d",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/altai-belukha/terraform/surface-masks.png",
+      "bytes": 231645,
+      "sha256": "226621b034717490cf7f2e048251f3ca36b94a8fb45d0f35f33762e5da148fa1",
+      "mime": "image/png"
+    }
+  ]
+}

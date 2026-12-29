@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "elbrus",
+  "build": "82",
+  "generated": "2026-12-29T06:56:34.441Z",
+  "bounds": {
+    "west": 42.15,
+    "east": 42.9,
+    "south": 43.08,
+    "north": 43.52
+  },
+  "base": 1042,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1801,
+    "ny1s": 1057
+  },
+  "totalBytes": 18810092,
+  "files": [
+    {
+      "path": "regions/elbrus/data/cartographia/current.json",
+      "bytes": 254,
+      "sha256": "5af0e41732bafe9414b6dfdebef53ad935e2d90411197c07c0f7f9fbcfa418f6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/base.pmtiles",
+      "bytes": 5050902,
+      "sha256": "7850a09bd9f592e663eb3683da62f6c4022f439dabbde318177c814ba2507528",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/catalog.json",
+      "bytes": 688243,
+      "sha256": "fe992f3de3734b91eebc10c0043d1461444aed5fadfac40a86673f12d1d1279b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/current.json",
+      "bytes": 254,
+      "sha256": "5af0e41732bafe9414b6dfdebef53ad935e2d90411197c07c0f7f9fbcfa418f6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/inventory.json",
+      "bytes": 4506,
+      "sha256": "5e7aa7ff24b3ffd1a0bb2e83fd18eea283d652873010bec29ea6661a23cd4524",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/manifest.json",
+      "bytes": 2348,
+      "sha256": "c81c6bb31d018d55597d3319540ab086f1f411ba7b9d46e00b5dd98ad26f7bbf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/provenance.json",
+      "bytes": 2084,
+      "sha256": "b2eb5b767157586c0368e0e2714bd3273233f4821ed6cb2ff3730803cc32bcdc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/cartographia/packs/mf-f145718c164e/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/current.json",
+      "bytes": 263,
+      "sha256": "c9a07fbf626b43e9e1c836842c9286d1cf3960ecbd8e449e3f393f3f73c561d7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/current.json",
+      "bytes": 263,
+      "sha256": "c9a07fbf626b43e9e1c836842c9286d1cf3960ecbd8e449e3f393f3f73c561d7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/graph.pf1",
+      "bytes": 433541,
+      "sha256": "727717f46b29024a69e3fc8f3f3f275cdd64e6c21908b18bf434f02037556c9f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/manifest.json",
+      "bytes": 1487,
+      "sha256": "25c92a50bdd69be6254863e4176f03d54fe806cc22d2b0921a8f9227024d748b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/provenance.json",
+      "bytes": 1518,
+      "sha256": "f69393b1d1ecae2ac0e6d75f6cda35be730a534b62af6f3da6668d78be51c6e2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/routes-geom.pf1",
+      "bytes": 631296,
+      "sha256": "6deef6dadcdd97f2166af2614cef3d3922f6313ecea5659aa60afe1722c16252",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/routes-index.json",
+      "bytes": 239370,
+      "sha256": "3a14d3a9e85d735743a6002b54f9e0d757590b9636318c20eea9c7244e134a71",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/routes-ways.json",
+      "bytes": 134853,
+      "sha256": "cdf3a086454424ef4c0787ff56e57ca0d8d04bfb477872fa61c4a42d23753b8e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/pathfinder/packs/pf-c92b0f31089b/trailheads.json",
+      "bytes": 11726,
+      "sha256": "09be71646a5c6c7814958578f84189ee8c9e355b46f7bc71708340dbda7bd510",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 295,
+      "sha256": "359daeb09f2d0b50367e3dccf34486421f5e1aadabd10c85a0c306a6d708a281",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/data/summit-tracks.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/dem-source.json",
+      "bytes": 1384,
+      "sha256": "2b19e9057fe85c29eaa636d8528d0049f0fc301538223b53f6a8adfd61ad7b23",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/heights.bin",
+      "bytes": 2626050,
+      "sha256": "4a98eddefb6eaced98eda2193c397f2a3eea67cfb7e3c2a80d179c2998df666f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/elbrus/peaks/credits.json",
+      "bytes": 18406,
+      "sha256": "a0d2c9e02b849a0d364029e5e4a59479587b61e13dc693bee3a50c12b8b2923f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/satellite-source.json",
+      "bytes": 1394,
+      "sha256": "9925ea0f4529a5f1b2ab1674303adb1b45621f6aca347c79ccaf972bbb79f0f6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/terraform/ao-shadow.png",
+      "bytes": 1610654,
+      "sha256": "16f1dcc9c6345dc12f8b7518e473847a35c398b3105ab2e27afb7d21e859fa5c",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/elbrus/terraform/ATTRIBUTION.txt",
+      "bytes": 973,
+      "sha256": "443463d6a9de295bf8624c48e262657c0c1ca782608907eb82b3bd668c4dcc85",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/elbrus/terraform/biome-atlas.webp",
+      "bytes": 1351654,
+      "sha256": "c4232537d791d03fcedcd4f05704eaed4a8a314a74e98de9234e1440ff368ad0",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2137865,
+      "sha256": "76cf9ac82da26338baff3bae65f4f9c9004cd201c9249fa407da0d0ae44cd690",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/elbrus/terraform/horizon-east-15km.bin.gz",
+      "bytes": 94778,
+      "sha256": "a6c681ec70d87bb3089e3a82a2f2d0589ab08037350ed7dc01f415c05eb51d04",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/elbrus/terraform/provenance.json",
+      "bytes": 4108,
+      "sha256": "fdcbd36c1c01f27822e4541071d9e11421665096868b3f3f268f4351ec2c9390",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/elbrus/terraform/satellite-4k.webp",
+      "bytes": 3195106,
+      "sha256": "fb12dc829c84988692824d7760c1e95af7cb5c6654ba0d9c5c20eb39c58c411b",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/elbrus/terraform/surface-masks.png",
+      "bytes": 319907,
+      "sha256": "3a729faafd0d057ae86c2eb2d9b126f4b86b19227a4d6c1aa964428c3cb5cdb7",
+      "mime": "image/png"
+    }
+  ]
+}

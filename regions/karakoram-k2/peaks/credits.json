@@ -1,0 +1,280 @@
+{
+  "osm:node/13681846534": {
+    "title": "К2 (Чогори)",
+    "title_en": "K2 (Chogori)",
+    "title_kk": "К2 (Чогори)",
+    "aliases": ["K2", "К2", "Чогори", "Chogori", "Mount Godwin-Austen", "Lambha Pahar"],
+    "eleM": 8611,
+    "eleSource": "Wikipedia (8 611 м; на модели Copernicus DEM 8 569 м)",
+    "artist": "Zacharie Grossen",
+    "alt": "Восьмитысячник К2 (Чогори, 8 611 м) со стороны Конкордии",
+    "alt_en": "K2 (Chogori, 8,611 m) viewed from the Baltoro / Concordia approach",
+    "alt_kk": "Балторо / Конкордия жағынан көрінетін К2 (Чогори, 8 611 м) шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chogori.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chogori.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/K2",
+    "summary": {
+      "ru": "Вторая по высоте вершина Земли (8 611 м) на границе Пакистана и Китая. Известна своей суровой крутизной, непредсказуемой погодой и классическим маршрутом по ребру Абруцци.",
+      "en": "Second-highest mountain on Earth (8,611 m) on the Pakistan–China border, renowned for its steep pyramid geometry, severe weather, and classic Abruzzi Spur route.",
+      "kk": "Пәкістан мен Қытай шекарасындағы Жер шарындағы биіктігі бойынша екінші шың (8 611 м). Тік беткейлері мен қатал ауа райымен әйгілі."
+    },
+    "climbs": [
+      {
+        "grade": "6А",
+        "name": "Ребро Абруцци (классический маршрут)",
+        "name_en": "Abruzzi Spur (standard route)",
+        "name_kk": "Абруцци қыры (классикалық маршрут)",
+        "detail": "Юго-восточный гребень с ледника Годвин-Остин через четыре высотных лагеря и «Бутылочное горлышко» (Bottleneck).",
+        "detail_en": "Southeast ridge from Godwin-Austen Glacier via four high camps and the Bottleneck couloir.",
+        "detail_kk": "Годвин-Остин мұздығынан төрт биік лагерь мен Bottleneck арқылы оңтүстік-шығыс жота.",
+        "source": "https://en.wikipedia.org/wiki/K2"
+      },
+      {
+        "grade": "6Б",
+        "name": "Маршрут Чесен / Баскский и Западная стена",
+        "name_en": "Cesen / Basque route and West Face",
+        "name_kk": "Чесен маршруты және Батыс қабырға",
+        "detail": "Альтернативные и сложнейшие стенные линии на южных и западных склонах К2.",
+        "detail_en": "Steeper alternative and extreme big-wall lines on K2's south and west flanks.",
+        "detail_kk": "К2 шыңының оңтүстік және батыс беткейлеріндегі күрделі балама маршруттар.",
+        "source": "https://en.wikipedia.org/wiki/K2"
+      }
+    ]
+  },
+  "osm:node/565159951": {
+    "title": "Броуд-Пик",
+    "title_en": "Broad Peak",
+    "title_kk": "Броуд-Пик",
+    "aliases": ["Broad Peak", "Броуд-Пик", "Броуд Пик", "Falchan Kangri", "K3"],
+    "eleM": 8051,
+    "eleSource": "Wikipedia (8 051 м)",
+    "artist": "Kogo",
+    "alt": "Восьмитысячник Броуд-Пик (8 051 м) над ледником Балторо",
+    "alt_en": "Broad Peak (8,051 m) above the Baltoro Glacier",
+    "alt_kk": "Балторо мұздығы үстіндегі Броуд-Пик (8 051 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/7_15_BroadPeak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:7_15_BroadPeak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Broad_Peak",
+    "summary": {
+      "ru": "Двенадцатая по высоте вершина мира (8 051 м), стоящая через ледник Годвин-Остин прямо напротив К2. Своё название получила за протяжённый полуторакилометровый гребень.",
+      "en": "Twelfth-highest mountain on Earth (8,051 m), standing directly across the Godwin-Austen Glacier from K2 and named for its broad ~1.5 km summit ridge.",
+      "kk": "Әлемдегі биіктігі бойынша он екінші шың (8 051 м), К2 шыңына қарсы Годвин-Остин мұздығының арғы бетінде орналасқан."
+    }
+  },
+  "osm:node/271971145": {
+    "title": "Гашербрум I (Хидден-Пик)",
+    "title_en": "Gasherbrum I (Hidden Peak)",
+    "title_kk": "Гашербрум I (Хидден-Пик)",
+    "aliases": ["Gasherbrum I", "Гашербрум I", "Hidden Peak", "K5"],
+    "eleM": 8080,
+    "eleSource": "Wikipedia (8 080 м)",
+    "artist": "Dr. Olaf Rieck",
+    "alt": "Гашербрум I (Хидден-Пик, 8 080 м)",
+    "alt_en": "Gasherbrum I (Hidden Peak, 8,080 m)",
+    "alt_kk": "Гашербрум I (Хидден-Пик, 8 080 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HiddenPeak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:HiddenPeak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Gasherbrum_I",
+    "summary": {
+      "ru": "Одиннадцатая по высоте вершина Земли (8 080 м), скрытая в глубине массива Гашербрум — откуда и историческое название Hidden Peak.",
+      "en": "Eleventh-highest peak on Earth (8,080 m), tucked deep behind neighboring peaks in the Gasherbrum massif — earning its historic name Hidden Peak.",
+      "kk": "Әлемдегі биіктігі бойынша он бірінші шың (8 080 м), Гашербрум массивінің түкпірінде орналасқан."
+    }
+  },
+  "osm:node/565159952": {
+    "title": "Гашербрум II",
+    "title_en": "Gasherbrum II",
+    "title_kk": "Гашербрум II",
+    "aliases": ["Gasherbrum II", "Гашербрум II", "K4"],
+    "eleM": 8035,
+    "eleSource": "Wikipedia (8 035 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Gasherbrum_II",
+    "summary": {
+      "ru": "Тринадцатый по высоте восьмитысячник мира (8 035 м) и один из наиболее доступных восьмитысячников Каракорума.",
+      "en": "Thirteenth-highest mountain on Earth (8,035 m) and one of the most accessible 8,000-meter peaks in the Karakoram.",
+      "kk": "Әлемдегі биіктігі бойынша он үшінші шың (8 035 м), Қарақорымдағы ең қолжетімді сегіз мыңдықтардың бірі."
+    }
+  },
+  "osm:node/3529317129": {
+    "title": "Гашербрум IV",
+    "title_en": "Gasherbrum IV",
+    "title_kk": "Гашербрум IV",
+    "aliases": ["Gasherbrum IV", "Гашербрум IV", "K3"],
+    "eleM": 7925,
+    "eleSource": "Wikipedia (7 925 м)",
+    "artist": "Florian Ederer",
+    "alt": "Сияющая стена Гашербрум IV (7 925 м)",
+    "alt_en": "The Shining Wall of Gasherbrum IV (7,925 m)",
+    "alt_kk": "Гашербрум IV шыңының «Жарқыраған қабырғасы» (7 925 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gasherbrum_IV.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gasherbrum_IV.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Gasherbrum_IV",
+    "summary": {
+      "ru": "Культовая техническая вершина (7 925 м), замыкающая панораму Конкордии знаменитой «Сияющей стеной» (Shining Wall).",
+      "en": "Iconic technical peak (7,925 m) framing the eastern view from Concordia with its famed western 'Shining Wall'.",
+      "kk": "Конкордиядан көрінетін әйгілі «Жарқыраған қабырғасымен» танымал техникалық шың (7 925 м)."
+    }
+  },
+  "osm:node/316476204": {
+    "title": "Машербрум (K1)",
+    "title_en": "Masherbrum (K1)",
+    "title_kk": "Машербрум (K1)",
+    "aliases": ["Masherbrum", "Машербрум", "K1"],
+    "eleM": 7821,
+    "eleSource": "Wikipedia (7 821 м)",
+    "artist": "Kogo",
+    "alt": "Машербрум (K1, 7 821 м)",
+    "alt_en": "Masherbrum (K1, 7,821 m)",
+    "alt_kk": "Машербрум (K1, 7 821 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masherbrum.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Masherbrum.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "refUrl": "https://en.wikipedia.org/wiki/Masherbrum",
+    "summary": {
+      "ru": "Величественная вершина (7 821 м) на южном борту ледника Балторо — первый пик, пронумерованный при триангуляции Каракорума (K1).",
+      "en": "Towering 7,821 m peak flanking the southern side of Baltoro Glacier — the very first peak surveyed in the Karakoram (K1).",
+      "kk": "Балторо мұздығының оңтүстік жағасындағы айбынды шың (7 821 м, K1)."
+    }
+  },
+  "osm:node/13681846533": {
+    "title": "Музтаг-Тауэр",
+    "title_en": "Muztagh Tower",
+    "title_kk": "Музтаг-Тауэр",
+    "aliases": ["Muztagh Tower", "Музтаг-Тауэр"],
+    "eleM": 7276,
+    "eleSource": "Wikipedia (7 276 м)",
+    "artist": "Kogo",
+    "alt": "Крутой клинок Музтаг-Тауэр (7 276 м)",
+    "alt_en": "Knife-edge profile of Muztagh Tower (7,276 m)",
+    "alt_kk": "Музтаг-Тауэр шыңы (7 276 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MuztaghTower.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:MuztaghTower.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "refUrl": "https://en.wikipedia.org/wiki/Muztagh_Tower",
+    "summary": {
+      "ru": "Знаменитая ледово-скальная башня (7 276 м) между ледниками Балторо и Сарпо-Лагго с головокружительными отвесными гранями.",
+      "en": "Dramatic razor-sharp 7,276 m spire between the Baltoro and Sarpo Laggo glaciers, famous for its steep rock and ice faces.",
+      "kk": "Балторо мен Сарпо-Лагго мұздықтарының арасындағы тік қабырғалы әйгілі шың (7 276 м)."
+    }
+  },
+  "osm:node/4574906003": {
+    "title": "Грейт-Транго (Башни Транго)",
+    "title_en": "Great Trango Tower",
+    "title_kk": "Грейт-Транго мұнарасы",
+    "aliases": ["Trango Towers", "Great Trango Tower", "Башни Транго"],
+    "eleM": 6286,
+    "eleSource": "Wikipedia (6 286 м)",
+    "artist": "Kogo",
+    "alt": "Гранитные башни Транго над ледником Балторо",
+    "alt_en": "Granite spires of Trango Towers above Baltoro Glacier",
+    "alt_kk": "Балторо мұздығы үстіндегі Транго гранит мұнаралары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trango_Towers_2.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Trango_Towers_2.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "refUrl": "https://en.wikipedia.org/wiki/Trango_Towers",
+    "summary": {
+      "ru": "Мировая мекка бигволла: массив гранитных башен высотой до 6 286 м с одними из самых длинных вертикальных сбросов на планете.",
+      "en": "World capital of big-wall rock climbing: granite towers rising to 6,286 m featuring some of the greatest vertical cliffs on Earth.",
+      "kk": "Бигволл альпинизмінің әлемдік орталығы: биіктігі 6 286 м жететін тік гранит мұнаралар."
+    }
+  },
+  "osm:node/2872204365": {
+    "title": "Чоголиза",
+    "title_en": "Chogolisa",
+    "title_kk": "Чоголиза",
+    "aliases": ["Chogolisa", "Чоголиза", "Bride Peak"],
+    "eleM": 7665,
+    "eleSource": "Wikipedia (7 665 м)",
+    "artist": "Adha65 / Rupert Pupkin",
+    "alt": "Снежный гребень Чоголизы (7 665 м)",
+    "alt_en": "Snowy crest of Chogolisa (7,665 m)",
+    "alt_kk": "Чоголизаның қарлы жотасы (7 665 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chogolisa.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chogolisa.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chogolisa",
+    "summary": {
+      "ru": "Трапециевидный семитысячник (7 665 м) южнее Конкордии, известный как «Пик Невесты» (Bride Peak).",
+      "en": "Trapezoidal 7,665 m massif south of Concordia, historically nicknamed Bride Peak.",
+      "kk": "Конкордиядан оңтүстіктегі трапеция тәрізді жетімыңдық шың (7 665 м)."
+    }
+  },
+  "osm:node/3956583349": {
+    "title": "Пик Лайла",
+    "title_en": "Laila Peak",
+    "title_kk": "Лайла шыңы",
+    "aliases": ["Laila Peak", "Пик Лайла"],
+    "eleM": 6096,
+    "eleSource": "Wikipedia (6 096 м)",
+    "artist": "Kogo",
+    "alt": "Знаменитая острая пирамида пика Лайла (6 096 м)",
+    "alt_en": "Knife-sharp pyramid of Laila Peak (6,096 m)",
+    "alt_kk": "Лайла шыңының үшкір пирамидасы (6 096 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laila_Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Laila_Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "GFDL",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "refUrl": "https://en.wikipedia.org/wiki/Laila_Peak_(Hushe_Valley)",
+    "summary": {
+      "ru": "Одна из самых фотогеничных вершин планеты (6 096 м) с идеальным 45-градусным ледовым клинком над долиной Гондогоро.",
+      "en": "One of the most photogenic peaks in the world (6,096 m), prized for its razor-sharp 45-degree ice spear above the Gondogoro valley.",
+      "kk": "Гондогоро аңғарының үстіндегі әлемнің ең әдемі үшкір шыңдарының бірі (6 096 м)."
+    }
+  },
+  "osm:node/1407583985": {
+    "title": "Конкордия",
+    "title_en": "Concordia",
+    "title_kk": "Конкордия",
+    "aliases": ["Concordia", "Конкордия"],
+    "eleM": 4691,
+    "eleSource": "Wikipedia (~4 691 м)",
+    "refUrl": "https://en.wikipedia.org/wiki/Concordia_(Karakoram)",
+    "summary": {
+      "ru": "Легендарное слияние ледников Балторо и Годвин-Остин (~4 691 м), «Тронный зал горных богов» с круговой панорамой четырёх восьмитысячников.",
+      "en": "Legendary confluence of the Baltoro and Godwin-Austen glaciers (~4,691 m), offering a 360° amphitheater of four 8,000-meter peaks.",
+      "kk": "Балторо және Годвин-Остин мұздықтарының тоғысқан жері (~4 691 м), төрт сегіз мыңдықтың 360° панорамасы."
+    }
+  },
+  "osm:way/689389997": {
+    "title": "Ледник Балторо",
+    "title_en": "Baltoro Glacier",
+    "title_kk": "Балторо мұздығы",
+    "aliases": ["Baltoro Glacier", "Ледник Балторо"],
+    "artist": "Guilhem Vellut",
+    "alt": "Ледник Балторо с воздуха",
+    "alt_en": "Aerial view of the Baltoro Glacier",
+    "alt_kk": "Балторо мұздығының әуеден көрінісі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltoro_glacier_from_air.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Baltoro_glacier_from_air.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Baltoro_Glacier",
+    "summary": {
+      "ru": "Один из длиннейших ледников мира за пределами полярных областей (~63 км), образующий главный треккинговый коридор к Конкордии и базовым лагерям К2, Броуд-Пик и Гашербрум.",
+      "en": "One of the longest glaciers outside the polar regions (~63 km), forming the famous trekking highway to Concordia and the base camps of K2, Broad Peak, and Gasherbrum.",
+      "kk": "Полярлық аймақтардан тыс әлемдегі ең ұзын мұздықтардың бірі (~63 км), Конкордия мен К2 базалық лагеріне апаратын басты треккинг жолы."
+    }
+  }
+}
