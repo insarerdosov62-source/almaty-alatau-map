@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "f8b75a6a36fe3417e81a8b79f4ed71dab2ee09ee2cf0cd976eb3e5356ab1aa41"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-62fb77977334",
+  "regionId": "manaslu",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

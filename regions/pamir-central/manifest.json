@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "pamir-central",
-  "build": "83",
+  "build": "84",
   "generated": "2026-12-28T19:37:00.107Z",
   "bounds": {
     "west": 71.75,

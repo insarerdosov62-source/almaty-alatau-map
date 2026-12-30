@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const BUILD = "83";
+  const BUILD = "84";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
   const MAX_LAT = 85.05112878;
@@ -62,6 +62,8 @@
   let ofmErrorLogged = false;
   let wmtErrorLogged = false;
   let trailsVisible = true;
+  const TILE_RETRY_DELAYS_MS = [1200, 3000, 6500];
+  const tileRetryState = new Map();
   let map = null;
   let mapReady = false;
   let containerEl = null;
@@ -204,6 +206,42 @@
         });
       }
       return res;
+    });
+    const LOCAL_GLYPH_RANGES = new Set(["0-255", "256-511", "1024-1279", "1280-1535", "8192-8447"]);
+    const loadGlyphPbf = async (url, signal) => {
+      const localUrl = typeof url === "string" && url.startsWith("atlasglyph://") ? url.slice("atlasglyph://".length) : url;
+      const m = /\/(\d+-\d+)\.pbf(?:[?#].*)?$/.exec(localUrl || "");
+      const range = m ? m[1] : null;
+      if (range && LOCAL_GLYPH_RANGES.has(range)) {
+        try {
+          const resp = await fetch(localUrl, signal ? { signal } : undefined);
+          if (resp && resp.ok) return { data: await resp.arrayBuffer() };
+        } catch (err) {
+          if (signal && signal.aborted) throw err;
+        }
+      }
+      if (range && (typeof navigator === "undefined" || navigator.onLine !== false)) {
+        try {
+          const remoteUrl = "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/" + range + ".pbf";
+          const resp = await fetch(remoteUrl, signal ? { signal } : undefined);
+          if (resp && resp.ok) return { data: await resp.arrayBuffer() };
+        } catch (err) {
+          if (signal && signal.aborted) throw err;
+        }
+      }
+      return { data: new ArrayBuffer(0) };
+    };
+    window.maplibregl.addProtocol("atlasglyph", (params, arg2) => {
+      const url = params && params.url;
+      if (typeof arg2 === "function") {
+        const ac = typeof AbortController === "function" ? new AbortController() : null;
+        loadGlyphPbf(url, ac ? ac.signal : undefined).then(
+          (res) => arg2(null, res.data),
+          (err) => arg2(err)
+        );
+        return { cancel: () => { if (ac) ac.abort(); } };
+      }
+      return loadGlyphPbf(url, arg2 && arg2.signal ? arg2.signal : undefined);
     });
     protocolRegistered = true;
   }
@@ -468,8 +506,71 @@
     }
   }
 
+  function clearTileRetries(srcId = null) {
+    if (srcId) {
+      const st = tileRetryState.get(srcId);
+      if (st && st.timer) clearTimeout(st.timer);
+      tileRetryState.delete(srcId);
+      return;
+    }
+    for (const st of tileRetryState.values()) {
+      if (st && st.timer) clearTimeout(st.timer);
+    }
+    tileRetryState.clear();
+  }
+
+  function retryErroredTiles(m, srcId) {
+    if (!m || map !== m || !srcId) return false;
+    try {
+      const sc = m.style && m.style.sourceCaches && m.style.sourceCaches[srcId];
+      if (sc && sc._tiles && typeof sc._tiles === "object") {
+        let removed = 0;
+        for (const key of Object.keys(sc._tiles)) {
+          const t = sc._tiles[key];
+          if (t && (t.state === "errored" || t.state === "expired")) {
+            if (typeof sc._removeTile === "function") sc._removeTile(key);
+            else delete sc._tiles[key];
+            removed++;
+          }
+        }
+        if (removed > 0) {
+          if (typeof sc.update === "function" && m.transform) sc.update(m.transform);
+          if (typeof m.triggerRepaint === "function") m.triggerRepaint();
+          return true;
+        }
+        return false;
+      }
+      const src = m.getSource && m.getSource(srcId);
+      if (src && typeof src.reload === "function") {
+        src.reload();
+        return true;
+      }
+    } catch {}
+    return false;
+  }
+
+  function scheduleTileSourceRetry(m, srcId) {
+    if (!m || map !== m || !srcId) return;
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+    let st = tileRetryState.get(srcId);
+    if (!st) {
+      st = { attempts: 0, timer: 0 };
+      tileRetryState.set(srcId, st);
+    }
+    if (st.timer || st.attempts >= TILE_RETRY_DELAYS_MS.length) return;
+    const delay = TILE_RETRY_DELAYS_MS[st.attempts++];
+    st.timer = setTimeout(() => {
+      st.timer = 0;
+      if (map !== m || !m.getSource || !m.getSource(srcId)) return;
+      if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+      retryErroredTiles(m, srcId);
+    }, delay);
+  }
+
   function detachOpenFreeMap(m) {
     ofmAttached = false;
+    clearTileRetries(OFM_SOURCE_ID);
+    clearTileRetries(WMT_SOURCE_ID);
     if (!m) return;
     for (let i = OFM_LAYER_IDS.length - 1; i >= 0; i--) {
       try { if (m.getLayer(OFM_LAYER_IDS[i])) m.removeLayer(OFM_LAYER_IDS[i]); } catch {}
@@ -481,7 +582,7 @@
   function normalizeStyle(raw) {
     const style = JSON.parse(JSON.stringify(raw));
     if (typeof style.glyphs === "string" && style.glyphs.startsWith("./")) {
-      style.glyphs = absUrl(style.glyphs).replace(/%7B/gi, "{").replace(/%7D/gi, "}");
+      style.glyphs = "atlasglyph://" + absUrl(style.glyphs).replace(/%7B/gi, "{").replace(/%7D/gi, "}");
     }
     if (style.sources && typeof style.sources === "object") {
       for (const src of Object.values(style.sources)) {
@@ -1270,6 +1371,7 @@
             wmtErrorLogged = true;
             console.info("[world-2d] Waymarked Trails unavailable, using OpenFreeMap trails:", (e && e.error) || e);
           }
+          scheduleTileSourceRetry(m, WMT_SOURCE_ID);
           return;
         }
         if (srcId === OFM_SOURCE_ID || msg.includes("tiles.openfreemap.org")) {
@@ -1279,12 +1381,17 @@
           }
           if (!ofmErrorLogged && typeof console !== "undefined") {
             ofmErrorLogged = true;
-            console.info("[world-2d] OpenFreeMap error (falling back to offline base):", (e && e.error) || e);
+            console.info("[world-2d] OpenFreeMap error (retrying failed tiles):", (e && e.error) || e);
           }
+          scheduleTileSourceRetry(m, OFM_SOURCE_ID);
           return;
         }
         if (msg.includes("data/world/glyphs/")) return;
         if (typeof console !== "undefined") console.warn("[world-2d] maplibre error:", e && e.error ? e.error : e);
+        if (srcId && srcId.startsWith("region-detail-")) {
+          scheduleTileSourceRetry(m, srcId);
+          return;
+        }
         if (srcId === "world-base" && !worldBaseRetried) {
           worldBaseRetried = true;
           resetPmtilesCache();
@@ -1307,6 +1414,23 @@
         }
       });
 
+      m.on("sourcedata", (e) => {
+        if (map !== m || !e || !e.sourceId) return;
+        if (e.isSourceLoaded && tileRetryState.has(e.sourceId)) {
+          const st = tileRetryState.get(e.sourceId);
+          if (st && !st.timer) st.attempts = 0;
+        }
+      });
+
+      const recoverStaleTiles = () => {
+        for (const [srcId, st] of tileRetryState.entries()) {
+          if (st && !st.timer) {
+            st.attempts = 0;
+            retryErroredTiles(m, srcId);
+          }
+        }
+      };
+
       m.on("move", () => {
         const c = m.getCenter();
         lastView = { lon: wrapLon(c.lng), lat: clamp(c.lat, -MAX_LAT, MAX_LAT), zoom: m.getZoom() + 1 };
@@ -1315,11 +1439,13 @@
       m.on("moveend", () => {
         if (!mapReady) return;
         syncRegionalDetailOverlays(m);
+        recoverStaleTiles();
         if (typeof callbacks.onMoveEnd === "function") callbacks.onMoveEnd(getBounds());
       });
       m.on("zoomend", () => {
         if (!mapReady) return;
         syncRegionalDetailOverlays(m);
+        recoverStaleTiles();
         if (typeof callbacks.onMoveEnd === "function") callbacks.onMoveEnd(getBounds());
       });
 
@@ -1406,6 +1532,7 @@
     ofmAttached = false;
     ofmErrorLogged = false;
     wmtErrorLogged = false;
+    clearTileRetries();
     resetPmtilesCache();
     if (containerEl) containerEl.hidden = true;
   }
@@ -1584,7 +1711,12 @@
     if (online) {
       ofmErrorLogged = false;
       wmtErrorLogged = false;
-      if (map && mapReady) attachOpenFreeMap(map);
+      clearTileRetries();
+      if (map && mapReady) {
+        attachOpenFreeMap(map);
+        retryErroredTiles(map, OFM_SOURCE_ID);
+        retryErroredTiles(map, WMT_SOURCE_ID);
+      }
     } else if (map && mapReady) {
       detachOpenFreeMap(map);
     }

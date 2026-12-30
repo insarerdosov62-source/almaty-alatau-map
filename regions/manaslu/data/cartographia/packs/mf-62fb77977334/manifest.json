@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 850400000,
+    "northE7": 288000000,
+    "southE7": 282800000,
+    "westE7": 842200000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 2360272,
+      "sha256": "fcef9e1325f0122a7bf01a6b3f4b51e6a551287d2adbd4d2a24132c8f46ea065"
+    },
+    "catalog.json": {
+      "bytes": 126227,
+      "sha256": "9f70cc1416b3ea8def77aa60f0a834ea916823d701c146880628edb1fc8a1334"
+    },
+    "inventory.json": {
+      "bytes": 4296,
+      "sha256": "b41961c3c51ea7778bd061202cc2af7c2640bd73b02ad15f2106e96404e827eb"
+    },
+    "provenance.json": {
+      "bytes": 2085,
+      "sha256": "bbad48460d397a14bff49954def1466955a18c4b2f1f45d1bd36a3f152fb8ec3"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-62fb77977334",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "d20261e2a2429e3d9b13a0289d7a3635fe20e679524630373a74e51f29097548",
+  "territory": "alatau-region-manaslu/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

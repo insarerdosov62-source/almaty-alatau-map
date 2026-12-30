@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "fann-mountains",
-  "build": "83",
+  "build": "84",
   "generated": "2026-12-29T05:53:42.772Z",
   "bounds": {
     "west": 67.75,

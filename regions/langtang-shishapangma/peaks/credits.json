@@ -1,0 +1,422 @@
+{
+  "osm:node/288179924": {
+    "title": "Шишапангма (Госаинтхан)",
+    "title_en": "Shishapangma",
+    "title_kk": "Шишапангма",
+    "aliases": ["Шишапангма", "Shishapangma", "Xixabangma", "Gosainthan", "希夏邦马峰"],
+    "eleM": 8027,
+    "eleSource": "Wikipedia (8 027 м; на модели Copernicus DEM 7 916 м)",
+    "artist": "Hiroki Ogawa",
+    "alt": "Северная стена Шишапангмы (8 027 м) в Тибете",
+    "alt_en": "Shishapangma (8,027 m) in Tibet, China",
+    "alt_kk": "Тибеттегі Шишапангма (8 027 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/8,013m_Shishapangma_Tibet_China_%E8%A5%BF%E8%97%8F_%E5%B8%8C%E5%A4%8F%E9%82%A6%E9%A9%AC%E5%B3%B0_-_panoramio.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:8,013m_Shishapangma_Tibet_China_%E8%A5%BF%E8%97%8F_%E5%B8%8C%E5%A4%8F%E9%82%A6%E9%A9%AC%E5%B3%B0_-_panoramio.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Shishapangma",
+    "summary": {
+      "ru": "14-й и последний восьмитысячник Земли (8 027 м), единственный полностью расположенный на территории Тибета (Китай). Замыкает коллекцию всех 14 восьмитысячников в Alatau Atlas.",
+      "en": "World's 14th and final eight-thousander (8,027 m), the only 8,000 m peak located wholly within Tibet, China — completing all 14 eight-thousanders in Alatau Atlas.",
+      "kk": "Жердегі 14-ші әрі соңғы сегізмыңдық (8 027 м), толығымен Тибет (Қытай) аумағында орналасқан."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Классика по северному маршруту",
+        "name_en": "Standard North Ridge Route",
+        "name_kk": "Солтүстік жота бойынша классикалық бағыт",
+        "detail": "Высотное восхождение через китайский базовый лагерь, ABC и три высотных лагеря с острым предвершинным гребнем.",
+        "detail_en": "High-altitude ascent via Chinese Base Camp, ABC, and three high camps finishing on an exposed knife-edge ridge.",
+        "detail_kk": "Қытай базалық лагері мен үш биік лагерь арқылы өтетін маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Shishapangma"
+      }
+    ]
+  },
+  "osm:node/3426381138": {
+    "title": "Лангтанг-Лирунг",
+    "title_en": "Langtang Lirung",
+    "title_kk": "Лангтанг-Лирунг",
+    "aliases": ["Лангтанг-Лирунг", "Langtang Lirung", "लाङटाङ लिरुङ"],
+    "eleM": 7227,
+    "eleSource": "Wikipedia (7 227 м)",
+    "artist": "Stefanos Nikologianis",
+    "alt": "Ледовая вершина Лангтанг-Лирунг (7 227 м)",
+    "alt_en": "Langtang Lirung (7,227 m) rising above Langtang Valley",
+    "alt_kk": "Лангтанг аңғары үстіндегі Лангтанг-Лирунг (7 227 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lirung.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lirung.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_Lirung",
+    "summary": {
+      "ru": "Высшая точка хребта Лангтанг-Химал (7 227 м), доминирующая над долиной Лангтанг и деревней Кьянджин-Гомпа.",
+      "en": "Highest peak of the Langtang Himal (7,227 m), towering directly over Langtang Valley and Kyanjin Gompa.",
+      "kk": "Лангтанг-Химал жотасының ең биік шыңы (7 227 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Восточный / юго-западный гребень",
+        "name_en": "East / Southwest Ridge",
+        "name_kk": "Шығыс / оңтүстік-батыс жота",
+        "detail": "Очень лавиноопасное и техничное высотное восхождение с перепадом более 3 000 м над долиной.",
+        "detail_en": "Highly technical, avalanche-prone climb with more than 3,000 m of vertical relief.",
+        "detail_kk": "Көшкін қаупі жоғары күрделі техникалық бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Langtang_Lirung"
+      }
+    ]
+  },
+  "osm:node/4543165511": {
+    "title": "Лоэнпо-Ганг (Биг-Уайт-Пик)",
+    "title_en": "Loenpo Gang",
+    "title_kk": "Лоэнпо-Ганг",
+    "aliases": ["Лоэнпо-Ганг", "Loenpo Gang", "Big White Peak", "仑坡岗"],
+    "eleM": 6979,
+    "eleSource": "Wikipedia (6 979 м)",
+    "artist": "Nirmal Dulal",
+    "alt": "Восточные вершины хребта Джугал-Химал",
+    "alt_en": "Peaks of the eastern Langtang / Jugal Himal",
+    "alt_kk": "Шығыс Лангтанг жотасының шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorje_lakpa_-_2020.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorje_lakpa_-_2020.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Loenpo_Gang",
+    "summary": {
+      "ru": "Почти семитысячник (6 979 м) в массиве Джугал-Химал на границе Непала и Тибета к востоку от Лангтанга.",
+      "en": "Nearly 7,000 m summit (6,979 m) in the Jugal Himal straddling the Nepal–Tibet border east of Langtang.",
+      "kk": "Лангтангтан шығысқа қарай Непал–Тибет шекарасындағы 6 979 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Снежно-ледовый гребень",
+        "name_en": "Snow-and-Ice Ridge",
+        "name_kk": "Қар-мұзды жота",
+        "detail": "Удалённое высотное восхождение в массиве Джугал-Химал.",
+        "detail_en": "Remote high-altitude climb in the Jugal Himal.",
+        "detail_kk": "Джугал-Химал массивіндегі шалғай биік таулы бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Loenpo_Gang"
+      }
+    ]
+  },
+  "osm:node/982202124": {
+    "title": "Дордже-Лхакпа",
+    "title_en": "Dorje Lhakpa",
+    "title_kk": "Дордже-Лхакпа",
+    "aliases": ["Дордже-Лхакпа", "Dorje Lhakpa", "दोर्जे ल्हाक्पा"],
+    "eleM": 6966,
+    "eleSource": "Wikipedia (6 966 м)",
+    "artist": "Nirmal Dulal",
+    "alt": "Пирамидальная вершина Дордже-Лхакпа (6 966 м)",
+    "alt_en": "Pyramid peak of Dorje Lhakpa (6,966 m)",
+    "alt_kk": "Дордже-Лхакпа шыңы (6 966 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorje_lakpa_-_2020.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorje_lakpa_-_2020.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dorje_Lhakpa",
+    "summary": {
+      "ru": "Одна из самых фотогеничных снежных пирамид Непала (6 966 м), прекрасно видимая как из долины Катманду, так и из Лангтанга.",
+      "en": "One of Nepal's most striking snow pyramids (6,966 m), clearly visible from both the Kathmandu Valley and Langtang.",
+      "kk": "Катманду алқабынан да, Лангтангтан да айқын көрінетін Непалдың 6 966 м шыңы."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Западный гребень",
+        "name_en": "West Ridge Route",
+        "name_kk": "Батыс жота бағыты",
+        "detail": "Комбинированный маршрут через перевал и крутые снежно-ледовые участки.",
+        "detail_en": "Technical ridge climb across steep snow and ice pitches.",
+        "detail_kk": "Тік қар-мұзды беткейлер арқылы өтетін аралас бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Dorje_Lhakpa"
+      }
+    ]
+  },
+  "osm:node/3423536207": {
+    "title": "Яла-Пик",
+    "title_en": "Yala Peak",
+    "title_kk": "Яла-Пик",
+    "aliases": ["Яла-Пик", "Yala Peak"],
+    "eleM": 5520,
+    "eleSource": "Wikipedia (5 520 м; главная точка OSM 5 732 м)",
+    "artist": "Ahtih at English Wikipedia",
+    "alt": "Панорама с вершины Яла-Пик (5 520 м)",
+    "alt_en": "Yala Peak (5,520 m) above Kyanjin Gompa",
+    "alt_kk": "Кьянджин-Гомпа үстіндегі Яла-Пик (5 520 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yala-peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Yala-peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Yala_Peak",
+    "summary": {
+      "ru": "Популярный трекинговый пятитысячник (5 520 м) в верховьях Лангтанга — одна из лучших обзорных точек на Шишапангму (8 027 м) со стороны Непала.",
+      "en": "Popular trekking peak (5,520 m) above Kyanjin Gompa offering one of the finest views of Shishapangma (8,027 m) from Nepal.",
+      "kk": "Непал жағынан Шишапангмаға (8 027 м) ең әдемі көрініс ашылатын 5 520 м трекинг шыңы."
+    },
+    "climbs": [
+      {
+        "grade": "2А",
+        "name": "Кьянджин-Гомпа → Яла-БЛ → вершина",
+        "name_en": "Kyanjin Gompa → Yala BC → Summit",
+        "name_kk": "Кьянджин-Гомпа → Яла БЛ → шың",
+        "detail": "Доступное восхождение с коротким снежно-ледовым финишем.",
+        "detail_en": "Accessible trekking peak with a brief snow-and-ice summit finish.",
+        "detail_kk": "Қысқа қар-мұзды бөлігі бар қолжетімді трекинг шыңы.",
+        "source": "https://en.wikipedia.org/wiki/Yala_Peak"
+      }
+    ]
+  },
+  "osm:node/632393142": {
+    "title": "Церко-Ри",
+    "title_en": "Tserko Ri",
+    "title_kk": "Церко-Ри",
+    "aliases": ["Церко-Ри", "Tserko Ri"],
+    "eleM": 4984,
+    "eleSource": "OSM / трекинговые карты (4 984–4 985 м)",
+    "artist": "Bijay Chaurasia",
+    "alt": "Панорама долины Лангтанг и хребта Гангчемпо",
+    "alt_en": "Langtang Valley panorama near Tserko Ri",
+    "alt_kk": "Церко-Ри маңындағы Лангтанг аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "summary": {
+      "ru": "Знаменитая обзорная вершина (4 984 м) над Кьянджин-Гомпой с круговой панорамой на Лангтанг-Лирунг, Яла-Пик и ледники долины.",
+      "en": "Iconic 4,984 m viewpoint peak above Kyanjin Gompa with 360° vistas over Langtang Lirung, Yala Peak, and surrounding glaciers.",
+      "kk": "Кьянджин-Гомпа үстіндегі 360° панорамалы 4 984 м шолу шыңы."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Радиальный подъём из Кьянджин-Гомпы",
+        "name_en": "Day Climb from Kyanjin Gompa",
+        "name_kk": "Кьянджин-Гомпадан біркүндік өрлеу",
+        "detail": "Набор ~1 100 м по крутой безлесной тропе с панорамой 360°.",
+        "detail_en": "~1,100 m ascent up a steep alpine trail with 360° views.",
+        "detail_kk": "Тік альпілік соқпақпен ~1 100 м көтерілу.",
+        "source": "https://en.wikipedia.org/wiki/Langtang_National_Park"
+      }
+    ]
+  },
+  "osm:node/632390009": {
+    "title": "Кьянджин-Ри",
+    "title_en": "Kyanjin Ri",
+    "title_kk": "Кьянджин-Ри",
+    "aliases": ["Кьянджин-Ри", "Kyanjin Ri", "Kyāṅjiṅ Ri"],
+    "eleM": 4773,
+    "eleSource": "Трекинговые карты (4 773 м)",
+    "artist": "Pustam.EGR",
+    "alt": "Деревня Кьянджин-Гомпа под склонами Кьянджин-Ри",
+    "alt_en": "Kyanjin Gompa beneath Kyanjin Ri",
+    "alt_kk": "Кьянджин-Ри етегіндегі Кьянджин-Гомпа",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gompa_Kyanjin_Village.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gompa_Kyanjin_Village.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "summary": {
+      "ru": "Лучшая утренняя обзорная горка (4 773 м) прямо над деревней Кьянджин-Гомпа с видом на ледник Лангтанг-Лирунг.",
+      "en": "Classic sunrise ridge (4,773 m) right above Kyanjin Gompa overlooking the Langtang Lirung glacier.",
+      "kk": "Кьянджин-Гомпа ауылының дәл үстіндегі 4 773 м шолу жотасы."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Кьянджин-Гомпа → Кьянджин-Ри",
+        "name_en": "Kyanjin Gompa → Kyanjin Ri",
+        "name_kk": "Кьянджин-Гомпа → Кьянджин-Ри",
+        "detail": "Короткий акклиматизационный выход (2–3 часа вверх).",
+        "detail_en": "Short acclimatization hike (2–3 hours up).",
+        "detail_kk": "Қысқа акклиматизациялық шығу (2–3 сағат).",
+        "source": "https://en.wikipedia.org/wiki/Langtang_National_Park"
+      }
+    ]
+  },
+  "osm:node/632389731": {
+    "title": "Кьянджин-Гомпа (Перевал Кьянджин)",
+    "title_en": "Kyanjin Gompa / Pass",
+    "title_kk": "Кьянджин-Гомпа",
+    "aliases": ["Кьянджин-Гомпа", "Kyanjin Gompa", "Kyāṅjiṅ pass"],
+    "eleM": 3870,
+    "eleSource": "Трекинговые карты (деревня 3 870 м)",
+    "artist": "Pustam.EGR",
+    "alt": "Буддийский монастырь и дома Кьянджин-Гомпы",
+    "alt_en": "Kyanjin Gompa village in upper Langtang Valley",
+    "alt_kk": "Жоғарғы Лангтанг аңғарындағы Кьянджин-Гомпа",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gompa_Kyanjin_Village.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gompa_Kyanjin_Village.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "summary": {
+      "ru": "Высокогорный центр трекинга в долине Лангтанг (~3 870 м), известный старым буддийским монастырём и сыроварней из молока яка.",
+      "en": "High-altitude hub of Langtang Valley (~3,870 m), famed for its Buddhist monastery and traditional yak cheese factory.",
+      "kk": "Лангтанг аңғарының жоғарғы трекинг орталығы (~3 870 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Сьябрубеси → Лама-Отель → Лангтанг → Кьянджин-Гомпа",
+        "name_en": "Syabrubesi → Lama Hotel → Langtang → Kyanjin Gompa",
+        "name_kk": "Сьябрубеси → Лама-Отель → Лангтанг → Кьянджин-Гомпа",
+        "detail": "Классический многодневный трек по долине Лангтанг.",
+        "detail_en": "Classic multi-day trek up the Langtang Valley.",
+        "detail_kk": "Лангтанг аңғары бойымен көпкүндік классикалық трек.",
+        "source": "https://en.wikipedia.org/wiki/Langtang_National_Park"
+      }
+    ]
+  },
+  "osm:way/24719058": {
+    "title": "Озёра Госайкунда",
+    "title_en": "Gosaikunda Lakes",
+    "title_kk": "Госайкунда көлдері",
+    "aliases": ["Госайкунда", "Gosaikunda", "Gosainkunda", "गोसाइँकुण्ड"],
+    "eleM": 4380,
+    "eleSource": "Wikipedia (4 380 м)",
+    "artist": "Saroj Pandey",
+    "alt": "Священное высокогорное озеро Госайкунда (4 380 м)",
+    "alt_en": "Sacred alpine lake of Gosaikunda (4,380 m)",
+    "alt_kk": "Қасиетті Госайкунда көлі (4 380 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Holy_Gosainkunda_Lake_during_the_winter._(By_Saroj_Pandey).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Holy_Gosainkunda_Lake_during_the_winter._(By_Saroj_Pandey).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Gosaikunda",
+    "summary": {
+      "ru": "Каскад священных альпийских озёр (4 380 м), место паломничества индуистов и буддистов на пути из Дхунче через перевал Лаурибина-Ла.",
+      "en": "Sacred alpine lake system (4,380 m) revered by both Hindus and Buddhists on the Dhunche–Lauribina La trekking route.",
+      "kk": "Үндістер мен буддистерге қасиетті биік таулы көлдер жүйесі (4 380 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Дхунче → озёра Госайкунда",
+        "name_en": "Dhunche → Gosaikunda Lakes",
+        "name_kk": "Дхунче → Госайкунда көлдері",
+        "detail": "Затяжной набор высоты по сосновым и рододендроновым хребтам.",
+        "detail_en": "Sustained climb along pine and rhododendron ridges.",
+        "detail_kk": "Қарағайлы және рододендронды жоталармен биікке көтерілу.",
+        "source": "https://en.wikipedia.org/wiki/Gosaikunda"
+      }
+    ]
+  },
+  "osm:node/603105166": {
+    "title": "Перевал Лаурибина-Ла",
+    "title_en": "Lauribina La",
+    "title_kk": "Лаурибина-Ла асуы",
+    "aliases": ["Лаурибина-Ла", "Lauribina La", "Laurebina Pass"],
+    "eleM": 4610,
+    "eleSource": "Wikipedia / трекинговые карты (4 610 м)",
+    "artist": "Saroj Pandey",
+    "alt": "Выход от озёр Госайкунда к перевалу Лаурибина-Ла",
+    "alt_en": "Alpine basin below Lauribina La pass (4,610 m)",
+    "alt_kk": "Лаурибина-Ла асуының (4 610 м) төңірегі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Holy_Gosainkunda_Lake_during_the_winter._(By_Saroj_Pandey).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Holy_Gosainkunda_Lake_during_the_winter._(By_Saroj_Pandey).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Gosaikunda",
+    "summary": {
+      "ru": "Высокий перевал (4 610 м) непосредственно над озёрами Госайкунда, соединяющий район Расува с долиной Хеламбу.",
+      "en": "High pass (4,610 m) just above Gosaikunda Lakes linking Rasuwa district with Helambu valley.",
+      "kk": "Госайкунда көлдерінен сәл жоғары орналасқан 4 610 м асу."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Госайкунда → перевал Лаурибина-Ла",
+        "name_en": "Gosaikunda → Lauribina La",
+        "name_kk": "Госайкунда → Лаурибина-Ла асуы",
+        "detail": "Панорамный переход над каскадом озёр (летом без спецснаряжения).",
+        "detail_en": "Scenic crossing above the lakes (usually clear of technical ice in autumn).",
+        "detail_kk": "Көлдер каскады үстімен өтетін панорамалық асу.",
+        "source": "https://en.wikipedia.org/wiki/Gosaikunda"
+      }
+    ]
+  },
+  "osm:node/3525707315": {
+    "title": "Перевал Ганджа-Ла",
+    "title_en": "Ganja La Pass",
+    "title_kk": "Ганджа-Ла асуы",
+    "aliases": ["Ганджа-Ла", "Ganja La", "Kāṅjā Lā"],
+    "eleM": 5130,
+    "eleSource": "Трекинговые карты (5 130 м)",
+    "artist": "Q-lieb-in",
+    "alt": "Ночные хребты национального парка Лангтанг",
+    "alt_en": "High ridges of Langtang National Park near Ganja La",
+    "alt_kk": "Лангтанг ұлттық паркінің биік жоталары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starry_night_in_Langtang_National_Park.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Starry_night_in_Langtang_National_Park.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "summary": {
+      "ru": "Суровый ледово-скальный перевал (5 130 м) между Кьянджин-Гомпой и Хеламбу — один из самых сложных классических трекинговых перевалов Непала.",
+      "en": "Demanding glaciated pass (5,130 m) linking Kyanjin Gompa with Helambu — one of Nepal's toughest classic trekking passes.",
+      "kk": "Кьянджин-Гомпа мен Хеламбуды жалғайтын қиын мұзды асу (5 130 м)."
+    },
+    "climbs": [
+      {
+        "grade": "2Б",
+        "name": "Кьянджин-Гомпа → Ганджа-Ла → Хеламбу",
+        "name_en": "Kyanjin Gompa → Ganja La → Helambu",
+        "name_kk": "Кьянджин-Гомпа → Ганджа-Ла → Хеламбу",
+        "detail": "Требует кошек, верёвки и автономного снаряжения в межсезонье.",
+        "detail_en": "Often requires crampons, rope, and camping gear outside peak dry periods.",
+        "detail_kk": "Қар-мұзды бөліктері үшін мысық пен арқан қажет болуы мүмкін.",
+        "source": "https://en.wikipedia.org/wiki/Langtang_National_Park"
+      }
+    ]
+  },
+  "osm:node/5612192649": {
+    "title": "Лангшиша-Кхарка (Перевал Лангшиша)",
+    "title_en": "Langshisha Kharka / Ri East",
+    "title_kk": "Лангшиша-Кхарка",
+    "aliases": ["Лангшиша", "Langshisha Kharka", "Langshisa Ri east"],
+    "eleM": 4285,
+    "eleSource": "Трекинговые карты (Лангшиша-Кхарка 4 285 м)",
+    "artist": "Bijay Chaurasia",
+    "alt": "Верховья долины Лангтанг в направлении Лангшиша-Кхарки",
+    "alt_en": "Upper Langtang Valley toward Langshisha Kharka",
+    "alt_kk": "Лангшиша-Кхаркаға бағытталған Лангтанг аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Langtang_National_Park",
+    "summary": {
+      "ru": "Дикие высокогорные пастбища (~4 285 м) и подходы к ледникам в самой восточной части долины Лангтанг у подножия Лангшиша-Ри.",
+      "en": "Remote high pastures (~4,285 m) at the far eastern head of Langtang Valley beneath Langshisha Ri.",
+      "kk": "Лангтанг аңғарының ең шығыс бөлігіндегі биік жайлау (~4 285 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Кьянджин-Гомпа → Лангшиша-Кхарка",
+        "name_en": "Kyanjin Gompa → Langshisha Kharka",
+        "name_kk": "Кьянджин-Гомпа → Лангшиша-Кхарка",
+        "detail": "Длинный радиальный переход по плоскому ледниковому дну долины.",
+        "detail_en": "Long day trek up the broad glacial valley floor.",
+        "detail_kk": "Аңғардың жазық мұздық табаны бойымен ұзақ трек.",
+        "source": "https://en.wikipedia.org/wiki/Langtang_National_Park"
+      }
+    ]
+  }
+}

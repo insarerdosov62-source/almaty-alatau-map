@@ -71,7 +71,7 @@
   const REGIONS = Object.freeze({
     "almaty-main": Object.freeze({
       id: "almaty-main",
-      country: "kz",
+      country: Object.freeze(["kz", "kg"]),
       status: "ready",
       bounds: Object.freeze({
         west: 76.5,
@@ -110,21 +110,21 @@
         ru: Object.freeze({
           title: "Горы Алматы",
           range: "Заилийский Алатау",
-          locationLabel: "Алматы, Казахстан",
+          locationLabel: "Алматы, Казахстан / Кыргызстан",
           description:
             "Центральный хребет, пик Талгар, Медеу, Шымбулак, Большое Алматинское озеро и Каскелен.",
         }),
         en: Object.freeze({
           title: "Almaty Mountains",
           range: "Zailiysky Alatau",
-          locationLabel: "Almaty, Kazakhstan",
+          locationLabel: "Almaty, Kazakhstan / Kyrgyzstan",
           description:
             "Central ridge, Talgar Peak, Medeu, Shymbulak, Big Almaty Lake, and Kaskelen.",
         }),
         kk: Object.freeze({
           title: "Алматы таулары",
           range: "Іле Алатауы",
-          locationLabel: "Алматы, Қазақстан",
+          locationLabel: "Алматы, Қазақстан / Қырғызстан",
           description:
             "Орталық жота, Талғар шыңы, Медеу, Шымбұлақ, Үлкен Алматы көлі және Қаскелең.",
         }),
@@ -154,7 +154,7 @@
 
     "kolsay-kaindy": Object.freeze({
       id: "kolsay-kaindy",
-      country: "kz",
+      country: Object.freeze(["kz", "kg"]),
       status: "ready",
       bounds: Object.freeze({
         west: 78.1,
@@ -193,21 +193,21 @@
         ru: Object.freeze({
           title: "Кольсай и Каинды",
           range: "Кунгей Алатау",
-          locationLabel: "Саты, Казахстан",
+          locationLabel: "Саты, Казахстан / Кыргызстан",
           description:
             "Каскад Кольсайских озёр, затопленный лес Каинды и тропы хребта Кунгей Алатау.",
         }),
         en: Object.freeze({
           title: "Kolsay & Kaindy",
           range: "Kungey Alatau",
-          locationLabel: "Saty, Kazakhstan",
+          locationLabel: "Saty, Kazakhstan / Kyrgyzstan",
           description:
             "Cascade of Kolsay Lakes, the sunken forest of Kaindy, and Kungey Alatau trails.",
         }),
         kk: Object.freeze({
           title: "Көлсай және Қайыңды",
           range: "Күнгей Алатау",
-          locationLabel: "Саты, Қазақстан",
+          locationLabel: "Саты, Қазақстан / Қырғызстан",
           description:
             "Көлсай көлдерінің каскады, Қайыңды су асты орманы және Күнгей Алатау соқпақтары.",
         }),
@@ -300,7 +300,7 @@
 
     "jungar-main": Object.freeze({
       id: "jungar-main",
-      country: "kz",
+      country: Object.freeze(["kz", "cn"]),
       status: "ready",
       bounds: Object.freeze({
         west: 78.9,
@@ -349,21 +349,21 @@
         ru: Object.freeze({
           title: "Джунгарский Алатау",
           range: "Бесбакан · Бурхан-Булак · Кора",
-          locationLabel: "Текели, Казахстан",
+          locationLabel: "Текели, Казахстан / Китай",
           description:
             "Ущелье Кора, водопад Бурхан-Булак и высочайшая точка хребта — пик Бесбакан / Семёнова-Тянь-Шанского (4 622 м).",
         }),
         en: Object.freeze({
           title: "Jungar Alatau",
           range: "Besbakan · Burkhan-Bulak · Kora",
-          locationLabel: "Tekeli, Kazakhstan",
+          locationLabel: "Tekeli, Kazakhstan / China",
           description:
             "Kora Gorge, Burkhan-Bulak waterfall, and the highest summit — Besbakan / Semyonov-Tyan-Shanskiy Peak (4,622 m).",
         }),
         kk: Object.freeze({
           title: "Жетісу Алатауы",
           range: "Бесбақан · Бұрханбұлақ · Қора",
-          locationLabel: "Текелі, Қазақстан",
+          locationLabel: "Текелі, Қазақстан / Қытай",
           description:
             "Қора шатқалы, Бұрханбұлақ сарқырамасы және жотаның ең биік нүктесі — Бесбақан / Семёнов-Тянь-Шанский шыңы (4 622 м).",
         }),
@@ -646,7 +646,7 @@
 
     "fann-mountains": Object.freeze({
       id: "fann-mountains",
-      country: "tj",
+      country: Object.freeze(["tj", "uz"]),
       status: "ready",
       bounds: Object.freeze({
         west: 67.75,
@@ -713,21 +713,21 @@
         ru: Object.freeze({
           title: "Фанские горы",
           range: "Гиссаро-Алай · Таджикистан",
-          locationLabel: "Фанские горы, Таджикистан",
+          locationLabel: "Фанские горы, Таджикистан / Узбекистан",
           description:
             "Высочайший пик Чимтарга (5 489 м), вершины Большая Ганза, Бодхона, Энергия, Замок и Чапдара, озёра Искандеркуль, Алаудинские, Куликалонские, Мутные, Большое Алло, Маргузорские озёра и альплагерь Артуч.",
         }),
         en: Object.freeze({
           title: "Fann Mountains",
           range: "Hissar-Alay · Tajikistan",
-          locationLabel: "Fann Mountains, Tajikistan",
+          locationLabel: "Fann Mountains, Tajikistan / Uzbekistan",
           description:
             "Chimtarga Peak (5,489 m), Bolshaya Ganza, Bodkhona, Energiya, Zamok, and Chapdara peaks, Iskanderkul, Alaudin, Kulikalon, Mutnye, Big Allo, Marguzor (Seven) Lakes, and Artuch Base Camp.",
         }),
         kk: Object.freeze({
           title: "Фан таулары",
           range: "Гиссар-Алай · Тәжікстан",
-          locationLabel: "Фан таулары, Тәжікстан",
+          locationLabel: "Фан таулары, Тәжікстан / Өзбекстан",
           description:
             "Ең биік Чимтарга шыңы (5 489 м), Үлкен Ганза, Бодхона, Энергия, Замок және Чапдара шыңдары, Искандеркөл, Алаудин, Құлиқалон, Мутные, Үлкен Алло, Марғұзор көлдері және Артуч альплагері.",
         }),
@@ -1113,7 +1113,7 @@
 
     chimgan: Object.freeze({
       id: "chimgan",
-      country: "uz",
+      country: Object.freeze(["uz", "kz", "kg"]),
       status: "ready",
       rgiRegion: "13_central_asia",
       bounds: Object.freeze({
@@ -1189,21 +1189,21 @@
         ru: Object.freeze({
           title: "Чимган и Чарвак",
           range: "Западный Тянь-Шань · Амирсой · Урунгач",
-          locationLabel: "Ташкентская область, Узбекистан",
+          locationLabel: "Ташкентская область, Узбекистан / Казахстан / Кыргызстан",
           description:
             "Большой Чимган (3 309 м), курорты Амирсой и Бельдерсай, Чарвакское водохранилище, плато Пулатхан, Кызылнура, Гулькамские теснины и Нефритовые озёра Урунгач.",
         }),
         en: Object.freeze({
           title: "Chimgan & Charvak",
           range: "Western Tian Shan · Amirsoy · Urungach",
-          locationLabel: "Tashkent Region, Uzbekistan",
+          locationLabel: "Tashkent Region, Uzbekistan / Kazakhstan / Kyrgyzstan",
           description:
             "Greater Chimgan (3,309 m), Amirsoy and Beldersay resorts, Charvak Reservoir, Pulatkhan Plateau, Kyzylnura, Gulkam Gorges, and the Urungach Jade Lakes.",
         }),
         kk: Object.freeze({
           title: "Шымған және Шарвақ",
           range: "Батыс Тянь-Шань · Әмірсай · Урунгач",
-          locationLabel: "Ташкент облысы, Өзбекстан",
+          locationLabel: "Ташкент облысы, Өзбекстан / Қазақстан / Қырғызстан",
           description:
             "Үлкен Шымған (3 309 м), Әмірсай және Бельдерсай курорттары, Шарвақ су қоймасы, Пулатхан үстірті, Қызылнұра, Гүлқам шатқалдары және Урунгач нефрит көлдері.",
         }),
@@ -1413,7 +1413,7 @@
 
     kangchenjunga: Object.freeze({
       id: "kangchenjunga",
-      country: Object.freeze(["np", "in"]),
+      country: Object.freeze(["np", "in", "cn"]),
       status: "ready",
       rgiRegion: "none",
       bounds: Object.freeze({
@@ -1489,21 +1489,21 @@
         ru: Object.freeze({
           title: "Канченджанга",
           range: "Восточные Гималаи · Жанну · Гоэча-Ла",
-          locationLabel: "Тапледжунг, Непал / Сикким, Индия",
+          locationLabel: "Тапледжунг, Непал / Сикким, Индия / Китай",
           description:
             "Третья по высоте вершина мира — Канченджанга (8 586 м), Ялунг-Канг (8 505 м), Жанну / Кумбхакарна (7 710 м), Кабру, Синиолчу, Пандим, Северный БЛ Пангпема, Южный БЛ Октанг, перевал Гоэча-Ла (4 940 м) и ледник Зему.",
         }),
         en: Object.freeze({
           title: "Kangchenjunga",
           range: "Eastern Himalayas · Jannu · Goecha La",
-          locationLabel: "Taplejung, Nepal / Sikkim, India",
+          locationLabel: "Taplejung, Nepal / Sikkim, India / China",
           description:
             "World's third-highest peak — Kangchenjunga (8,586 m), Yalung Kang (8,505 m), Jannu / Kumbhakarna (7,710 m), Kabru, Siniolchu, Pandim, Pangpema North BC, Oktang South BC, Goecha La Pass (4,940 m), and Zemu Glacier.",
         }),
         kk: Object.freeze({
           title: "Канченджанга",
           range: "Шығыс Гималай · Жанну · Гоэча-Ла",
-          locationLabel: "Тапледжунг, Непал / Сикким, Үндістан",
+          locationLabel: "Тапледжунг, Непал / Сикким, Үндістан / Қытай",
           description:
             "Әлемдегі үшінші ең биік шың — Канченджанга (8 586 м), Ялунг-Канг (8 505 м), Жанну / Кумбхакарна (7 710 м), Кабру, Синиолчу, Пандим, Пангпема Солтүстік БЛ, Октанг Оңтүстік БЛ, Гоэча-Ла асуы (4 940 м) және Зему мұздығы.",
         }),
@@ -1609,6 +1609,206 @@
         }),
       }),
       paths: makePlaceholderPaths("nanga-parbat"),
+    }),
+
+    manaslu: Object.freeze({
+      id: "manaslu",
+      country: Object.freeze(["np", "cn"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 84.22,
+        east: 85.04,
+        south: 28.28,
+        north: 28.8,
+      }),
+      base: 777,
+      maxElevation: 8163,
+      areaKm2: 4631,
+      estimatedOfflineMb: 17,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1641,
+        ny1s: 1041,
+        offsetM: 400,
+        scaleM: 0.13,
+      }),
+      horizonEast: Object.freeze({
+        west: 85.04,
+        east: 85.22,
+        south: 28.28,
+        north: 28.8,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([84.35, 84.63, 84.9]),
+        lat: Object.freeze([28.38, 28.54, 28.7]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/565159949",
+          badge: Object.freeze({
+            ru: "Манаслу · 8 163 м",
+            en: "Manaslu · 8,163 m",
+            kk: "Манаслу · 8 163 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1781744530",
+          badge: Object.freeze({
+            ru: "Хималчули · 7 893 м",
+            en: "Himalchuli · 7,893 m",
+            kk: "Хималчули · 7 893 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1046602455",
+          badge: Object.freeze({
+            ru: "Ларкья-Ла · 5 106 м",
+            en: "Larkya La · 5,106 m",
+            kk: "Ларкья-Ла · 5 106 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/246684699",
+          badge: Object.freeze({
+            ru: "Озеро Бирендра · 3 691 м",
+            en: "Birendra Lake · 3,691 m",
+            kk: "Бирендра көлі · 3 691 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Манаслу",
+          range: "Гималаи · Ларкья-Ла · Долина Цум",
+          locationLabel: "Горкха / Мананг, Непал / Китай",
+          description:
+            "Восьмой по высоте пик мира — Манаслу (8 163 м), Хималчули (7 893 м), Нгади-Чули (7 871 м), перевал Ларкья-Ла (5 106 м), базовый лагерь Манаслу, озеро Бирендра, Самагаон, Самдо, Бимтанг, озеро Понкар, ущелье Будхи-Гандаки и священная долина Цум.",
+        }),
+        en: Object.freeze({
+          title: "Manaslu",
+          range: "Himalayas · Larkya La · Tsum Valley",
+          locationLabel: "Gorkha / Manang, Nepal / China",
+          description:
+            "World's eighth-highest peak — Manaslu (8,163 m), Himalchuli (7,893 m), Ngadi Chuli (7,871 m), Larkya La Pass (5,106 m), Manaslu Base Camp, Birendra Lake, Samagaon, Samdo, Bimthang, Ponkar Lake, Budhi Gandaki gorge, and sacred Tsum Valley.",
+        }),
+        kk: Object.freeze({
+          title: "Манаслу",
+          range: "Гималай · Ларкья-Ла · Цум алқабы",
+          locationLabel: "Горкха / Мананг, Непал / Қытай",
+          description:
+            "Әлемдегі сегізінші ең биік шың — Манаслу (8 163 м), Хималчули (7 893 м), Нгади-Чули (7 871 м), Ларкья-Ла асуы (5 106 м), Манаслу БЛ, Бирендра көлі, Самагаон, Самдо, Бимтанг, Понкар көлі, Будхи-Гандаки шатқалы және Цум алқабы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("manaslu"),
+    }),
+
+    "langtang-shishapangma": Object.freeze({
+      id: "langtang-shishapangma",
+      country: Object.freeze(["np", "cn"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 85.2,
+        east: 86.02,
+        south: 28.0,
+        north: 28.52,
+      }),
+      base: 798,
+      maxElevation: 8027,
+      areaKm2: 4644,
+      estimatedOfflineMb: 16,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1641,
+        ny1s: 1041,
+        offsetM: 400,
+        scaleM: 0.13,
+      }),
+      horizonEast: Object.freeze({
+        west: 86.02,
+        east: 86.2,
+        south: 28.0,
+        north: 28.52,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([85.35, 85.61, 85.87]),
+        lat: Object.freeze([28.1, 28.26, 28.42]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/288179924",
+          badge: Object.freeze({
+            ru: "Шишапангма · 8 027 м",
+            en: "Shishapangma · 8,027 m",
+            kk: "Шишапангма · 8 027 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3426381138",
+          badge: Object.freeze({
+            ru: "Лангтанг-Лирунг · 7 227 м",
+            en: "Langtang Lirung · 7,227 m",
+            kk: "Лангтанг-Лирунг · 7 227 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/24719058",
+          badge: Object.freeze({
+            ru: "Госайкунда · 4 380 м",
+            en: "Gosaikunda · 4,380 m",
+            kk: "Госайкунда · 4 380 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/632393142",
+          badge: Object.freeze({
+            ru: "Церко-Ри · 4 984 м",
+            en: "Tserko Ri · 4,984 m",
+            kk: "Церко-Ри · 4 984 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Лангтанг и Шишапангма",
+          range: "Гималаи · Госайкунда · Кьянджин-Гомпа",
+          locationLabel: "Расува, Непал / Тибет, Китай",
+          description:
+            "Последний, 14-й восьмитысячник Земли — Шишапангма (8 027 м), Лангтанг-Лирунг (7 227 м), Лоэнпо-Ганг (6 979 м), Дордже-Лхакпа (6 966 м), Яла-Пик (5 520 м), Церко-Ри (4 984 м), Кьянджин-Гомпа, священные озёра Госайкунда, перевалы Лаурибина-Ла и Ганджа-Ла.",
+        }),
+        en: Object.freeze({
+          title: "Langtang & Shishapangma",
+          range: "Himalayas · Gosaikunda · Kyanjin Gompa",
+          locationLabel: "Rasuwa, Nepal / Tibet, China",
+          description:
+            "The 14th and final eight-thousander on Earth — Shishapangma (8,027 m), Langtang Lirung (7,227 m), Loenpo Gang (6,979 m), Dorje Lhakpa (6,966 m), Yala Peak (5,520 m), Tserko Ri (4,984 m), Kyanjin Gompa, sacred Gosaikunda Lakes, Lauribina La, and Ganja La.",
+        }),
+        kk: Object.freeze({
+          title: "Лангтанг және Шишапангма",
+          range: "Гималай · Госайкунда · Кьянджин-Гомпа",
+          locationLabel: "Расува, Непал / Тибет, Қытай",
+          description:
+            "Жердегі 14-ші әрі соңғы сегізмыңдық — Шишапангма (8 027 м), Лангтанг-Лирунг (7 227 м), Лоэнпо-Ганг (6 979 м), Дордже-Лхакпа (6 966 м), Яла-Пик (5 520 м), Церко-Ри (4 984 м), Кьянджин-Гомпа, Госайкунда көлдері, Лаурибина-Ла және Ганджа-Ла асулары.",
+        }),
+      }),
+      paths: makePlaceholderPaths("langtang-shishapangma"),
     }),
   });
 

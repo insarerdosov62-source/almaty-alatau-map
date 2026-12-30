@@ -1,0 +1,126 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "langtang-shishapangma",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": 85.2,
+    "east": 86.02,
+    "south": 28,
+    "north": 28.52
+  },
+  "demGrid": {
+    "nx": 1641,
+    "ny": 1041,
+    "offsetM": 400,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 397,
+    "offsetM": 400,
+    "scaleM": 0.13,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2A_45RUM_20251217_1_L2A+S2B_45RVM_20251217_0_L2A+S2B_45RUM_20251217_0_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/N28_E085.tif": {
+      "bytes": 38402839,
+      "sha256": "1590255a0ae7e8c1f49b277e287032a18a2e32c8e13c4c3298ed458f851cd3c7"
+    },
+    "copdem/N28_E086.tif": {
+      "bytes": 38212170,
+      "sha256": "c13a224161a9fb9de14ea259a9f5dfa3c9d39f975c78c53b87e497c04b3c4b9c"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_N27E084_Map.tif": {
+      "bytes": 104225123,
+      "sha256": "43dd6237600f5a36b8dcd92228ee12fce3db386a07ac7f95defb90e806a21847"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "4b88c6e582c4ccda444f8addf34043244ffa90c0b29982a300967a42ed6c6219"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "c48c42439384f47c5260a3b1218b7800f2c6f0a752496e2915a8287161a4f923"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "8ef05cdc0b4edf69a757451234ecf82d7baf9b4ccabadc145a611c5dcfc56499"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "eb3f1eb782cda064345f5c983abd80b4cfea537936dfa317c47feecc403b2697"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "db695edf8d16be3430d6fd56ad22c1cbeff0039dec88b61d9218c9443ffd7bd0"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 963,
+      "sha256": "832df534e2aa49d3e891f0b8cbb95a417c92d6f701bfa194f098c3f0f47ee516"
+    },
+    "ao-shadow.png": {
+      "bytes": 1548946,
+      "sha256": "0bad9998655d132578eb0964bc79f3ccc2e5d8e15f21b57fb5924bbbd5504015"
+    },
+    "biome-atlas.webp": {
+      "bytes": 1414306,
+      "sha256": "2e2c5284dc97a3a1773271219144a4070f6eb517467393b90d72ff36522a7bea"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 1989159,
+      "sha256": "1b37ac071649c3f3de4b52efb51c38483c3be546a8d00e3c4447babce23e759b"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 107905,
+      "sha256": "e70b6699ece8ebdfe71b54dba02313086391cf889962f7cdd3d3f1867b3d509e"
+    },
+    "satellite-4k.webp": {
+      "bytes": 4298064,
+      "sha256": "8280be6265a196d06e3bcd3e6681ccbdd44c11a019af013af1e2710f0e83d36c"
+    },
+    "surface-masks.png": {
+      "bytes": 374934,
+      "sha256": "6b6e092071c208b92cf25e07c3e9b1a8f184d969337ada522decc31ae7bddbb3"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "bytes": 4298064,
+    "sha256": "8280be6265a196d06e3bcd3e6681ccbdd44c11a019af013af1e2710f0e83d36c",
+    "scene": "S2A_45RUM_20251217_1_L2A+S2B_45RVM_20251217_0_L2A+S2B_45RUM_20251217_0_L2A",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45RUM_20251217_1_L2A"
+  }
+}

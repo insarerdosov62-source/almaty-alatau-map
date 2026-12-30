@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "manaslu",
+  "build": "84",
+  "generated": "2026-12-30T07:59:52.634Z",
+  "bounds": {
+    "west": 84.22,
+    "east": 85.04,
+    "south": 28.28,
+    "north": 28.8
+  },
+  "base": 800,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1641,
+    "ny1s": 1041
+  },
+  "totalBytes": 17283815,
+  "files": [
+    {
+      "path": "regions/manaslu/data/cartographia/current.json",
+      "bytes": 255,
+      "sha256": "82134cabeb7543a372bc294c08f5465bd7f7b7cd5edcf1b0d53d43b4832dff66",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/base.pmtiles",
+      "bytes": 2360272,
+      "sha256": "fcef9e1325f0122a7bf01a6b3f4b51e6a551287d2adbd4d2a24132c8f46ea065",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/catalog.json",
+      "bytes": 126227,
+      "sha256": "9f70cc1416b3ea8def77aa60f0a834ea916823d701c146880628edb1fc8a1334",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/current.json",
+      "bytes": 255,
+      "sha256": "82134cabeb7543a372bc294c08f5465bd7f7b7cd5edcf1b0d53d43b4832dff66",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/inventory.json",
+      "bytes": 4296,
+      "sha256": "b41961c3c51ea7778bd061202cc2af7c2640bd73b02ad15f2106e96404e827eb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/manifest.json",
+      "bytes": 2349,
+      "sha256": "f8b75a6a36fe3417e81a8b79f4ed71dab2ee09ee2cf0cd976eb3e5356ab1aa41",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/provenance.json",
+      "bytes": 2085,
+      "sha256": "bbad48460d397a14bff49954def1466955a18c4b2f1f45d1bd36a3f152fb8ec3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/cartographia/packs/mf-62fb77977334/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/current.json",
+      "bytes": 263,
+      "sha256": "a1449d1cd6fcbe0a508b387f59042c7d4984e10c9970e632d75e4a7b7ad65218",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/current.json",
+      "bytes": 263,
+      "sha256": "a1449d1cd6fcbe0a508b387f59042c7d4984e10c9970e632d75e4a7b7ad65218",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/graph.pf1",
+      "bytes": 265788,
+      "sha256": "847e1bc00daed5ac9f9e8921da7eb50b5a9dff257c0f0ac7b0d96fb389e9e5c0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/manifest.json",
+      "bytes": 1483,
+      "sha256": "8b5a582e8d37c0fc5ed2b4ee8044b2d27c8f0c60eef83b9bb5f192f688e984da",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/provenance.json",
+      "bytes": 1453,
+      "sha256": "f505b098eb1dc55021f426baa089df100f3f658fbc5fc8ea7b462a91ab48d027",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/routes-geom.pf1",
+      "bytes": 631191,
+      "sha256": "44addc51e5d422641538f381514f0b2aabe1e8f3aa60d6119512b87ed7874a3b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/routes-index.json",
+      "bytes": 44508,
+      "sha256": "b87feab9f43637eaaadcc75ba0d8570e1ea631467ccf12f288420ba0df2fc7a0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/routes-ways.json",
+      "bytes": 57548,
+      "sha256": "561160d4dc6f2a4e2e856db62e9f180eefc3169bf07926dfaee7b2c0cc5de803",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/pathfinder/packs/pf-8f6d175c4061/trailheads.json",
+      "bytes": 1820,
+      "sha256": "3b7b2c55e765476a1420ca78e4ba6de3a682c2b330e73cde278a1eca91fb2b79",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 296,
+      "sha256": "613480abd6016be943bc7dbcb6da7fef52b553148d0459d34931fa64796af01f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/data/summit-tracks.json",
+      "bytes": 829421,
+      "sha256": "0630c5f14a94c68faaed09c9557f73a8ec6a4c8787e788f0b949b5ac60123ebf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/dem-source.json",
+      "bytes": 1379,
+      "sha256": "e1a933d7894d7e536766e226e6b81195452408f5cb20c7e92281fb7e8295ea9a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/heights.bin",
+      "bytes": 2626050,
+      "sha256": "42d66ddbdd4382cc3ad62fe8413350333b8859f31c0da6d49ea816cc393c5be6",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/manaslu/peaks/credits.json",
+      "bytes": 26548,
+      "sha256": "051934763caf6a0330e039a3f77f7b5320311d5f7ef4011e06a13bb19f07197e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/satellite-source.json",
+      "bytes": 1338,
+      "sha256": "8e17b18cddc293c3a7a60f4af4b0496a552d63c6c7341b0b798211781c904cbf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/terraform/ao-shadow.png",
+      "bytes": 1568047,
+      "sha256": "87c9a056838d8be2d121ec3ee70cfc49c748c1c669fce7b146769e5bd48f8b0c",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/manaslu/terraform/ATTRIBUTION.txt",
+      "bytes": 924,
+      "sha256": "3e36a92f15a37963df0e7741118dd3bf1f0c72374199d1f6060e90ab6ffed91a",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/manaslu/terraform/biome-atlas.webp",
+      "bytes": 1475952,
+      "sha256": "0d89eac806c90c269eca988ad954463ad2e0979d50f024373d8843b1c233d285",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2000313,
+      "sha256": "93e77238d0968077f56a254a2cbd6b67f1dd7e350618cdaf3b5ded7794e9bc1b",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/manaslu/terraform/horizon-east-15km.bin.gz",
+      "bytes": 112645,
+      "sha256": "d3d143720226e3e1cb76094f607722a0e6fb002723f0ffa03e615cdb721cc91f",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/manaslu/terraform/provenance.json",
+      "bytes": 4067,
+      "sha256": "89f7806af61c4929d90f4002856b841c2b705698ba0cc0548830b1ddc3b9d78c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/manaslu/terraform/satellite-4k.webp",
+      "bytes": 4499558,
+      "sha256": "eb16fc60a3c8d0d5143d23538204dd332223002975c837bfb54e40676bd96c6a",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/manaslu/terraform/surface-masks.png",
+      "bytes": 392614,
+      "sha256": "6f214f80e58c1873c4bc8ce3011427ab17d8bfe3dab87d2def02eaf4ee64fa46",
+      "mime": "image/png"
+    }
+  ]
+}

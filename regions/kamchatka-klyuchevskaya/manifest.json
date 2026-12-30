@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "kamchatka-klyuchevskaya",
-  "build": "83",
+  "build": "84",
   "generated": "2026-12-29T09:55:08.806Z",
   "bounds": {
     "west": 160,

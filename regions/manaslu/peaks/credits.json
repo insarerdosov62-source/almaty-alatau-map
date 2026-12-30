@@ -1,0 +1,422 @@
+{
+  "osm:node/565159949": {
+    "title": "Манаслу",
+    "title_en": "Manaslu",
+    "title_kk": "Манаслу",
+    "aliases": ["Манаслу", "Manaslu", "Kutang", "मनास्लु"],
+    "eleM": 8163,
+    "eleSource": "Wikipedia (8 163 м; на модели Copernicus DEM 8 039 м)",
+    "artist": "Ben Tubby",
+    "alt": "Рассвет над вершиной Манаслу (8 163 м)",
+    "alt_en": "Sunrise over Manaslu (8,163 m)",
+    "alt_kk": "Манаслу (8 163 м) үстіндегі таң",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise,_Manaslu.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise,_Manaslu.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Manaslu",
+    "summary": {
+      "ru": "Восьмая по высоте вершина Земли (8 163 м) в массиве Мансири-Химал, Непал. Название происходит от санскритского «манаса» — гора духа.",
+      "en": "World's eighth-highest mountain (8,163 m) in the Mansiri Himal, Nepal. Its name derives from Sanskrit manasa, meaning 'mountain of the spirit'.",
+      "kk": "Непалдағы Мансири-Химал массивіндегі әлемдегі сегізінші ең биік шың (8 163 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Северо-восточный склон (классика через 4 лагеря)",
+        "name_en": "Standard Northeast Face (4 Camps)",
+        "name_kk": "Солтүстік-шығыс беткей (4 лагерь)",
+        "detail": "Классический маршрут восхождения от БЛ Манаслу (~4 800 м) через ледопад и четыре высотных лагеря.",
+        "detail_en": "Classic ascent from Manaslu BC (~4,800 m) through the icefall and four high camps.",
+        "detail_kk": "Манаслу БЛ-нен (~4 800 м) төрт биік лагерь арқылы өтетін классикалық бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Manaslu"
+      }
+    ]
+  },
+  "osm:node/1781744530": {
+    "title": "Хималчули",
+    "title_en": "Himalchuli",
+    "title_kk": "Хималчули",
+    "aliases": ["Хималчули", "Himalchuli"],
+    "eleM": 7893,
+    "eleSource": "Wikipedia (7 893 м)",
+    "artist": "Prashant Shrestha",
+    "alt": "Южные стены вершины Хималчули (7 893 м)",
+    "alt_en": "South face of Himalchuli (7,893 m)",
+    "alt_kk": "Хималчули (7 893 м) оңтүстік қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himalchuli_from_south.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalchuli_from_south.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Himalchuli",
+    "summary": {
+      "ru": "Вторая по высоте вершина массива Мансири-Химал (7 893 м), расположенная к югу от Манаслу. Отличается гигантским перепадом над долинами Марсьянди и Будхи-Гандаки.",
+      "en": "Second-highest peak of the Mansiri Himal (7,893 m), rising dramatically south of Manaslu above the Marsyangdi and Budhi Gandaki valleys.",
+      "kk": "Манаслудан оңтүстікке қарай орналасқан Мансири-Химал массивінің екінші ең биік шыңы (7 893 м)."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Юго-западный маршрут",
+        "name_en": "Southwest Face Route",
+        "name_kk": "Оңтүстік-батыс бағыт",
+        "detail": "Крупное высотное восхождение с ледопадами и протяжёнными снежно-ледовыми склонами.",
+        "detail_en": "Major high-altitude climb featuring complex icefalls and steep snow faces.",
+        "detail_kk": "Мұз құламалары мен тік қарлы беткейлері бар ірі биік таулы бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Himalchuli"
+      }
+    ]
+  },
+  "osm:node/1078765330": {
+    "title": "Нгади-Чули (Пик 29)",
+    "title_en": "Ngadi Chuli",
+    "title_kk": "Нгади-Чули",
+    "aliases": ["Нгади-Чули", "Ngadi Chuli", "Peak 29", "Dakura"],
+    "eleM": 7871,
+    "eleSource": "Wikipedia (7 871 м)",
+    "artist": "National Snow and Ice Data Center",
+    "alt": "Вершина Нгади-Чули (7 871 м) в массиве Манаслу",
+    "alt_en": "Ngadi Chuli (7,871 m) in the Manaslu massif",
+    "alt_kk": "Манаслу массивіндегі Нгади-Чули (7 871 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngadi_Chuli.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ngadi_Chuli.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ngadi_Chuli",
+    "summary": {
+      "ru": "Один из высочайших семитысячников мира (7 871 м) между Манаслу и Хималчули, крайне редко посещаемый из-за крутых ледовых стен и лавинной опасности.",
+      "en": "A dramatic 7,871 m peak between Manaslu and Himalchuli, rarely climbed due to its steep ice walls and avalanche hazard.",
+      "kk": "Манаслу мен Хималчули арасындағы 7 871 м шың, сирек бағындырылатын қауіпті мұзды қабырғаларымен белгілі."
+    },
+    "climbs": [
+      {
+        "grade": "5Б",
+        "name": "Западный склон и северный гребень",
+        "name_en": "West Face & North Ridge",
+        "name_kk": "Батыс беткей және солтүстік жота",
+        "detail": "Очень серьёзное и редкое высотное восхождение.",
+        "detail_en": "Rare, demanding high-altitude ascent.",
+        "detail_kk": "Өте күрделі әрі сирек биік таулы өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Ngadi_Chuli"
+      }
+    ]
+  },
+  "osm:node/1781732628": {
+    "title": "Баудха (Будха-Химал)",
+    "title_en": "Baudha",
+    "title_kk": "Баудха шыңы",
+    "aliases": ["Баудха", "Baudha", "Bhauda Himal"],
+    "eleM": 6672,
+    "eleSource": "Wikipedia (6 672 м)",
+    "artist": "Prashant Shrestha",
+    "alt": "Южный сектор массива Мансири-Химал и вершина Баудха",
+    "alt_en": "Southern Mansiri Himal near Baudha (6,672 m)",
+    "alt_kk": "Мансири-Хималдың оңтүстік бөлігі және Баудха шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himalchuli_from_south.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalchuli_from_south.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Baudha",
+    "summary": {
+      "ru": "Крутой шеститысячник (6 672 м) к юго-востоку от Хималчули над долиной Будхи-Гандаки.",
+      "en": "Steep 6,672 m summit southeast of Himalchuli towering above the Budhi Gandaki valley.",
+      "kk": "Будхи-Гандаки аңғары үстіндегі Хималчулиден оңтүстік-шығысқа қарай орналасқан 6 672 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "5А",
+        "name": "Восточный / южный гребень",
+        "name_en": "East / South Ridge",
+        "name_kk": "Шығыс / оңтүстік жота",
+        "detail": "Комбинированный маршрут в южном крыле массива Манаслу.",
+        "detail_en": "Mixed alpine climb in the southern wing of the Manaslu massif.",
+        "detail_kk": "Манаслу массивінің оңтүстігіндегі аралас альпинистік бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Baudha"
+      }
+    ]
+  },
+  "osm:node/3586812587": {
+    "title": "Ларкья-Пик",
+    "title_en": "Larkya Peak",
+    "title_kk": "Ларкья шыңы",
+    "aliases": ["Ларкья-Пик", "Larkya Peak"],
+    "eleM": 6249,
+    "eleSource": "Трекинговые карты (6 249 м)",
+    "artist": "Samdesherpa",
+    "alt": "Массив Манаслу и гребень Ларкья",
+    "alt_en": "Manaslu massif and Larkya ridge",
+    "alt_kk": "Манаслу массиві және Ларкья жотасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manaslu_(8,163m).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Manaslu_(8,163m).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Larkya_Peak",
+    "summary": {
+      "ru": "Популярный панорамный шеститысячник (6 249 м) над перевалом Ларкья-Ла с прямым видом на северную стену Манаслу.",
+      "en": "Popular panoramic 6,249 m peak above Larkya La offering direct views of Manaslu's north face.",
+      "kk": "Ларкья-Ла асуы үстіндегі Манаслудың солтүстік қабырғасына қарайтын 6 249 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "4А",
+        "name": "Подъём со стороны Дхарамсалы / Ларкья-Ла",
+        "name_en": "Ascent via Dharamsala / Larkya La",
+        "name_kk": "Дхарамсала / Ларкья-Ла жағынан өрлеу",
+        "detail": "Снежно-ледовое восхождение через верхние ледниковые поля.",
+        "detail_en": "Snow-and-ice climb across upper glacier slopes.",
+        "detail_kk": "Жоғарғы мұздық беткейлер арқылы қар-мұзды бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Larkya_Peak"
+      }
+    ]
+  },
+  "osm:node/1046602455": {
+    "title": "Перевал Ларкья-Ла",
+    "title_en": "Larkya La",
+    "title_kk": "Ларкья-Ла асуы",
+    "aliases": ["Ларкья-Ла", "Larkya La", "लार्क्या ला"],
+    "eleM": 5106,
+    "eleSource": "Wikipedia (5 106 м; на знаке OSM 5 160 м)",
+    "artist": "SoshinDrechsler",
+    "alt": "Молитвенные флаги на перевале Ларкья-Ла (5 106 м)",
+    "alt_en": "Prayer flags at Larkya La pass (5,106 m)",
+    "alt_kk": "Ларкья-Ла асуы (5 106 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larkya_La_(5106m).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Larkya_La_(5106m).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Larkya_La",
+    "summary": {
+      "ru": "Кульминация трека «Кольцо Манаслу» — один из самых длинных и живописных высокогорных перевалов Гималаев (5 106 м), соединяющий Самдо / Дхарамсалу и Бимтанг.",
+      "en": "The crowning point of the Manaslu Circuit (5,106 m), one of the longest and most scenic passes in the Nepalese Himalayas linking Dharamsala and Bimthang.",
+      "kk": "Дхарамсала мен Бимтангты жалғайтын Манаслу шеңберінің ең биік асуы (5 106 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Трек Самдо → Ларкья-Ла → Бимтанг",
+        "name_en": "Samdo → Larkya La → Bimthang",
+        "name_kk": "Самдо → Ларкья-Ла → Бимтанг",
+        "detail": "Затяжной переход вдоль ледниковой морены с крутым спуском к Бимтангу.",
+        "detail_en": "Long glacier-moraine crossing with a steep descent toward Bimthang.",
+        "detail_kk": "Мұздық моренасы бойымен Бимтангқа тік түсуі бар ұзақ асу.",
+        "source": "https://en.wikipedia.org/wiki/Larkya_La"
+      }
+    ]
+  },
+  "osm:node/5255108622": {
+    "title": "Базовый лагерь Манаслу",
+    "title_en": "Manaslu Base Camp",
+    "title_kk": "Манаслу базалық лагері",
+    "aliases": ["БЛ Манаслу", "Manaslu Base Camp", "MBC"],
+    "eleM": 4800,
+    "eleSource": "Трекинговые карты (~4 800 м)",
+    "artist": "Samdesherpa",
+    "alt": "Ледник и вершина Манаслу над базовым лагерем",
+    "alt_en": "Manaslu towering above base camp",
+    "alt_kk": "Базалық лагерь үстіндегі Манаслу",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manaslu_(8,163m).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Manaslu_(8,163m).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Manaslu",
+    "summary": {
+      "ru": "Экспедиционный лагерь на высоте ~4 800 м выше озера Бирендра и деревни Самагаон. Популярный радиальный выход для акклиматизации на кольцевом треке.",
+      "en": "High-altitude expedition camp (~4,800 m) above Birendra Lake and Samagaon, widely used as an acclimatization day hike on the Manaslu Circuit.",
+      "kk": "Бирендра көлі мен Самагаоннан жоғары орналасқан экспедициялық лагерь (~4 800 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Самагаон → озеро Бирендра → БЛ Манаслу",
+        "name_en": "Samagaon → Birendra Lake → Manaslu BC",
+        "name_kk": "Самагаон → Бирендра көлі → Манаслу БЛ",
+        "detail": "Классический акклиматизационный выход (~1 300 м набора).",
+        "detail_en": "Classic acclimatization day hike (~1,300 m gain).",
+        "detail_kk": "Классикалық акклиматизациялық шығу (~1 300 м биіктік).",
+        "source": "https://en.wikipedia.org/wiki/Manaslu"
+      }
+    ]
+  },
+  "osm:way/246684699": {
+    "title": "Озеро Бирендра",
+    "title_en": "Birendra Lake",
+    "title_kk": "Бирендра көлі",
+    "aliases": ["Бирендра", "Birendra Lake", "Birendra Tal"],
+    "eleM": 3691,
+    "eleSource": "Wikipedia (3 691 м)",
+    "artist": "Sangyam adventurer",
+    "alt": "Бирюзовое озеро Бирендра на фоне Манаслу",
+    "alt_en": "Turquoise Birendra Lake beneath Mount Manaslu",
+    "alt_kk": "Манаслу түбіндегі Бирендра көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birendra_lake_and_Mt._Manaslu.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Birendra_lake_and_Mt._Manaslu.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Birendra_Lake",
+    "summary": {
+      "ru": "Ледниковое озеро (3 691 м) прямо у языка ледника Манаслу всего в получасе ходьбы от деревни Самагаон.",
+      "en": "Glacial lake (3,691 m) nestled against the Manaslu Glacier, a short walk from Samagaon village.",
+      "kk": "Самагаон ауылынан жақын орналасқан мұздық көл (3 691 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Прогулка из Самагаона к озеру Бирендра",
+        "name_en": "Samagaon → Birendra Lake Walk",
+        "name_kk": "Самагаон → Бирендра көлі серуені",
+        "detail": "Короткий и доступный выход с видом на ледник Манаслу.",
+        "detail_en": "Short accessible walk overlooking Manaslu Glacier.",
+        "detail_kk": "Манаслу мұздығына ашылатын қысқа әрі оңай соқпақ.",
+        "source": "https://en.wikipedia.org/wiki/Birendra_Lake"
+      }
+    ]
+  },
+  "osm:way/352887125": {
+    "title": "Озеро Понкар",
+    "title_en": "Ponkar Lake",
+    "title_kk": "Понкар көлі",
+    "aliases": ["Понкар", "Ponkar Lake"],
+    "eleM": 4050,
+    "eleSource": "OSM / трекинговые карты (~4 050 м)",
+    "artist": "National Snow and Ice Data Center",
+    "alt": "Долина Бимтанг и ледниковые озёра района Понкар",
+    "alt_en": "Bimthang valley near Ponkar Lake",
+    "alt_kk": "Понкар көлі маңындағы Бимтанг аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bimthang,_Nepal.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Bimthang,_Nepal.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ponkar_Lake",
+    "summary": {
+      "ru": "Высокогорное ледниковое озеро (~4 050 м) к северу от Бимтанга на западном склоне перевала Ларкья-Ла.",
+      "en": "High glacial lake (~4,050 m) north of Bimthang on the western flank of Larkya La.",
+      "kk": "Бимтангтан солтүстікке қарай орналасқан биік мұздық көл (~4 050 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Радиальный трек Бимтанг → озеро Понкар",
+        "name_en": "Bimthang → Ponkar Lake Side Hike",
+        "name_kk": "Бимтанг → Понкар көлі трегі",
+        "detail": "Панорамный выход к леднику Понкар и западным стенам Хималчули.",
+        "detail_en": "Scenic side hike to Ponkar Glacier and the western walls of Himalchuli.",
+        "detail_kk": "Понкар мұздығы мен Хималчули қабырғаларына панорамалық трек.",
+        "source": "https://en.wikipedia.org/wiki/Ponkar_Lake"
+      }
+    ]
+  },
+  "osm:node/10154437097": {
+    "title": "Самагаон — Самдо (Панорама Манаслу)",
+    "title_en": "Samagaon – Samdo (Mt. Manaslu View)",
+    "title_kk": "Самагаон — Самдо (Манаслу көрінісі)",
+    "aliases": ["Самагаон", "Самдо", "Samagaon", "Samdo"],
+    "eleM": 3860,
+    "eleSource": "Wikipedia (Самагаон 3 530 м / Самдо 3 860 м)",
+    "artist": "Oliver Newbery olinewbery",
+    "alt": "Тропа кольца Манаслу от Самагаона к Самдо",
+    "alt_en": "Manaslu Circuit trail between Samagaon and Samdo",
+    "alt_kk": "Самагаон мен Самдо арасындағы Манаслу соқпағы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nepal,_Manaslu_Circuit._Day_13,_Samagaon_to_Samdo_(Unsplash).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nepal,_Manaslu_Circuit._Day_13,_Samagaon_to_Samdo_(Unsplash).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "refUrl": "https://en.wikipedia.org/wiki/Samagaun",
+    "summary": {
+      "ru": "Видовая точка на классическом участке кольца Манаслу между тибетскими деревнями Самагаон (3 530 м) и Самдо (3 860 м).",
+      "en": "Scenic viewpoint on the classic Manaslu Circuit segment linking the Tibetan-influenced villages of Samagaon (3,530 m) and Samdo (3,860 m).",
+      "kk": "Самагаон (3 530 м) мен Самдо (3 860 м) ауылдары арасындағы көрініс нүктесі."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Самагаон → Самдо (основной трек)",
+        "name_en": "Samagaon → Samdo Main Trail",
+        "name_kk": "Самагаон → Самдо негізгі соқпағы",
+        "detail": "Плавный акклиматизационный переход вдоль долины Будхи-Гандаки.",
+        "detail_en": "Gentle acclimatization stage up the upper Budhi Gandaki valley.",
+        "detail_kk": "Будхи-Гандаки аңғарымен акклиматизациялық өту.",
+        "source": "https://en.wikipedia.org/wiki/Samagaun"
+      }
+    ]
+  },
+  "osm:node/14263740401": {
+    "title": "Монастырь Серанг (Долина Цум)",
+    "title_en": "Serang Gompa (Tsum Valley Sector)",
+    "title_kk": "Серанг монастырі (Цум алқабы)",
+    "aliases": ["Цум", "Серанг", "Tsum Valley", "Serang Gompa"],
+    "eleM": 3100,
+    "eleSource": "OSM / трекинговые карты (~3 100 м)",
+    "artist": "Mohan K. Duwal",
+    "alt": "Лесные хребты и снежные вершины восточного сектора Манаслу",
+    "alt_en": "Forested ridges and snow peaks of the Manaslu range",
+    "alt_kk": "Манаслу массивінің шығыс жоталары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manaslu_range_seen_from_Bimthang,_with_Abies_spectabilis.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Manaslu_range_seen_from_Bimthang,_with_Abies_spectabilis.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tsum_Valley",
+    "summary": {
+      "ru": "Уединённый буддийский монастырь на подходах к священной долине Цум (Чхекампар, Му-Гомпа) в восточной части заповедника Манаслу.",
+      "en": "Remote Buddhist monastery in the sacred Tsum Valley sector (Chhekampar, Mu Gompa) in eastern Manaslu Conservation Area.",
+      "kk": "Манаслу қорығының шығысындағы қасиетті Цум алқабында орналасқан будда монастырі."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Трекинг в долину Цум",
+        "name_en": "Tsum Valley Trek",
+        "name_kk": "Цум алқабына трекинг",
+        "detail": "Этнокультурный и горный маршрут по верхним монастырям.",
+        "detail_en": "Cultural and mountain trekking route to upper monasteries.",
+        "detail_kk": "Жоғарғы монастырьлерге апаратын мәдени-таулы маршрут.",
+        "source": "https://en.wikipedia.org/wiki/Tsum_Valley"
+      }
+    ]
+  },
+  "osm:node/2966473524": {
+    "title": "Перевал Гья-Ла (севернее Самдо)",
+    "title_en": "Gya La Pass",
+    "title_kk": "Гья-Ла асуы",
+    "aliases": ["Гья-Ла", "Gya La", "ग्याला भञ्ज्याङ"],
+    "eleM": 5375,
+    "eleSource": "OSM / карты границы Непал–Тибет",
+    "artist": "Ben Tubby",
+    "alt": "Северные хребты массива Манаслу у границы с Тибетом",
+    "alt_en": "Northern Manaslu massif near the Tibetan frontier",
+    "alt_kk": "Тибет шекарасы маңындағы Манаслу жоталары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise,_Manaslu.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise,_Manaslu.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Samagaun",
+    "summary": {
+      "ru": "Высокогорный караванный перевал на границе Непала и Тибета к северу от Самдо, альтернативный радиальный выход к границе рядом с Руй-Ла.",
+      "en": "High historic trade pass on the Nepal–Tibet frontier north of Samdo, parallel to the famous Rui La border trail.",
+      "kk": "Самдодан солтүстікке қарай Непал мен Тибет шекарасындағы биік керуен асуы."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Самдо → пограничный перевал",
+        "name_en": "Samdo → Frontier Pass",
+        "name_kk": "Самдо → шекара асуы",
+        "detail": "Длительный высокогорный переход выше 5 000 м (требуется пропуск).",
+        "detail_en": "Sustained high-altitude crossing above 5,000 m (permit required).",
+        "detail_kk": "5 000 м-ден жоғары ұзақ биік таулы өту (рұқсат қажет).",
+        "source": "https://en.wikipedia.org/wiki/Samagaun"
+      }
+    ]
+  }
+}

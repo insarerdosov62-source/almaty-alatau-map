@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 860200000,
+    "northE7": 285200000,
+    "southE7": 280000000,
+    "westE7": 852000000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 2217697,
+      "sha256": "ff96285d06a9c73d11c8f27377415c9dd80f753edaf2ac10be33ef7a19081da0"
+    },
+    "catalog.json": {
+      "bytes": 200871,
+      "sha256": "ba21290c549dee801c51858b312670940812fcbabe521ccb1ae0faf0c4cce2bf"
+    },
+    "inventory.json": {
+      "bytes": 4314,
+      "sha256": "550f1bc61dc46a19868659242fceef84d2ddac080561659175659caa22873be9"
+    },
+    "provenance.json": {
+      "bytes": 2099,
+      "sha256": "64555726dd37a27304337a3591a21731e06fa33665063e4a01a95c60dbe32ba7"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-1324e157e7f0",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "8c1d658b91572a1935536cd9d7a7c925a635bd2d8ded08b7f56af764f92ed94e",
+  "territory": "alatau-region-langtang-shishapangma/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

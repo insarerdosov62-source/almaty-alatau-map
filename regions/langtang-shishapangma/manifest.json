@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "langtang-shishapangma",
+  "build": "84",
+  "generated": "2026-12-30T09:34:37.147Z",
+  "bounds": {
+    "west": 85.2,
+    "east": 86.02,
+    "south": 28,
+    "north": 28.52
+  },
+  "base": 800,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1641,
+    "ny1s": 1041
+  },
+  "totalBytes": 16664164,
+  "files": [
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/current.json",
+      "bytes": 269,
+      "sha256": "3db6ca390517607087f9c79da4186de59c23b79a836fd1a326d9879975fe48f0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/base.pmtiles",
+      "bytes": 2217697,
+      "sha256": "ff96285d06a9c73d11c8f27377415c9dd80f753edaf2ac10be33ef7a19081da0",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/catalog.json",
+      "bytes": 200871,
+      "sha256": "ba21290c549dee801c51858b312670940812fcbabe521ccb1ae0faf0c4cce2bf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/current.json",
+      "bytes": 269,
+      "sha256": "3db6ca390517607087f9c79da4186de59c23b79a836fd1a326d9879975fe48f0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/inventory.json",
+      "bytes": 4314,
+      "sha256": "550f1bc61dc46a19868659242fceef84d2ddac080561659175659caa22873be9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/manifest.json",
+      "bytes": 2363,
+      "sha256": "fc29200451b35b6048e26577819962c047956b497e7aa56e3129256a6729042c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/provenance.json",
+      "bytes": 2099,
+      "sha256": "64555726dd37a27304337a3591a21731e06fa33665063e4a01a95c60dbe32ba7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/cartographia/packs/mf-1324e157e7f0/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/current.json",
+      "bytes": 276,
+      "sha256": "f1b041cfc4deeea26095e4e18ad10a539e53fac0752636c47786676a93c77828",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/current.json",
+      "bytes": 276,
+      "sha256": "f1b041cfc4deeea26095e4e18ad10a539e53fac0752636c47786676a93c77828",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/graph.pf1",
+      "bytes": 367874,
+      "sha256": "1ba8b5525f6d0901c4e2d013ee39b448807bde68b7f78be15954f2e6504e2bfd",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/manifest.json",
+      "bytes": 1482,
+      "sha256": "763b77057136d5bdbae5b69ea2dd6f161acf1b27bb31f2760036315ffc7ace41",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/provenance.json",
+      "bytes": 1484,
+      "sha256": "3bdb3dea8ee9f95c8fc1b5f5e5c6edd324319d1087116e9797d2604e52aed131",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/routes-geom.pf1",
+      "bytes": 286451,
+      "sha256": "a70241dc03e8333c80135e47d54fc3083c64867310407b71a34e71741ee73856",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/routes-index.json",
+      "bytes": 48333,
+      "sha256": "369cd671f3da4c4e00ecbf81d8b70e8fc83f6e6c824c5564c7f604be6d801a8b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/routes-ways.json",
+      "bytes": 23975,
+      "sha256": "fc3944cc6de5b2d8b0fceb114cc1b5e26615fa439c176f86d71f43b6ebff445b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/pathfinder/packs/pf-bf267d35c22e/trailheads.json",
+      "bytes": 1554,
+      "sha256": "606a6a105894efd539b16134888d7a629e2bf43b287e7c326d7c03add488ce0d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 310,
+      "sha256": "74b5d17341c7a0363f2497aee6dd2fe5e1d9cd5d8923a498e825a4d67adab47a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/data/summit-tracks.json",
+      "bytes": 865595,
+      "sha256": "3829fd4fbdd132a8ee7fe9e6874465e6bb83ac8c5e46a8760a9387b2d79a9718",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/dem-source.json",
+      "bytes": 1390,
+      "sha256": "1cc0d225d38ce257078fb1e350dc9b55c3e17240c60f42c17880ceb489eacdc5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/heights.bin",
+      "bytes": 2626050,
+      "sha256": "bb131eb1ad484e0c266d9e5fa75426f397fe48ad096c86bed5900c700a3c7535",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/langtang-shishapangma/peaks/credits.json",
+      "bytes": 26846,
+      "sha256": "92713d650c3abb685228592db8afed791c5ff8c798f176c7739a6c83b1f374a6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/satellite-source.json",
+      "bytes": 1374,
+      "sha256": "f5acde4231c6da68b37a24a5f027f7bcab13284bff415288e26a9e8cc2363865",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/ao-shadow.png",
+      "bytes": 1548946,
+      "sha256": "0bad9998655d132578eb0964bc79f3ccc2e5d8e15f21b57fb5924bbbd5504015",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/ATTRIBUTION.txt",
+      "bytes": 963,
+      "sha256": "832df534e2aa49d3e891f0b8cbb95a417c92d6f701bfa194f098c3f0f47ee516",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/biome-atlas.webp",
+      "bytes": 1414306,
+      "sha256": "2e2c5284dc97a3a1773271219144a4070f6eb517467393b90d72ff36522a7bea",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1989159,
+      "sha256": "1b37ac071649c3f3de4b52efb51c38483c3be546a8d00e3c4447babce23e759b",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/horizon-east-15km.bin.gz",
+      "bytes": 107905,
+      "sha256": "e70b6699ece8ebdfe71b54dba02313086391cf889962f7cdd3d3f1867b3d509e",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/provenance.json",
+      "bytes": 4128,
+      "sha256": "461610eb72dcb9a80107f0739dc875946358e3550bc8435ab66b33fcca07508f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/satellite-4k.webp",
+      "bytes": 4298064,
+      "sha256": "8280be6265a196d06e3bcd3e6681ccbdd44c11a019af013af1e2710f0e83d36c",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/langtang-shishapangma/terraform/surface-masks.png",
+      "bytes": 374934,
+      "sha256": "6b6e092071c208b92cf25e07c3e9b1a8f184d969337ada522decc31ae7bddbb3",
+      "mime": "image/png"
+    }
+  ]
+}
