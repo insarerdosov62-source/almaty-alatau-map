@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "087d0d5242f63ae382b1ef0abaf07e67187d43f8f608ee82e8528c2f8512c343"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-1099736302fb",
+  "regionId": "dolomites",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=90";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=90";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=90";
+} from "./elevation-service.js?v=104";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=104";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=104";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -18,12 +18,12 @@ export const DEFAULT_TILE_CONFIG = Object.freeze({
   enabled: true,
   urlTemplate:
     "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-  minZoom: 12,
+  minZoom: 11,
   maxZoom: 17,
-  maxTiles: 256,
+  maxTiles: 384,
   maxInFlight: 16,
-  maxVisibleTiles: 96,
-  fadeMs: 240,
+  maxVisibleTiles: 144,
+  fadeMs: 180,
   errorCooldownMs: 30000,
   tileTimeoutMs: 8000,
   tileSize: 256,
@@ -132,6 +132,10 @@ precision highp int;
 precision highp sampler2DArray;
 
 uniform highp sampler2D uHeightMap;
+uniform highp sampler2D uPatchHeightMap;
+uniform vec2 uPatchTexSize;
+uniform vec4 uPatchUV;
+uniform int uPatchEnabled;
 uniform vec2 uWorldSize;
 uniform vec2 uHeightTexSize;
 uniform float uBaseM;
@@ -173,6 +177,19 @@ float mercatorY(float latDeg) {
 
 float sampleHeightKmFS(vec2 uv) {
   vec2 cuv = clamp(uv, 0.0, 1.0);
+  if (uPatchEnabled == 1 &&
+      cuv.x >= uPatchUV.x && cuv.x <= uPatchUV.z &&
+      cuv.y >= uPatchUV.y && cuv.y <= uPatchUV.w) {
+    vec2 puv = clamp((cuv - uPatchUV.xy) / max(vec2(1e-6), uPatchUV.zw - uPatchUV.xy), 0.0, 1.0);
+    vec2 ppx = puv * (uPatchTexSize - 1.0);
+    ivec2 pi0 = ivec2(clamp(floor(ppx), vec2(0.0), uPatchTexSize - 2.0));
+    vec2 pf = ppx - vec2(pi0);
+    float p00 = texelFetch(uPatchHeightMap, pi0, 0).r;
+    float p10 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 0), 0).r;
+    float p01 = texelFetch(uPatchHeightMap, pi0 + ivec2(0, 1), 0).r;
+    float p11 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 1), 0).r;
+    return mix(mix(p00, p10, pf.x), mix(p01, p11, pf.x), pf.y);
+  }
   vec2 px = cuv * (uHeightTexSize - 1.0);
   ivec2 i0 = ivec2(clamp(floor(px), vec2(0.0), uHeightTexSize - 2.0));
   vec2 f = px - vec2(i0);
@@ -224,10 +241,13 @@ void main() {
   bool hasHPix = false;
   float ridgeCurv = 0.0;
   if (sharpFade > 0.01) {
-    vec2 duv = 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
+    bool inPatch = (uPatchEnabled == 1 && vUV.x >= uPatchUV.x && vUV.x <= uPatchUV.z && vUV.y >= uPatchUV.y && vUV.y <= uPatchUV.w);
+    vec2 duv = inPatch
+      ? (uPatchUV.zw - uPatchUV.xy) / max(vec2(1.0), uPatchTexSize - 1.0)
+      : 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
     float hC = sampleHeightKmFS(vUV);
     hasHPix = true;
-    vec2 dNorm = duv * 1.15;
+    vec2 dNorm = inPatch ? duv * 1.0 : duv * 1.15;
     float xL = max(0.0, vUV.x - dNorm.x);
     float xR = min(1.0, vUV.x + dNorm.x);
     float yU = max(0.0, vUV.y - dNorm.y);
@@ -241,12 +261,12 @@ void main() {
     float dHdX = 0.5 * ((hTR + hBR) - (hTL + hBL)) / spanX;
     float dHdZ = 0.5 * ((hBL + hBR) - (hTL + hTR)) / spanZ;
     vec3 nSharp = normalize(vec3(-dHdX, 1.0, -dHdZ));
-    nPhys = normalize(mix(nPhys, nSharp, sharpFade * 0.42));
+    nPhys = normalize(mix(nPhys, nSharp, sharpFade * (inPatch ? 0.92 : 0.42)));
     float avgDiag = 0.25 * (hTL + hTR + hBL + hBR);
     float lapM = (hC - avgDiag) * 1000.0;
-    ridgeCurv = clamp(lapM / 18.0, -1.0, 1.0) * sharpFade;
-    hPixM = mix(hC, avgDiag, 0.48) * 1000.0 + uBaseM;
-    vec2 sOff = duv * 0.90;
+    ridgeCurv = clamp(lapM / (inPatch ? 6.0 : 18.0), -1.0, 1.0) * sharpFade;
+    hPixM = mix(hC, avgDiag, inPatch ? 0.20 : 0.48) * 1000.0 + uBaseM;
+    vec2 sOff = (1.0 / max(vec2(1.0), uHeightTexSize - 1.0)) * 0.90;
     vec2 s0 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x, -sOff.y), 0.0, 1.0)).ba;
     vec2 s1 = texture(uNormalAOShadow, clamp(vUV + vec2( sOff.x, -sOff.y), 0.0, 1.0)).ba;
     vec2 s2 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x,  sOff.y), 0.0, 1.0)).ba;
@@ -258,15 +278,22 @@ void main() {
   mediump vec3 nShade = uExag > 1.01 ? normalize(vec3(nPhys.x * uExag, nPhys.y, nPhys.z * uExag)) : nPhys;
   mediump float castShadow = mix(1.0, 0.62 + 0.38 * shd, 0.65);
 
+  mediump float wallW = 1.0 - smoothstep(0.42, 0.80, nPhys.y);
+  mediump float sheerWall = 1.0 - smoothstep(0.24, 0.52, nPhys.y);
   mediump vec3 tileLin = texture(uTileTex, tUV).rgb;
-  // Oblique-safe screen-space unsharp mask (stays on the active anisotropic mip level at any tilt/distance)
+  // Soften stretched vertical stripes on sheer (>60 deg) walls while keeping 100% crisp imagery on ridges & valleys
+  if (sheerWall > 0.02) {
+    mediump vec3 tileSoft = textureLod(uTileTex, tUV, 2.0).rgb;
+    tileLin = mix(tileLin, tileSoft, sheerWall * 0.48);
+  }
+  // Oblique-safe screen-space unsharp mask (tapered on sheer walls so stretched stripes aren't amplified)
   mediump vec3 tileBlur = 0.25 * (
     texture(uTileTex, clamp(tUV + dtx, 0.002, 0.998)).rgb +
     texture(uTileTex, clamp(tUV - dtx, 0.002, 0.998)).rgb +
     texture(uTileTex, clamp(tUV + dty, 0.002, 0.998)).rgb +
     texture(uTileTex, clamp(tUV - dty, 0.002, 0.998)).rgb
   );
-  mediump vec3 sharpLin = max(vec3(0.0), tileLin + (tileLin - tileBlur) * 0.30);
+  mediump vec3 sharpLin = max(vec3(0.0), tileLin + (tileLin - tileBlur) * (0.28 * (1.0 - sheerWall * 0.75)));
   mediump vec3 albedoLin = sharpLin;
   if (uHasBaseSat == 1) {
     // Harmonize coarse seasonal tint & exposure toward the seamless summer Sentinel-2 base while keeping 100% of z=13..17 detail
@@ -275,19 +302,18 @@ void main() {
     mediump float tileLowLum = dot(tileLow, vec3(0.2126, 0.7152, 0.0722));
     mediump float baseLowLum = dot(baseLow, vec3(0.2126, 0.7152, 0.0722));
     mediump float tileLum = dot(sharpLin, vec3(0.2126, 0.7152, 0.0722));
-    mediump float lumScale = clamp((baseLowLum + 0.035) / (tileLowLum + 0.035), 0.72, 1.38);
+    mediump float lumScale = clamp((baseLowLum + 0.035) / (tileLowLum + 0.035), 0.76, 1.32);
     mediump vec3 rawRatio = (baseLow + vec3(0.030)) / (tileLow + vec3(0.030));
-    mediump vec3 chromaRatio = clamp(rawRatio / max(lumScale, 0.001), 0.62, 1.52);
-    mediump vec3 harmLin = sharpLin * (chromaRatio * mix(1.0, lumScale, 0.58));
-    mediump float snowGuard = 1.0 - smoothstep(0.50, 0.88, max(tileLum, baseLowLum)) * 0.45;
-    albedoLin = mix(sharpLin, harmLin, 0.78 * snowGuard);
+    mediump vec3 chromaRatio = clamp(rawRatio / max(lumScale, 0.001), 0.72, 1.35);
+    mediump vec3 harmLin = sharpLin * (chromaRatio * mix(1.0, lumScale, 0.55));
+    mediump float snowGuard = 1.0 - smoothstep(0.50, 0.88, max(tileLum, baseLowLum)) * 0.50;
+    albedoLin = mix(sharpLin, harmLin, 0.72 * snowGuard);
   }
-  // Angle-proof biplanar micro-detail on steep faces & close-up peaks (fixes vertical satellite UV stretching)
+  // Balanced biplanar micro-detail on steep faces (clean on pale Dolomites limestone & dark Alps granite alike)
   if (closeFade > 0.01) {
-    mediump float wallW = 1.0 - smoothstep(0.45, 0.78, nPhys.y);
     mediump float albLum = dot(albedoLin, vec3(0.2126, 0.7152, 0.0722));
-    mediump float snowLike = smoothstep(0.32, 0.65, albLum);
-    mediump float detLayer = snowLike > 0.5 ? 2.0 : 0.0;
+    mediump float snowLike = smoothstep(mix(0.38, 0.68, wallW), mix(0.65, 0.90, wallW), albLum);
+    mediump float detLayer = snowLike > 0.55 ? 2.0 : 0.0;
     float invExag = 1.0 / max(uExag, 1.0);
     vec2 wallUV = abs(nPhys.x) > abs(nPhys.z)
       ? vec2(vWorldPos.z, vWorldPos.y * invExag)
@@ -300,13 +326,13 @@ void main() {
     }
     if (ultraFade > 0.01) {
       vec2 hiUV = mix(vWorldPos.xz, wallUV, wallW);
-      mediump vec3 dHi = texture(uDetailArr, vec3(hiUV * 28.0, detLayer)).rgb;
-      dDet = mix(dDet, dHi, ultraFade * 0.42);
+      mediump vec3 dHi = texture(uDetailArr, vec3(hiUV * 26.0, detLayer)).rgb;
+      dDet = mix(dDet, dHi, ultraFade * 0.34);
     }
-    mediump float rockStrength = closeFade * (0.36 + 0.64 * wallW);
-    mediump float modContrast = mix(0.72 + 0.56 * dDet.r, 0.90 + 0.20 * dDet.r, snowLike);
-    albedoLin *= mix(1.0, modContrast, rockStrength * 0.70);
-    mediump float nAmp = mix(0.68, 0.26, snowLike) * rockStrength;
+    mediump float rockStrength = closeFade * (0.28 + 0.56 * wallW);
+    mediump float modContrast = mix(0.84 + 0.32 * dDet.r, 0.94 + 0.12 * dDet.r, snowLike);
+    albedoLin *= mix(1.0, modContrast, rockStrength * 0.45);
+    mediump float nAmp = mix(0.36, 0.14, snowLike) * rockStrength;
     mediump vec2 dN = (dDet.gb * 2.0 - 1.0) * nAmp;
     mediump vec3 nWallPerturb = abs(nPhys.x) > abs(nPhys.z)
       ? vec3(0.0, dN.y, dN.x)
@@ -410,7 +436,7 @@ export class SatelliteTileLayer {
     this.caps = caps;
     const regionCfg = getActiveRegion?.()?.satelliteTiles || {};
     this.config = Object.freeze({ ...DEFAULT_TILE_CONFIG, ...regionCfg, ...options });
-    this.maxTiles = Math.max(8, Math.min(256, Number(this.config.maxTiles) || 192));
+    this.maxTiles = Math.max(8, Math.min(512, Number(this.config.maxTiles) || 384));
     this.cache = new Map();
     this.inFlight = new Map();
     this.failedAt = new Map();
@@ -424,6 +450,10 @@ export class SatelliteTileLayer {
     for (const name of [
       "uViewProj",
       "uHeightMap",
+      "uPatchHeightMap",
+      "uPatchTexSize",
+      "uPatchUV",
+      "uPatchEnabled",
       "uWorldSize",
       "uHeightTexSize",
       "uEyePos",
@@ -460,6 +490,7 @@ export class SatelliteTileLayer {
     this._matchBuf = new Float32Array(MAX_MATCH_INSTANCES * 8);
     this._lastAniso = 0;
     this._generation = 0;
+    this._prevSplitKeys = new Set();
     this.consecutiveErrors = 0;
     this.globalCooldownUntil = 0;
     this.lastDrawCount = 0;
@@ -524,17 +555,31 @@ export class SatelliteTileLayer {
 
   _evictIfNeeded(protectedKeys = null) {
     if (this.cache.size <= this.maxTiles) return;
+    const minZ = this.config.minZoom ?? 11;
+    // Pass 1: evict unprotected, non-root tiles (LRU order)
     for (const [key, entry] of this.cache.entries()) {
       if (this.cache.size <= this.maxTiles) break;
       if (protectedKeys && protectedKeys.has(key)) continue;
+      if (entry && entry.z <= minZ) continue;
       this.cache.delete(key);
       if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
     }
-    if (this.cache.size <= this.maxTiles) return;
-    for (const [key, entry] of this.cache.entries()) {
-      if (this.cache.size <= this.maxTiles) break;
-      this.cache.delete(key);
-      if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
+    // Pass 2: evict unprotected root tiles if still over budget
+    if (this.cache.size > this.maxTiles) {
+      for (const [key, entry] of this.cache.entries()) {
+        if (this.cache.size <= this.maxTiles) break;
+        if (protectedKeys && protectedKeys.has(key)) continue;
+        this.cache.delete(key);
+        if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
+      }
+    }
+    // Pass 3: hard cap fallback
+    if (this.cache.size > this.maxTiles) {
+      for (const [key, entry] of this.cache.entries()) {
+        if (this.cache.size <= this.maxTiles) break;
+        this.cache.delete(key);
+        if (entry && entry.tex) this.tracker.deleteTexture(entry.tex);
+      }
     }
   }
 
@@ -569,11 +614,41 @@ export class SatelliteTileLayer {
     }
   }
 
-  abortStale(wantedKeys = null, _force = false) {
-    for (const [key, ctrl] of this.inFlight.entries()) {
-      if (!wantedKeys || !wantedKeys.has(key)) {
+  abortStale(wantedKeys = null, camera = null, terrainCore = null) {
+    if (!wantedKeys) {
+      for (const [key, rec] of this.inFlight.entries()) {
         try {
-          ctrl.abort();
+          rec?.ctrl?.abort?.();
+        } catch {}
+        this.inFlight.delete(key);
+      }
+      return;
+    }
+    const maxInFlight = this.config.maxInFlight || 16;
+    const staleInView = [];
+    for (const [key, rec] of this.inFlight.entries()) {
+      if (wantedKeys.has(key)) continue;
+      // Always abort tiles that have left the camera view so bandwidth stays on visible terrain.
+      const outOfView =
+        camera && terrainCore
+          ? this._tileFrustumDist(camera, terrainCore, rec.z, rec.x, rec.y) === null
+          : false;
+      if (outOfView) {
+        try {
+          rec?.ctrl?.abort?.();
+        } catch {}
+        this.inFlight.delete(key);
+      } else {
+        staleInView.push([key, rec]);
+      }
+    }
+    // Keep still-visible in-flight tiles finishing unless queue is congested; only drop oldest extras to free slots.
+    if (this.inFlight.size >= maxInFlight && staleInView.length > 0) {
+      const needFree = Math.min(staleInView.length, Math.max(2, this.inFlight.size - Math.floor(maxInFlight * 0.75)));
+      for (let i = 0; i < needFree; i++) {
+        const [key, rec] = staleInView[i];
+        try {
+          rec?.ctrl?.abort?.();
         } catch {}
         this.inFlight.delete(key);
       }
@@ -596,7 +671,7 @@ export class SatelliteTileLayer {
 
     const gen = this._generation;
     let controller = typeof AbortController === "function" ? new AbortController() : null;
-    let activeEntry = controller || { abort() {} };
+    let activeEntry = { ctrl: controller || { abort() {} }, z, x, y };
     this.inFlight.set(key, activeEntry);
 
     const finishError = ({ countTowardCooldown = true } = {}) => {
@@ -718,14 +793,19 @@ export class SatelliteTileLayer {
         img.onerror = null;
       };
       activeEntry = {
-        abort() {
-          if (settled) return;
-          settled = true;
-          cleanup();
-          try {
-            img.src = "";
-          } catch {}
+        ctrl: {
+          abort() {
+            if (settled) return;
+            settled = true;
+            cleanup();
+            try {
+              img.src = "";
+            } catch {}
+          },
         },
+        z,
+        x,
+        y,
       };
       this.inFlight.set(key, activeEntry);
       timer = setTimeout(() => {
@@ -757,7 +837,7 @@ export class SatelliteTileLayer {
   }
 
   _findFallbackAncestor(z, x, y) {
-    const minZ = this.config.minZoom ?? 13;
+    const minZ = this.config.minZoom ?? 11;
     for (let pz = z - 1; pz >= minZ; pz--) {
       const shift = z - pz;
       const key = `${pz}/${x >> shift}/${y >> shift}`;
@@ -765,6 +845,42 @@ export class SatelliteTileLayer {
       if (entry) return entry;
     }
     return null;
+  }
+
+  _findFallbackDescendants(z, x, y, maxDelta = 2) {
+    const maxZ = Math.min(this.config.maxZoom ?? 17, z + maxDelta);
+    const found = [];
+    let fullCover = false;
+    const visit = (cz, cx, cy) => {
+      const key = `${cz}/${cx}/${cy}`;
+      const entry = this.cache.get(key);
+      if (entry) {
+        found.push(entry);
+        return true;
+      }
+      if (cz >= maxZ) return false;
+      const nz = cz + 1;
+      const bx = cx * 2;
+      const by = cy * 2;
+      let all = true;
+      if (!visit(nz, bx, by)) all = false;
+      if (!visit(nz, bx + 1, by)) all = false;
+      if (!visit(nz, bx, by + 1)) all = false;
+      if (!visit(nz, bx + 1, by + 1)) all = false;
+      return all;
+    };
+    if (z < maxZ) {
+      const nz = z + 1;
+      const bx = x * 2;
+      const by = y * 2;
+      let all = true;
+      if (!visit(nz, bx, by)) all = false;
+      if (!visit(nz, bx + 1, by)) all = false;
+      if (!visit(nz, bx, by + 1)) all = false;
+      if (!visit(nz, bx + 1, by + 1)) all = false;
+      fullCover = all && found.length > 0;
+    }
+    return { entries: found, fullCover };
   }
 
   _tileFrustumDist(camera, terrainCore, z, tx, ty) {
@@ -776,8 +892,6 @@ export class SatelliteTileLayer {
     const ex = camera.eyePos[0];
     const ey = camera.eyePos[1];
     const ez = camera.eyePos[2];
-    const demMinKm = terrainCore.dem ? (terrainCore.dem.minM - REGION.base) * 0.001 : FLOOR;
-    const demMaxKm = terrainCore.dem ? (terrainCore.dem.maxM - REGION.base) * 0.001 : 4.5;
     const geo = tileBoundsGeo(z, tx, ty);
     const uv = tileBoundsUV(geo, REGION);
     const minX = Math.max(-halfW, (uv.u0 - 0.5) * WIDTH);
@@ -785,8 +899,38 @@ export class SatelliteTileLayer {
     const minZ = Math.max(-halfD, (uv.v0 - 0.5) * DEPTH);
     const maxZ = Math.min(halfD, (uv.v1 - 0.5) * DEPTH);
     if (maxX <= minX || maxZ <= minZ) return null;
+
+    // Sample local 5-point elevation bounds for accurate oblique distance & frustum tests
+    let demMinKm = terrainCore.dem ? (terrainCore.dem.minM - REGION.base) * 0.001 : FLOOR;
+    let demMaxKm = terrainCore.dem ? (terrainCore.dem.maxM - REGION.base) * 0.001 : 4.5;
+    if (terrainCore.dem && typeof terrainCore.dem.sampleNormalized === "function") {
+      const cu0 = clamp(uv.u0, 0, 1);
+      const cu1 = clamp(uv.u1, 0, 1);
+      const cv0 = clamp(uv.v0, 0, 1);
+      const cv1 = clamp(uv.v1, 0, 1);
+      const cum = 0.5 * (cu0 + cu1);
+      const cvm = 0.5 * (cv0 + cv1);
+      const d = terrainCore.dem;
+      const s0 = d.sampleNormalized(cu0, cv0);
+      const s1 = d.sampleNormalized(cu1, cv0);
+      const s2 = d.sampleNormalized(cu0, cv1);
+      const s3 = d.sampleNormalized(cu1, cv1);
+      const s4 = d.sampleNormalized(cum, cvm);
+      let loM = Math.min(s0, s1, s2, s3, s4);
+      let hiM = Math.max(s0, s1, s2, s3, s4);
+      const dp = terrainCore.demPatch;
+      if (dp && dp.grid && cu1 >= dp.u0 && cu0 <= dp.u1 && cv1 >= dp.v0 && cv0 <= dp.v1) {
+        if (dp.grid.maxM > hiM) hiM = dp.grid.maxM;
+        if (dp.grid.minM < loM) loM = dp.grid.minM;
+      }
+      // Generous local ridge/valley padding so steep spires inside a tile never get frustum-culled
+      const padKm = z <= 12 ? 1.2 : z === 13 ? 0.85 : z === 14 ? 0.55 : 0.35;
+      demMinKm = Math.max(demMinKm, (loM - REGION.base) * 0.001 - padKm);
+      demMaxKm = Math.min(demMaxKm + 0.25, (hiM - REGION.base) * 0.001 + padKm);
+    }
+
     let minY = demMinKm * exag - 0.25;
-    const maxY = demMaxKm * exag + 0.15;
+    const maxY = demMaxKm * exag + 0.30;
     if (curvK > 0) {
       const mx = (minX + maxX) * 0.5;
       const mz = (minZ + maxZ) * 0.5;
@@ -795,7 +939,11 @@ export class SatelliteTileLayer {
         (Math.abs(mz - ez) + (maxZ - minZ) * 0.5) ** 2;
       minY -= curvK * d2;
     }
-    if (!camera.boxInFrustum(minX, minY, minZ, maxX, maxY, maxZ)) return null;
+    // Slight horizontal guard band keeps edge tiles active while orbiting so they don't blink out
+    const hPad = Math.min(0.6, (maxX - minX) * 0.12);
+    if (!camera.boxInFrustum(minX - hPad, minY, minZ - hPad, maxX + hPad, maxY, maxZ + hPad)) {
+      return null;
+    }
     const cx = clamp(ex, minX, maxX);
     const cz = clamp(ez, minZ, maxZ);
     const cy = clamp(ey, demMinKm * exag, demMaxKm * exag);
@@ -803,22 +951,16 @@ export class SatelliteTileLayer {
   }
 
   _collectLodTiles(camera, terrainCore, dpr, profile = null) {
-    const minZ = this.config.minZoom ?? 12;
+    const minZ = this.config.minZoom ?? 11;
     const maxZ = this.config.maxZoom ?? 17;
-    const maxVisible = this.config.maxVisibleTiles || 96;
+    const maxVisible = this.config.maxVisibleTiles || 144;
     const midLat = ((REGION.north + REGION.south) * 0.5 * Math.PI) / 180;
     const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
     const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
     const isRealistic = camera.cameraProjection === "realistic";
-    const pitch = camera.orbitState?.pitch ?? 1.0;
-    const obliqueT = isRealistic ? clamp((0.85 - pitch) / 0.55, 0.0, 1.0) : 0.0;
     const tierId = profile?.id || "balanced";
-    const lodBias =
-      tierId === "eco"
-        ? 0.0
-        : tierId === "high"
-          ? 0.20 + obliqueT * 0.25
-          : 0.10 + obliqueT * 0.18;
+    // Angle-independent LOD bias (distance-only): prevents full-scene zoom cascading when tilting pitch!
+    const lodBias = tierId === "eco" ? 0.0 : tierId === "high" ? 0.35 : 0.20;
     const xMin = lonToTileX(REGION.west, minZ);
     const xMax = lonToTileX(REGION.east, minZ);
     const yMin = latToTileY(REGION.north, minZ);
@@ -835,46 +977,45 @@ export class SatelliteTileLayer {
       }
     }
     if (roots.length === 0 || !shouldActivateLod(closestDistKm, camera, effDpr, this.config, REGION)) {
+      this._prevSplitKeys.clear();
       return [];
     }
 
     const idealZAt = (distKm) => {
       const cssPxPerKm = isRealistic
-        ? (camera.focalPx || 900) / Math.max(0.5, distKm)
+        ? (camera.focalPx || 900) / Math.max(0.45, distKm)
         : camera.orthoScalePxPerKm || camera.scale || 20;
       return Math.log2(eqKmPerPxZ0 * Math.max(1, cssPxPerKm * effDpr)) + lodBias;
     };
 
-    // Keep roots that benefit from Esri detail across mid-range & oblique views.
-    const qualRoots = [];
-    for (const r of roots) {
-      const idealZ = idealZAt(r.distKm);
-      if (idealZ >= minZ - 0.25) {
-        qualRoots.push({
-          key: `${r.z}/${r.x}/${r.y}`,
-          z: r.z,
-          x: r.x,
-          y: r.y,
-          distKm: r.distKm,
-          deficit: idealZ - r.z,
-        });
-      }
-    }
-    if (qualRoots.length === 0) return [];
+    // Keep ALL visible minZ roots (at minZ=11 there are ~16-30 roots total, covering every angle!)
+    roots.sort((a, b) => a.distKm - b.distKm);
+    const maxInitialRoots = Math.max(24, maxVisible - 36);
+    const leaves = roots.slice(0, maxInitialRoots).map((r) => ({
+      key: `${r.z}/${r.x}/${r.y}`,
+      z: r.z,
+      x: r.x,
+      y: r.y,
+      distKm: r.distKm,
+      deficit: idealZAt(r.distKm) - r.z,
+    }));
 
-    // Sort closest-first and reserve budget so near & mid-range oblique tiles refine up to z=15..17.
-    qualRoots.sort((a, b) => a.distKm - b.distKm);
-    const maxInitialRoots = Math.max(18, Math.floor(maxVisible * 0.55));
-    const leaves = qualRoots.slice(0, maxInitialRoots);
+    // Hysteresis deadband: tiles already split stay split until deficit < -0.18; new splits require > +0.22
+    const SPLIT_NEW = 0.22;
+    const KEEP_SPLIT = -0.18;
+    const prevSplits = this._prevSplitKeys;
+    const nextSplits = new Set();
 
-    const SPLIT_THRESHOLD = 0.10;
     while (leaves.length < maxVisible) {
       let bestIdx = -1;
-      let bestDeficit = SPLIT_THRESHOLD;
+      let bestScore = 0;
       for (let i = 0; i < leaves.length; i++) {
         const l = leaves[i];
-        if (l.z < maxZ && l.deficit > bestDeficit) {
-          bestDeficit = l.deficit;
+        if (l.z >= maxZ) continue;
+        const thresh = prevSplits.has(l.key) ? KEEP_SPLIT : SPLIT_NEW;
+        const margin = l.deficit - thresh;
+        if (margin > bestScore) {
+          bestScore = margin;
           bestIdx = i;
         }
       }
@@ -902,9 +1043,11 @@ export class SatelliteTileLayer {
         parent.deficit = -Infinity;
         continue;
       }
+      nextSplits.add(parent.key);
       leaves.splice(bestIdx, 1, ...children);
     }
 
+    this._prevSplitKeys = nextSplits;
     // Sort front-to-back so near tiles get network priority.
     leaves.sort((a, b) => a.distKm - b.distKm);
     return leaves;
@@ -937,22 +1080,54 @@ export class SatelliteTileLayer {
     const baseAniso = Math.max(1, Number(profile?.aniso) || 2);
     const profileAniso = profile?.id === "eco" ? baseAniso : Math.max(baseAniso, 8);
     this._lastAniso = profileAniso;
+    const now = typeof performance !== "undefined" ? performance.now() : Date.now();
+    const fadeMs = Math.max(1, this.config.fadeMs || 180);
     const wantedSet = new Set(wanted.map((t) => t.key));
     this._protectedKeys = wantedSet;
-    this.abortStale(wantedSet);
+    this.abortStale(wantedSet, camera, terrainCore);
 
     const drawMap = new Map();
+    const minZ = this.config.minZoom ?? 11;
+    const maxInFlight = this.config.maxInFlight || 16;
+    const addFallback = (z, x, y) => {
+      let hasAny = false;
+      const desc = this._findFallbackDescendants(z, x, y, 2);
+      for (const d of desc.entries) {
+        hasAny = true;
+        if (!drawMap.has(d.key)) {
+          this._touch(d);
+          drawMap.set(d.key, { entry: d, isFallback: true });
+        }
+      }
+      if (!desc.fullCover) {
+        const parent = this._findFallbackAncestor(z, x, y);
+        if (parent) {
+          hasAny = true;
+          if (!drawMap.has(parent.key)) {
+            this._touch(parent);
+            drawMap.set(parent.key, { entry: parent, isFallback: true });
+          }
+        }
+      }
+      return hasAny;
+    };
+
     for (const item of wanted) {
       const cached = this.cache.get(item.key);
       if (cached) {
         this._touch(cached);
-        drawMap.set(cached.key, cached);
+        drawMap.set(cached.key, { entry: cached, isFallback: false });
+        // Keep crisp fallback underneath while a newly arrived tile crossfades in (zero blurry flash)
+        if (now - cached.loadedAt < fadeMs) {
+          addFallback(item.z, item.x, item.y);
+        }
       } else {
         this._requestTile(item.z, item.x, item.y, notifyReady);
-        const parent = this._findFallbackAncestor(item.z, item.x, item.y);
-        if (parent && !drawMap.has(parent.key)) {
-          this._touch(parent);
-          drawMap.set(parent.key, parent);
+        const hadFallback = addFallback(item.z, item.x, item.y);
+        // Cold-start safety: if no ancestor/descendant is cached yet, prefetch the coarse root so coverage fills fast
+        if (!hadFallback && item.z > minZ + 1 && this.inFlight.size < maxInFlight - 2) {
+          const shift = item.z - minZ;
+          this._requestTile(minZ, item.x >> shift, item.y >> shift, notifyReady);
         }
       }
     }
@@ -962,8 +1137,11 @@ export class SatelliteTileLayer {
       return 0;
     }
 
-    // Draw coarser parent fallbacks first, then target-zoom tiles on top.
-    const drawList = [...drawMap.values()].sort((a, b) => a.z - b.z);
+    // Draw fallbacks first (coarser -> finer), then target tiles on top (coarser -> finer)
+    const drawList = [...drawMap.values()].sort((a, b) => {
+      if (a.isFallback !== b.isFallback) return a.isFallback ? -1 : 1;
+      return a.entry.z - b.entry.z;
+    });
     this._ensureVao(terrainCore);
 
     const gl = this.gl;
@@ -973,8 +1151,6 @@ export class SatelliteTileLayer {
       camera.earthCurvature && camera.cameraProjection === "realistic" ? EARTH_CURV_K : 0.0;
     const isTabletop =
       camera.cameraProjection === "tabletop" || camera.cameraProjection === "2d" ? 1 : 0;
-    const now = typeof performance !== "undefined" ? performance.now() : Date.now();
-    const fadeMs = Math.max(1, this.config.fadeMs || 220);
     const instSrc = terrainCore.instanceData;
     const matchBuf = this._matchBuf;
     let needsFadeRedraw = false;
@@ -1004,6 +1180,19 @@ export class SatelliteTileLayer {
       ? (state.moving ? Math.min(profile?.detailTier ?? 2, 1) : (profile?.detailTier ?? 2))
       : 0;
     gl.uniform1i(this.u.uDetailTier, effDetailTier);
+    const usePatch = Boolean(terrainCore.patchHeightTex && terrainCore.demPatch && profile?.id !== "eco");
+    gl.activeTexture(gl.TEXTURE6);
+    gl.bindTexture(gl.TEXTURE_2D, usePatch ? terrainCore.patchHeightTex : terrainCore.heightTex);
+    gl.uniform1i(this.u.uPatchHeightMap, 6);
+    gl.uniform1i(this.u.uPatchEnabled, usePatch ? 1 : 0);
+    if (usePatch) {
+      const p = terrainCore.demPatch;
+      gl.uniform2f(this.u.uPatchTexSize, p.grid.nx, p.grid.ny);
+      gl.uniform4f(this.u.uPatchUV, p.u0, p.v0, p.u1, p.v1);
+    } else {
+      gl.uniform2f(this.u.uPatchTexSize, 1, 1);
+      gl.uniform4f(this.u.uPatchUV, 0, 0, 0, 0);
+    }
 
     gl.uniformMatrix4fv(this.u.uViewProj, false, camera.viewProj);
     gl.uniform2f(this.u.uWorldSize, WIDTH, DEPTH);
@@ -1031,14 +1220,13 @@ export class SatelliteTileLayer {
     gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
     gl.depthMask(false);
     gl.depthFunc(gl.LEQUAL);
-    gl.enable(gl.POLYGON_OFFSET_FILL);
-    gl.polygonOffset(0.5, 1.0);
 
     gl.activeTexture(gl.TEXTURE2);
     gl.bindBuffer(gl.ARRAY_BUFFER, this.instVbo);
     const maxInst = Math.min(nInst, terrainCore.maxInstances || nInst);
 
-    for (const entry of drawList) {
+    for (const rec of drawList) {
+      const entry = rec.entry;
       const { u0, v0, u1, v1 } = entry.uv;
       let matchCount = 0;
       for (let i = 0; i < maxInst && matchCount < MAX_MATCH_INSTANCES; i++) {
@@ -1061,7 +1249,7 @@ export class SatelliteTileLayer {
       }
       if (matchCount === 0) continue;
 
-      const alpha = clamp((now - entry.loadedAt) / fadeMs, 0, 1);
+      const alpha = rec.isFallback ? 1.0 : clamp((now - entry.loadedAt) / fadeMs, 0, 1);
       if (alpha < 0.999) needsFadeRedraw = true;
 
       gl.bufferSubData(gl.ARRAY_BUFFER, 0, matchBuf.subarray(0, matchCount * 8));
@@ -1087,7 +1275,6 @@ export class SatelliteTileLayer {
       drawCalls++;
     }
 
-    gl.disable(gl.POLYGON_OFFSET_FILL);
     gl.depthMask(true);
     gl.disable(gl.BLEND);
     gl.bindVertexArray(null);
@@ -1105,6 +1292,7 @@ export class SatelliteTileLayer {
     }
     this.cache.clear();
     this.failedAt.clear();
+    this._prevSplitKeys.clear();
     this._protectedKeys = null;
     this.consecutiveErrors = 0;
     this.globalCooldownUntil = 0;
@@ -1115,7 +1303,7 @@ export class SatelliteTileLayer {
     this.clearCache();
     const regionCfg = region?.satelliteTiles || getActiveRegion?.()?.satelliteTiles || {};
     this.config = Object.freeze({ ...DEFAULT_TILE_CONFIG, ...regionCfg });
-    this.maxTiles = Math.max(8, Math.min(256, Number(this.config.maxTiles) || 192));
+    this.maxTiles = Math.max(8, Math.min(512, Number(this.config.maxTiles) || 384));
   }
 
   dispose() {

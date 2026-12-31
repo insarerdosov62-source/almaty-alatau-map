@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "mont-blanc",
+  "build": "104",
+  "generated": "2026-12-31T06:04:30.684463Z",
+  "bounds": {
+    "west": 6.45,
+    "east": 7.35,
+    "south": 45.58,
+    "north": 46.16
+  },
+  "base": 360,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2161,
+    "ny1s": 1393,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 63779638,
+  "files": [
+    {
+      "path": "regions/mont-blanc/data/cartographia/current.json",
+      "bytes": 258,
+      "sha256": "c373829d94d4d7db47e95ef93c6e0de61679496d671c779909180507f07c2c99",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/base.pmtiles",
+      "bytes": 18829794,
+      "sha256": "02fc273b4a7fa197fc2906ef884280674508c3881b3b9f8be767b851bffe4624",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/catalog.json",
+      "bytes": 1406418,
+      "sha256": "ae6619f1a8a5c829d999bb570a5b4981636d611f902686c1d1924a0aba1c9f67",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/current.json",
+      "bytes": 258,
+      "sha256": "c373829d94d4d7db47e95ef93c6e0de61679496d671c779909180507f07c2c99",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/inventory.json",
+      "bytes": 5795,
+      "sha256": "47c163bcb6ef425ec0ae4970d5b7b874dbf065bc278b724d76be4ccbb44504c6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/manifest.json",
+      "bytes": 2352,
+      "sha256": "0375e73c3a8d3692c05f9302753d945eb6d4e544e8f3f390a0e35749f667f136",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/provenance.json",
+      "bytes": 2087,
+      "sha256": "5f4d8b30f22f4e489f1e4a5b38cfd5e160166f65f9c7c2093ba187313275a481",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/cartographia/packs/mf-81f09c76c526/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/current.json",
+      "bytes": 269,
+      "sha256": "26f832e6b1507f9b47daaa8c4e9f01d71abe4c82b32e6696d0000f74d90f7f8c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/current.json",
+      "bytes": 269,
+      "sha256": "26f832e6b1507f9b47daaa8c4e9f01d71abe4c82b32e6696d0000f74d90f7f8c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/graph.pf1",
+      "bytes": 12116934,
+      "sha256": "3d77191ce93a2b9c62423c96122438d3b48d8372dac5d1352ffb2021a8c4e5c1",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/manifest.json",
+      "bytes": 1495,
+      "sha256": "34412b86042879650ace2bf9400b75ba630baaa6d79f75525ee79fce4d8f6229",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/provenance.json",
+      "bytes": 1501,
+      "sha256": "310cb8cf7e2efcc2055590636f3dd170fe73646a9d58166cfb9fd1c0c054a069",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/routes-geom.pf1",
+      "bytes": 10761883,
+      "sha256": "21f5cc556c057b9a231b30bfeeb338fe4785c05f9a47e624904ffc0fb8c701b4",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/routes-index.json",
+      "bytes": 1642013,
+      "sha256": "f5d5ef474e5da7b69242e43e9e006fd8ec35449c92101e39dfefaf2f9894ace6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/routes-ways.json",
+      "bytes": 3573645,
+      "sha256": "d566598425b83e6597b9aeccaf4b3d7461631d6c969255c0d42fa2346878c7b1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/pathfinder/packs/pf-5cdc5a820cb7/trailheads.json",
+      "bytes": 20745,
+      "sha256": "d66f293c930cada1784def4af289dfd7e799d9868a93453ae68bbf348f23cde2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 299,
+      "sha256": "fe2e168c87401e3f6187d6a971d81672f4ca182910636f7c9ca9fcb236d689c1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/data/summit-tracks.json",
+      "bytes": 151518,
+      "sha256": "c5dfe47ff07703adda47c88aa23b1ac92d138c175c4e92c0f452660f74be4e64",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/dem-source.json",
+      "bytes": 1656,
+      "sha256": "8ea4629a2efa8c408a9c58394785d43983686f8381fdff9399e815efd0366f97",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/heights.bin",
+      "bytes": 2626050,
+      "sha256": "a8b51b8ad18c7e0be1b01b7196ad8b029d769d4faf7b6261bf1530c35591d75f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mont-blanc/peaks/credits.json",
+      "bytes": 18509,
+      "sha256": "36842df80cf7115b96a7f59041758b589bd4b1494be5876ab6ac4035e96aebb4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/satellite-source.json",
+      "bytes": 1420,
+      "sha256": "d18fe381de3e55cf64c249970401bfd9f5851045ddd28bf540ae74103ff337b1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/ATTRIBUTION.txt",
+      "bytes": 977,
+      "sha256": "41b96c94fc9185537e8c4612dffb44d3a34a4031f7f1c3d0944f40ae3569fe7e",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/ao-shadow.png",
+      "bytes": 2543046,
+      "sha256": "82af2aaf0e8c0880349ccf8a29b150fe59c14a0ab6a8ed37d1df71532f1ebe38",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/biome-atlas.webp",
+      "bytes": 1687902,
+      "sha256": "8249185f074b03ef36c14c81dfc91a4be03682034c252b1fe99adfb0d7fe366b",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/heights-1arcsec.bin.gz",
+      "bytes": 3380335,
+      "sha256": "9d90cb32d0e5e9530faadc211979da6b7de85b0b21a6d8117a24088e127dd6fe",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/horizon-east-15km.bin.gz",
+      "bytes": 110579,
+      "sha256": "d4b7d9da152170bb051fc45d7eaefae509b9459a5ca7a6061ecdbd5cc8a3e6bf",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/provenance.json",
+      "bytes": 4562,
+      "sha256": "10a1f1867e7f637312b56d259c388611ab8e8ec1ccffa6b591f55dad92732ebf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/satellite-4k.webp",
+      "bytes": 4339086,
+      "sha256": "e2feb5aa350a8343d59dc23349404f2854a6eb655cb9ba9629c3870fd3660ad1",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mont-blanc/terraform/surface-masks.png",
+      "bytes": 303376,
+      "sha256": "808775e22b38c965f1cd67f6c58012a90f0d5190c07f23d130a4668a9c856dcd",
+      "mime": "image/png"
+    }
+  ]
+}

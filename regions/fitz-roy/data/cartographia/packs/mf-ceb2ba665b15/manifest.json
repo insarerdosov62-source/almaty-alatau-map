@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": -726400000,
+    "northE7": -489600000,
+    "southE7": -495800000,
+    "westE7": -735600000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 2338135,
+      "sha256": "7f8226f90fbee30dcb274f63ef542260c5f695ff75c981394d85cd3e7e94127d"
+    },
+    "catalog.json": {
+      "bytes": 109578,
+      "sha256": "d5f2ba3af20b99dd4f1de46677c88a2ec958d9ae0929908ee1037922fc05384f"
+    },
+    "inventory.json": {
+      "bytes": 3822,
+      "sha256": "6755d2b99ad0efc4eda7afb2a4d70def2c1078bd81c7a4f4c28ac2c4f310c1fd"
+    },
+    "provenance.json": {
+      "bytes": 2090,
+      "sha256": "9f3a6775833e8cb76d1c3311e6c16f4426f7680e495445983ec1811d458b0126"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-ceb2ba665b15",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "0eaa03b74272aee07e51f188cc4d1d82a3dbc8a6445bf645739459c4c955d2b7",
+  "territory": "alatau-region-fitz-roy/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

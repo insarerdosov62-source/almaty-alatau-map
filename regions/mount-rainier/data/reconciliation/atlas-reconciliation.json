@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "5c2934f9412ea839952a3a0893dd258fc5e8e63f5469bbfb73d5ce4d925b18c0"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-56a29c017769",
+  "regionId": "mount-rainier",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

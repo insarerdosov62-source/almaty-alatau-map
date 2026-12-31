@@ -121,6 +121,41 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/mont-blanc/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/matterhorn-zermatt/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/dolomites/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/yosemite/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/mount-rainier/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/fitz-roy/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://almaty-alatau-map.pages.dev/places/region/cordillera-blanca/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://almaty-alatau-map.pages.dev/places/bap/</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>

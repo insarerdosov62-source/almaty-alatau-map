@@ -1,0 +1,30 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "mount-rainier",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": -122.22,
+    "east": -121.3,
+    "south": 46.56,
+    "north": 47.14
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2C_10TES_20260916_0_L2A+S2C_10TET_20260916_0_L2A+S2B_10TFS_20260918_0_L2A+S2B_10TFT_20260918_0_L2A+S2B_10TES_20260908_0_L2A",
+  "time_utc": "2026-09-08T19:11:38.168000Z",
+  "sun_azimuth_deg": 159.549865586474,
+  "sun_elevation_deg": 47.3091976447505,
+  "full_tile_cloud_percent": 0.144372,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_10TES_20260908_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ES/2026/9/S2B_10TES_20260908_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ES/2026/9/S2B_10TES_20260908_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ES/2026/9/S2B_10TES_20260908_0_L2A/B02.tif"
+  },
+  "sha256": "5fc54394250fad4f4e99d3fefb58b906d9318f38a721c26b82b67aded93d3e42",
+  "bytes": 4497572
+}

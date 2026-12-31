@@ -1,0 +1,212 @@
+{
+  "baseLayers": {
+    "aerialway": {
+      "canonicalVertices": 102,
+      "features": 25,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "cliffs_ridges": {
+      "canonicalVertices": 2299,
+      "features": 112,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "dam": {
+      "canonicalVertices": 84,
+      "features": 8,
+      "maxZoom": 15,
+      "minZoom": 12
+    },
+    "ice": {
+      "canonicalVertices": 8676,
+      "features": 86,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "landcover": {
+      "canonicalVertices": 64344,
+      "features": 931,
+      "maxZoom": 13,
+      "minZoom": 10
+    },
+    "mountain_paths": {
+      "canonicalVertices": 150088,
+      "features": 5829,
+      "maxZoom": 15,
+      "minZoom": 11
+    },
+    "protected": {
+      "canonicalVertices": 153,
+      "features": 1,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "roads": {
+      "canonicalVertices": 210372,
+      "features": 6611,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "settlements": {
+      "canonicalVertices": 586,
+      "features": 586,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_area": {
+      "canonicalVertices": 21043,
+      "features": 639,
+      "maxZoom": 15,
+      "minZoom": 10
+    },
+    "water_line": {
+      "canonicalVertices": 32887,
+      "features": 440,
+      "maxZoom": 15,
+      "minZoom": 10
+    }
+  },
+  "catalogClasses": {
+    "camp": 51,
+    "cave": 1,
+    "dam": 1,
+    "glacier": 4,
+    "hot_spring": 4,
+    "hut": 7,
+    "lake": 186,
+    "mountain_range": 1,
+    "pass": 13,
+    "ruins": 74,
+    "shelter": 25,
+    "spring": 1,
+    "summit": 88,
+    "unnamed_peak": 1,
+    "valley": 2,
+    "viewpoint": 14,
+    "waterfall": 4
+  },
+  "deferredAndRetained": {
+    "note": "Preserved externally in G3 canonical-features.ndjson (OD-G4-04).",
+    "p1Vertices": 234255,
+    "retainedVertices": 295410
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "networkRestoration": {
+    "filteredOutBelowThreshold": {},
+    "layers": {
+      "mountain_paths": {
+        "bySubclass": {
+          "highway=bridleway": {
+            "features": 11,
+            "lengthKm": 8.66
+          },
+          "highway=footway": {
+            "features": 1016,
+            "lengthKm": 66.7
+          },
+          "highway=path": {
+            "features": 4555,
+            "lengthKm": 2499.11
+          },
+          "highway=pedestrian": {
+            "features": 94,
+            "lengthKm": 5.86
+          },
+          "highway=steps": {
+            "features": 153,
+            "lengthKm": 3.41
+          }
+        },
+        "features": 5829,
+        "lengthKm": 2583.74,
+        "vertices": 150088
+      },
+      "roads": {
+        "bySubclass": {
+          "highway=living_street": {
+            "features": 72,
+            "lengthKm": 6.12
+          },
+          "highway=primary": {
+            "features": 187,
+            "lengthKm": 292.58
+          },
+          "highway=primary_link": {
+            "features": 7,
+            "lengthKm": 0.07
+          },
+          "highway=residential": {
+            "features": 2702,
+            "lengthKm": 490.5
+          },
+          "highway=secondary": {
+            "features": 178,
+            "lengthKm": 173.89
+          },
+          "highway=secondary_link": {
+            "features": 6,
+            "lengthKm": 0.09
+          },
+          "highway=service": {
+            "features": 775,
+            "lengthKm": 110.71
+          },
+          "highway=tertiary": {
+            "features": 687,
+            "lengthKm": 1293.14
+          },
+          "highway=tertiary_link": {
+            "features": 2,
+            "lengthKm": 0.02
+          },
+          "highway=track": {
+            "features": 1143,
+            "lengthKm": 737.13
+          },
+          "highway=unclassified": {
+            "features": 852,
+            "lengthKm": 1242.01
+          }
+        },
+        "features": 6611,
+        "lengthKm": 4346.27,
+        "vertices": 210372
+      }
+    }
+  },
+  "p0Summary": {
+    "baseFeatures": 15268,
+    "baseVertices": 490634,
+    "catalogFeatures": 477,
+    "totalP0Features": 9589
+  },
+  "packId": "mf-bfe658ad91d0",
+  "profile": "mountain-first-restored-v2",
+  "quarantine": {
+    "holeCrossesAoiBoundaryDisclosures": {
+      "affectedCatalogGlacierPct": 0.0,
+      "affectedIceGlaciers": 0,
+      "affectedIcePct": 0.0,
+      "affectedLandcover": 0,
+      "affectedLandcoverPct": 0.0,
+      "count": 0,
+      "policy": "OD-G4-02: strict quarantine retained; no silent repair."
+    },
+    "reasons": {
+      "invalid_hole_nesting": 2,
+      "missing_outer_member": 2,
+      "no_outer_role": 2,
+      "self_intersection": 1
+    },
+    "totalQuarantined": 7
+  },
+  "schema": "alatau.cartographia.g4-inventory/1"
+}

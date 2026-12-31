@@ -1,0 +1,270 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "matterhorn-zermatt",
+  "build": "104",
+  "generated": "2026-12-31T08:22:23.295256Z",
+  "bounds": {
+    "west": 7.36,
+    "east": 8.18,
+    "south": 45.7,
+    "north": 46.28
+  },
+  "base": 370,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2953,
+    "ny1s": 2089,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 62618226,
+  "files": [
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/current.json",
+      "bytes": 266,
+      "sha256": "1fa2df4731acda887dac15fe8b3dc469182d8cfe86b38a528a12c68496a2b8f6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/base.pmtiles",
+      "bytes": 14376321,
+      "sha256": "2fa45b7eacdf45dd3bd56314c44cb4e6d4a53dc2e9fbe46febc33c604eb14af9",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/catalog.json",
+      "bytes": 1403391,
+      "sha256": "844294b13e0713de87c38220f4e58e6494e884fd0e026ad7dacec2c8c4f0e442",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/current.json",
+      "bytes": 266,
+      "sha256": "1fa2df4731acda887dac15fe8b3dc469182d8cfe86b38a528a12c68496a2b8f6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/inventory.json",
+      "bytes": 5629,
+      "sha256": "0df675637c8fae7b6c4869903f035098b1d9ee0243fc836d745065cc4edcd380",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/manifest.json",
+      "bytes": 2360,
+      "sha256": "b81e08c4860f4622a208bd558624127286c49b7b899923f8fea538a325f288b2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/provenance.json",
+      "bytes": 2095,
+      "sha256": "ed52dc952927bd11d384a6837a05ac972cb28799167e711a0ac5ac3ab609ab26",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/cartographia/packs/mf-bf7c4d872c3a/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/current.json",
+      "bytes": 277,
+      "sha256": "5f85505b09189ed291fed58b115ec2e512f13509988a4982be5b96fab20a01a1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/current.json",
+      "bytes": 277,
+      "sha256": "5f85505b09189ed291fed58b115ec2e512f13509988a4982be5b96fab20a01a1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/graph.pf1",
+      "bytes": 7234434,
+      "sha256": "fc90c2908a2678a9d62d059497c80c77c8fa39d1f7cf33a9459afb51bb3f602a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/manifest.json",
+      "bytes": 1494,
+      "sha256": "6bd18ff1ef4cfda312bae20331951cb460189e103b490b18ff7ca8f8da88b22e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/provenance.json",
+      "bytes": 1501,
+      "sha256": "f371b31d314c3dcf9bb59917613b7c8c639521c2609274afbbfcd63f6d049846",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/routes-geom.pf1",
+      "bytes": 13386806,
+      "sha256": "3500988cda7a368d998f535695e9606dc4b94109d56b2b296e2d1d1a21ee2fc7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/routes-index.json",
+      "bytes": 1698159,
+      "sha256": "c0beeb3e70babfc9f27b5550b14f96993c38f052f6053897a45655e05d603482",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/routes-ways.json",
+      "bytes": 3192699,
+      "sha256": "68b3c1dd6b7e4090ea40433a380c99fa22a54c14320b166a08da94081e8ad301",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/pathfinder/packs/pf-4f19d335bc6f/trailheads.json",
+      "bytes": 17519,
+      "sha256": "eed66063b9bc988901c457ad848ec2900e1f1e5c8de79d92168bb4a917e6a548",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 307,
+      "sha256": "4df1e39e380d0a93b9e0b7b26669a91652fd700e2914e1d06da017bb61882041",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/data/summit-tracks.json",
+      "bytes": 170916,
+      "sha256": "6a920bb1eeb411eeb8ed259460c12b37265ac16c9462fe00743b2b03d285efc3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/dem-source.json",
+      "bytes": 1661,
+      "sha256": "723a851278a71018dde937aa2fe7efb855a311bf8bb5b7a862b353acf1317649",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/heights.bin",
+      "bytes": 2626050,
+      "sha256": "40ff26bd7c53fcd99f42982c3816e864b6154894d73ffc6a270c9a090a24acb0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/peaks/credits.json",
+      "bytes": 18748,
+      "sha256": "51f8a733f18b77ccf57e584b6e160437ce3d5bbfd4b34174f3819d25058e6138",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/satellite-source.json",
+      "bytes": 1425,
+      "sha256": "a5d1b15aaec28e7d4d763e67e28c9d38839a4df595ed03b872fdc383a949262d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/ATTRIBUTION.txt",
+      "bytes": 985,
+      "sha256": "17630c91a51f1f0acb5e688e32d186a22dee77a490853c33fc1f8d39f96318f4",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/ao-shadow.png",
+      "bytes": 4859883,
+      "sha256": "b85381deffd7371a7c839a0456cb9230673dcfbb69e793ad47ea2c1db479e033",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/biome-atlas.webp",
+      "bytes": 1669784,
+      "sha256": "6056ae7ff3d51fc57c7b4210b6a61f4b5c375245245c2acf48dd4562085ca827",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/dem-patch-matterhorn-5m.bin.gz",
+      "bytes": 749025,
+      "sha256": "bd2978242c46043f3e384df8902073375309d4f44ef493b46d858d55cd76717c",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/heights-1arcsec.bin.gz",
+      "bytes": 6677231,
+      "sha256": "4a9b6225daeffb3f040d3763532921796d8bdd484bb6af0eacd2884ff5f227de",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/horizon-east-15km.bin.gz",
+      "bytes": 111631,
+      "sha256": "015defe609dc9ae2c01d1adac65b4100b8bd2a4df66b4b16d81cfa3a99053ee3",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/provenance.json",
+      "bytes": 4569,
+      "sha256": "52cba0313d4ac60fbd978fcc35345688c163448a60c177d8fb93e9d76c349a82",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/satellite-4k.webp",
+      "bytes": 3841060,
+      "sha256": "37e0235ea171fa01db3a5da5b51cda8bedca0794da4eb1ab6719617d6558fba9",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/matterhorn-zermatt/terraform/surface-masks.png",
+      "bytes": 316850,
+      "sha256": "06f161bc41fe6488e0c573d1b025916698c6b65b3a806370fea60d2d3830da32",
+      "mime": "image/png"
+    }
+  ]
+}

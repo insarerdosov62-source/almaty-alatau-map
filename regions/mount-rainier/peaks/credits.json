@@ -1,0 +1,315 @@
+{
+  "osm:node/1744903493": {
+    "title": "Маунт-Рейнир",
+    "title_en": "Mount Rainier",
+    "title_kk": "Маунт-Рейнир",
+    "aliases": [
+      "Маунт-Рейнир",
+      "Mount Rainier",
+      "Columbia Crest"
+    ],
+    "eleM": 4392,
+    "eleSource": "USGS / OSM (4 392 м)",
+    "artist": "Caleb Riston",
+    "alt": "Стратовулкан Маунт-Рейнир / Колумбия-Крест (4 392 м)",
+    "alt_en": "Mount Rainier / Columbia Crest stratovolcano (4,392 m)",
+    "alt_kk": "Маунт-Рейнир / Колумбия-Крест стратовулканы (4 392 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rainier20200906.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "summary": {
+      "ru": "Самая высокая вершина Каскадных гор (4 392 м) и один из крупнейших оледенелых стратовулканов Северной Америки.",
+      "en": "Highest peak in the Cascade Range (4,392 m) and the most glaciated stratovolcano in the contiguous United States.",
+      "kk": "Каскад тауларының ең биік шыңы (4 392 м) — Маунт-Рейнир стратовулканы."
+    }
+  },
+  "osm:node/1905075018": {
+    "title": "Лагерь Мьюр",
+    "title_en": "Camp Muir",
+    "title_kk": "Мьюр лагері",
+    "aliases": [
+      "Лагерь Мьюр",
+      "Camp Muir"
+    ],
+    "eleM": 3072,
+    "eleSource": "USGS / OSM (3 072 м)",
+    "artist": "Buidhe",
+    "alt": "Высокогорный лагерь Мьюр (3 072 м) на склоне Маунт-Рейнир",
+    "alt_en": "High-altitude Camp Muir (3,072 m) on Mount Rainier",
+    "alt_kk": "Маунт-Рейнир беткейіндегі Мьюр лагері (3 072 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RMI%20buildings%20on%20the%20west%20side%20of%20Camp%20Muir%20%286%20October%202024%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:RMI%20buildings%20on%20the%20west%20side%20of%20Camp%20Muir%20%286%20October%202024%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Camp_Muir",
+    "summary": {
+      "ru": "Главный базовый лагерь для восхождения на Маунт-Рейнир на высоте 3 072 м между ледниками Коулиц и Нискуолли.",
+      "en": "Primary high-altitude climbing camp (3,072 m) on Mount Rainier situated between the Cowlitz and Nisqually glaciers.",
+      "kk": "Маунт-Рейнирге көтерілетін негізгі базалық Мьюр лагері (3 072 м)."
+    }
+  },
+  "osm:node/356549778": {
+    "title": "Литл-Тахома",
+    "title_en": "Little Tahoma Peak",
+    "title_kk": "Литл-Тахома",
+    "aliases": [
+      "Литл-Тахома",
+      "Little Tahoma"
+    ],
+    "eleM": 3395,
+    "eleSource": "USGS / OSM (3 395 м)",
+    "artist": "Ron Clausen",
+    "alt": "Вулканический пик Литл-Тахома (3 395 м) со стороны Санрайз",
+    "alt_en": "Little Tahoma Peak (3,395 m) viewed from Sunrise",
+    "alt_kk": "Санрайз жақтан көрінген Литл-Тахома шыңы (3 395 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Little%20Tahoma%20seen%20from%20the%20Sunrise%20parking%20lot.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Little%20Tahoma%20seen%20from%20the%20Sunrise%20parking%20lot.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Little_Tahoma_Peak",
+    "summary": {
+      "ru": "Крупный спутниковый пик Маунт-Рейнир (3 395 м) — останец древнего вулканического конуса на восточном склоне.",
+      "en": "Prominent satellite peak (3,395 m) on the eastern flank of Mount Rainier, a remnant of the older volcanic cone.",
+      "kk": "Маунт-Рейнирдің шығыс беткейіндегі Литл-Тахома шыңы (3 395 м)."
+    }
+  },
+  "osm:node/348190174": {
+    "title": "Пиннакл-Пик",
+    "title_en": "Pinnacle Peak",
+    "title_kk": "Пиннакл-Пик",
+    "aliases": [
+      "Пиннакл-Пик",
+      "Pinnacle Peak"
+    ],
+    "eleM": 2000,
+    "eleSource": "USGS / OSM (2 000 м)",
+    "artist": "SolYoun",
+    "alt": "Вершина Пиннакл-Пик в хребте Татуш",
+    "alt_en": "Pinnacle Peak in the Tatoosh Range",
+    "alt_kk": "Татуш жотасындағы Пиннакл-Пик шыңы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinnacle%20Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinnacle%20Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Pinnacle_Peak_(Lewis_County,_Washington)",
+    "summary": {
+      "ru": "Живописная скальная вершина хребта Татуш напротив южного склона Маунт-Рейнир и озёр Рефлекшн.",
+      "en": "Classic rocky summit in the Tatoosh Range directly across from Mount Rainier's south face and Reflection Lakes.",
+      "kk": "Татуш жотасындағы Пиннакл-Пик жартасты шыңы."
+    }
+  },
+  "osm:relation/13671339": {
+    "title": "Озеро Мович",
+    "title_en": "Mowich Lake",
+    "title_kk": "Мович көлі",
+    "aliases": [
+      "Мович",
+      "Mowich Lake"
+    ],
+    "eleM": 1502,
+    "eleSource": "USGS / OSM (1 502 м)",
+    "artist": "Bdevel",
+    "alt": "Альпийское озеро Мович в северо-западном секторе парка",
+    "alt_en": "Mowich Lake in the northwest corner of Mount Rainier National Park",
+    "alt_kk": "Мович тау көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mowich%20Lake%2C%20July%202005.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mowich%20Lake%2C%20July%202005.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Mowich_Lake",
+    "summary": {
+      "ru": "Крупнейшее и глубочайшее озеро национального парка Маунт-Рейнир — отправная точка к пику Толми и Спрей-Парку.",
+      "en": "Largest and deepest lake in Mount Rainier National Park, trailhead for Tolmie Peak and Spray Park.",
+      "kk": "Маунт-Рейнир ұлттық паркіндегі ең үлкен көл — Мович."
+    }
+  },
+  "osm:node/348178753": {
+    "title": "Пик Толми",
+    "title_en": "Tolmie Peak",
+    "title_kk": "Толми шыңы",
+    "aliases": [
+      "Толми",
+      "Tolmie Peak"
+    ],
+    "eleM": 1810,
+    "eleSource": "USGS / OSM (1 810 м)",
+    "artist": "Ricardo Martins from Gent, Belgium",
+    "alt": "Пожарная вышка на вершине пика Толми над озером Юнис",
+    "alt_en": "Tolmie Peak fire lookout above Eunice Lake",
+    "alt_kk": "Толми шыңындағы бақылау мұнарасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolmie%20Peak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolmie%20Peak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tolmie_Peak",
+    "summary": {
+      "ru": "Знаменитая смотровая вершина (1 810 м) с исторической пожарной вышкой и панорамой Маунт-Рейнир над озером Юнис.",
+      "en": "Famous lookout summit (1,810 m) featuring a historic fire lookout overlooking Eunice Lake and Mount Rainier.",
+      "kk": "Юнис көлі мен Маунт-Рейнирге көрініс ашылатын Толми шыңы (1 810 м)."
+    }
+  },
+  "osm:node/877591748": {
+    "title": "Водопад Нарада-Фоллс",
+    "title_en": "Narada Falls",
+    "title_kk": "Нарада-Фоллс сарқырамасы",
+    "aliases": [
+      "Нарада",
+      "Narada Falls"
+    ],
+    "eleM": 1393,
+    "eleSource": "USGS / OSM (1 393 м)",
+    "artist": "Joe Mabel",
+    "alt": "Двухкаскадный водопад Нарада-Фоллс на реке Парадайз",
+    "alt_en": "Narada Falls on the Paradise River",
+    "alt_kk": "Парадайз өзеніндегі Нарада-Фоллс сарқырамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Narada%20Falls%2C%20Mount%20Rainier%20National%20Park%2C%20equirectangular%20panorama%2002.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Narada%20Falls%2C%20Mount%20Rainier%20National%20Park%2C%20equirectangular%20panorama%2002.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Narada_Falls",
+    "summary": {
+      "ru": "Самый полноводный водопад парка на реке Парадайз высотой 57 м с удобным подходом по тропе из Парадайза.",
+      "en": "Largest waterfall in Mount Rainier National Park by volume, dropping 57 m on the Paradise River.",
+      "kk": "Маунт-Рейнир ұлттық паркіндегі Нарада-Фоллс сарқырамасы."
+    }
+  },
+  "osm:node/622782160": {
+    "title": "Водопад Комет-Фоллс",
+    "title_en": "Comet Falls",
+    "title_kk": "Комет-Фоллс сарқырамасы",
+    "aliases": [
+      "Комет-Фоллс",
+      "Comet Falls"
+    ],
+    "eleM": 1490,
+    "eleSource": "USGS / OSM (1 490 м)",
+    "artist": "Steve Redman (MORA)",
+    "alt": "Высокий водопад Комет-Фоллс (141 м) в ущелье Ван-Трамп-Крик",
+    "alt_en": "Comet Falls (141 m) on Van Trump Creek",
+    "alt_kk": "Комет-Фоллс сарқырамасы (141 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20Falls%20%2895ee215cf0334ec3ba1168be837570be%29.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Comet%20Falls%20%2895ee215cf0334ec3ba1168be837570be%29.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Comet_Falls",
+    "summary": {
+      "ru": "Один из самых высоких водопадов штата Вашингтон (141 м), расположенный вдоль популярного маршрута в Ван-Трамп-Парк.",
+      "en": "One of the tallest waterfalls in Washington (141 m), reached via the scenic Van Trump Park trail.",
+      "kk": "Вашингтон штатындағы ең биік сарқырамалардың бірі — Комет-Фоллс (141 м)."
+    }
+  },
+  "osm:relation/6785640": {
+    "title": "Озеро Типсу",
+    "title_en": "Tipsoo Lake",
+    "title_kk": "Типсу көлі",
+    "aliases": [
+      "Типсу",
+      "Tipsoo Lake"
+    ],
+    "eleM": 1615,
+    "eleSource": "USGS / OSM (1 615 м)",
+    "artist": "Steven Pavlov",
+    "alt": "Субальпийское озеро Типсу у перевала Чинук на фоне Маунт-Рейнир",
+    "alt_en": "Subalpine Tipsoo Lake near Chinook Pass with Mount Rainier",
+    "alt_kk": "Чинук асуы маңындағы Типсу көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tipsoo%20Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tipsoo%20Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tipsoo_Lake",
+    "summary": {
+      "ru": "Субальпийское озеро на высоте 1 615 м у перевала Чинук, известное летними лугами и видами на Маунт-Рейнир.",
+      "en": "Picturesque subalpine lake (1,615 m) near Chinook Pass famed for wildflower meadows and views of Mount Rainier.",
+      "kk": "Чинук асуы жанындағы Типсу альпі көлі (1 615 м)."
+    }
+  },
+  "osm:relation/5535843": {
+    "title": "Ледник Эммонс",
+    "title_en": "Emmons Glacier",
+    "title_kk": "Эммонс мұздығы",
+    "aliases": [
+      "Эммонс",
+      "Emmons Glacier"
+    ],
+    "eleM": 3000,
+    "eleSource": "USGS / OSM",
+    "artist": "Walter Siegmund",
+    "alt": "Ледник Эммонс — крупнейший по площади ледник континентальных США",
+    "alt_en": "Emmons Glacier on the northeast flank of Mount Rainier",
+    "alt_kk": "Маунт-Рейнирдегі Эммонс мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Rainier%206909h.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount%20Rainier%206909h.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Emmons_Glacier",
+    "summary": {
+      "ru": "Крупнейший по площади ледник континентальной части США (~11 км²), спускающийся с северо-восточного склона Маунт-Рейнир.",
+      "en": "Largest glacier by area in the contiguous United States (~11 km²), descending the northeast flank of Mount Rainier.",
+      "kk": "АҚШ-тың негізгі аумағындағы ең үлкен мұздық — Эммонс."
+    }
+  },
+  "osm:relation/5535823": {
+    "title": "Ледник Нискуолли",
+    "title_en": "Nisqually Glacier",
+    "title_kk": "Нискуолли мұздығы",
+    "aliases": [
+      "Нискуолли",
+      "Nisqually Glacier"
+    ],
+    "eleM": 2400,
+    "eleSource": "USGS / OSM",
+    "artist": "Buidhe",
+    "alt": "Ледник Нискуолли с тропы Скайлайн выше Парадайза",
+    "alt_en": "Mount Rainier and the Nisqually Glacier from Skyline Trail above Paradise",
+    "alt_kk": "Парадайз үстінен көрінген Нискуолли мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Rainier%20and%20the%20Nisqually%20Glacier%20from%20the%20Skyline%20Trail%20above%20Paradise%20%286%20October%202024%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount%20Rainier%20and%20the%20Nisqually%20Glacier%20from%20the%20Skyline%20Trail%20above%20Paradise%20%286%20October%202024%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Nisqually_Glacier",
+    "summary": {
+      "ru": "Один из самых доступных и изучаемых ледников мира, спускающийся по юго-западному склону Маунт-Рейнир к реке Нискуолли.",
+      "en": "One of the most studied glaciers in North America, descending the southwest slope of Mount Rainier above Paradise.",
+      "kk": "Маунт-Рейнирдің оңтүстік-батыс беткейіндегі Нискуолли мұздығы."
+    }
+  },
+  "osm:node/7659069363": {
+    "title": "Юникорн-Пик",
+    "title_en": "Unicorn Peak",
+    "title_kk": "Юникорн-Пик",
+    "aliases": [
+      "Юникорн",
+      "Unicorn Peak"
+    ],
+    "eleM": 2125,
+    "eleSource": "USGS / OSM (2 125 м)",
+    "artist": "Ron Clausen",
+    "alt": "Высшая точка хребта Татуш — пик Юникорн (2 125 м)",
+    "alt_en": "Unicorn Peak (2,125 m), highest summit of the Tatoosh Range",
+    "alt_kk": "Татуш жотасының ең биік шыңы — Юникорн-Пик (2 125 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unicorn%20Peak%20Mount%20Rainier%20National%20Park%202016.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Unicorn%20Peak%20Mount%20Rainier%20National%20Park%202016.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Unicorn_Peak",
+    "summary": {
+      "ru": "Высшая вершина хребта Татуш (2 125 м) к югу от Маунт-Рейнир с характерным скальным рогом.",
+      "en": "Highest point of the Tatoosh Range (2,125 m) south of Mount Rainier with a distinctive rocky horn.",
+      "kk": "Татуш жотасының ең биік нүктесі — Юникорн-Пик (2 125 м)."
+    }
+  }
+}

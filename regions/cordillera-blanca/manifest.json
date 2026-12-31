@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "cordillera-blanca",
+  "build": "104",
+  "generated": "2026-12-31T15:32:56.645723Z",
+  "bounds": {
+    "west": -77.84,
+    "east": -77.3,
+    "south": -9.56,
+    "north": -8.84
+  },
+  "base": 1573,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1945,
+    "ny1s": 2593,
+    "offsetM": 500,
+    "scaleM": 0.1
+  },
+  "totalBytes": 25730599,
+  "files": [
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/current.json",
+      "bytes": 265,
+      "sha256": "bd23501c13424622958f593808c3721d6039e4ecc64ed222ebded599c7781b44",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/base.pmtiles",
+      "bytes": 3776293,
+      "sha256": "ce224f00ef43ce88bff33ec9c15db4602c441a62ea65aa4eb77350bb4f0f7b57",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/catalog.json",
+      "bytes": 214782,
+      "sha256": "3753e60277c38f1103e0b8dd07ee90ca066154106856c97873aa3bb89383a5ed",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/current.json",
+      "bytes": 265,
+      "sha256": "bd23501c13424622958f593808c3721d6039e4ecc64ed222ebded599c7781b44",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/inventory.json",
+      "bytes": 4937,
+      "sha256": "5fdd14e0fcf9e260ce9131c3385f94ae0c1aef729f85732a016e200b8e2a6131",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/manifest.json",
+      "bytes": 2361,
+      "sha256": "2b193bc13403bda69a55c79bc18bf00118c491b8ac9fb70516ce70c129523b43",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/provenance.json",
+      "bytes": 2097,
+      "sha256": "e255be10b642567ab4aeea93135e82d775f4ee90f51f1d3664e74bf46a102afe",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/cartographia/packs/mf-bfe658ad91d0/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/current.json",
+      "bytes": 273,
+      "sha256": "53eee5e5d7ce3f8fd53a669213b57ff2a49276aea96db6bd4d3a150ef130f08a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/current.json",
+      "bytes": 273,
+      "sha256": "53eee5e5d7ce3f8fd53a669213b57ff2a49276aea96db6bd4d3a150ef130f08a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/graph.pf1",
+      "bytes": 2244850,
+      "sha256": "383e682b4cef63d41482f3c69bea51382ae7565f9424d07aa7def86c6dd7f141",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/manifest.json",
+      "bytes": 1486,
+      "sha256": "eddc73b15c828179364898b43092cba8bc125cdb1d9010483f5d1aeef2bdb679",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/provenance.json",
+      "bytes": 1487,
+      "sha256": "fe8739d8ffee5507b0595644c7e99988f3145b221c909b88ee6a36d0a2a89c02",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/routes-geom.pf1",
+      "bytes": 615072,
+      "sha256": "7143612eeaf29c8a2d6cba8c393d43d5d5a6409c05af0b7b3cb85294c4d97d4f",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/routes-index.json",
+      "bytes": 105025,
+      "sha256": "e91c0462dad7d9bf4a6f2d3989ceed3eaf3764ed53147e5a4fce636c7494bea8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/routes-ways.json",
+      "bytes": 89315,
+      "sha256": "0a47921488d3cc255461a2671a3d104a8dd1d41c356322fbac7359e278dec717",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/pathfinder/packs/pf-1bca0f94c600/trailheads.json",
+      "bytes": 11096,
+      "sha256": "7bb5732030c3facf25fe99952f8ee4f3acd95d4376765a0c128b225c9aa0d9cb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 306,
+      "sha256": "0d9d001fb9219a7fb408c85b7fe711365f3ea2b4554e2badc78e3669ca870a4a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/data/summit-tracks.json",
+      "bytes": 176730,
+      "sha256": "71245e4a9236951267e72239d124f996386698aaad04cf455a222f7f6d7c1c0a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/dem-source.json",
+      "bytes": 1396,
+      "sha256": "ca2a7595b3614177f21480c6d6cb9c62ee69f439b9a5fa05207549f5d3e57576",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/heights.bin",
+      "bytes": 2626050,
+      "sha256": "0a3e22c28077720b15cb8c1a6c457d4ed1f17cbfe07b00333df8130515d6cd59",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/cordillera-blanca/peaks/credits.json",
+      "bytes": 17167,
+      "sha256": "dfde845dc2507dda156928072f7fbc215be0c50dde461c66697d4fcdbe01bba9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/satellite-source.json",
+      "bytes": 1428,
+      "sha256": "34eac3f4c5c1b30cf2962d99a78badf7077fbe76499c862400a5c755e1d33b45",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/ATTRIBUTION.txt",
+      "bytes": 984,
+      "sha256": "ab66f7b98a5295bb9f4c8aeee9565eded94492f5ab3216314e2f7d14de98c9be",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/ao-shadow.png",
+      "bytes": 4193572,
+      "sha256": "4a1671397c799b2c427767f9e2cd7c466a7b2e955d258c15f432b9a2f87cec40",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/biome-atlas.webp",
+      "bytes": 1545494,
+      "sha256": "d380e503b2575dd9d12e688742a0aa4f35fc3520967aca3fddf36650b3c0b323",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/heights-1arcsec.bin.gz",
+      "bytes": 5572281,
+      "sha256": "16a0441c382c0070e6a108dbb69600b086bc3bfc728502711e9e0741a4c320cb",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/horizon-east-15km.bin.gz",
+      "bytes": 115137,
+      "sha256": "97ccaec492880c439fe4f4868cc3fcbf9bf939699e3e19e412f64df6572b4090",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/provenance.json",
+      "bytes": 4467,
+      "sha256": "150efd7111d1d9a18185f77ec1ee040557e53667129da7369dd4dd592e241cf4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/satellite-4k.webp",
+      "bytes": 3952488,
+      "sha256": "28600651309e20a35337e51cef83272458022e05ff2a59b7312e8c32f6371217",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/cordillera-blanca/terraform/surface-masks.png",
+      "bytes": 208615,
+      "sha256": "c46ec02f3f9247a1136f9df399cbb39572bcbd6c80de3a12e3914aabbc724aaf",
+      "mime": "image/png"
+    }
+  ]
+}

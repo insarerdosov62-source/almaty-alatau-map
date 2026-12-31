@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "yosemite",
+  "build": "104",
+  "generated": "2026-12-31T13:10:05.720459Z",
+  "bounds": {
+    "west": -119.86,
+    "east": -119.06,
+    "south": 37.48,
+    "north": 38.04
+  },
+  "base": 457,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 2881,
+    "ny1s": 2017,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 29363027,
+  "files": [
+    {
+      "path": "regions/yosemite/data/cartographia/current.json",
+      "bytes": 256,
+      "sha256": "bb48aae3b6b7ed9c338140223ba33d936218139844e5ede52ef3f8e769920295",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/base.pmtiles",
+      "bytes": 6460391,
+      "sha256": "88919f61e86396f63f447d19c59e158f752117a32ecab3a6737b2fcd04bf7a2d",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/catalog.json",
+      "bytes": 409769,
+      "sha256": "14562a3ee3107309bc21d4507a3243575e39161e4e2a84dfe281edfb424a682e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/current.json",
+      "bytes": 256,
+      "sha256": "bb48aae3b6b7ed9c338140223ba33d936218139844e5ede52ef3f8e769920295",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/inventory.json",
+      "bytes": 5113,
+      "sha256": "3e0efea14681ed1ec18bf6c97e7c129de8539ab7a6f2ed9c42a99dfc435dbbbd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/manifest.json",
+      "bytes": 2354,
+      "sha256": "57aac55506b113a8d560b0b45ad33e26615951e53afb05de5635f341d81bdab5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/provenance.json",
+      "bytes": 2090,
+      "sha256": "3ac1d122d9aaf111352d26a52264da38c4094a7b376a2a83f3d507072e21cd80",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/cartographia/packs/mf-1e285ab9ab5f/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "8bbe513aa0a9684919185269dbe8e2e7c4cf0425f35365941bc914555f182927",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/current.json",
+      "bytes": 265,
+      "sha256": "8bbe513aa0a9684919185269dbe8e2e7c4cf0425f35365941bc914555f182927",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/graph.pf1",
+      "bytes": 1013329,
+      "sha256": "0ed035e27830ecf4ed0a76f78b7e4d16d7722ba2c1e423485aa7f4fb4f4e1a7e",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/manifest.json",
+      "bytes": 1489,
+      "sha256": "b218401832c64001126ff2bb3ca881fd020c39e843af3441b462605c8c79547d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/provenance.json",
+      "bytes": 1460,
+      "sha256": "184c92320069f8e8a962966ac834942d418fbd2f54c20c4d2a6a1e0c5114eed8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/routes-geom.pf1",
+      "bytes": 1089980,
+      "sha256": "93972649c23b5caab45a38ace8fd6c7f29850adb1b598e2195bc527b7cb68013",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/routes-index.json",
+      "bytes": 196787,
+      "sha256": "eacc503ae443bdc06c0ac0ee1bcb27601cfcb6e47685722f0c072a35f4878611",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/routes-ways.json",
+      "bytes": 115504,
+      "sha256": "bf6036d29329dd28fdaeac46af9b66d0c3b77eaa6ad34fa61ff2197193f46091",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/pathfinder/packs/pf-b7d8efae2c8c/trailheads.json",
+      "bytes": 18399,
+      "sha256": "84b37df1f0ce12085a50adabe6296a639948dfe4e4401cf4eeae6edbbdf4af61",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 297,
+      "sha256": "3bf2cd9a975e877b54bb28e29c831a86c964aa9be966ed2baf44dff15c49c744",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/data/summit-tracks.json",
+      "bytes": 117483,
+      "sha256": "a7e44dc67a57cf15a5a3f05034a5e1fa10b012d7c30e8c36693e903d76961cbf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/dem-source.json",
+      "bytes": 1660,
+      "sha256": "432a871fd5c31bf52d7d46edeba03284715275e93e1259aba3407d181f7521d5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/heights.bin",
+      "bytes": 2626050,
+      "sha256": "265d33f4bb552d4cdf2c575473fb428df6edda4cf9fdcd61bf94d9d4d93de62b",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/yosemite/peaks/credits.json",
+      "bytes": 18571,
+      "sha256": "17a21c37b2b90786d2ea514347722554cf9c2db1128ba1b0a8a877859ddfd1a5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/satellite-source.json",
+      "bytes": 1422,
+      "sha256": "1d1b58b21995a533e7985923c2ecd78635adc749c845f8bfb3804e1792334823",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/terraform/ATTRIBUTION.txt",
+      "bytes": 975,
+      "sha256": "fcd6e084a9f033fb927be0e3b1c0b0e3084467491a7b9aa401beb830860ce8f7",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/yosemite/terraform/ao-shadow.png",
+      "bytes": 4353024,
+      "sha256": "dde8f469a4fc0b25c7c209608a5449e0be93463f87e5c8431885b93946a412f1",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/yosemite/terraform/biome-atlas.webp",
+      "bytes": 1716230,
+      "sha256": "15ec829795a1ab371e5654b649fe952359ab5a85a360188c83ba29f55c244636",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/heights-1arcsec.bin.gz",
+      "bytes": 6224972,
+      "sha256": "f581e1660c9928cc72a8a235c45782ba3e7ec91c71c82843b80dbc7059e65c1c",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/yosemite/terraform/horizon-east-15km.bin.gz",
+      "bytes": 91128,
+      "sha256": "f6004d6d457831d8b2c2d1d5cee615acd97beb1951a5dc05ecdf812edd077aec",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/yosemite/terraform/provenance.json",
+      "bytes": 4565,
+      "sha256": "4d44ba515e46e885a9347d0d9d0bc7f56a6d2cce25c0f222b45806b72970fd1d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/yosemite/terraform/satellite-4k.webp",
+      "bytes": 4333468,
+      "sha256": "238a22f05bc54785adcf68bf3d682fe42666ea23e81f6d103aa9e01d65bdef8a",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/yosemite/terraform/surface-masks.png",
+      "bytes": 310868,
+      "sha256": "645a79d7859b96f880444bd472c1af636105e639386f2793e9a5ff57c2409b85",
+      "mime": "image/png"
+    }
+  ]
+}

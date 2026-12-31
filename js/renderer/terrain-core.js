@@ -8,10 +8,11 @@ import {
   FLOOR,
   EARTH_CURV_K,
   clamp,
-} from "./elevation-service.js?v=90";
+} from "./elevation-service.js?v=104";
 
 export const PATCH_N = 16;
 export const MAX_QUAD_DEPTH = 7;
+export const PATCH_QUAD_DEPTH = 9;
 
 export function buildPatchGeometry(N = PATCH_N) {
   const stride = N + 1;
@@ -71,19 +72,50 @@ export function buildPatchGeometry(N = PATCH_N) {
 }
 
 export class TerrainQuadtree {
-  constructor(demGrid, maxDepth = MAX_QUAD_DEPTH) {
+  constructor(demGrid, maxDepth = MAX_QUAD_DEPTH, demPatch = null) {
     this.dem = demGrid;
+    this.demPatch = demPatch;
     this.maxDepth = maxDepth;
-    this.levels = Array.from({ length: maxDepth + 1 }, (_, d) => {
-      const side = 1 << d;
-      return new Array(side * side);
+    this.treeMaxDepth = demPatch ? Math.max(maxDepth, PATCH_QUAD_DEPTH) : maxDepth;
+    this.levels = Array.from({ length: this.treeMaxDepth + 1 }, (_, d) => {
+      if (d <= maxDepth) {
+        const side = 1 << d;
+        return new Array(side * side);
+      }
+      return new Map();
     });
-    this.splitLists = Array.from({ length: maxDepth + 1 }, () => []);
-    this.root = this._buildNode(0, 0, 0, 0, 0, 1, 1, null);
+    this.splitLists = Array.from({ length: this.treeMaxDepth + 1 }, () => []);
     this._allNodes = [];
-    for (let d = 0; d <= maxDepth; d++) {
-      for (const n of this.levels[d]) this._allNodes.push(n);
+    this.root = this._buildNode(0, 0, 0, 0, 0, 1, 1, null);
+  }
+
+  _overlapsPatch(u0, v0, u1, v1) {
+    const p = this.demPatch;
+    if (!p) return false;
+    return u1 >= p.u0 && u0 <= p.u1 && v1 >= p.v0 && v0 <= p.v1;
+  }
+
+  _sampleHeightM(x, z) {
+    const p = this.demPatch;
+    if (p) {
+      const u = x / WIDTH + 0.5;
+      const v = z / DEPTH + 0.5;
+      if (u >= p.u0 && u <= p.u1 && v >= p.v0 && v <= p.v1) {
+        return p.grid.sampleNormalized(
+          (u - p.u0) / Math.max(1e-6, p.u1 - p.u0),
+          (v - p.v0) / Math.max(1e-6, p.v1 - p.v0)
+        );
+      }
     }
+    return this.dem.sampleWorld(x, z);
+  }
+
+  _getNode(d, ix, iz) {
+    const side = 1 << d;
+    if (ix < 0 || iz < 0 || ix >= side || iz >= side) return null;
+    const lvl = this.levels[d];
+    const key = iz * side + ix;
+    return d <= this.maxDepth ? lvl[key] : (lvl.get(key) || null);
   }
 
   _buildNode(depth, ix, iz, u0, v0, u1, v1, parent) {
@@ -110,19 +142,44 @@ export class TerrainQuadtree {
     };
 
     const side = 1 << depth;
-    this.levels[depth][iz * side + ix] = node;
+    const key = iz * side + ix;
+    if (depth <= this.maxDepth) this.levels[depth][key] = node;
+    else this.levels[depth].set(key, node);
+    this._allNodes.push(node);
 
     const nx = this.dem.nx;
     const ny = this.dem.ny;
     const metres = this.dem.metres;
+    const inPatch = this._overlapsPatch(u0, v0, u1, v1);
+    const isLeaf = depth === this.treeMaxDepth || (depth >= this.maxDepth && !inPatch);
 
-    if (depth === this.maxDepth) {
+    if (isLeaf) {
+      let lo = Infinity;
+      let hi = -Infinity;
+      if (inPatch && this.demPatch) {
+        const p = this.demPatch;
+        const pnx = p.grid.nx, pny = p.grid.ny, pm = p.grid.metres;
+        const pu0 = clamp((u0 - p.u0) / Math.max(1e-6, p.u1 - p.u0), 0, 1);
+        const pu1 = clamp((u1 - p.u0) / Math.max(1e-6, p.u1 - p.u0), 0, 1);
+        const pv0 = clamp((v0 - p.v0) / Math.max(1e-6, p.v1 - p.v0), 0, 1);
+        const pv1 = clamp((v1 - p.v0) / Math.max(1e-6, p.v1 - p.v0), 0, 1);
+        const pi0 = Math.max(0, Math.floor(pu0 * (pnx - 1)));
+        const pi1 = Math.min(pnx - 1, Math.ceil(pu1 * (pnx - 1)));
+        const pj0 = Math.max(0, Math.floor(pv0 * (pny - 1)));
+        const pj1 = Math.min(pny - 1, Math.ceil(pv1 * (pny - 1)));
+        for (let j = pj0; j <= pj1; j++) {
+          const row = j * pnx;
+          for (let i = pi0; i <= pi1; i++) {
+            const m = pm[row + i];
+            if (m < lo) lo = m;
+            if (m > hi) hi = m;
+          }
+        }
+      }
       const i0 = Math.max(0, Math.floor(u0 * (nx - 1)));
       const i1 = Math.min(nx - 1, Math.ceil(u1 * (nx - 1)));
       const j0 = Math.max(0, Math.floor(v0 * (ny - 1)));
       const j1 = Math.min(ny - 1, Math.ceil(v1 * (ny - 1)));
-      let lo = Infinity;
-      let hi = -Infinity;
       for (let j = j0; j <= j1; j++) {
         const row = j * nx;
         for (let i = i0; i <= i1; i++) {
@@ -133,7 +190,7 @@ export class TerrainQuadtree {
       }
       node.minY = (lo - REGION.base) * 0.001;
       node.maxY = (hi - REGION.base) * 0.001;
-      node.geoErrorKm = 0.0005; // 0.5 m leaf baseline; morph uses parentGeoErrorKm!
+      node.geoErrorKm = 0.0005;
       return node;
     }
 
@@ -161,10 +218,10 @@ export class TerrainQuadtree {
       for (let gx = 0; gx < PATCH_N; gx += stride) {
         const u = u0 + (u1 - u0) * ((gx + 0.5) / PATCH_N);
         const x = (u - 0.5) * WIDTH;
-        const hM = this.dem.sampleWorld(x, z);
+        const hM = this._sampleHeightM(x, z);
         const hExact = (hM - REGION.base) * 0.001;
-        const hA = (this.dem.sampleWorld(((u - du) - 0.5) * WIDTH, ((v - dv) - 0.5) * DEPTH) - REGION.base) * 0.001;
-        const hB = (this.dem.sampleWorld(((u + du) - 0.5) * WIDTH, ((v + dv) - 0.5) * DEPTH) - REGION.base) * 0.001;
+        const hA = (this._sampleHeightM(((u - du) - 0.5) * WIDTH, ((v - dv) - 0.5) * DEPTH) - REGION.base) * 0.001;
+        const hB = (this._sampleHeightM(((u + du) - 0.5) * WIDTH, ((v + dv) - 0.5) * DEPTH) - REGION.base) * 0.001;
         const noiseFloor = hM < 1200 ? 0.0006 : 0.0;
         const e = Math.max(0, Math.abs(hExact - 0.5 * (hA + hB)) - noiseFloor);
         sumSq += e * e;
@@ -206,7 +263,7 @@ export class TerrainQuadtree {
     return baseSsePx;
   }
 
-  select(camera, sseThresholdPx, outInstances, maxInstances = 2048, routeBounds = null) {
+  select(camera, sseThresholdPx, outInstances, maxInstances = 2048, routeBounds = null, allowPatch = true) {
     const ex = camera.eyePos[0];
     const ey = camera.eyePos[1];
     const ez = camera.eyePos[2];
@@ -216,9 +273,10 @@ export class TerrainQuadtree {
     const isOrtho = camera.cameraProjection === "tabletop" || camera.cameraProjection === "2d" || !camera.perspective;
     const scaleOrtho = camera.orthoScalePxPerKm || camera.scale || 20;
     const curv = camera.earthCurvature && camera.cameraProjection === "realistic" ? EARTH_CURV_K : 0;
+    const activeMaxDepth = allowPatch ? this.treeMaxDepth : this.maxDepth;
 
     for (let i = 0; i < this._allNodes.length; i++) this._allNodes[i].splitFlag = false;
-    for (let d = 0; d <= this.maxDepth; d++) this.splitLists[d].length = 0;
+    for (let d = 0; d <= this.treeMaxDepth; d++) this.splitLists[d].length = 0;
 
     // Pass 1: SSE selection + temporal hysteresis (0.90 merge / 1.05 split)
     const selectVisit = (node) => {
@@ -237,11 +295,12 @@ export class TerrainQuadtree {
         return;
       }
 
-      if (!node.children) return;
+      if (!node.children || node.depth >= activeMaxDepth) return;
       const effThresh = this._effectiveSseThreshold(node, sseThresholdPx, routeBounds);
       const ssePx = this._nodeSsePx(node, node.geoErrorKm, camera, ex, ey, ez, sseExag, focalPx, isOrtho, scaleOrtho, curv);
       const splitLimit = node.wasSplit ? effThresh * 0.90 : effThresh * 1.05;
-      if (ssePx > splitLimit) {
+      const forcePatchSplit = allowPatch && node.depth >= this.maxDepth && this._overlapsPatch(node.u0, node.v0, node.u1, node.v1) && ssePx > effThresh * 0.45;
+      if (ssePx > splitLimit || forcePatchSplit) {
         node.splitFlag = true;
         node.wasSplit = true;
         this.splitLists[node.depth].push(node);
@@ -252,39 +311,22 @@ export class TerrainQuadtree {
     };
     selectVisit(this.root);
 
-    // Pass 2: Strict 2:1 neighbor balance propagation bottom-up (depth 6 -> 1)
-    for (let d = this.maxDepth - 1; d >= 1; d--) {
-      const side = 1 << d;
-      const lvl = this.levels[d];
+    // Pass 2: Strict 2:1 neighbor balance propagation bottom-up
+    for (let d = activeMaxDepth - 1; d >= 1; d--) {
       const list = this.splitLists[d];
       for (let i = 0; i < list.length; i++) {
         const node = list[i];
         const ix = node.ix;
         const iz = node.iz;
-        if (iz > 0) {
-          const nb = lvl[(iz - 1) * side + ix];
-          if (nb.parent && !nb.parent.splitFlag) {
-            nb.parent.splitFlag = true;
-            this.splitLists[d - 1].push(nb.parent);
-          }
-        }
-        if (iz + 1 < side) {
-          const nb = lvl[(iz + 1) * side + ix];
-          if (nb.parent && !nb.parent.splitFlag) {
-            nb.parent.splitFlag = true;
-            this.splitLists[d - 1].push(nb.parent);
-          }
-        }
-        if (ix > 0) {
-          const nb = lvl[iz * side + (ix - 1)];
-          if (nb.parent && !nb.parent.splitFlag) {
-            nb.parent.splitFlag = true;
-            this.splitLists[d - 1].push(nb.parent);
-          }
-        }
-        if (ix + 1 < side) {
-          const nb = lvl[iz * side + (ix + 1)];
-          if (nb.parent && !nb.parent.splitFlag) {
+        const nbs = [
+          this._getNode(d, ix, iz - 1),
+          this._getNode(d, ix, iz + 1),
+          this._getNode(d, ix - 1, iz),
+          this._getNode(d, ix + 1, iz),
+        ];
+        for (let k = 0; k < 4; k++) {
+          const nb = nbs[k];
+          if (nb && nb.parent && !nb.parent.splitFlag) {
             nb.parent.splitFlag = true;
             this.splitLists[d - 1].push(nb.parent);
           }
@@ -351,13 +393,16 @@ export class TerrainQuadtree {
         const parentRatio = effThresh > 0 ? parentSsePx / effThresh : 2.0;
         morph = clamp((1.25 - parentRatio) / 0.25, 0.0, 1.0);
 
-        const side = 1 << node.depth;
-        const lvl = this.levels[node.depth];
         const { ix, iz } = node;
-        if (iz > 0 && lvl[(iz - 1) * side + ix].parent && !lvl[(iz - 1) * side + ix].parent.splitFlag) edgeMask |= 1;
-        if (ix + 1 < side && lvl[iz * side + ix + 1].parent && !lvl[iz * side + ix + 1].parent.splitFlag) edgeMask |= 2;
-        if (iz + 1 < side && lvl[(iz + 1) * side + ix].parent && !lvl[(iz + 1) * side + ix].parent.splitFlag) edgeMask |= 4;
-        if (ix > 0 && lvl[iz * side + ix - 1].parent && !lvl[iz * side + ix - 1].parent.splitFlag) edgeMask |= 8;
+        const side = 1 << node.depth;
+        const needStitch = (nb, isInnerEdge) => {
+          if (nb) return Boolean(nb.parent && !nb.parent.splitFlag);
+          return node.depth > this.maxDepth && isInnerEdge;
+        };
+        if (iz > 0 && needStitch(this._getNode(node.depth, ix, iz - 1), true)) edgeMask |= 1;
+        if (ix + 1 < side && needStitch(this._getNode(node.depth, ix + 1, iz), true)) edgeMask |= 2;
+        if (iz + 1 < side && needStitch(this._getNode(node.depth, ix, iz + 1), true)) edgeMask |= 4;
+        if (ix > 0 && needStitch(this._getNode(node.depth, ix - 1, iz), true)) edgeMask |= 8;
       }
 
       const off = count * 8;
@@ -386,6 +431,10 @@ layout(location = 2) in vec4 aInstMeta;  // morph, depth, skirtDepthKm, edgeMask
 
 uniform mat4 uViewProj;
 uniform sampler2D uHeightMap;
+uniform highp sampler2D uPatchHeightMap;
+uniform vec2 uPatchTexSize;
+uniform vec4 uPatchUV;
+uniform int uPatchEnabled;
 uniform vec2 uWorldSize;
 uniform vec2 uHeightTexSize;
 uniform vec3 uEyePos;
@@ -404,6 +453,19 @@ out float vOptDistKm;
 
 float sampleHeightKm(vec2 uv) {
   vec2 cuv = clamp(uv, 0.0, 1.0);
+  if (uPatchEnabled == 1 &&
+      cuv.x >= uPatchUV.x && cuv.x <= uPatchUV.z &&
+      cuv.y >= uPatchUV.y && cuv.y <= uPatchUV.w) {
+    vec2 puv = clamp((cuv - uPatchUV.xy) / max(vec2(1e-6), uPatchUV.zw - uPatchUV.xy), 0.0, 1.0);
+    vec2 ppx = puv * (uPatchTexSize - 1.0);
+    ivec2 pi0 = ivec2(clamp(floor(ppx), vec2(0.0), uPatchTexSize - 2.0));
+    vec2 pf = ppx - vec2(pi0);
+    float p00 = texelFetch(uPatchHeightMap, pi0, 0).r;
+    float p10 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 0), 0).r;
+    float p01 = texelFetch(uPatchHeightMap, pi0 + ivec2(0, 1), 0).r;
+    float p11 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 1), 0).r;
+    return mix(mix(p00, p10, pf.x), mix(p01, p11, pf.x), pf.y);
+  }
   vec2 px = cuv * (uHeightTexSize - 1.0);
   ivec2 i0 = ivec2(clamp(floor(px), vec2(0.0), uHeightTexSize - 2.0));
   vec2 f = px - vec2(i0);
@@ -551,6 +613,8 @@ export class TerrainCore {
     gl.bindVertexArray(null);
 
     this.heightTex = null;
+    this.patchHeightTex = null;
+    this.demPatch = null;
     this.useRG8 = false;
     this.heightFormat = "none";
     this.quadtree = null;
@@ -576,10 +640,13 @@ export class TerrainCore {
   setElevation(elevationService, forceRG8 = false) {
     const gl = this.gl;
     const dem = elevationService.dem;
+    const demPatch = elevationService.demPatch || null;
     this.dem = dem;
-    this.quadtree = new TerrainQuadtree(dem, MAX_QUAD_DEPTH);
+    this.demPatch = demPatch;
+    this.quadtree = new TerrainQuadtree(dem, MAX_QUAD_DEPTH, demPatch);
 
     if (this.heightTex) this.tracker.deleteTexture(this.heightTex);
+    if (this.patchHeightTex) { this.tracker.deleteTexture(this.patchHeightTex); this.patchHeightTex = null; }
     // Sampling uses exact 4-tap texelFetch with NEAREST filter; OES_texture_float_linear is not required in WebGL2.
     const canR32F = !forceRG8 && this.caps.maxVertexTextureUnits > 0;
     gl.activeTexture(gl.TEXTURE0);
@@ -607,6 +674,17 @@ export class TerrainCore {
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
 
+    if (demPatch && demPatch.grid && this.caps.maxVertexTextureUnits > 0) {
+      const pf32 = demPatch.grid.toRelativeKmFloat32();
+      this.patchHeightTex = this.tracker.createTexture(pf32.byteLength);
+      gl.bindTexture(gl.TEXTURE_2D, this.patchHeightTex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.R32F, demPatch.grid.nx, demPatch.grid.ny, 0, gl.RED, gl.FLOAT, pf32);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    }
+
     if (elevationService.eastSkirt) {
       this._buildEastSkirt(elevationService.eastSkirt, elevationService.dem);
     }
@@ -615,6 +693,8 @@ export class TerrainCore {
 
   clearElevation() {
     if (this.heightTex) { this.tracker.deleteTexture(this.heightTex); this.heightTex = null; }
+    if (this.patchHeightTex) { this.tracker.deleteTexture(this.patchHeightTex); this.patchHeightTex = null; }
+    this.demPatch = null;
     if (this.skirtVao) { this.tracker.deleteVertexArray(this.skirtVao); this.skirtVao = null; }
     if (this.skirtVbo) { this.tracker.deleteBuffer(this.skirtVbo); this.skirtVbo = null; }
     if (this.skirtIbo) { this.tracker.deleteBuffer(this.skirtIbo); this.skirtIbo = null; }
@@ -821,9 +901,9 @@ export class TerrainCore {
     this.wallFaces = faces;
   }
 
-  selectAndUpload(camera, ssePx, routeBounds = null) {
+  selectAndUpload(camera, ssePx, routeBounds = null, allowPatch = true) {
     const t0 = performance.now();
-    const nInst = this.quadtree.select(camera, ssePx, this.instanceData, this.maxInstances, routeBounds);
+    const nInst = this.quadtree.select(camera, ssePx, this.instanceData, this.maxInstances, routeBounds, allowPatch);
     this.stats.cpuSelectMs = performance.now() - t0;
     this.stats.instances = nInst;
     this.stats.triangles = nInst * this.patch.totalTris;

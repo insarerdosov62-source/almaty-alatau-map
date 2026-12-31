@@ -1,0 +1,340 @@
+{
+  "osm:node/534251275": {
+    "title": "Мармолада (Пунта-Пенья)",
+    "title_en": "Marmolada (Punta Penia)",
+    "title_kk": "Мармолада (Пунта-Пенья)",
+    "aliases": [
+      "Мармолада",
+      "Пунта-Пенья",
+      "Marmolada",
+      "Punta Penia"
+    ],
+    "eleM": 3343,
+    "eleSource": "OSM / Wikipedia (3 343 м)",
+    "artist": "2015 Michael 2015",
+    "alt": "Ледниковый массив Мармолада и вершина Пунта-Пенья (3 343 м)",
+    "alt_en": "Marmolada massif and Punta Penia summit (3,343 m)",
+    "alt_kk": "Мармолада сілемі және Пунта-Пенья шыңы (3 343 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marmolata%2C%203343m.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Marmolata%2C%203343m.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Marmolada",
+    "summary": {
+      "ru": "Высочайшая вершина Доломитовых Альп (3 343 м) — «Королева Доломитов» с единственным крупным ледником массива и отвесной южной стеной.",
+      "en": "Highest peak in the Dolomites (3,343 m), known as the Queen of the Dolomites, crowned by the range's largest remaining glacier.",
+      "kk": "Доломит Альпілерінің ең биік шыңы — Мармолада (3 343 м)."
+    }
+  },
+  "osm:node/11050889060": {
+    "title": "Тре-Чиме-ди-Лаваредо (Чима-Гранде)",
+    "title_en": "Tre Cime di Lavaredo (Cima Grande)",
+    "title_kk": "Тре-Чиме-ди-Лаваредо",
+    "aliases": [
+      "Тре-Чиме-ди-Лаваредо",
+      "Чима-Гранде",
+      "Tre Cime di Lavaredo",
+      "Drei Zinnen",
+      "Cima Grande",
+      "Große Zinne"
+    ],
+    "eleM": 2999,
+    "eleSource": "OSM / Wikipedia (2 999 м)",
+    "artist": "Tiia Monto",
+    "alt": "Три известняковые башни Тре-Чиме-ди-Лаваредо (2 999 м)",
+    "alt_en": "North faces of Tre Cime di Lavaredo (2,999 m)",
+    "alt_kk": "Тре-Чиме-ди-Лаваредо башнялары (2 999 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Tre%20Cime.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:2019%20Tre%20Cime.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tre_Cime_di_Lavaredo",
+    "summary": {
+      "ru": "Три легендарные вертикальные башни Секстенских Доломитов (до 2 999 м), визитная карточка региона и популярнейший кольцевой трек от приютов Ауронцо и Локателли.",
+      "en": "Three iconic vertical limestone towers (up to 2,999 m) in the Sexten Dolomites, circled by one of the Alps' most famous day hikes.",
+      "kk": "Доломит Альпілерінің символы — үш тік әктас башнясы (2 999 м)."
+    }
+  },
+  "osm:node/457032496": {
+    "title": "Сечеда (Одле)",
+    "title_en": "Seceda (Odle / Geisler)",
+    "title_kk": "Сечеда (Одле)",
+    "aliases": [
+      "Сечеда",
+      "Seceda",
+      "Secëda",
+      "Odle",
+      "Geisler"
+    ],
+    "eleM": 2519,
+    "eleSource": "OSM / Wikipedia (2 519 м)",
+    "artist": "Wolfgang Moroder",
+    "alt": "Панорама остроконечного гребня Сечеда и вершин Одле над Валь-Гарденой",
+    "alt_en": "Sawtooth ridge of Seceda and the Odle/Geisler peaks above Val Gardena",
+    "alt_kk": "Валь-Гардена үстіндегі Сечеда мен Одле жотасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seceda.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Seceda.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Seceda",
+    "summary": {
+      "ru": "Знаменитая панорамная вершина (2 519 м) над Валь-Гарденой с резким травянистым склоном, обрывающимся отвесной стеной к пикам Одле/Гайслер.",
+      "en": "Dramatic alpine viewpoint (2,519 m) above Val Gardena where sweeping meadows terminate in vertical limestone blades facing the Odle/Geisler spires.",
+      "kk": "Валь-Гардена үстіндегі Сечеда панорамалық шыңы (2 519 м)."
+    }
+  },
+  "osm:relation/14517899": {
+    "title": "Озеро Брайес (Прагзер-Вильдзее)",
+    "title_en": "Lago di Braies (Pragser Wildsee)",
+    "title_kk": "Брайес көлі",
+    "aliases": [
+      "Озеро Брайес",
+      "Брайес",
+      "Lago di Braies",
+      "Pragser Wildsee"
+    ],
+    "eleM": 1496,
+    "eleSource": "Wikipedia (1 496 м)",
+    "artist": "STirol",
+    "alt": "Изумрудное озеро Брайес у подножия скалы Крода-дель-Бекко",
+    "alt_en": "Emerald waters of Lago di Braies beneath Croda del Becco",
+    "alt_kk": "Крода-дель-Бекко етегіндегі Брайес көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pragser%20Wildsee%20Seekofel%20von%20Bucht.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pragser%20Wildsee%20Seekofel%20von%20Bucht.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Pragser_Wildsee",
+    "summary": {
+      "ru": "Одно из самых живописных альпийских озёр Италии (1 496 м) в природном парке Фанес-Сеннес-Брайес, северная стартовая точка маршрута Alta Via 1.",
+      "en": "Famed emerald alpine lake (1,496 m) in the Fanes-Sennes-Braies Nature Park and the classic northern trailhead of Alta Via 1.",
+      "kk": "Италиядағы әйгілі Брайес тау көлі (1 496 м), Alta Via 1 басталу нүктесі."
+    }
+  },
+  "osm:way/39461168": {
+    "title": "Озеро Сорапис",
+    "title_en": "Lago di Sorapis",
+    "title_kk": "Сорапис көлі",
+    "aliases": [
+      "Озеро Сорапис",
+      "Сорапис",
+      "Lago di Sorapis",
+      "Lago del Sorapíss"
+    ],
+    "eleM": 1925,
+    "eleSource": "Wikipedia (1 925 м)",
+    "artist": "kallerna",
+    "alt": "Молочно-бирюзовое озеро Сорапис под башней Дито-ди-Дио",
+    "alt_en": "Milky turquoise glacial waters of Lago di Sorapis beneath the Dito di Dio spire",
+    "alt_kk": "Дито-ди-Дио шыңы етегіндегі көгілдір Сорапис көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lago%20di%20Sorapis%201.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lago%20di%20Sorapis%201.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Sorapiss",
+    "summary": {
+      "ru": "Ледниковое озеро (1 925 м) близ Кортины-д'Ампеццо с уникальным молочно-бирюзовым цветом воды, расположенное в цирке массива Сорапис.",
+      "en": "Glacial tarn (1,925 m) near Cortina d'Ampezzo famed for its surreal milky turquoise color inside the Sorapis amphitheater.",
+      "kk": "Кортина-д'Ампеццо маңындағы биік таулы көгілдір Сорапис көлі (1 925 м)."
+    }
+  },
+  "osm:relation/18054420": {
+    "title": "Озеро Карецца (Карерзее)",
+    "title_en": "Lago di Carezza (Karersee)",
+    "title_kk": "Карецца көлі",
+    "aliases": [
+      "Озеро Карецца",
+      "Карецца",
+      "Lago di Carezza",
+      "Karersee"
+    ],
+    "eleM": 1520,
+    "eleSource": "Wikipedia (1 520 м)",
+    "artist": "Olga1969",
+    "alt": "Изумрудная гладь озера Карецца на фоне хребта Латемар",
+    "alt_en": "Lago di Carezza reflecting the Latemar limestone towers",
+    "alt_kk": "Латемар шыңдары айнадай шағылысқан Карецца көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carezza%20Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Carezza%20Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Karersee",
+    "summary": {
+      "ru": "Небольшое горное озеро (1 520 м) у перевала Косталунга в Южном Тироле с яркой переливающейся водой и отражением массива Латемар.",
+      "en": "Compact spring-fed alpine lake (1,520 m) in South Tyrol renowned for vibrant colors and reflections of the Latemar spires.",
+      "kk": "Оңтүстік Тирольдегі әсем Карецца көлі (1 520 м)."
+    }
+  },
+  "osm:node/2641912271": {
+    "title": "Антелао",
+    "title_en": "Antelao",
+    "title_kk": "Антелао",
+    "aliases": [
+      "Антелао",
+      "Antelao",
+      "Monte Antelao"
+    ],
+    "eleM": 3264,
+    "eleSource": "OSM / Wikipedia (3 264 м)",
+    "artist": "kallerna",
+    "alt": "Пирамидальная вершина Антелао (3 264 м) над долиной Кадоре",
+    "alt_en": "Pyramidal peak of Monte Antelao (3,264 m) above the Cadore valley",
+    "alt_kk": "Антелао шыңы (3 264 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Antelao%206.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte%20Antelao%206.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Antelao",
+    "summary": {
+      "ru": "Вторая по высоте вершина Доломитовых Альп (3 264 м) — «Король Доломитов», доминирующий над Кортиной-д'Ампеццо и долиной Бойте.",
+      "en": "Second highest peak in the Dolomites (3,264 m), called the King of the Dolomites, towering above the Boite valley.",
+      "kk": "Доломит Альпілерінің екінші биік шыңы — Антелао (3 264 м)."
+    }
+  },
+  "osm:node/26863830": {
+    "title": "Монте-Чиветта",
+    "title_en": "Monte Civetta",
+    "title_kk": "Монте-Чиветта",
+    "aliases": [
+      "Монте-Чиветта",
+      "Чиветта",
+      "Monte Civetta",
+      "Civetta"
+    ],
+    "eleM": 3220,
+    "eleSource": "OSM / Wikipedia (3 220 м)",
+    "artist": "Wikimedia Commons contributor",
+    "alt": "Знаменитая северо-западная стена Монте-Чиветта (3 220 м)",
+    "alt_en": "Legendary northwest face of Monte Civetta (3,220 m)",
+    "alt_kk": "Монте-Чиветта солтүстік-батыс қабырғасы (3 220 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Civetta.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte%20Civetta.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Civetta_(mountain)",
+    "summary": {
+      "ru": "Величественная вершина (3 220 м) с легендарной 1 000-метровой северо-западной стеной — «Стеной стен», колыбель современного альпинизма.",
+      "en": "Towering limestone massif (3,220 m) whose 1,000 m northwest face — the Wall of Walls — helped define sixth-grade climbing.",
+      "kk": "1 000 метрлік тік қабырғасымен әйгілі Монте-Чиветта шыңы (3 220 м)."
+    }
+  },
+  "osm:node/26862698": {
+    "title": "Чима-делла-Веццана (Пале-ди-Сан-Мартино)",
+    "title_en": "Cima della Vezzana (Pale di San Martino)",
+    "title_kk": "Чима-делла-Веццана",
+    "aliases": [
+      "Чима-делла-Веццана",
+      "Пале-ди-Сан-Мартино",
+      "Cima della Vezzana",
+      "Pale di San Martino"
+    ],
+    "eleM": 3192,
+    "eleSource": "OSM / Wikipedia (3 192 м)",
+    "artist": "Ximonic (Simo Räsänen)",
+    "alt": "Северная цепь массива Пале-ди-Сан-Мартино с вершиной Чима-делла-Веццана (3 192 м)",
+    "alt_en": "Northern chain of Pale di San Martino including Cima della Vezzana (3,192 m)",
+    "alt_kk": "Пале-ди-Сан-Мартино сілемі мен Чима-делла-Веццана (3 192 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Chain%20of%20Pale%20di%20San%20Martino%20from%20Tognazza%2C%20San%20Martino%20di%20Castrozza%2C%20Trentino-Alto%20Adige%2C%20Italy%2C%202025%20October.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Northern%20Chain%20of%20Pale%20di%20San%20Martino%20from%20Tognazza%2C%20San%20Martino%20di%20Castrozza%2C%20Trentino-Alto%20Adige%2C%20Italy%2C%202025%20October.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Cima_della_Vezzana",
+    "summary": {
+      "ru": "Высшая точка крупнейшего доломитового плато Пале-ди-Сан-Мартино (3 192 м), возвышающаяся над курортом Сан-Мартино-ди-Кастроцца.",
+      "en": "Highest summit of the vast Pale di San Martino plateau (3,192 m), crowning the southern Dolomites above San Martino di Castrozza.",
+      "kk": "Пале-ди-Сан-Мартино үстіртінің ең биік шыңы (3 192 м)."
+    }
+  },
+  "osm:node/1838701719": {
+    "title": "Сассолунго (Лангкофель)",
+    "title_en": "Sassolungo (Langkofel)",
+    "title_kk": "Сассолунго (Лангкофель)",
+    "aliases": [
+      "Сассолунго",
+      "Лангкофель",
+      "Sassolungo",
+      "Langkofel",
+      "Saslonch"
+    ],
+    "eleM": 3181,
+    "eleSource": "OSM / Wikipedia (3 181 м)",
+    "artist": "Wikimedia Commons contributor",
+    "alt": "Монументальная скала Сассолунго / Лангкофель (3 181 м) над Валь-Гарденой",
+    "alt_en": "Sassolungo / Langkofel massif (3,181 m) rising above Val Gardena",
+    "alt_kk": "Валь-Гардена үстіндегі Сассолунго шыңы (3 181 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sassolungo.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Sassolungo.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Langkofel",
+    "summary": {
+      "ru": "Изолированный исполинский бастион (3 181 м) между Валь-Гарденой и Альпе-ди-Сьюзи, окружённый знаменитой круговой тропой от перевала Селла.",
+      "en": "Free-standing limestone fortress (3,181 m) between Val Gardena and Alpe di Siusi, encircled by a classic alpine circuit from Passo Sella.",
+      "kk": "Валь-Гардена мен Альпе-ди-Сьюзи арасындағы Сассолунго шыңы (3 181 м)."
+    }
+  },
+  "osm:node/307292232": {
+    "title": "Пиц-Боэ (массив Селла)",
+    "title_en": "Piz Boè (Sella Group)",
+    "title_kk": "Пиц-Боэ (Селла)",
+    "aliases": [
+      "Пиц-Боэ",
+      "Селла",
+      "Piz Boè",
+      "Sella Group"
+    ],
+    "eleM": 3152,
+    "eleSource": "OSM / Wikipedia (3 152 м)",
+    "artist": "Snowdog",
+    "alt": "Вершина Пиц-Боэ (3 152 м) — высшая точка плато Селла",
+    "alt_en": "Summit of Piz Boè (3,152 m), highest peak of the Sella massif",
+    "alt_kk": "Селла сілемінің ең биік шыңы — Пиц-Боэ (3 152 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Piz%20Bo%C3%A8.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Piz%20Bo%C3%A8.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Piz_Bo%C3%A8",
+    "summary": {
+      "ru": "Высшая точка массива Селла (3 152 м), часто называемая «самым доступным трёхтысячником Доломитов» благодаря канатной дороге на Сасс-Пордой.",
+      "en": "Highest point of the Sella massif (3,152 m), widely considered the most accessible 3,000 m peak in the Dolomites via the Sass Pordoi cable car.",
+      "kk": "Селла сілемінің ең биік нүктесі — Пиц-Боэ (3 152 м)."
+    }
+  },
+  "osm:relation/16301091": {
+    "title": "Озеро Мизурина",
+    "title_en": "Lago di Misurina",
+    "title_kk": "Мизурина көлі",
+    "aliases": [
+      "Озеро Мизурина",
+      "Мизурина",
+      "Lago di Misurina"
+    ],
+    "eleM": 1754,
+    "eleSource": "Wikipedia (1 754 м)",
+    "artist": "Giovanni from Firenze, Italy",
+    "alt": "Крупнейшее естественное озеро Кадоре — Мизурина (1 754 м)",
+    "alt_en": "Lago di Misurina (1,754 m), the largest natural lake of the Cadore region",
+    "alt_kk": "Кадоредегі ең ірі табиғи көл — Мизурина (1 754 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lago%20di%20Misurina.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lago%20di%20Misurina.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Misurina",
+    "summary": {
+      "ru": "Крупнейшее естественное озеро региона Кадоре (1 754 м) с прямым видом на башни Тре-Чиме-ди-Лаваредо и массив Сорапис.",
+      "en": "Largest natural lake in the Cadore region (1,754 m), sitting directly below Tre Cime di Lavaredo and the Sorapis group.",
+      "kk": "Тре-Чиме-ди-Лаваредо баурайындағы Мизурина көлі (1 754 м)."
+    }
+  }
+}

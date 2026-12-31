@@ -1,0 +1,329 @@
+{
+  "osm:node/26863664": {
+    "title": "Маттерхорн",
+    "title_en": "Matterhorn",
+    "title_kk": "Маттерхорн",
+    "aliases": [
+      "Маттерхорн",
+      "Matterhorn",
+      "Monte Cervino",
+      "Cervin",
+      "Червино"
+    ],
+    "eleM": 4478,
+    "eleSource": "swisstopo / OSM (4 478 м)",
+    "artist": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen",
+    "alt": "Пирамида Маттерхорна (4 478 м) со стороны хижины Домхютте",
+    "alt_en": "Matterhorn (4,478 m) viewed from Domhütte",
+    "alt_kk": "Маттерхорн шыңы (4 478 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matterhorn%20from%20Domh%C3%BCtte%20-%202.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Matterhorn%20from%20Domh%C3%BCtte%20-%202.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Matterhorn",
+    "summary": {
+      "ru": "Культовая пирамидальная вершина Пеннинских Альп (4 478 м) на границе Швейцарии и Италии. Классические маршруты: гребень Хёрнли из Церматта и гребень Лион из Червинии.",
+      "en": "Iconic pyramidal peak of the Pennine Alps (4,478 m) on the Swiss–Italian border, climbed classically via the Hörnli Ridge from Zermatt and the Lion Ridge from Cervinia.",
+      "kk": "Швейцария мен Италия шекарасындағы Пеннин Альпілерінің әйгілі пирамида шыңы (4 478 м)."
+    }
+  },
+  "osm:node/414760065": {
+    "title": "Пик Дюфур (Монте-Роза)",
+    "title_en": "Dufourspitze (Monte Rosa)",
+    "title_kk": "Дюфуршпитце (Монте-Роза)",
+    "aliases": [
+      "Дюфуршпитце",
+      "Пик Дюфур",
+      "Dufourspitze",
+      "Monte Rosa",
+      "Punta Dufour"
+    ],
+    "eleM": 4634,
+    "eleSource": "swisstopo / OSM (4 634 м)",
+    "artist": "oargi",
+    "alt": "Вершинный гребень пика Дюфур (4 634 м) в массиве Монте-Роза",
+    "alt_en": "Summit ridge of Dufourspitze (4,634 m) in the Monte Rosa massif",
+    "alt_kk": "Монте-Роза сілеміндегі Дюфуршпитце шыңы (4 634 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Rosa%20summit.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Monte%20Rosa%20summit.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dufourspitze",
+    "summary": {
+      "ru": "Высочайшая вершина Швейцарии и всего массива Монте-Роза (4 634 м), вторая по высоте в Альпах после Монблана.",
+      "en": "Highest peak in Switzerland and the Monte Rosa massif (4,634 m), second highest in the Alps after Mont Blanc.",
+      "kk": "Швейцария мен Монте-Роза сілемінің ең биік шыңы (4 634 м)."
+    }
+  },
+  "osm:node/1350577339": {
+    "title": "Дом",
+    "title_en": "Dom (Mischabel)",
+    "title_kk": "Дом шыңы",
+    "aliases": [
+      "Дом",
+      "Dom",
+      "Mischabel"
+    ],
+    "eleM": 4545,
+    "eleSource": "swisstopo / OSM (4 545 м)",
+    "artist": "Zacharie Grossen",
+    "alt": "Вершина Дом (4 545 м) в группе Мишабель над долинами Церматта и Саас-Фе",
+    "alt_en": "Dom (4,545 m) in the Mischabel group above Zermatt and Saas-Fee",
+    "alt_kk": "Мишабель тобындағы Дом шыңы (4 545 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dom%20of%20Mischabel.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dom%20of%20Mischabel.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dom_(mountain)",
+    "summary": {
+      "ru": "Самая высокая вершина, целиком расположенная в Швейцарии (4 545 м), возвышается между долинами Маттерталь и Засталь.",
+      "en": "Highest summit wholly inside Switzerland (4,545 m), dominating the ridge between the Mattertal and Saastal valleys.",
+      "kk": "Толығымен Швейцария аумағында орналасқан ең биік шың (4 545 м)."
+    }
+  },
+  "osm:node/852677837": {
+    "title": "Лискамм",
+    "title_en": "Lyskamm",
+    "title_kk": "Лискамм",
+    "aliases": [
+      "Лискамм",
+      "Lyskamm",
+      "Liskamm"
+    ],
+    "eleM": 4527,
+    "eleSource": "swisstopo / OSM (4 527 м)",
+    "artist": "4000er",
+    "alt": "Снежно-ледовый гребень Лискамма (4 527 м)",
+    "alt_en": "Corniced snow ridge of Lyskamm (4,527 m)",
+    "alt_kk": "Лискамм шыңы (4 527 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyskamm.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyskamm.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Lyskamm",
+    "summary": {
+      "ru": "Впечатляющий 5-километровый снежный гребень с карнизами (4 527 м) между Брайтхорном и Монте-Розой над ледником Горнер.",
+      "en": "Dramatic 5 km corniced ridge (4,527 m) linking the Breithorn and Monte Rosa massifs above the Gorner Glacier.",
+      "kk": "Горнер мұздығы үстіндегі 5 шақырымдық қарлы Лискамм жотасы (4 527 м)."
+    }
+  },
+  "osm:node/13135951441": {
+    "title": "Вайсхорн",
+    "title_en": "Weisshorn",
+    "title_kk": "Вайсхорн",
+    "aliases": [
+      "Вайсхорн",
+      "Weisshorn"
+    ],
+    "eleM": 4506,
+    "eleSource": "swisstopo / OSM (4 505–4 506 м)",
+    "artist": "Zacharie Grossen",
+    "alt": "Остроконечная пирамида Вайсхорна (4 506 м) в Пеннинских Альпах",
+    "alt_en": "Sharp pyramidal peak of Weisshorn (4,506 m) in the Pennine Alps",
+    "alt_kk": "Пеннин Альпілеріндегі Вайсхорн шыңы (4 506 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alps.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Alps.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Weisshorn",
+    "summary": {
+      "ru": "Одна из красивейших вершин Альп (4 506 м) с тремя острыми гребнями, разделяющая долины Маттерталь и Валь-д'Аннивье.",
+      "en": "Renowned as one of the purest pyramidal peaks in the Alps (4,506 m), with three knife-edge ridges between Mattertal and Val d'Anniviers.",
+      "kk": "Маттерталь мен Валь-д'Аннивье арасындағы үш өткір жоталы Вайсхорн шыңы (4 506 м)."
+    }
+  },
+  "osm:node/1436639948": {
+    "title": "Дан-Бланш",
+    "title_en": "Dent Blanche",
+    "title_kk": "Дан-Бланш",
+    "aliases": [
+      "Дан-Бланш",
+      "Dent Blanche"
+    ],
+    "eleM": 4357,
+    "eleSource": "swisstopo / OSM (4 357 м)",
+    "artist": "Carsten Steger",
+    "alt": "Аэроснимок Дан-Бланш (4 357 м) с юга",
+    "alt_en": "Aerial view of Dent Blanche (4,357 m) from the south",
+    "alt_kk": "Оңтүстіктен көрінген Дан-Бланш шыңы (4 357 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20Dent%20Blanche%20%28view%20from%20the%20south%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial%20image%20of%20Dent%20Blanche%20%28view%20from%20the%20south%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dent_Blanche",
+    "summary": {
+      "ru": "Строгая четырёхгранная вершина (4 357 м), замыкающая верховья долин Валь-д'Эран и Валь-д'Аннивье на границе языковых зон Вале.",
+      "en": "Stark four-ridged pyramid (4,357 m) overlooking Val d'Hérens and Val d'Anniviers in the Valais Alps.",
+      "kk": "Вале Альпілеріндегі төрт қырлы Дан-Бланш шыңы (4 357 м)."
+    }
+  },
+  "osm:node/365064161": {
+    "title": "Брайтхорн (Западный)",
+    "title_en": "Breithorn (West)",
+    "title_kk": "Брайтхорн (4 164 м)",
+    "aliases": [
+      "Брайтхорн",
+      "Breithorn",
+      "Breithorn Westgipfel"
+    ],
+    "eleM": 4164,
+    "eleSource": "swisstopo / OSM (4 164 м)",
+    "artist": "Laurent-34",
+    "alt": "Северная стена Брайтхорна (4 164 м) над Церматтом",
+    "alt_en": "North face of Breithorn (4,164 m) above Zermatt",
+    "alt_kk": "Церматт үстіндегі Брайтхорн солтүстік қабырғасы (4 164 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Breithorn%20north.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Breithorn%20north.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Breithorn",
+    "summary": {
+      "ru": "Самый доступный четырёхтысячник Альп (4 164 м) благодаря канатной дороге на Кляйн-Маттерхорн, с панорамным гребнем над границей Швейцарии и Италии.",
+      "en": "Classic glaciated 4,000er (4,164 m) accessed easily from Klein Matterhorn along the Swiss–Italian crest.",
+      "kk": "Швейцария мен Италия шекарасындағы ең қолжетімді төртмыңдық шың (4 164 м)."
+    }
+  },
+  "osm:node/8925949718": {
+    "title": "Горнерграт",
+    "title_en": "Gornergrat",
+    "title_kk": "Горнерграт",
+    "aliases": [
+      "Горнерграт",
+      "Gornergrat"
+    ],
+    "eleM": 3135,
+    "eleSource": "swisstopo / OSM (3 135 м)",
+    "artist": "Johnw",
+    "alt": "Скалистый гребень и обсерватория Горнерграт (3 135 м)",
+    "alt_en": "Gornergrat ridge and observatory (3,135 m)",
+    "alt_kk": "Горнерграт жотасы мен обсерваториясы (3 135 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gornergrat.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gornergrat.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Gornergrat",
+    "summary": {
+      "ru": "Знаменитая смотровая площадка и обсерватория (3 135 м) над ледником Горнер с круговой панорамой на 29 четырёхтысячников, включая Маттерхорн и Монте-Розу.",
+      "en": "Panoramic ridge and astronomical observatory (3,135 m) above the Gorner Glacier facing 29 Alpine 4,000 m peaks including the Matterhorn and Monte Rosa.",
+      "kk": "Горнер мұздығы үстіндегі 3 135 м биіктіктегі әйгілі шолу алаңы."
+    }
+  },
+  "osm:way/34291839": {
+    "title": "Озеро Риффельзее",
+    "title_en": "Riffelsee",
+    "title_kk": "Риффельзее көлі",
+    "aliases": [
+      "Риффельзее",
+      "Riffelsee"
+    ],
+    "eleM": 2757,
+    "eleSource": "swisstopo / Wikipedia (2 757 м)",
+    "artist": "Jeffrey Pang",
+    "alt": "Альпийское озеро Риффельзее с отражением Маттерхорна",
+    "alt_en": "Riffelsee alpine tarn reflecting the Matterhorn",
+    "alt_kk": "Маттерхорн бейнеленген Риффельзее көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Riffelsee%201.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Riffelsee%201.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Riffelsee",
+    "summary": {
+      "ru": "Высокогорное озеро (2 757 м) под станцией Ротенбоден на маршруте Горнерграт — знаменитая точка зеркального отражения восточной стены Маттерхорна.",
+      "en": "High alpine tarn (2,757 m) below Rotenboden on the Gornergrat ridge, famous for mirror reflections of the Matterhorn's east face.",
+      "kk": "Горнерграт жолындағы Маттерхорн айнадай шағылысатын тау көлі (2 757 м)."
+    }
+  },
+  "osm:node/11063882922": {
+    "title": "Хижина Монте-Роза",
+    "title_en": "Monte Rosa Hut",
+    "title_kk": "Монте-Роза үйшігі",
+    "aliases": [
+      "Хижина Монте-Роза",
+      "Monte Rosa Hut",
+      "Monte Rosa Hütte",
+      "Neue Monte Rosa Hütte"
+    ],
+    "eleM": 2883,
+    "eleSource": "SAC / OSM (2 883 м)",
+    "artist": "Hwking",
+    "alt": "Современная высокогорная хижина Neue Monte Rosa Hütte (2 883 м)",
+    "alt_en": "Modern crystal-shaped Neue Monte Rosa Hütte (2,883 m)",
+    "alt_kk": "Монте-Роза жаңа тау үйшігі (2 883 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neue%20Monte%20Rosa%20Huette2.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Neue%20Monte%20Rosa%20Huette2.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Monte_Rosa_Hut",
+    "summary": {
+      "ru": "Футуристичный автономный приют SAC (2 883 м) у слияния ледников Горнер и Гренц, базовый лагерь для восхождений на пик Дюфур.",
+      "en": "Award-winning energy-autonomous SAC refuge (2,883 m) overlooking the Gorner and Grenz glaciers, basecamp for Dufourspitze ascents.",
+      "kk": "Дюфуршпитцеге шығуға арналған 2 883 м биіктіктегі заманауи тау үйшігі."
+    }
+  },
+  "osm:node/9070906905": {
+    "title": "Хижина Хёрнли",
+    "title_en": "Hörnli Hut",
+    "title_kk": "Хёрнли үйшігі",
+    "aliases": [
+      "Хижина Хёрнли",
+      "Хёрнлихютте",
+      "Hörnli Hut",
+      "Hörnlihütte"
+    ],
+    "eleM": 3260,
+    "eleSource": "OSM / Wikipedia (3 260 м)",
+    "artist": "Sunna",
+    "alt": "Приют Хёрнлихютте (3 260 м) у подножия гребня Хёрнли Маттерхорна",
+    "alt_en": "Hörnlihütte (3,260 m) at the foot of the Matterhorn's Hörnli Ridge",
+    "alt_kk": "Маттерхорн етегіндегі Хёрнлихютте үйшігі (3 260 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B6rnli.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6rnli.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/H%C3%B6rnli_Hut",
+    "summary": {
+      "ru": "Легендарная высокогорная хижина (3 260 м) прямо под началом классического северо-восточного гребня Хёрнли на Маттерхорн.",
+      "en": "Historic basecamp refuge (3,260 m) directly beneath the start of the Matterhorn's classic Hörnli Ridge.",
+      "kk": "Маттерхорнның классикалық Хёрнли жотасы басталатын жердегі тау үйшігі (3 260 м)."
+    }
+  },
+  "osm:way/26306915": {
+    "title": "Плотина Гранд-Диксанс",
+    "title_en": "Grande Dixence Dam",
+    "title_kk": "Гранд-Диксанс бөгеті",
+    "aliases": [
+      "Гранд-Диксанс",
+      "Grande Dixence",
+      "Barrage de la Grande-Dixence",
+      "Lac des Dix"
+    ],
+    "eleM": 2365,
+    "eleSource": "OSM / Wikipedia (2 365 м)",
+    "artist": "Jérémy Toma",
+    "alt": "Гравитационная плотина Гранд-Диксанс (высота 285 м) в Валь-д'Эран",
+    "alt_en": "Grande Dixence gravity dam (285 m tall) retaining Lac des Dix",
+    "alt_kk": "Гранд-Диксанс бөгеті (биіктігі 285 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barrage%20de%20la%20Grande-Dixence.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Barrage%20de%20la%20Grande-Dixence.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Grande_Dixence_Dam",
+    "summary": {
+      "ru": "Самая высокая гравитационная плотина в мире (285 м), удерживающая высокогорное водохранилище Лак-де-Дикс на отметке 2 365 м в Валь-д'Эран.",
+      "en": "World's tallest gravity dam (285 m), impounding the glacial reservoir Lac des Dix at 2,365 m in Val d'Hérens.",
+      "kk": "Валь-д'Эрандағы әлемдегі ең биік гравитациялық бөгет (285 м)."
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "osm:node/4121988557": {
+    "title": "Серро-Фицрой (Чалтен)",
+    "title_en": "Monte Fitz Roy (Chaltén)",
+    "title_kk": "Фицрой шыңы (Чалтен)",
+    "aliases": [
+      "Фицрой",
+      "Fitz Roy",
+      "Cerro Chaltén"
+    ],
+    "eleM": 3405,
+    "eleSource": "IGN / OSM (3 405 м)",
+    "artist": "Todor Bozhinov",
+    "alt": "Гранитный массив Фицрой / Чалтен (3 405 м) в Южной Патагонии",
+    "alt_en": "Granite massif of Monte Fitz Roy / Chaltén (3,405 m) in Southern Patagonia",
+    "alt_kk": "Оңтүстік Патагониядағы Фицрой / Чалтен шыңы (3 405 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fitz%20Roy%20Chalten%20Argentina%20Todor%20Bozhinov%202013.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Fitz%20Roy%20Chalten%20Argentina%20Todor%20Bozhinov%202013.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Fitz_Roy",
+    "summary": {
+      "ru": "Легендарная гранитная вершина Южной Патагонии (3 405 м) на границе Аргентины и Чили над посёлком Эль-Чалтен.",
+      "en": "Iconic granite peak of Southern Patagonia (3,405 m) on the Argentina–Chile border above El Chaltén.",
+      "kk": "Аргентина мен Чили шекарасындағы әйгілі Фицрой гранит шыңы (3 405 м)."
+    }
+  },
+  "osm:node/672562804": {
+    "title": "Серро-Торре",
+    "title_en": "Cerro Torre",
+    "title_kk": "Серро-Торре",
+    "aliases": [
+      "Серро-Торре",
+      "Cerro Torre"
+    ],
+    "eleM": 3128,
+    "eleSource": "IGN / OSM (3 128 м)",
+    "artist": "Davide Brighenti",
+    "alt": "Отвесная гранитная игла Серро-Торре (3 128 м) с ледяным грибом",
+    "alt_en": "Sheer granite spire of Cerro Torre (3,128 m) crowned by its rime mushroom",
+    "alt_kk": "Мұзды шыңды Серро-Торре гранит ісігі (3 128 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20torre%201987.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerro%20torre%201987.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Cerro_Torre",
+    "summary": {
+      "ru": "Одна из самых сложных и узнаваемых альпинистских вершин мира (3 128 м), известная вертикальными гранитными стенами и ледяным грибом.",
+      "en": "One of the most dramatic and difficult alpine spires on Earth (3,128 m), famed for sheer granite faces and its rime-ice mushroom.",
+      "kk": "Әлемдегі ең күрделі альпинистік шыңдардың бірі — Серро-Торре (3 128 м)."
+    }
+  },
+  "osm:relation/2805129": {
+    "title": "Лагуна Торре",
+    "title_en": "Laguna Torre",
+    "title_kk": "Торре лагунасы",
+    "aliases": [
+      "Лагуна Торре",
+      "Laguna Torre"
+    ],
+    "eleM": 630,
+    "eleSource": "OSM (630 м)",
+    "artist": "Gagea",
+    "alt": "Восточная стена Серро-Торре и ледниковое озеро Лагуна Торре",
+    "alt_en": "Cerro Torre east face reflected in glacial Laguna Torre",
+    "alt_kk": "Серро-Торре және Торре мұздық лагунасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Torre%20%28east%20face%29%20and%20Laguna%20Torre.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerro%20Torre%20%28east%20face%29%20and%20Laguna%20Torre.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Laguna_Torre",
+    "summary": {
+      "ru": "Знаменитое ледниковое озеро у подножия массива Серро-Торре, цель одного из главных однодневных маршрутов из Эль-Чалтена.",
+      "en": "Glacial tarn below the Cerro Torre massif reached by one of El Chaltén's classic day hikes.",
+      "kk": "Серро-Торре етегіндегі Торре мұздық лагунасы."
+    }
+  },
+  "osm:relation/2317960": {
+    "title": "Ледник Вьедма",
+    "title_en": "Viedma Glacier",
+    "title_kk": "Вьедма мұздығы",
+    "aliases": [
+      "Вьедма",
+      "Glaciar Viedma",
+      "Viedma Glacier"
+    ],
+    "eleM": 250,
+    "eleSource": "NASA / OSM",
+    "artist": "NASA Earth Observatory",
+    "alt": "Язык ледника Вьедма шириной 2 км, впадающий в озеро Вьедма",
+    "alt_en": "Terminus of Viedma Glacier, 2 km across where it calves into Lago Viedma",
+    "alt_kk": "Вьедма көліне құятын Вьедма мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20terminus%20of%20the%20Viedma%20Glacier%2C%202%20kilometers%20across%20where%20it%20enters%20Lake%20Viedma.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:The%20terminus%20of%20the%20Viedma%20Glacier%2C%202%20kilometers%20across%20where%20it%20enters%20Lake%20Viedma.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Viedma_Glacier",
+    "summary": {
+      "ru": "Крупнейший ледник национального парка Лос-Гласьярес (~977 км²), спускающийся с Южного Патагонского ледникового плато в озеро Вьедма.",
+      "en": "Largest glacier in Los Glaciares National Park (~977 km²), flowing from the Southern Patagonian Ice Field into Lago Viedma.",
+      "kk": "Лос-Гласьярес паркіндегі ең үлкен мұздық — Вьедма."
+    }
+  },
+  "osm:node/2838304257": {
+    "title": "Вулкан Лаутаро",
+    "title_en": "Volcán Lautaro",
+    "title_kk": "Лаутаро жанартауы",
+    "aliases": [
+      "Лаутаро",
+      "Lautaro"
+    ],
+    "eleM": 3623,
+    "eleSource": "IGN / OSM (3 623 м)",
+    "artist": "NASA",
+    "alt": "Южное Патагонское ледниковое плато и массив вулкана Лаутаро (3 623 м)",
+    "alt_en": "Southern Patagonian Ice Field encompassing Volcán Lautaro (3,623 m)",
+    "alt_kk": "Оңтүстік Патагония мұз алаңы мен Лаутаро жанартауы (3 623 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern%20Patagonian%20Ice%20Field.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Southern%20Patagonian%20Ice%20Field.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Lautaro_(volcano)",
+    "summary": {
+      "ru": "Действующий стратовулкан (3 623 м) — высочайшая вершина Южного Патагонского ледникового плато.",
+      "en": "Active glaciated stratovolcano (3,623 m) and highest summit of the Southern Patagonian Ice Field.",
+      "kk": "Оңтүстік Патагония мұз алаңының ең биік шыңы — Лаутаро жанартауы (3 623 м)."
+    }
+  },
+  "osm:node/672565664": {
+    "title": "Агуха-Поинсенот",
+    "title_en": "Aguja Poincenot",
+    "title_kk": "Агуха-Поинсенот",
+    "aliases": [
+      "Поинсенот",
+      "Poincenot"
+    ],
+    "eleM": 3002,
+    "eleSource": "OSM (3 002 м)",
+    "artist": "Martin St-Amant",
+    "alt": "Гранитная башня Агуха-Поинсенот (3 002 м) в группе Фицрой",
+    "alt_en": "Aguja Poincenot (3,002 m) granite spire in the Fitz Roy group",
+    "alt_kk": "Фицрой тобындағы Поинсенот шыңы (3 002 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguja%20Poincenot.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aguja%20Poincenot.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aguja_Poincenot",
+    "summary": {
+      "ru": "Вторая по высоте игла массива Фицрой (3 002 м), названная в честь французского альпиниста Жака Поинсено.",
+      "en": "Second-highest peak of the Fitz Roy massif (3,002 m), named after French mountaineer Jacques Poincenot.",
+      "kk": "Фицрой массивіндегі биіктігі бойынша екінші шың — Поинсенот (3 002 м)."
+    }
+  },
+  "osm:node/672565665": {
+    "title": "Агуха-Сент-Экзюпери",
+    "title_en": "Aguja Saint-Exupéry",
+    "title_kk": "Агуха-Сент-Экзюпери",
+    "aliases": [
+      "Сент-Экзюпери",
+      "Saint-Exupéry"
+    ],
+    "eleM": 2558,
+    "eleSource": "OSM (2 558 м)",
+    "artist": "Gagea",
+    "alt": "Восточная стена иглы Агуха-Сент-Экзюпери (2 558 м)",
+    "alt_en": "East face of Aguja Saint-Exupéry (2,558 m)",
+    "alt_kk": "Агуха-Сент-Экзюпери шыңы (2 558 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguja%20Saint-Exupery%20-%20east%20face.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aguja%20Saint-Exupery%20-%20east%20face.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://es.wikipedia.org/wiki/Aguja_Saint_Exupery",
+    "summary": {
+      "ru": "Стройная гранитная игла (2 558 м) к югу от Поинсено, названная в честь писателя и лётчика Антуана де Сент-Экзюпери.",
+      "en": "Sharp granite needle (2,558 m) south of Poincenot named after writer and aviator Antoine de Saint-Exupéry.",
+      "kk": "Фицрой тобындағы Сент-Экзюпери гранит шыңы (2 558 м)."
+    }
+  },
+  "osm:node/672567142": {
+    "title": "Агуха-Гийоме",
+    "title_en": "Aguja Guillaumet",
+    "title_kk": "Агуха-Гийоме",
+    "aliases": [
+      "Гийоме",
+      "Guillaumet"
+    ],
+    "eleM": 2579,
+    "eleSource": "OSM (2 579 м)",
+    "artist": "Martin St-Amant",
+    "alt": "Северная гранитная игла Агуха-Гийоме (2 579 м)",
+    "alt_en": "Aguja Guillaumet (2,579 m) at the northern end of the Fitz Roy chain",
+    "alt_kk": "Агуха-Гийоме шыңы (2 579 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguja%20Guillaumet.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aguja%20Guillaumet.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aguja_Guillaumet",
+    "summary": {
+      "ru": "Классическая альпинистская игла на севере цепи Фицрой (2 579 м), популярная для первых патагонских восхождений.",
+      "en": "Classic spire on the northern ridge of the Fitz Roy chain (2,579 m), prized for accessible alpine routes.",
+      "kk": "Фицрой жотасының солтүстігіндегі Гийоме шыңы (2 579 м)."
+    }
+  },
+  "osm:node/672562807": {
+    "title": "Торре-Эггер",
+    "title_en": "Torre Egger",
+    "title_kk": "Торре-Эггер",
+    "aliases": [
+      "Торре-Эггер",
+      "Torre Egger"
+    ],
+    "eleM": 2685,
+    "eleSource": "OSM (2 685 м)",
+    "artist": "Gagea",
+    "alt": "Группа башен Серро-Торре и Торре-Эггер (2 685 м)",
+    "alt_en": "Cerro Torre group showing Torre Egger (2,685 m)",
+    "alt_kk": "Серро-Торре тобындағы Торре-Эггер (2 685 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Torre%20group%20-%20summits%20names.png?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerro%20Torre%20group%20-%20summits%20names.png",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Torre_Egger",
+    "summary": {
+      "ru": "Центральная башня группы Серро-Торре (2 685 м), названная в память об австрийском альпинисте Тони Эггере.",
+      "en": "Middle tower of the Cerro Torre group (2,685 m), named after Austrian climber Toni Egger.",
+      "kk": "Серро-Торре тобындағы Торре-Эггер мұнарасы (2 685 м)."
+    }
+  },
+  "osm:node/3197341262": {
+    "title": "Серро-Горра-Бланка",
+    "title_en": "Cerro Gorra Blanca",
+    "title_kk": "Серро-Горра-Бланка",
+    "aliases": [
+      "Горра-Бланка",
+      "Gorra Blanca"
+    ],
+    "eleM": 2907,
+    "eleSource": "OSM (2 907 м)",
+    "artist": "Masa Sakano",
+    "alt": "Снежный купол Серро-Горра-Бланка (2 907 м) у перевала Маркони",
+    "alt_en": "Snow-clad Cerro Gorra Blanca (2,907 m) beside Paso Marconi",
+    "alt_kk": "Маркони асуы маңындағы Горра-Бланка (2 907 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Gorra%20Blanca.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerro%20Gorra%20Blanca.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Cerro_Gorra_Blanca",
+    "summary": {
+      "ru": "Массивный ледниковый купол (2 907 м) на краю Южного Патагонского ледникового плато над перевалом Пасо-Маркони.",
+      "en": "Glaciated dome (2,907 m) on the edge of the Southern Patagonian Ice Field above Paso Marconi.",
+      "kk": "Пасо-Маркони асуының үстіндегі Горра-Бланка шыңы (2 907 м)."
+    }
+  },
+  "osm:node/672562820": {
+    "title": "Серро-Соло",
+    "title_en": "Cerro Solo",
+    "title_kk": "Серро-Соло",
+    "aliases": [
+      "Серро-Соло",
+      "Cerro Solo"
+    ],
+    "eleM": 2121,
+    "eleSource": "OSM (2 121 м)",
+    "artist": "2005biggar",
+    "alt": "Изолированный пик Серро-Соло (2 121 м) с севера",
+    "alt_en": "Cerro Solo (2,121 m) viewed from the north",
+    "alt_kk": "Солтүстіктен көрінген Серро-Соло шыңы (2 121 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solo-from-north.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Solo-from-north.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Cerro_Solo",
+    "summary": {
+      "ru": "Выразительный пик (2 121 м) к югу от Лагуны Торре — популярная панорамная вершина над ледниками Гранде и Вьедма.",
+      "en": "Prominent glaciated peak (2,121 m) south of Laguna Torre with sweeping views of the Fitz Roy and Torre chains.",
+      "kk": "Лагуна Торре маңындағы Серро-Соло шыңы (2 121 м)."
+    }
+  },
+  "osm:way/44817668": {
+    "title": "Лаго-дель-Десьерто",
+    "title_en": "Lago del Desierto",
+    "title_kk": "Лаго-дель-Десьерто көлі",
+    "aliases": [
+      "Лаго-дель-Десьерто",
+      "Lago del Desierto"
+    ],
+    "eleM": 506,
+    "eleSource": "OSM (506 м)",
+    "artist": "Adroar",
+    "alt": "Ледниковое озеро Лаго-дель-Десьерто на фоне северного склона Фицроя",
+    "alt_en": "Glacial Lago del Desierto north of the Fitz Roy massif",
+    "alt_kk": "Фицройдың солтүстігіндегі Лаго-дель-Десьерто көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lago%20Desierto%20182.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lago%20Desierto%20182.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://es.wikipedia.org/wiki/Lago_del_Desierto",
+    "summary": {
+      "ru": "Узкое ледниковое озеро к северу от Эль-Чалтена у границы с Чили, популярное для треккинга и водных переправ.",
+      "en": "Long glacial lake north of El Chaltén near the Chilean border, famous for views of Fitz Roy's north face.",
+      "kk": "Эль-Чалтеннің солтүстігіндегі Лаго-дель-Десьерто көлі."
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "mount-rainier",
+  "build": "104",
+  "generated": "2026-12-31T14:01:02.974744Z",
+  "bounds": {
+    "west": -122.22,
+    "east": -121.3,
+    "south": 46.56,
+    "north": 47.14
+  },
+  "base": 39,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 3313,
+    "ny1s": 2089,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 30887577,
+  "files": [
+    {
+      "path": "regions/mount-rainier/data/cartographia/current.json",
+      "bytes": 261,
+      "sha256": "edc493a1b775b6f70e8bdc07f9a21d2e4a494761a8a2261c4086664fcfc55818",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/base.pmtiles",
+      "bytes": 6712447,
+      "sha256": "741cbf4813c515cea33f6d42e037b4d0548a1c3bd6461f3db18be820d5e8e26e",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/catalog.json",
+      "bytes": 333391,
+      "sha256": "40ffe0bfb7bba7cdb15f889f6b598a925c1145c43a5e1f211275e62c771b859a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/current.json",
+      "bytes": 261,
+      "sha256": "edc493a1b775b6f70e8bdc07f9a21d2e4a494761a8a2261c4086664fcfc55818",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/inventory.json",
+      "bytes": 5057,
+      "sha256": "fc03297d4785cd953681ec802453b7bc26aa3d049d2aacaf047afafab6358274",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/manifest.json",
+      "bytes": 2359,
+      "sha256": "5c2934f9412ea839952a3a0893dd258fc5e8e63f5469bbfb73d5ce4d925b18c0",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/provenance.json",
+      "bytes": 2095,
+      "sha256": "6ae3826176a26578f6a1f1b6d14d1c452ba053ac9e0f38d11b867071f256eb2e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/cartographia/packs/mf-56a29c017769/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/current.json",
+      "bytes": 270,
+      "sha256": "b8e0349b60bcbe7ccf15a7f12ee7b50996a275b35b4edd5e40a21905d3cac8ba",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/current.json",
+      "bytes": 270,
+      "sha256": "b8e0349b60bcbe7ccf15a7f12ee7b50996a275b35b4edd5e40a21905d3cac8ba",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/graph.pf1",
+      "bytes": 1366642,
+      "sha256": "1d3d62774ede2673218a5d420705eec474a46c780a93e9d3c9f4b6db610b11c7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/manifest.json",
+      "bytes": 1487,
+      "sha256": "cb15f820d2f45bdec73afcb33f37dafd80432a441635faaed4943481674d13c3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/provenance.json",
+      "bytes": 1455,
+      "sha256": "6a41c86476730a1ff860948c02298ed9500fb74d927b4046ac97cd3631db5797",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/routes-geom.pf1",
+      "bytes": 795364,
+      "sha256": "ff40eed13474d66f2e6a61dfa516abd64b38e060b69a34da8ee03543bdea7bab",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/routes-index.json",
+      "bytes": 167391,
+      "sha256": "16d119e170bc5c77c5b7d6b2fbd34cafc29b148d8f1fef3a59ca7d3543f7e12f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/routes-ways.json",
+      "bytes": 85766,
+      "sha256": "8f47d9755e2cf850225f7df931c1e4fd1bce7de87064ca08d7906273b5d5b643",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/pathfinder/packs/pf-a0b0fffef247/trailheads.json",
+      "bytes": 17945,
+      "sha256": "d88646f3e9a3787c3d25d1c681ea6d7312386cf9b09d242a10dcd061dd716f21",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 302,
+      "sha256": "96ef3d6f33e19abe76d1ae09f4a51cfe57b21488a9a58812b962251ea730dfaf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/data/summit-tracks.json",
+      "bytes": 108324,
+      "sha256": "41d464bfd145cf8ef50d0dac0b1b60b5656a146f2e82b92f77765a61101e8380",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/dem-source.json",
+      "bytes": 1673,
+      "sha256": "1ee00d42999e3bd334d750ca333d0457e7cbd559bd998345a8173cd2e88b1f95",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/heights.bin",
+      "bytes": 2626050,
+      "sha256": "4f0da02c1d6f2a90f55a04655cf760cbe63226127fedd0514af08ad8dfbe2df7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/mount-rainier/peaks/credits.json",
+      "bytes": 18011,
+      "sha256": "a0cc7276c21a78493dd2310e82dc4ef9345714eba0c2320ecbb94226c49547fc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/satellite-source.json",
+      "bytes": 1451,
+      "sha256": "cbdf9de3ab26418d4f2be35ac4085aec034fbbfa393dfc3ba2fda00b3f12e0f5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/ATTRIBUTION.txt",
+      "bytes": 930,
+      "sha256": "3a64b67ef506d9e73f5fbe043954e2dea97f54e62db4b39164c26ea63b8844c3",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/ao-shadow.png",
+      "bytes": 5486887,
+      "sha256": "bac9b3c26f06b4b5993bafb8f16636b99dc2ec65cf032064204d7a5791c8e75c",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/biome-atlas.webp",
+      "bytes": 706462,
+      "sha256": "89bd8d57ff7a81a10f9d243df5da8983b123f11db2b47283ff2878210be6d759",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/heights-1arcsec.bin.gz",
+      "bytes": 7495687,
+      "sha256": "9ae229d224fe5c4a6f1f3f0cac8a46d2aeca3bab29c7583608b89d1d0a8b8a28",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/horizon-east-15km.bin.gz",
+      "bytes": 104923,
+      "sha256": "f9cb6d87071a6b6e2cbc4d06ea953e2a8aa16f25a07785a0d0b56b34db56a14e",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/provenance.json",
+      "bytes": 4542,
+      "sha256": "f6ff7b4825fb628c05731a076c40d13f9f83ccebe5422fe1f65b13687891744a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/satellite-4k.webp",
+      "bytes": 4497572,
+      "sha256": "5fc54394250fad4f4e99d3fefb58b906d9318f38a721c26b82b67aded93d3e42",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/mount-rainier/terraform/surface-masks.png",
+      "bytes": 97695,
+      "sha256": "0affcd6cdb75d091ff6b93bab89bf437403796d9e3e922cc2b25b71a4bb5a17d",
+      "mime": "image/png"
+    }
+  ]
+}

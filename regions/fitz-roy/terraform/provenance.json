@@ -1,0 +1,138 @@
+{
+  "schema": "alatau.terraform.assets-provenance/1",
+  "regionId": "fitz-roy",
+  "generator": "scripts/terraform/build-assets.mjs",
+  "bounds": {
+    "west": -73.56,
+    "east": -72.64,
+    "south": -49.58,
+    "north": -48.96
+  },
+  "demGrid": {
+    "nx": 3313,
+    "ny": 2233,
+    "offsetM": 0,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "eastSkirtGrid": {
+    "nx": 217,
+    "ny": 397,
+    "offsetM": 0,
+    "scaleM": 0.1,
+    "encoding": "delta-row+byteplane+gzip9"
+  },
+  "sentinel2": {
+    "scene": "S2A_18FXL_20260322_1_L2A+S2A_18FWL_20260322_1_L2A",
+    "boaOffset": 0
+  },
+  "normalMapEncoding": {
+    "file": "ao-shadow.png",
+    "p50Deg": 0,
+    "p95Deg": 0,
+    "p99Deg": 0,
+    "maxDeg": 0,
+    "maxAoByteDiff": 0,
+    "format": "png-gray-alpha+dem-exact-normals"
+  },
+  "rawInputs": {
+    "copdem/S50_W074.tif": {
+      "bytes": 39945498,
+      "sha256": "aa8afaff8eec42b506319102b33c30bc27872c858645cb444c0a42a3132f8152"
+    },
+    "copdem/S50_W073.tif": {
+      "bytes": 34455361,
+      "sha256": "1a2fc644fdc9ac7fd4a4e4c4e3d7899680839eb05d4e2cae1cb621aa7f418933"
+    },
+    "copdem/S49_W074.tif": {
+      "bytes": 39923451,
+      "sha256": "21691b1a9b53f22de6131ade4705da6a2ec109a0549d76fa64b0c4da253214c4"
+    },
+    "copdem/S49_W073.tif": {
+      "bytes": 38636837,
+      "sha256": "ed0d5c86a2ab77dc3c452a885a83d3e7343a09045454a4f65bca86f7d75b459d"
+    },
+    "worldcover/ESA_WorldCover_10m_2021_v200_S51W075_Map.tif": {
+      "bytes": 78514805,
+      "sha256": "d6373715b26ee7dbd8ff659c962efc317e0637671401993716a6bee2260e5175"
+    },
+    "sentinel2/B02_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "464f14111e4d7fe0a3a59bac4bc89ac859a2966749c4d1e75bea75bce4914a35"
+    },
+    "sentinel2/B03_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "32834f1d6fae80c5c2af16217bab4868d44c294f36118ce7cf562be2472f8ee9"
+    },
+    "sentinel2/B04_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "e4ddff024aaf2d3f678f5d3ed64c47c9bc27170f9aa1ff3204b634ddb74509b3"
+    },
+    "sentinel2/B08_4096x3272.u16": {
+      "bytes": 26804224,
+      "sha256": "2f0528fc4efe54b61ee76c54bfb6a8de98cf2ae6745042e05e9817186e5f55ce"
+    },
+    "sentinel2/B11_2048x1636.u16": {
+      "bytes": 6701056,
+      "sha256": "a979aa899aeb9299aa306b5d572857e9cfdcd5825f1a10b806cf4f9fe662be7a"
+    }
+  },
+  "outputs": {
+    "ATTRIBUTION.txt": {
+      "bytes": 925,
+      "sha256": "ac5e47afe8e77456ef288717c272f31a44dd4a946fdd90ba3c86d8c0fdfcc7e1"
+    },
+    "ao-shadow.png": {
+      "bytes": 4364270,
+      "sha256": "ed19a3aa9df0efb03d956215b4e5f882e802d1bec924208a9013e9eb0b209013"
+    },
+    "biome-atlas.webp": {
+      "bytes": 666780,
+      "sha256": "4eef4b5a80c8016d21d0aabe82fe616b518e734ee01ed568ba0b28613c985069"
+    },
+    "detail-forest.webp": {
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846"
+    },
+    "detail-rock.webp": {
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288"
+    },
+    "detail-scree.webp": {
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe"
+    },
+    "detail-snow.webp": {
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2"
+    },
+    "heights-1arcsec.bin.gz": {
+      "bytes": 7099494,
+      "sha256": "6458f5bc8bab5ce1eccdfc1ea35fdf0b0e36aeb04dcdb92a7c1c7187fc96f0da"
+    },
+    "horizon-east-15km.bin.gz": {
+      "bytes": 89356,
+      "sha256": "36269c70d4b1c19d1bbc75db9c94b8ceb1db90bf8f7e65441448fd7638c8723d"
+    },
+    "satellite-4k.webp": {
+      "bytes": 2241410,
+      "sha256": "1bcaba00605bdbffc7e57293bfee10b50daf3d54ca42c45a9b8f2724954dc3dd"
+    },
+    "surface-masks.png": {
+      "bytes": 239026,
+      "sha256": "b08ceeb9014d6546ecf9c266bed5116105e239d2f55fdd7da1a0fb2af01acd63"
+    }
+  },
+  "satelliteBase": {
+    "file": "satellite-4k.webp",
+    "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+    "item_id": "S2A_18FXL_20260322_1_L2A",
+    "time_utc": "2026-03-22T14:46:57.257000Z",
+    "attribution": "Contains modified Copernicus Sentinel data",
+    "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+    "width": 4096,
+    "height": 3272,
+    "bytes": 2241410,
+    "sha256": "1bcaba00605bdbffc7e57293bfee10b50daf3d54ca42c45a9b8f2724954dc3dd"
+  }
+}

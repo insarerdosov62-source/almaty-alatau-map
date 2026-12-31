@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "dolomites",
+  "build": "104",
+  "generated": "2026-12-31T11:46:55.898654Z",
+  "bounds": {
+    "west": 11.52,
+    "east": 12.42,
+    "south": 46.24,
+    "north": 46.8
+  },
+  "base": 411,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 3241,
+    "ny1s": 2017,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 65713060,
+  "files": [
+    {
+      "path": "regions/dolomites/data/cartographia/current.json",
+      "bytes": 257,
+      "sha256": "f79bd1ffaa730932eaf34258080dcc2601fded2141cd8864a5a1a22335da4d2f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/base.pmtiles",
+      "bytes": 16579209,
+      "sha256": "d2ca387b52ae0a85f0d2cdbb031f32aec1018cd16edb33ac59ccbe128584d589",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/catalog.json",
+      "bytes": 1682721,
+      "sha256": "35901fc650512069bb9d3828332e1f8b343033d71f6b960526692e0f3f55c1db",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/current.json",
+      "bytes": 257,
+      "sha256": "f79bd1ffaa730932eaf34258080dcc2601fded2141cd8864a5a1a22335da4d2f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/inventory.json",
+      "bytes": 5767,
+      "sha256": "c5b0a667dd8e7b2c4591c86853111b8ac96b8d1cec01005c5f9f190b4c67fc16",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/manifest.json",
+      "bytes": 2353,
+      "sha256": "087d0d5242f63ae382b1ef0abaf07e67187d43f8f608ee82e8528c2f8512c343",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/provenance.json",
+      "bytes": 2088,
+      "sha256": "72821202c4ce9edeb9aaf23bf6c584020e721489b51b269ed11c13c9f2c657d5",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/cartographia/packs/mf-1099736302fb/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/current.json",
+      "bytes": 268,
+      "sha256": "2d59f79e9e34b75ef8c3886fe1d6b33809fc557337658c8ed0e23fdfdd7474a9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/current.json",
+      "bytes": 268,
+      "sha256": "2d59f79e9e34b75ef8c3886fe1d6b33809fc557337658c8ed0e23fdfdd7474a9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/graph.pf1",
+      "bytes": 8927133,
+      "sha256": "50cac9e73a889319b4738191412d2ffe6e75c0b2a787a0b796ca8bbff844d960",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/manifest.json",
+      "bytes": 1494,
+      "sha256": "0077d4f001511a7dcf77c0cd10d0a90c4d52d70262db018f1db379a11c1aee16",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/provenance.json",
+      "bytes": 1466,
+      "sha256": "344b001e6146b5a772de120fd700569bb1d67752a7cd965f178c3859052f9539",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/routes-geom.pf1",
+      "bytes": 10948381,
+      "sha256": "3d6223ad8747f669b461dd9239d6e25f8731aa44a4e71e17267955ea14f1df1a",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/routes-index.json",
+      "bytes": 1721424,
+      "sha256": "d625ba74c14e87e54b9c1c7e604ba0585379011a3f9f31a5daab907aa7fcdd9a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/routes-ways.json",
+      "bytes": 3075304,
+      "sha256": "243e3a6c539aa992868d67d5d69bf4f7d120029a90eda4ce2bfc60b013554ae8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/pathfinder/packs/pf-67166b97e2d5/trailheads.json",
+      "bytes": 23229,
+      "sha256": "3ccaa63351cf9ebcf8c7fd7abdbfd3c960ad95a791854b6a6b2aaf5668dd8742",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 298,
+      "sha256": "e602b765bf29e6f18877661493ab956c8bf77540fc660e494bd9a14260f381a2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/data/summit-tracks.json",
+      "bytes": 93360,
+      "sha256": "c59b56845257a6a046e3f58aa2a6ccd330e6b525242d57c9021ec539cb47ffdb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/dem-source.json",
+      "bytes": 1382,
+      "sha256": "1ed64413956f2881cf69929495d160437f7c688379d3426339c7717d15d1eeda",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/heights.bin",
+      "bytes": 2626050,
+      "sha256": "5c245b0c9c7d26d62e9bc5f0bce205bbf3174b210141d6bf8c809a81b0004490",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/dolomites/peaks/credits.json",
+      "bytes": 19801,
+      "sha256": "29c995ef6fd6ce319096e5fbefe20e066fb39953e0f17a15b9a39bbbb3df6dc4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/satellite-source.json",
+      "bytes": 1365,
+      "sha256": "9186efcff3ccbc44d59185a5a4a5a09e5c547614a52220425f5062ed9d181648",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/terraform/ATTRIBUTION.txt",
+      "bytes": 926,
+      "sha256": "9ed0a82ae69853ebc1f170c8910b1f4092ddeef9d8745976ae9a53d11405bbea",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/dolomites/terraform/ao-shadow.png",
+      "bytes": 5352366,
+      "sha256": "12886903c15471ccc53555d30a493397185e4dfd02d9805d1d9c82487b3dd3ff",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/dolomites/terraform/biome-atlas.webp",
+      "bytes": 1595408,
+      "sha256": "327843b9a443ec3729f4ba7ae6461ca41723e1d6374250185b3dfc4449336fb8",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/heights-1arcsec.bin.gz",
+      "bytes": 7162768,
+      "sha256": "4ad17005e9a0a7936cf36ce0c50b925ed2dbd5eec38c56f13a14fff518475e8f",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/dolomites/terraform/horizon-east-15km.bin.gz",
+      "bytes": 111329,
+      "sha256": "5332d9885995a8a20ea30accd185e9ea64d86e11a280e66d350f7637b2c323c4",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/dolomites/terraform/provenance.json",
+      "bytes": 4354,
+      "sha256": "a90dd063b4aa4601276187a65d01c4421e354efd874832739e066650b40fa0bc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/dolomites/terraform/satellite-4k.webp",
+      "bytes": 5302614,
+      "sha256": "ae3c29524957bc7efe8bbfc26e7ee37b7d884fa125e939a0cb140c3c1d54e8d8",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/dolomites/terraform/surface-masks.png",
+      "bytes": 224813,
+      "sha256": "97d1a92d04770aa45bbb737fbf11fca3878d4b5f324f6e9ae88400fffa064273",
+      "mime": "image/png"
+    }
+  ]
+}

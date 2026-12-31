@@ -1,8 +1,12 @@
-import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=90";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=90";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=90";const TERRAIN_PBR_FS=`#version 300 es
+import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=104";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=104";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=104";const TERRAIN_PBR_FS=`#version 300 es
 precision highp float;
 precision highp int;
 precision highp sampler2DArray;
 uniform highp sampler2D uHeightMap;
+uniform highp sampler2D uPatchHeightMap;
+uniform vec2 uPatchTexSize;
+uniform vec4 uPatchUV;
+uniform int uPatchEnabled;
 uniform vec2 uWorldSize;
 uniform vec2 uHeightTexSize;
 uniform float uBaseM;
@@ -77,6 +81,19 @@ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0)
 }
 float sampleHeightKmFS(vec2 uv) {
 vec2 cuv = clamp(uv, 0.0, 1.0);
+if (uPatchEnabled == 1 &&
+    cuv.x >= uPatchUV.x && cuv.x <= uPatchUV.z &&
+    cuv.y >= uPatchUV.y && cuv.y <= uPatchUV.w) {
+  vec2 puv = clamp((cuv - uPatchUV.xy) / max(vec2(1e-6), uPatchUV.zw - uPatchUV.xy), 0.0, 1.0);
+  vec2 ppx = puv * (uPatchTexSize - 1.0);
+  ivec2 pi0 = ivec2(clamp(floor(ppx), vec2(0.0), uPatchTexSize - 2.0));
+  vec2 pf = ppx - vec2(pi0);
+  float p00 = texelFetch(uPatchHeightMap, pi0, 0).r;
+  float p10 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 0), 0).r;
+  float p01 = texelFetch(uPatchHeightMap, pi0 + ivec2(0, 1), 0).r;
+  float p11 = texelFetch(uPatchHeightMap, pi0 + ivec2(1, 1), 0).r;
+  return mix(mix(p00, p10, pf.x), mix(p01, p11, pf.x), pf.y);
+}
 vec2 px = cuv * (uHeightTexSize - 1.0);
 ivec2 i0 = ivec2(clamp(floor(px), vec2(0.0), uHeightTexSize - 2.0));
 vec2 f = px - vec2(i0);
@@ -110,10 +127,13 @@ float hPixM = vElevM;
 bool hasHPix = false;
 float ridgeCurv = 0.0;
 if (sharpFade > 0.01) {
-vec2 duv = 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
+bool inPatch = (uPatchEnabled == 1 && vUV.x >= uPatchUV.x && vUV.x <= uPatchUV.z && vUV.y >= uPatchUV.y && vUV.y <= uPatchUV.w);
+vec2 duv = inPatch
+  ? (uPatchUV.zw - uPatchUV.xy) / max(vec2(1.0), uPatchTexSize - 1.0)
+  : 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
 float hC = sampleHeightKmFS(vUV);
 hasHPix = true;
-vec2 dNorm = duv * 1.15;
+vec2 dNorm = inPatch ? duv * 1.0 : duv * 1.15;
 float xL = max(0.0, vUV.x - dNorm.x);
 float xR = min(1.0, vUV.x + dNorm.x);
 float yU = max(0.0, vUV.y - dNorm.y);
@@ -127,12 +147,12 @@ float spanZ = max(1e-5, (yD - yU) * uWorldSize.y);
 float dHdX = 0.5 * ((hTR + hBR) - (hTL + hBL)) / spanX;
 float dHdZ = 0.5 * ((hBL + hBR) - (hTL + hTR)) / spanZ;
 vec3 nSharp = normalize(vec3(-dHdX, 1.0, -dHdZ));
-nPhys = normalize(mix(nPhys, nSharp, sharpFade * 0.42));
+nPhys = normalize(mix(nPhys, nSharp, sharpFade * (inPatch ? 0.94 : 0.62)));
 float avgDiag = 0.25 * (hTL + hTR + hBL + hBR);
 float lapM = (hC - avgDiag) * 1000.0;
-ridgeCurv = clamp(lapM / 18.0, -1.0, 1.0) * sharpFade;
-hPixM = mix(hC, avgDiag, 0.48) * 1000.0 + uBaseM;
-vec2 sOff = duv * 0.90;
+ridgeCurv = clamp(lapM / (inPatch ? 5.5 : 14.0), -1.0, 1.0) * sharpFade;
+hPixM = mix(hC, avgDiag, inPatch ? 0.20 : 0.42) * 1000.0 + uBaseM;
+vec2 sOff = (1.0 / max(vec2(1.0), uHeightTexSize - 1.0)) * 0.90;
 vec2 s0 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x, -sOff.y), 0.0, 1.0)).ba;
 vec2 s1 = texture(uNormalAOShadow, clamp(vUV + vec2( sOff.x, -sOff.y), 0.0, 1.0)).ba;
 vec2 s2 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x,  sOff.y), 0.0, 1.0)).ba;
@@ -140,9 +160,29 @@ vec2 s3 = texture(uNormalAOShadow, clamp(vUV + vec2( sOff.x,  sOff.y), 0.0, 1.0)
 vec2 sAvg = vec2(ao, shd) * 0.36 + (s0 + s1 + s2 + s3) * 0.16;
 ao = mix(ao, sAvg.x, sharpFade * 0.65);
 shd = mix(shd, sAvg.y, sharpFade * 0.85);
+if (uDetailTier >= 2 && uLightingEnhanced == 1 && uSurfaceMode != 1) {
+  vec2 sunHoriz = uSunDir.xz;
+  float shLen = length(sunHoriz);
+  if (shLen > 0.05) {
+    vec2 sunStepUV = (sunHoriz / shLen) * vec2(1.0 / max(1e-4, uWorldSize.x), 1.0 / max(1e-4, uWorldSize.y));
+    float sunSlope = max(0.05, uSunDir.y) / max(0.05, uExag);
+    float baseStepKm = inPatch ? 0.008 : 0.035;
+    float occ = 0.0;
+    float m1 = baseStepKm * 1.4;
+    float m2 = baseStepKm * 3.4;
+    float m3 = baseStepKm * 6.8;
+    float m4 = baseStepKm * 12.5;
+    occ = max(occ, (sampleHeightKmFS(vUV + sunStepUV * m1) - (hC + sunSlope * m1)) / (m1 * 0.32));
+    occ = max(occ, (sampleHeightKmFS(vUV + sunStepUV * m2) - (hC + sunSlope * m2)) / (m2 * 0.32));
+    occ = max(occ, (sampleHeightKmFS(vUV + sunStepUV * m3) - (hC + sunSlope * m3)) / (m3 * 0.32));
+    occ = max(occ, (sampleHeightKmFS(vUV + sunStepUV * m4) - (hC + sunSlope * m4)) / (m4 * 0.32));
+    float dynShd = 1.0 - clamp(occ, 0.0, 1.0);
+    shd = mix(shd, min(shd, dynShd), sharpFade * (inPatch ? 0.85 : 0.65));
+  }
+}
 }
 mediump vec3 nShade = uExag > 1.01 ? normalize(vec3(nPhys.x * uExag, nPhys.y, nPhys.z * uExag)) : nPhys;
-mediump float castShadow = mix(1.0, 0.50 + 0.50 * shd, uShadowWeight);
+mediump float castShadow = mix(1.0, 0.44 + 0.56 * shd, uShadowWeight);
 mediump float closeFade = uDetailTier >= 1 ? (1.0 - smoothstep(3.5, 16.0, vOptDistKm)) : 0.0;
 mediump float mesoFade = uDetailTier >= 1 ? (1.0 - smoothstep(12.0, 46.0, vOptDistKm)) : 0.0;
 mediump vec3 albedoLin = vec3(0.20);
@@ -155,96 +195,113 @@ if (uSurfaceMode == 0 || (uSurfaceMode == 1 && uHasSat == 0)) {
 mediump vec3 bio = texture(uBiomeAtlas, vUV).rgb;
 mediump vec3 msk = texture(uMasks, vUV).rgb;
 waterMask = msk.r * smoothstep(0.88, 0.96, nPhys.y);
-mediump float cliffRockMask = 1.0 - smoothstep(0.50, 0.76, nPhys.y);
-mediump float snowRaw = bio.b * (1.0 - cliffRockMask * 0.88);
+// Steep cliffs & convex wind-scoured ridges shed snow into exposed rock; concave couloirs trap snow
+mediump float wallW = 1.0 - smoothstep(0.44, 0.82, nPhys.y);
+mediump float cliffRockMask = clamp(wallW + max(0.0, ridgeCurv) * 0.42 - max(0.0, -ridgeCurv) * 0.35, 0.0, 1.0);
+mediump float snowCouloir = clamp(-ridgeCurv * 0.45, 0.0, 0.35) * smoothstep(2600.0, 3800.0, vElevM) * (1.0 - wallW * 0.65);
+mediump float snowRaw = clamp(bio.b * (1.0 - cliffRockMask * 0.82) + snowCouloir * (bio.b + msk.b * 0.55), 0.0, 1.0);
 mediump float screeW = msk.b * smoothstep(0.55, 0.88, nPhys.y) * (1.0 - snowRaw);
-mediump float rockW = msk.b * (1.0 - smoothstep(0.55, 0.88, nPhys.y)) + bio.b * cliffRockMask * 0.88;
-mediump float treeW = bio.r;
-mediump float grassW = bio.g;
+mediump float rockW = clamp(msk.b * (1.0 - smoothstep(0.55, 0.88, nPhys.y)) + bio.b * cliffRockMask * 0.84 + wallW * 0.35 * (1.0 - waterMask), 0.0, 1.0);
+mediump float treeW = bio.r * (1.0 - wallW * 0.80);
+mediump float grassW = bio.g * (1.0 - wallW * 0.65);
 mediump float urbanW = msk.g * (1.0 - treeW * 0.5);
 mediump float wSum = max(treeW + grassW + screeW + rockW + snowRaw + urbanW + waterMask, 1e-4);
 treeW /= wSum; grassW /= wSum; screeW /= wSum; rockW /= wSum; snowRaw /= wSum; urbanW /= wSum; waterMask /= wSum;
 snowMask = snowRaw;
+// Modernized SwissTopo / alpine cartographic palette
 mediump vec3 cForest = vec3(0.0);
-if (treeW > 0.001) cForest = mix(vec3(0.16, 0.26, 0.17), vec3(0.22, 0.31, 0.20), smoothstep(1400.0, 2600.0, vElevM));
+if (treeW > 0.001) cForest = mix(vec3(0.14, 0.25, 0.17), vec3(0.21, 0.31, 0.20), smoothstep(1300.0, 2550.0, vElevM));
 mediump vec3 cGrass = vec3(0.0);
 if (grassW > 0.001) {
-  cGrass = mix(vec3(0.41, 0.43, 0.29), vec3(0.31, 0.40, 0.25), smoothstep(1100.0, 2400.0, vElevM));
-  cGrass = mix(cGrass, vec3(0.40, 0.39, 0.31), smoothstep(2750.0, 3550.0, vElevM));
+  cGrass = mix(vec3(0.39, 0.44, 0.28), vec3(0.30, 0.40, 0.24), smoothstep(1100.0, 2350.0, vElevM));
+  cGrass = mix(cGrass, vec3(0.42, 0.41, 0.32), smoothstep(2650.0, 3500.0, vElevM));
 }
 mediump vec3 cScree = vec3(0.0);
-if (screeW > 0.001) cScree = mix(vec3(0.42, 0.39, 0.35), vec3(0.50, 0.47, 0.43), smoothstep(2800.0, 4000.0, vElevM));
+if (screeW > 0.001) cScree = mix(vec3(0.44, 0.42, 0.39), vec3(0.53, 0.51, 0.48), smoothstep(2700.0, 4100.0, vElevM));
 mediump vec3 cRock = vec3(0.0);
-if (rockW > 0.001) cRock = mix(vec3(0.35, 0.34, 0.32), vec3(0.45, 0.43, 0.41), smoothstep(2500.0, 4500.0, vElevM));
-mediump vec3 cSnow = vec3(0.84, 0.87, 0.90);
-mediump vec3 cUrban = vec3(0.36, 0.35, 0.33);
-mediump vec3 cWater = vec3(0.09, 0.31, 0.42);
-mediump vec2 dN = vec2(0.0);
+if (rockW > 0.001) {
+  mediump vec3 granite = mix(vec3(0.33, 0.34, 0.36), vec3(0.46, 0.47, 0.49), smoothstep(2400.0, 4500.0, vElevM));
+  // Subtle tilted geological rock strata along elevation + world position
+  float strataPhase = hPixM * 0.055 + vWorldPos.x * 2.4 - vWorldPos.z * 1.9;
+  float strataBand = sin(strataPhase) * 0.5 + sin(strataPhase * 2.7 + 1.3) * 0.3 + sin(strataPhase * 6.1) * 0.2;
+  mediump vec3 warmTint = mix(vec3(0.92, 0.94, 0.98), vec3(1.09, 1.04, 0.97), strataBand * 0.5 + 0.5);
+  cRock = granite * mix(vec3(1.0), warmTint, (0.35 + 0.55 * wallW) * mesoFade);
+}
+// Glacial ice-blue undertone on steep/shadowed ice walls vs bright alpine snow
+mediump float iceTintW = clamp(wallW * 0.65 + (1.0 - shd) * 0.35, 0.0, 1.0);
+mediump vec3 cSnow = mix(vec3(0.88, 0.91, 0.95), vec3(0.70, 0.82, 0.93), iceTintW * 0.42);
+mediump vec3 cUrban = vec3(0.38, 0.37, 0.35);
+mediump vec3 cWater = vec3(0.07, 0.32, 0.45);
+mediump vec3 nPerturb = vec3(0.0);
 if (uDetailTier >= 1 && mesoFade > 0.01) {
 const float DOM_FREQ = 12.0;
-const float HI_FREQ = 52.0;
-mediump float hiW = (uDetailTier >= 2) ? closeFade * 0.55 : 0.0;
+const float HI_FREQ = 48.0;
+mediump float hiW = (uDetailTier >= 2) ? closeFade * 0.62 : 0.0;
 int detKind = 0;
 float detLayer = 0.0;
 float detFreq = 10.0;
 mediump float wScreeUrb = screeW + urbanW;
 mediump float wVeg = treeW + grassW;
-mediump float bestW = rockW;
+mediump float bestW = rockW * (1.0 + wallW * 0.65);
 if (snowRaw > bestW) { bestW = snowRaw; detKind = 1; detLayer = 2.0; detFreq = DOM_FREQ; }
 if (wScreeUrb > bestW) { bestW = wScreeUrb; detKind = 2; detLayer = 1.0; detFreq = DOM_FREQ; }
 if (wVeg > bestW) { bestW = wVeg; detKind = 3; detLayer = 3.0; detFreq = DOM_FREQ; }
 if (waterMask > 0.55) { detKind = -1; }
 if (detKind >= 0) {
-mediump vec3 det = texture(uDetailArr, vec3(vWorldPos.xz * detFreq, detLayer)).rgb;
-if (detKind == 0) {
-if (uDetailTier >= 2 && closeFade > 0.05 && nPhys.y < 0.60) {
 float invExag = 1.0 / max(uExag, 1.0);
 vec2 wallUV = abs(nPhys.x) > abs(nPhys.z) ? vec2(vWorldPos.z, vWorldPos.y * invExag) : vec2(vWorldPos.x, vWorldPos.y * invExag);
-mediump vec3 dWall = texture(uDetailArr, vec3(wallUV * 10.0, 0.0)).rgb;
-det = mix(det, dWall, smoothstep(0.60, 0.36, nPhys.y));
+mediump vec3 det = texture(uDetailArr, vec3(vWorldPos.xz * detFreq, detLayer)).rgb;
+if (wallW > 0.04 && (detKind == 0 || detKind == 1 || detKind == 2)) {
+  mediump vec3 dWall = texture(uDetailArr, vec3(wallUV * detFreq, detLayer)).rgb;
+  det = mix(det, dWall, wallW);
 }
-cRock *= mix(1.0, 0.58 + 0.84 * det.r, mesoFade);
-dN = (det.gb * 2.0 - 1.0) * 1.05 * mesoFade;
+mediump vec2 dN = vec2(0.0);
+if (detKind == 0) {
+cRock *= mix(1.0, 0.52 + 0.96 * det.r, mesoFade);
+dN = (det.gb * 2.0 - 1.0) * (1.15 + 0.35 * wallW) * mesoFade;
 } else if (detKind == 1) {
-cSnow *= mix(1.0, 0.86 + 0.24 * det.r, mesoFade);
-dN = (det.gb * 2.0 - 1.0) * 0.32 * mesoFade;
+cSnow *= mix(1.0, 0.88 + 0.24 * det.r, mesoFade);
+dN = (det.gb * 2.0 - 1.0) * 0.38 * mesoFade;
 } else if (detKind == 2) {
-cScree *= mix(1.0, 0.66 + 0.68 * det.r, mesoFade);
+cScree *= mix(1.0, 0.62 + 0.76 * det.r, mesoFade);
 cUrban *= mix(1.0, 0.76 + 0.48 * det.r, mesoFade);
-dN = (det.gb * 2.0 - 1.0) * 0.62 * mesoFade;
+dN = (det.gb * 2.0 - 1.0) * 0.72 * mesoFade;
 } else {
-cForest *= mix(1.0, 0.64 + 0.72 * det.r, mesoFade);
-cGrass *= mix(1.0, 0.78 + 0.44 * det.r, mesoFade);
-dN = (det.gb * 2.0 - 1.0) * (treeW * 0.64 + grassW * 0.26) * mesoFade;
+cForest *= mix(1.0, 0.62 + 0.76 * det.r, mesoFade);
+cGrass *= mix(1.0, 0.76 + 0.48 * det.r, mesoFade);
+dN = (det.gb * 2.0 - 1.0) * (treeW * 0.68 + grassW * 0.28) * mesoFade;
 }
 if (hiW > 0.01) {
-mediump vec3 hdet = texture(uDetailArr, vec3(vWorldPos.xz * HI_FREQ, detLayer)).rgb;
+vec2 hiUV = mix(vWorldPos.xz, wallUV, wallW);
+mediump vec3 hdet = texture(uDetailArr, vec3(hiUV * HI_FREQ, detLayer)).rgb;
 if (detKind == 0) {
-cRock *= mix(1.0, 0.74 + 0.52 * hdet.r, hiW);
-dN += (hdet.gb * 2.0 - 1.0) * 0.50 * hiW;
+cRock *= mix(1.0, 0.68 + 0.64 * hdet.r, hiW);
+dN += (hdet.gb * 2.0 - 1.0) * 0.58 * hiW;
 } else if (detKind == 1) {
-cSnow *= mix(1.0, 0.94 + 0.12 * hdet.r, hiW);
-dN += (hdet.gb * 2.0 - 1.0) * 0.18 * hiW;
+cSnow *= mix(1.0, 0.92 + 0.16 * hdet.r, hiW);
+dN += (hdet.gb * 2.0 - 1.0) * 0.22 * hiW;
 } else if (detKind == 2) {
-cScree *= mix(1.0, 0.76 + 0.48 * hdet.r, hiW);
+cScree *= mix(1.0, 0.72 + 0.56 * hdet.r, hiW);
 cUrban *= mix(1.0, 0.84 + 0.32 * hdet.r, hiW);
-dN += (hdet.gb * 2.0 - 1.0) * 0.36 * hiW;
+dN += (hdet.gb * 2.0 - 1.0) * 0.42 * hiW;
 } else {
-cForest *= mix(1.0, 0.76 + 0.48 * hdet.r, hiW);
-cGrass *= mix(1.0, 0.84 + 0.32 * hdet.r, hiW);
-dN += (hdet.gb * 2.0 - 1.0) * (treeW * 0.28 + grassW * 0.16) * hiW;
+cForest *= mix(1.0, 0.74 + 0.52 * hdet.r, hiW);
+cGrass *= mix(1.0, 0.82 + 0.36 * hdet.r, hiW);
+dN += (hdet.gb * 2.0 - 1.0) * (treeW * 0.30 + grassW * 0.18) * hiW;
 }
 }
+mediump vec3 nWallPerturb = abs(nPhys.x) > abs(nPhys.z) ? vec3(0.0, dN.y, dN.x) : vec3(dN.x, dN.y, 0.0);
+nPerturb = mix(vec3(dN.x, 0.0, dN.y), nWallPerturb, wallW);
 }
 }
 mediump vec3 albedoSrgb = cForest * treeW + cGrass * grassW + cScree * screeW + cRock * rockW + cSnow * snowRaw + cUrban * urbanW + cWater * waterMask;
-float curvGain = (ridgeCurv >= 0.0 ? ridgeCurv * 0.22 : ridgeCurv * 0.26) * (1.0 - waterMask);
+float curvGain = (ridgeCurv >= 0.0 ? ridgeCurv * 0.26 : ridgeCurv * 0.30) * (1.0 - waterMask);
 albedoSrgb = clamp(albedoSrgb * (1.0 + curvGain), 0.0, 1.0);
-ao = clamp(ao * (1.0 + min(0.0, ridgeCurv) * 0.26 * (1.0 - waterMask)), 0.24, 1.0);
+ao = clamp(ao * (1.0 + min(0.0, ridgeCurv) * 0.32 * (1.0 - waterMask)), 0.20, 1.0);
 albedoLin = albedoSrgb * albedoSrgb;
-nShade = normalize(nShade + vec3(dN.x, 0.0, dN.y));
-baseShadeStrength = 0.92;
-baseAoStrength = 0.52;
+nShade = normalize(nShade + nPerturb);
+baseShadeStrength = 0.94;
+baseAoStrength = 0.56;
 } else if (uSurfaceMode == 1) {
 mediump vec3 satLin = texture(uSatelliteTex, vUV).rgb;
 mediump vec3 msk = texture(uMasks, vUV).rgb;
@@ -305,19 +362,19 @@ mediump float ndl = max(0.0, dot(nShade, sunDir));
 mediump float wrapNdl = max(0.0, (dot(nShade, sunDir) + 0.16) / 1.16);
 mediump float direct = mix(ndl, wrapNdl, 0.18) * castShadow;
 mediump float crossNdl = max(0.0, dot(nShade, crossDir));
-mediump vec3 sunCol = mix(vec3(1.16, 1.08, 0.94), vec3(1.26, 0.96, 0.64), uWarmth);
-mediump vec3 skyCol = vec3(0.28, 0.35, 0.46);
-mediump vec3 bounceCol = vec3(0.10, 0.10, 0.09);
+mediump vec3 sunCol = mix(vec3(1.22, 1.12, 0.95), vec3(1.30, 0.98, 0.64), uWarmth);
+mediump vec3 skyCol = vec3(0.24, 0.34, 0.50);
+mediump vec3 bounceCol = vec3(0.11, 0.10, 0.09);
 mediump float skyHemi = 0.5 + 0.5 * nShade.y;
-mediump float aoSoft = 0.42 + 0.58 * ao;
+mediump float aoSoft = 0.36 + 0.64 * ao;
 mediump float shadowFill = (1.0 - clamp(direct * 1.5, 0.0, 1.0)) * aoSoft;
-mediump vec3 enhIrradiance = sunCol * direct * 0.98
-+ vec3(0.32, 0.38, 0.48) * crossNdl * 0.56 * aoSoft
-+ skyCol * aoSoft * skyHemi * 0.48
-+ bounceCol * (1.0 - skyHemi) * aoSoft * 0.28
-+ vec3(0.10, 0.11, 0.13) * shadowFill;
+mediump vec3 enhIrradiance = sunCol * direct * 1.04
++ vec3(0.28, 0.37, 0.52) * crossNdl * 0.54 * aoSoft
++ skyCol * aoSoft * skyHemi * 0.50
++ bounceCol * (1.0 - skyHemi) * aoSoft * 0.26
++ vec3(0.08, 0.11, 0.16) * shadowFill;
 mediump vec3 enhLitLin = albedoLin * enhIrradiance;
-bool needView = (waterMask > 0.2 || snowMask > 0.3);
+bool needView = (waterMask > 0.2 || snowMask > 0.25);
 mediump vec3 viewDir = needView ? normalize(uEyePos - vWorldPos) : vec3(0.0);
 if (needView) {
 mediump vec3 halfVec = normalize(sunDir + viewDir);
@@ -327,12 +384,12 @@ mediump float h4 = hv * hv; h4 *= h4;
 mediump float h16 = h4 * h4; h16 *= h16;
 mediump float h32 = h16 * h16;
 mediump float spec = h32 * h32 * h32 * castShadow;
-enhLitLin += sunCol * spec * waterMask * 0.55;
+enhLitLin += sunCol * spec * waterMask * 0.62;
 } else {
 mediump float hv = max(0.0, dot(nShade, halfVec));
 mediump float h2 = hv * hv; mediump float h4 = h2 * h2; mediump float h8 = h4 * h4;
 mediump float spec = h8 * h8 * h8 * h4 * castShadow;
-enhLitLin += sunCol * spec * snowMask * 0.04;
+enhLitLin += sunCol * spec * snowMask * 0.11;
 }
 }
 litLin = mix(enhLitLin, mix(litLin, enhLitLin, 0.30), satModeWeight);
@@ -372,8 +429,10 @@ mediump float minorLine = (1.0 - smoothstep(fwM * 0.18, fwM * 0.62, minorDist)) 
 float fineDist = abs(fract(cElevM / 10.0 + 0.5) - 0.5) * 10.0;
 float fineFade = 1.0 - smoothstep(1.4, 3.4, fwM);
 mediump float fineLine = (1.0 - smoothstep(fwM * 0.14, fwM * 0.50, fineDist)) * fineFade;
-mediump float contourAlpha = clamp(max(majorLine * 0.44, max(minorLine * 0.22, fineLine * 0.10)), 0.0, 0.48) * uContours;
-srgbOut = mix(srgbOut, vec3(0.30, 0.25, 0.21), contourAlpha);
+mediump float contourAlpha = clamp(max(majorLine * 0.46, max(minorLine * 0.23, fineLine * 0.10)), 0.0, 0.50) * uContours;
+// SwissTopo-style adaptive contour ink: warm sepia on rock/grass, crisp glacier-blue on snow/ice
+mediump vec3 contourInk = mix(vec3(0.30, 0.24, 0.19), vec3(0.18, 0.42, 0.66), smoothstep(0.35, 0.72, snowMask));
+srgbOut = mix(srgbOut, contourInk, contourAlpha);
 }
 if (uLodDebug == 1) {
 srgbOut = mix(srgbOut, lodColor(vDepth), 0.45);
@@ -570,7 +629,7 @@ vec3 srgbOut = sq * 0.92 + sqrt(sq) * 0.08;
 outColor = vec4(srgbOut * alpha, alpha);
 }
 `;function getAltitudeRangeM(){const reg=(typeof window!=="undefined"?window.__alatauRegionRegistry?.getActiveRegion?.():null)||REGION;const altMinM=Number.isFinite(reg?.base)?Math.round(reg.base/100)*100:700;const altMaxM=Number.isFinite(reg?.maxElevation)?Math.round(reg.maxElevation/100)*100:5000;return{altMinM,altMaxM:Math.max(altMinM+100,altMaxM)};}
-export class TerrainMaterials{constructor(gl,tracker,caps){this.gl=gl;this.tracker=tracker;this.caps=caps;this.prog=createProgram(gl,tracker,TERRAIN_COMMON_VS,TERRAIN_PBR_FS);this.u={};for(const name of["uViewProj","uHeightMap","uWorldSize","uHeightTexSize","uEyePos","uExag","uPatchN","uCurvK","uBaseM","uUseRG8","uNormalAOShadow","uBiomeAtlas","uMasks","uDetailArr","uSatelliteTex","uSunDir","uShadowWeight","uContours","uHazeStrength","uSkyBlend","uWarmth","uSurfaceMode","uDetailTier","uLightingEnhanced","uAtmosTier","uIsTabletop","uLodDebug","uHasSat","uAltMinM","uAltMaxM",]){this.u[name]=gl.getUniformLocation(this.prog,name);}
+export class TerrainMaterials{constructor(gl,tracker,caps){this.gl=gl;this.tracker=tracker;this.caps=caps;this.prog=createProgram(gl,tracker,TERRAIN_COMMON_VS,TERRAIN_PBR_FS);this.u={};for(const name of["uViewProj","uHeightMap","uPatchHeightMap","uPatchTexSize","uPatchUV","uPatchEnabled","uWorldSize","uHeightTexSize","uEyePos","uExag","uPatchN","uCurvK","uBaseM","uUseRG8","uNormalAOShadow","uBiomeAtlas","uMasks","uDetailArr","uSatelliteTex","uSunDir","uShadowWeight","uContours","uHazeStrength","uSkyBlend","uWarmth","uSurfaceMode","uDetailTier","uLightingEnhanced","uAtmosTier","uIsTabletop","uLodDebug","uHasSat","uAltMinM","uAltMaxM",]){this.u[name]=gl.getUniformLocation(this.prog,name);}
 this.wallProg=createProgram(gl,tracker,WALL_VS,WALL_FS);this.wallU={};for(const name of["uViewProj","uEyePos","uExag","uCurvK","uFloorKm","uBaseKm","uWallAlpha"]){this.wallU[name]=gl.getUniformLocation(this.wallProg,name);}
 this.skirtProg=createProgram(gl,tracker,EAST_SKIRT_VS,EAST_SKIRT_FS);this.skirtU={};for(const name of["uViewProj","uEyePos","uExag","uCurvK","uBaseM","uBiomeAtlas","uMasks","uNormalAOShadow","uSunDir","uShadowWeight","uHazeStrength","uSkyBlend","uWarmth","uSkirtFade","uLightingEnhanced","uIsTabletop","uSurfaceMode","uAltMinM","uAltMaxM",]){this.skirtU[name]=gl.getUniformLocation(this.skirtProg,name);}
 this.normalAoTex=null;this.biomeTex=null;this.masksTex=null;this.detailArrTex=null;this.satTex=null;this.hasSat=false;this.anisoExt=caps.anisotropyExt?(gl.getExtension("EXT_texture_filter_anisotropic")||gl.getExtension("WEBKIT_EXT_texture_filter_anisotropic")):null;this._appliedAniso=0;this._appliedBaseAniso=0;this._appliedSatAniso=0;this._lastProfileAniso=4;}
@@ -584,7 +643,7 @@ gl.generateMipmap(gl.TEXTURE_2D_ARRAY);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.T
 setLazySatellite(imageBitmap){if(!imageBitmap)return;const gl=this.gl;if(this.satTex)this.tracker.deleteTexture(this.satTex);this.satTex=this._uploadTex2D(imageBitmap,gl.SRGB8_ALPHA8,gl.RGBA,imageBitmap.width,imageBitmap.height,true);this._appliedSatAniso=0;if(this.anisoExt&&this.caps.maxAnisotropy>1){const satAniso=Math.max(1,Math.min(this._lastProfileAniso||4,this.caps.maxAnisotropy));this._appliedSatAniso=satAniso;gl.bindTexture(gl.TEXTURE_2D,this.satTex);gl.texParameterf(gl.TEXTURE_2D,this.anisoExt.TEXTURE_MAX_ANISOTROPY_EXT,satAniso);}
 this.hasSat=true;}
 drawTerrain(terrainCore,camera,state,profile,nInst,preAtmos=null){const gl=this.gl;const atmos=preAtmos||computeAtmosphereParams(camera,state);const exag=camera.effectiveExag??camera.exag??1.0;const curvK=camera.earthCurvature&&camera.cameraProjection==="realistic"?EARTH_CURV_K:0.0;const isTabletop=camera.cameraProjection==="tabletop"||camera.cameraProjection==="2d"?1:0;const surfaceIdx=state.surfaceMode==="satellite"?1:state.surfaceMode==="plain"?2:state.surfaceMode==="altitude"?3:0;const profileAniso=Math.max(4,Number(profile?.aniso)||4);this._lastProfileAniso=profileAniso;if(this.anisoExt&&this.caps.maxAnisotropy>1){const baseAniso=Math.min(profileAniso,this.caps.maxAnisotropy);if(baseAniso!==this._appliedBaseAniso){this._appliedBaseAniso=baseAniso;for(const tex of[this.normalAoTex,this.biomeTex,this.masksTex]){if(!tex)continue;gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameterf(gl.TEXTURE_2D,this.anisoExt.TEXTURE_MAX_ANISOTROPY_EXT,baseAniso);}}const detailAniso=state.moving?Math.min(4,this.caps.maxAnisotropy):baseAniso;if(detailAniso!==this._appliedAniso){this._appliedAniso=detailAniso;gl.bindTexture(gl.TEXTURE_2D_ARRAY,this.detailArrTex);gl.texParameterf(gl.TEXTURE_2D_ARRAY,this.anisoExt.TEXTURE_MAX_ANISOTROPY_EXT,detailAniso);}if(this.satTex&&this.hasSat){const satAniso=baseAniso;if(satAniso!==this._appliedSatAniso){this._appliedSatAniso=satAniso;gl.bindTexture(gl.TEXTURE_2D,this.satTex);gl.texParameterf(gl.TEXTURE_2D,this.anisoExt.TEXTURE_MAX_ANISOTROPY_EXT,satAniso);}}}
-gl.useProgram(this.prog);gl.bindVertexArray(terrainCore.vao);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,terrainCore.heightTex);gl.uniform1i(this.u.uHeightMap,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,this.normalAoTex);gl.uniform1i(this.u.uNormalAOShadow,1);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,this.biomeTex);gl.uniform1i(this.u.uBiomeAtlas,2);gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,this.masksTex);gl.uniform1i(this.u.uMasks,3);gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D_ARRAY,this.detailArrTex);gl.uniform1i(this.u.uDetailArr,4);gl.activeTexture(gl.TEXTURE5);gl.bindTexture(gl.TEXTURE_2D,this.satTex);gl.uniform1i(this.u.uSatelliteTex,5);gl.uniformMatrix4fv(this.u.uViewProj,false,camera.viewProj);gl.uniform2f(this.u.uWorldSize,WIDTH,DEPTH);gl.uniform2f(this.u.uHeightTexSize,terrainCore.dem.nx,terrainCore.dem.ny);gl.uniform3fv(this.u.uEyePos,camera.eyePos);gl.uniform1f(this.u.uExag,exag);gl.uniform1f(this.u.uPatchN,PATCH_N);gl.uniform1f(this.u.uCurvK,curvK);gl.uniform1f(this.u.uBaseM,REGION.base);gl.uniform1i(this.u.uUseRG8,terrainCore.useRG8?1:0);gl.uniform3fv(this.u.uSunDir,atmos.sunDir);gl.uniform1f(this.u.uShadowWeight,atmos.shadowWeight);gl.uniform1f(this.u.uContours,state.contours?1.0:0.0);gl.uniform1f(this.u.uHazeStrength,atmos.hazeStrength);gl.uniform1f(this.u.uSkyBlend,atmos.skyBlend);gl.uniform1f(this.u.uWarmth,atmos.warmth);gl.uniform1i(this.u.uSurfaceMode,surfaceIdx);const effDetailTier=state.moving?Math.min(profile.detailTier??2,1):(profile.detailTier??2);gl.uniform1i(this.u.uDetailTier,effDetailTier);gl.uniform1i(this.u.uLightingEnhanced,state.lightingEnhanced&&camera.cameraProjection!=="2d"?1:0);gl.uniform1i(this.u.uAtmosTier,profile.atmosTier??2);gl.uniform1i(this.u.uIsTabletop,isTabletop);gl.uniform1i(this.u.uLodDebug,state.lodDebug?1:0);gl.uniform1i(this.u.uHasSat,this.hasSat?1:0);const{altMinM,altMaxM}=getAltitudeRangeM();gl.uniform1f(this.u.uAltMinM,altMinM);gl.uniform1f(this.u.uAltMaxM,altMaxM);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.0,2.0);gl.drawElementsInstanced(gl.TRIANGLES,terrainCore.patch.indices.length,gl.UNSIGNED_SHORT,0,nInst);gl.disable(gl.POLYGON_OFFSET_FILL);let drawCalls=1;let extraTris=0;if(terrainCore.wallVao&&camera.cameraProjection!=="2d"&&atmos.platformAlpha>=0.999){gl.useProgram(this.wallProg);gl.bindVertexArray(terrainCore.wallVao);gl.uniformMatrix4fv(this.wallU.uViewProj,false,camera.viewProj);gl.uniform3fv(this.wallU.uEyePos,camera.eyePos);gl.uniform1f(this.wallU.uExag,exag);gl.uniform1f(this.wallU.uCurvK,curvK);gl.uniform1f(this.wallU.uFloorKm,FLOOR);gl.uniform1f(this.wallU.uBaseKm,REGION.base/1000);gl.uniform1f(this.wallU.uWallAlpha,1.0);if(terrainCore.wallFaces&&typeof camera.boxInFrustum==="function"){for(const f of terrainCore.wallFaces){if(!camera.boxInFrustum(f.minX,FLOOR-0.5,f.minZ,f.maxX,f.maxTopKm*exag+0.15,f.maxZ))continue;gl.drawElements(gl.TRIANGLES,f.count,gl.UNSIGNED_SHORT,f.offset*2);drawCalls++;extraTris+=f.count/3;}}else{gl.drawElements(gl.TRIANGLES,terrainCore.wallCount,gl.UNSIGNED_SHORT,0);drawCalls++;extraTris+=terrainCore.wallCount/3;}}
+gl.useProgram(this.prog);gl.bindVertexArray(terrainCore.vao);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,terrainCore.heightTex);gl.uniform1i(this.u.uHeightMap,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,this.normalAoTex);gl.uniform1i(this.u.uNormalAOShadow,1);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,this.biomeTex);gl.uniform1i(this.u.uBiomeAtlas,2);gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,this.masksTex);gl.uniform1i(this.u.uMasks,3);gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D_ARRAY,this.detailArrTex);gl.uniform1i(this.u.uDetailArr,4);gl.activeTexture(gl.TEXTURE5);gl.bindTexture(gl.TEXTURE_2D,this.satTex);gl.uniform1i(this.u.uSatelliteTex,5);const usePatch=Boolean(terrainCore.patchHeightTex&&terrainCore.demPatch&&profile?.id!=="eco");gl.activeTexture(gl.TEXTURE6);gl.bindTexture(gl.TEXTURE_2D,usePatch?terrainCore.patchHeightTex:terrainCore.heightTex);gl.uniform1i(this.u.uPatchHeightMap,6);gl.uniform1i(this.u.uPatchEnabled,usePatch?1:0);if(usePatch){const p=terrainCore.demPatch;gl.uniform2f(this.u.uPatchTexSize,p.grid.nx,p.grid.ny);gl.uniform4f(this.u.uPatchUV,p.u0,p.v0,p.u1,p.v1);}else{gl.uniform2f(this.u.uPatchTexSize,1,1);gl.uniform4f(this.u.uPatchUV,0,0,0,0);}gl.uniformMatrix4fv(this.u.uViewProj,false,camera.viewProj);gl.uniform2f(this.u.uWorldSize,WIDTH,DEPTH);gl.uniform2f(this.u.uHeightTexSize,terrainCore.dem.nx,terrainCore.dem.ny);gl.uniform3fv(this.u.uEyePos,camera.eyePos);gl.uniform1f(this.u.uExag,exag);gl.uniform1f(this.u.uPatchN,PATCH_N);gl.uniform1f(this.u.uCurvK,curvK);gl.uniform1f(this.u.uBaseM,REGION.base);gl.uniform1i(this.u.uUseRG8,terrainCore.useRG8?1:0);gl.uniform3fv(this.u.uSunDir,atmos.sunDir);gl.uniform1f(this.u.uShadowWeight,atmos.shadowWeight);gl.uniform1f(this.u.uContours,state.contours?1.0:0.0);gl.uniform1f(this.u.uHazeStrength,atmos.hazeStrength);gl.uniform1f(this.u.uSkyBlend,atmos.skyBlend);gl.uniform1f(this.u.uWarmth,atmos.warmth);gl.uniform1i(this.u.uSurfaceMode,surfaceIdx);const effDetailTier=state.moving?Math.min(profile.detailTier??2,1):(profile.detailTier??2);gl.uniform1i(this.u.uDetailTier,effDetailTier);gl.uniform1i(this.u.uLightingEnhanced,state.lightingEnhanced&&camera.cameraProjection!=="2d"?1:0);gl.uniform1i(this.u.uAtmosTier,profile.atmosTier??2);gl.uniform1i(this.u.uIsTabletop,isTabletop);gl.uniform1i(this.u.uLodDebug,state.lodDebug?1:0);gl.uniform1i(this.u.uHasSat,this.hasSat?1:0);const{altMinM,altMaxM}=getAltitudeRangeM();gl.uniform1f(this.u.uAltMinM,altMinM);gl.uniform1f(this.u.uAltMaxM,altMaxM);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.0,2.0);gl.drawElementsInstanced(gl.TRIANGLES,terrainCore.patch.indices.length,gl.UNSIGNED_SHORT,0,nInst);gl.disable(gl.POLYGON_OFFSET_FILL);let drawCalls=1;let extraTris=0;if(terrainCore.wallVao&&camera.cameraProjection!=="2d"&&atmos.platformAlpha>=0.999){gl.useProgram(this.wallProg);gl.bindVertexArray(terrainCore.wallVao);gl.uniformMatrix4fv(this.wallU.uViewProj,false,camera.viewProj);gl.uniform3fv(this.wallU.uEyePos,camera.eyePos);gl.uniform1f(this.wallU.uExag,exag);gl.uniform1f(this.wallU.uCurvK,curvK);gl.uniform1f(this.wallU.uFloorKm,FLOOR);gl.uniform1f(this.wallU.uBaseKm,REGION.base/1000);gl.uniform1f(this.wallU.uWallAlpha,1.0);if(terrainCore.wallFaces&&typeof camera.boxInFrustum==="function"){for(const f of terrainCore.wallFaces){if(!camera.boxInFrustum(f.minX,FLOOR-0.5,f.minZ,f.maxX,f.maxTopKm*exag+0.15,f.maxZ))continue;gl.drawElements(gl.TRIANGLES,f.count,gl.UNSIGNED_SHORT,f.offset*2);drawCalls++;extraTris+=f.count/3;}}else{gl.drawElements(gl.TRIANGLES,terrainCore.wallCount,gl.UNSIGNED_SHORT,0);drawCalls++;extraTris+=terrainCore.wallCount/3;}}
 gl.bindVertexArray(null);return{drawCalls,extraTris};}
 drawHorizonOverlay(terrainCore,camera,state,atmos){if(!atmos||camera.cameraProjection==="2d")return{drawCalls:0,extraTris:0};const gl=this.gl;const isRealistic=camera.cameraProjection==="realistic";const exag=camera.effectiveExag??camera.exag??1.0;const curvK=camera.earthCurvature&&isRealistic?EARTH_CURV_K:0.0;const surfaceIdx={relief:0,satellite:1,plain:2,altitude:3}[state.surfaceMode]??0;let drawCalls=0;let extraTris=0;if(terrainCore.wallVao&&isRealistic&&atmos.platformAlpha<0.999&&atmos.platformAlpha>0.01){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.useProgram(this.wallProg);gl.bindVertexArray(terrainCore.wallVao);gl.uniformMatrix4fv(this.wallU.uViewProj,false,camera.viewProj);gl.uniform3fv(this.wallU.uEyePos,camera.eyePos);gl.uniform1f(this.wallU.uExag,exag);gl.uniform1f(this.wallU.uCurvK,curvK);gl.uniform1f(this.wallU.uFloorKm,FLOOR);gl.uniform1f(this.wallU.uBaseKm,REGION.base/1000);gl.uniform1f(this.wallU.uWallAlpha,atmos.platformAlpha);gl.drawElements(gl.TRIANGLES,terrainCore.wallCount,gl.UNSIGNED_SHORT,0);gl.depthMask(true);gl.disable(gl.BLEND);drawCalls++;extraTris+=terrainCore.wallCount/3;}
 const skirtFade=atmos.skirtFade??0;if(terrainCore.skirtVao&&state.horizonSkirt&&isRealistic&&skirtFade>0.01){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.useProgram(this.skirtProg);gl.bindVertexArray(terrainCore.skirtVao);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,this.biomeTex);gl.uniform1i(this.skirtU.uBiomeAtlas,0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,this.masksTex);gl.uniform1i(this.skirtU.uMasks,1);gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,this.normalAoTex);gl.uniform1i(this.skirtU.uNormalAOShadow,2);gl.uniformMatrix4fv(this.skirtU.uViewProj,false,camera.viewProj);gl.uniform3fv(this.skirtU.uEyePos,camera.eyePos);gl.uniform1f(this.skirtU.uExag,exag);gl.uniform1f(this.skirtU.uCurvK,curvK);gl.uniform1f(this.skirtU.uBaseM,REGION.base);gl.uniform3fv(this.skirtU.uSunDir,atmos.sunDir);gl.uniform1f(this.skirtU.uShadowWeight,atmos.shadowWeight);gl.uniform1f(this.skirtU.uHazeStrength,atmos.hazeStrength);gl.uniform1f(this.skirtU.uSkyBlend,atmos.skyBlend);gl.uniform1f(this.skirtU.uWarmth,atmos.warmth);gl.uniform1f(this.skirtU.uSkirtFade,skirtFade);gl.uniform1i(this.skirtU.uLightingEnhanced,state.lightingEnhanced?1:0);gl.uniform1i(this.skirtU.uIsTabletop,0);gl.uniform1i(this.skirtU.uSurfaceMode,surfaceIdx);const{altMinM,altMaxM}=getAltitudeRangeM();gl.uniform1f(this.skirtU.uAltMinM,altMinM);gl.uniform1f(this.skirtU.uAltMaxM,altMaxM);gl.drawElements(gl.TRIANGLES,terrainCore.skirtCount,gl.UNSIGNED_SHORT,0);gl.depthMask(true);gl.disable(gl.BLEND);drawCalls++;extraTris+=terrainCore.skirtCount/3;}

@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": -773000000,
+    "northE7": -88400000,
+    "southE7": -95600000,
+    "westE7": -778400000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 3776293,
+      "sha256": "ce224f00ef43ce88bff33ec9c15db4602c441a62ea65aa4eb77350bb4f0f7b57"
+    },
+    "catalog.json": {
+      "bytes": 214782,
+      "sha256": "3753e60277c38f1103e0b8dd07ee90ca066154106856c97873aa3bb89383a5ed"
+    },
+    "inventory.json": {
+      "bytes": 4937,
+      "sha256": "5fdd14e0fcf9e260ce9131c3385f94ae0c1aef729f85732a016e200b8e2a6131"
+    },
+    "provenance.json": {
+      "bytes": 2097,
+      "sha256": "e255be10b642567ab4aeea93135e82d775f4ee90f51f1d3664e74bf46a102afe"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-bfe658ad91d0",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "7bb0795b2f2a174ae97d083f0e3ee13e08b51ff3c9f47ef2751419c20be07c10",
+  "territory": "alatau-region-cordillera-blanca/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

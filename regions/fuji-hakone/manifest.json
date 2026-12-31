@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "fuji-hakone",
-  "build": "90",
+  "build": "104",
   "generated": "2026-12-30T13:15:55.482Z",
   "bounds": {
     "west": 138.44,

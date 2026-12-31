@@ -824,12 +824,28 @@ def build_pack(
             })
 
     pbf_extra_candidates.sort(key=lambda x: (0 if x["tier"] == "pbf_bus_stop" else 1, 0 if x["status"] == "osm_mapped_stop" else 1, x["osmNodeId"]))
+    print(f"[pf] step4 trailheads={len(pbf_extra_candidates)} bus={len(bus_stop_nodes)} park={len(parking_nodes)} objects={len(unified_objects)} raw_edges={len(raw_edges)}", flush=True)
     accepted_extra: List[Dict[str, Any]] = []
+    accepted_grid: Dict[Tuple[int, int], List[Tuple[float, float]]] = defaultdict(list)
     for cand in pbf_extra_candidates:
-        if any(haversine_m(cand["lon"], cand["lat"], ex["lon"], ex["lat"]) < 300.0 for ex in all_trailheads + accepted_extra):
+        cx, cy = int(cand["lon"] / 0.004), int(cand["lat"] / 0.003)
+        near = False
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for ex_lon, ex_lat in accepted_grid.get((cx + dx, cy + dy), ()):
+                    if haversine_m(cand["lon"], cand["lat"], ex_lon, ex_lat) < 300.0:
+                        near = True
+                        break
+                if near:
+                    break
+            if near:
+                break
+        if near:
             continue
         accepted_extra.append(cand)
+        accepted_grid[(cx, cy)].append((cand["lon"], cand["lat"]))
     all_trailheads.extend(accepted_extra)
+    print(f"[pf] step4 accepted_extra={len(accepted_extra)}", flush=True)
 
     anchored_trailheads: List[Dict[str, Any]] = []
     for th in all_trailheads:
@@ -1023,8 +1039,14 @@ def build_pack(
     ]
 
     th_trees: Dict[str, Tuple[Dict[int, float], Dict[int, Tuple[int, int]]]] = {}
-    for th in active_named_ths:
+    pf_max_th = int(os.environ.get("PF_MAX_TRAILHEADS", "0") or "0")
+    if pf_max_th > 0 and len(active_named_ths) > pf_max_th:
+        active_named_ths = active_named_ths[:pf_max_th]
+    print(f"[pf] nodes={len(adj)} edges={len(contracted_edges)} objects={len(unified_objects)} active_ths={len(active_named_ths)} exc={len(accepted_exceptions)}", flush=True)
+    for ti, th in enumerate(active_named_ths):
         th_trees[th["id"]] = run_single_source_dijkstra(th["snapGid"])
+        if (ti + 1) % 25 == 0 or (ti + 1) == len(active_named_ths):
+            print(f"[pf] th_trees {ti + 1}/{len(active_named_ths)}", flush=True)
 
     exc_dist: Dict[int, float] = {}
     exc_prev: Dict[int, Tuple[int, int]] = {}
@@ -1214,7 +1236,7 @@ def build_pack(
             selected_routes.append(p1)
 
             # Edge-penalty corridor alternative from p1's trailhead
-            if p1["trailheadTier"] != "paved_road_exception":
+            if p1["trailheadTier"] != "paved_road_exception" and os.environ.get("PF_SKIP_ALT") != "1":
                 pen: Dict[int, float] = {}
                 acc_tail = 0.0
                 for eid in reversed(p1["edgeIds"]):

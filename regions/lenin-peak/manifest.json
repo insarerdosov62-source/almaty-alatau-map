@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "lenin-peak",
-  "build": "90",
+  "build": "104",
   "generated": "2026-12-28T19:37:00.092Z",
   "bounds": {
     "west": 72.4,

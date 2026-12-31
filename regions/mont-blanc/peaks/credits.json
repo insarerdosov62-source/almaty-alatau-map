@@ -1,0 +1,326 @@
+{
+  "osm:node/281399025": {
+    "title": "Монблан",
+    "title_en": "Mont Blanc",
+    "title_kk": "Монблан",
+    "aliases": [
+      "Монблан",
+      "Mont Blanc",
+      "Monte Bianco",
+      "Монт-Блан"
+    ],
+    "eleM": 4806,
+    "eleSource": "IGN / OSM (4 806 м)",
+    "artist": "Hseugut",
+    "alt": "Снежный купол Монблана (4 806 м) и иглы массива",
+    "alt_en": "Snow dome of Mont Blanc (4,806 m) and surrounding aiguilles",
+    "alt_kk": "Монблан шыңы (4 806 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mont%20Blanc%20Aiguille.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont%20Blanc%20Aiguille.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mont_Blanc",
+    "summary": {
+      "ru": "Высочайшая вершина Альп и Западной Европы (4 806 м) на границе Франции и Италии. Классические маршруты: Гюте, Три Монблана (Космик) и Гран-Мюле.",
+      "en": "Highest peak in the Alps and Western Europe (4,806 m) on the French–Italian frontier, climbed via the classic Goûter, Three Monts, and Grands Mulets routes.",
+      "kk": "Франция мен Италия шекарасындағы Альпінің ең биік шыңы (4 806 м)."
+    }
+  },
+  "osm:node/167075493": {
+    "title": "Эгюий-дю-Миди",
+    "title_en": "Aiguille du Midi",
+    "title_kk": "Эгюий-дю-Миди",
+    "aliases": [
+      "Эгюий-дю-Миди",
+      "Aiguille du Midi"
+    ],
+    "eleM": 3842,
+    "eleSource": "OSM / Wikipedia (3 842 м)",
+    "artist": "Garrondo",
+    "alt": "Вершина Эгюий-дю-Миди (3 842 м) на закате над Шамони",
+    "alt_en": "Aiguille du Midi (3,842 m) at sunset above Chamonix",
+    "alt_kk": "Шамони үстіндегі Эгюий-дю-Миди (3 842 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aiguille-du-Midi-sundown.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aiguille-du-Midi-sundown.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aiguille_du_Midi",
+    "summary": {
+      "ru": "Знаменитая гранитная игла (3 842 м) над долиной Шамони с легендарной канатной дорогой, стартовая точка спуска Валле-Бланш и траверса к приюту Космик.",
+      "en": "Iconic granite spire (3,842 m) above Chamonix reached by cable car, gateway to the Vallée Blanche ski descent and Cosmiques ridge routes.",
+      "kk": "Шамони алқабы үстіндегі әйгілі гранит шың (3 842 м)."
+    }
+  },
+  "osm:node/26863024": {
+    "title": "Гранд-Жорас (Пуэнт-Уокер)",
+    "title_en": "Grandes Jorasses (Pointe Walker)",
+    "title_kk": "Гранд-Жорас (4 208 м)",
+    "aliases": [
+      "Гранд-Жорас",
+      "Grandes Jorasses",
+      "Pointe Walker",
+      "Punta Walker"
+    ],
+    "eleM": 4208,
+    "eleSource": "OSM / Wikipedia (4 208 м)",
+    "artist": "RobinL~commonswiki",
+    "alt": "Северная стена Гранд-Жорас (4 208 м)",
+    "alt_en": "North face of Grandes Jorasses (4,208 m)",
+    "alt_kk": "Гранд-Жорас солтүстік қабырғасы (4 208 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GrandesJorasses.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:GrandesJorasses.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+    "summary": {
+      "ru": "Одна из трёх великих северных стен Альп (4 208 м) над ледником Лешо и итальянской долиной Валь-Ферре.",
+      "en": "One of the three great north faces of the Alps (4,208 m), rising starkly above the Leschaux Glacier and Italian Val Ferret.",
+      "kk": "Альпінің үш ұлы солтүстік қабырғасының бірі (4 208 м)."
+    }
+  },
+  "osm:relation/107981": {
+    "title": "Озеро Лак-Блан",
+    "title_en": "Lac Blanc (Aiguilles Rouges)",
+    "title_kk": "Лак-Блан көлі",
+    "aliases": [
+      "Лак-Блан",
+      "Lac Blanc"
+    ],
+    "eleM": 2352,
+    "eleSource": "Wikipedia (2 352 м)",
+    "artist": "Tiia Monto",
+    "alt": "Панорама массива Монблан с отражением в озере Лак-Блан",
+    "alt_en": "Mont Blanc massif reflected across Lac Blanc in the Aiguilles Rouges",
+    "alt_kk": "Лак-Блан көліндегі Монблан панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamonix%20-%20Lac%20Blanc%204.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamonix%20-%20Lac%20Blanc%204.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aiguilles_Rouges",
+    "summary": {
+      "ru": "Самое фотографируемое высокогорное озеро (2 352 м) в заповеднике Эгюий-Руж напротив Мер-де-Глас и Ле-Дрю, жемчужина маршрута Тур дю Монблан.",
+      "en": "Famed alpine tarn (2,352 m) in the Aiguilles Rouges reserve facing the Mer de Glace and Les Drus, a highlight of the Tour du Mont Blanc.",
+      "kk": "Эгюий-Руж қорығындағы әйгілі биік тау көлі (2 352 м)."
+    }
+  },
+  "osm:node/26862462": {
+    "title": "Эгюий-Верт",
+    "title_en": "Aiguille Verte",
+    "title_kk": "Эгюий-Верт",
+    "aliases": [
+      "Эгюий-Верт",
+      "Aiguille Verte"
+    ],
+    "eleM": 4121,
+    "eleSource": "OSM (4 121 м; обычно 4 122 м)",
+    "artist": "John Johnston",
+    "alt": "Массив Эгюий-Верт (4 121 м) над Шамони",
+    "alt_en": "Aiguille Verte (4,121 m) above the Chamonix valley",
+    "alt_kk": "Шамони үстіндегі Эгюий-Верт (4 121 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aiguille%20Verte%20ateabutnoe.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aiguille%20Verte%20ateabutnoe.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aiguille_Verte",
+    "summary": {
+      "ru": "Легендарный четырёхтысячник массива Монблан (4 122 м), известный кулуаром Уимпера, стеной Нан-Блан и грандиозным рельефом над Аржантьером.",
+      "en": "Famed 4,122 m peak above Argentière, prized for the Whymper Couloir, Nant Blanc face, and dramatic Chamonix skyline.",
+      "kk": "Аржантьер үстіндегі әйгілі төртмыңдық шың (4 122 м)."
+    }
+  },
+  "osm:node/344715583": {
+    "title": "Гран-Дрю (Ле-Дрю)",
+    "title_en": "Les Drus (Grand Dru)",
+    "title_kk": "Ле-Дрю (Гран-Дрю)",
+    "aliases": [
+      "Ле-Дрю",
+      "Гран-Дрю",
+      "Les Drus",
+      "Grand Dru",
+      "Aiguille du Dru"
+    ],
+    "eleM": 3754,
+    "eleSource": "OSM (3 754 м)",
+    "artist": "Eltouristo",
+    "alt": "Вертикальный гранитный шпиль Ле-Дрю (3 754 м)",
+    "alt_en": "Sheer granite needle of Les Drus (3,754 m)",
+    "alt_kk": "Ле-Дрю гранит шыңы (3 754 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aiguille%20du%20Dru%20in%202006.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aiguille%20du%20Dru%20in%202006.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Aiguille_du_Dru",
+    "summary": {
+      "ru": "Один из самых выразительных гранитных обелисков Альп (3 754 м), возвышающийся прямо над ледником Мер-де-Глас и Монтанвером.",
+      "en": "One of the sharpest granite monoliths in the Alps (3,754 m), towering directly over the Mer de Glace and Montenvers.",
+      "kk": "Мер-де-Глас мұздығы үстіндегі ерекше гранит шың (3 754 м)."
+    }
+  },
+  "osm:node/26863013": {
+    "title": "Гран-Комбен",
+    "title_en": "Grand Combin",
+    "title_kk": "Гран-Комбен",
+    "aliases": [
+      "Гран-Комбен",
+      "Grand Combin",
+      "Combin de Grafeneire"
+    ],
+    "eleM": 4314,
+    "eleSource": "OSM (4 314 м)",
+    "artist": "Carsten Steger",
+    "alt": "Аэрофотоснимок массива Гран-Комбен (4 314 м)",
+    "alt_en": "Aerial view of Grand Combin (4,314 m) from the southwest",
+    "alt_kk": "Гран-Комбен сілемінің көрінісі (4 314 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20Grand%20Combin%20%28view%20from%20the%20southwest%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial%20image%20of%20Grand%20Combin%20%28view%20from%20the%20southwest%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Grand_Combin",
+    "summary": {
+      "ru": "Мощный ледниковый четырёхтысячник Пеннинских Альп (4 314 м) в швейцарском кантоне Вале к востоку от перевала Большой Сен-Бернар.",
+      "en": "Massively glaciated 4,314 m Pennine Alps peak in Switzerland's Valais, east of the Great St Bernard Pass.",
+      "kk": "Швейцариядағы Үлкен Сен-Бернар асуының шығысындағы 4 314 м мұзды шың."
+    }
+  },
+  "osm:node/2001818936": {
+    "title": "Перевал Большой Сен-Бернар",
+    "title_en": "Great St Bernard Pass",
+    "title_kk": "Үлкен Сен-Бернар асуы",
+    "aliases": [
+      "Большой Сен-Бернар",
+      "Great St Bernard Pass",
+      "Col du Grand Saint-Bernard",
+      "Gran San Bernardo"
+    ],
+    "eleM": 2469,
+    "eleSource": "OSM (2 469 м)",
+    "artist": "Hagai Agmon-Snir",
+    "alt": "Перевал Большой Сен-Бернар (2 469 м) и одноимённое озеро",
+    "alt_en": "Great St Bernard Pass (2,469 m) and alpine lake",
+    "alt_kk": "Үлкен Сен-Бернар асуы (2 469 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GreatStBernardPassAugust232023%2003.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:GreatStBernardPassAugust232023%2003.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Great_St_Bernard_Pass",
+    "summary": {
+      "ru": "Древний высокогорный перевал (2 469 м) между Швейцарией (Вале) и Италией (Валле-д'Аоста), знаменитый хосписом XI века и породой собак сенбернар.",
+      "en": "Historic 2,469 m Alpine pass linking Switzerland's Valais and Italy's Aosta Valley, famed for its 11th-century hospice and St. Bernard dogs.",
+      "kk": "Швейцария мен Италияны байланыстыратын тарихи 2 469 м асу."
+    }
+  },
+  "osm:relation/1067492": {
+    "title": "Озеро Шампе-Лак",
+    "title_en": "Lac de Champex",
+    "title_kk": "Шампе-Лак көлі",
+    "aliases": [
+      "Шампе-Лак",
+      "Lac de Champex",
+      "Champex-Lac"
+    ],
+    "eleM": 1466,
+    "eleSource": "Wikipedia (1 466 м)",
+    "artist": "Olivier Bruchez",
+    "alt": "Живописное озеро Шампе-Лак в швейцарской части TMB",
+    "alt_en": "Alpine lake Champex-Lac on the Swiss stage of Tour du Mont Blanc",
+    "alt_kk": "Тур дю Монблан бағытындағы Шампе-Лак көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champex.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Champex.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Champex-Lac",
+    "summary": {
+      "ru": "Тихое альпийское озеро (1 466 м) в швейцарском Вале — классическая остановка на маршруте Тур дю Монблан (TMB).",
+      "en": "Tranquil Swiss alpine lake (1,466 m) in Valais, a beloved stop along the Tour du Mont Blanc trail.",
+      "kk": "Тур дю Монблан соқпағындағы Швейцария көлі (1 466 м)."
+    }
+  },
+  "osm:relation/21317710": {
+    "title": "Озеро Лак-де-Розленд",
+    "title_en": "Lac de Roselend",
+    "title_kk": "Лак-де-Розленд көлі",
+    "aliases": [
+      "Розленд",
+      "Lac de Roselend",
+      "Cormet de Roselend"
+    ],
+    "eleM": 1557,
+    "eleSource": "Wikipedia (1 557 м)",
+    "artist": "versgui",
+    "alt": "Бирюзовое водохранилище и плотина Розленд в массиве Бофортен",
+    "alt_en": "Turquoise reservoir and dam of Lac de Roselend in the Beaufortain",
+    "alt_kk": "Бофортендегі Розленд көлі мен бөгеті",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barrage%20de%20Roselend%202.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Barrage%20de%20Roselend%202.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Roselend_Dam",
+    "summary": {
+      "ru": "Бирюзовое горное водохранилище (1 557 м) в массиве Бофортен рядом с перевалом Корме-де-Розленд (1 968 м), популярным на Тур де Франс.",
+      "en": "Turquoise mountain reservoir (1,557 m) in the Beaufortain below the Cormet de Roselend pass (1,968 m).",
+      "kk": "Бофортен сілеміндегі Розленд су қоймасы (1 557 м)."
+    }
+  },
+  "osm:relation/106154": {
+    "title": "Ледник Мер-де-Глас",
+    "title_en": "Mer de Glace",
+    "title_kk": "Мер-де-Глас мұздығы",
+    "aliases": [
+      "Мер-де-Глас",
+      "Mer de Glace"
+    ],
+    "eleM": 1913,
+    "eleSource": "Wikipedia (Монтанвер 1 913 м)",
+    "artist": "Kristoferb",
+    "alt": "Ледник Мер-де-Глас на северном склоне Монблана",
+    "alt_en": "Mer de Glace valley glacier below the Chamonix Aiguilles",
+    "alt_kk": "Монбланның солтүстігіндегі Мер-де-Глас мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mer%20de%20Glace%204.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mer%20de%20Glace%204.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mer_de_Glace",
+    "summary": {
+      "ru": "Крупнейший ледник Франции (~7 км), спускающийся от Валле-Бланш и Гранд-Жорас к станции зубчатой железной дороги Монтанвер над Шамони.",
+      "en": "France's largest glacier (~7 km long), flowing from the Vallée Blanche and Grandes Jorasses down to the Montenvers railway above Chamonix.",
+      "kk": "Францияның ең ірі мұздығы, Шамони үстіндегі Монтанверге дейін созылады."
+    }
+  },
+  "osm:node/344715573": {
+    "title": "Монблан-дю-Такюль",
+    "title_en": "Mont Blanc du Tacul",
+    "title_kk": "Монблан-дю-Такюль",
+    "aliases": [
+      "Монблан-дю-Такюль",
+      "Mont Blanc du Tacul"
+    ],
+    "eleM": 4248,
+    "eleSource": "OSM (4 248 м)",
+    "artist": "Ximonic, Simo Räsänen",
+    "alt": "Долина Шамони и панорама вершин массива Монблан с Ла-Флежер",
+    "alt_en": "Chamonix valley and Mont Blanc massif panorama from La Flégère",
+    "alt_kk": "Ла-Флежерден көрінетін Шамони алқабы мен Монблан",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chamonix%20valley%20from%20la%20Fl%C3%A9g%C3%A8re%2C2010%2007.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamonix%20valley%20from%20la%20Fl%C3%A9g%C3%A8re%2C2010%2007.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chamonix",
+    "summary": {
+      "ru": "Высокий снежный четырёхтысячник (4 248 м) между Эгюий-дю-Миди и Мон-Моди на популярном маршруте «Три Монблана».",
+      "en": "Broad snowy 4,248 m peak between Aiguille du Midi and Mont Maudit on the classic Three Monts route.",
+      "kk": "Үш Монблан бағытындағы 4 248 м қарлы шың."
+    }
+  }
+}

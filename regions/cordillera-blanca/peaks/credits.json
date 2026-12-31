@@ -1,0 +1,315 @@
+{
+  "osm:node/365119592": {
+    "title": "Уаскаран-Сур",
+    "title_en": "Huascarán Sur",
+    "title_kk": "Уаскаран-Сур",
+    "aliases": [
+      "Уаскаран",
+      "Huascarán Sur",
+      "Huascarán"
+    ],
+    "eleM": 6768,
+    "eleSource": "IGN Peru / OSM (6 768 м)",
+    "artist": "MrBasically",
+    "alt": "Высшая точка Перу и тропиков — Уаскаран-Сур (6 768 м)",
+    "alt_en": "Nevado Huascarán Sur (6,768 m), highest peak in Peru and the tropics",
+    "alt_kk": "Перудың ең биік шыңы — Уаскаран-Сур (6 768 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevado%20Huascar%C3%A1n%20%28south%20view%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Nevado%20Huascar%C3%A1n%20%28south%20view%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Huascarán",
+    "summary": {
+      "ru": "Высочайшая вершина Перу и всей тропической зоны Земли (6 768 м) в массиве Кордильера-Бланка.",
+      "en": "Highest mountain in Peru and the entire tropics (6,768 m), centerpiece of Huascarán National Park.",
+      "kk": "Перу мен тропиктік белдеудің ең биік шыңы — Уаскаран-Сур (6 768 м)."
+    }
+  },
+  "osm:node/806207718": {
+    "title": "Альпамайо",
+    "title_en": "Alpamayo",
+    "title_kk": "Альпамайо",
+    "aliases": [
+      "Альпамайо",
+      "Alpamayo"
+    ],
+    "eleM": 5947,
+    "eleSource": "IGN Peru / OSM (5 947 м)",
+    "artist": "Brad Mering",
+    "alt": "Ледяная пирамида Альпамайо (5 947 м) в северной Кордильере-Бланке",
+    "alt_en": "Fluted ice pyramid of Alpamayo (5,947 m) in the northern Cordillera Blanca",
+    "alt_kk": "Кордильера-Бланкадағы Альпамайо шыңы (5 947 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpamayo.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpamayo.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Copyrighted free use",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Alpamayo.jpg",
+    "refUrl": "https://en.wikipedia.org/wiki/Alpamayo",
+    "summary": {
+      "ru": "Одна из самых фотогеничных вершин мира (5 947 м), знаменитая почти идеальной ребристой ледяной стеной.",
+      "en": "Famed fluted ice pyramid (5,947 m) widely regarded as one of the most beautiful mountains on Earth.",
+      "kk": "Әлемдегі ең әсем мұзды пирамида шыңдардың бірі — Альпамайо (5 947 м)."
+    }
+  },
+  "osm:way/62219858": {
+    "title": "Лагуна 69",
+    "title_en": "Laguna 69",
+    "title_kk": "Лагуна 69 көлі",
+    "aliases": [
+      "Лагуна 69",
+      "Laguna 69"
+    ],
+    "eleM": 4604,
+    "eleSource": "OSM (4 604 м)",
+    "artist": "Christian Cruzado",
+    "alt": "Бирюзовое ледниковое озеро Лагуна 69 у подножия Чакрараху",
+    "alt_en": "Turquoise glacial Laguna 69 beneath snow-capped Chacraraju",
+    "alt_kk": "Чакрараху етегіндегі Лагуна 69 көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laguna%2069%2C%20Yungay%20-%20Huaraz%20-%20Per%C3%BA.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Laguna%2069%2C%20Yungay%20-%20Huaraz%20-%20Per%C3%BA.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Laguna_69",
+    "summary": {
+      "ru": "Высокогорное бирюзовое озеро на высоте 4 604 м под ледяными стенами Чакрараху — самый популярный дневной трек региона.",
+      "en": "Electric-blue glacial lake (4,604 m) below Chacraraju, the signature day hike of Huascarán National Park.",
+      "kk": "Уаскаран ұлттық паркіндегі әйгілі бирюза түсті Лагуна 69 көлі (4 604 м)."
+    }
+  },
+  "osm:way/30357764": {
+    "title": "Лагуна Парон",
+    "title_en": "Laguna Parón",
+    "title_kk": "Парон көлі",
+    "aliases": [
+      "Парон",
+      "Laguna Parón"
+    ],
+    "eleM": 4185,
+    "eleSource": "OSM (4 185 м)",
+    "artist": "Alberto Cafferata",
+    "alt": "Крупнейшее озеро Кордильеры-Бланки — Лагуна Парон на фоне пирамиды Артесонраху",
+    "alt_en": "Laguna Parón (4,185 m), largest lake in the Cordillera Blanca",
+    "alt_kk": "Кордильера-Бланканың ең үлкен көлі — Лагуна Парон",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paron%20Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Paron%20Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Parón",
+    "summary": {
+      "ru": "Крупнейшее озеро Кордильеры-Бланки (4 185 м), окружённое гранитными и ледяными гигантами Артесонраху и Пирамиде-де-Гарсиласо.",
+      "en": "Largest glacial lake in the Cordillera Blanca (4,185 m), framed by Artesonraju and Pirámide de Garcilaso.",
+      "kk": "Артесонраху шыңының астындағы Парон тау көлі (4 185 м)."
+    }
+  },
+  "osm:node/818413975": {
+    "title": "Артесонраху",
+    "title_en": "Artesonraju",
+    "title_kk": "Артесонраху",
+    "aliases": [
+      "Артесонраху",
+      "Artesonraju"
+    ],
+    "eleM": 6025,
+    "eleSource": "IGN Peru / OSM (6 025 м)",
+    "artist": "Frank R 1981",
+    "alt": "Снежная пирамида Артесонраху (6 025 м) в Кордильере-Бланке",
+    "alt_en": "Pyramid-shaped Artesonraju (6,025 m) in the Cordillera Blanca",
+    "alt_kk": "Артесонраху пирамида шыңы (6 025 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artesonraju3.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Artesonraju3.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Artesonraju",
+    "summary": {
+      "ru": "Шеститысячник идеальной пирамидальной формы (6 025 м), ставший прообразом логотипа киностудии Paramount Pictures.",
+      "en": "Striking glaciated pyramid (6,025 m), long rumored to have inspired the Paramount Pictures logo.",
+      "kk": "Кордильера-Бланкадағы Артесонраху алтымыңдық шыңы (6 025 м)."
+    }
+  },
+  "osm:node/778174887": {
+    "title": "Уандой",
+    "title_en": "Huandoy",
+    "title_kk": "Уандой",
+    "aliases": [
+      "Уандой",
+      "Huandoy"
+    ],
+    "eleM": 6395,
+    "eleSource": "IGN Peru / OSM (6 395 м)",
+    "artist": "Kendryck",
+    "alt": "Четырёхглавый ледяной массив Уандой (6 395 м) над Льянгануко",
+    "alt_en": "Four-peaked massif of Huandoy (6,395 m) above Llanganuco",
+    "alt_kk": "Уандой мұзды массиві (6 395 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Huandoy%20Peru.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Huandoy%20Peru.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Huandoy",
+    "summary": {
+      "ru": "Второй по высоте массив Перу (6 395 м) с четырьмя снежными вершинами над озёрами Льянгануко.",
+      "en": "Second-highest peak in the Cordillera Blanca (6,395 m), rising in four summits above the Llanganuco valley.",
+      "kk": "Перудың биіктігі бойынша екінші массиві — Уандой (6 395 м)."
+    }
+  },
+  "osm:node/805875402": {
+    "title": "Чопикальки",
+    "title_en": "Chopicalqui",
+    "title_kk": "Чопикальки",
+    "aliases": [
+      "Чопикальки",
+      "Chopicalqui"
+    ],
+    "eleM": 6354,
+    "eleSource": "IGN Peru / OSM (6 354 м)",
+    "artist": "Ondando",
+    "alt": "Снежный гребень Чопикальки (6 354 м) в центральной Кордильере-Бланке",
+    "alt_en": "Glaciated ridge of Chopicalqui (6,354 m) beside Huascarán",
+    "alt_kk": "Чопикальки шыңы (6 354 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chopicalqui2013.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopicalqui2013.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Chopicalqui",
+    "summary": {
+      "ru": "Классический шеститысячник (6 354 м) в одном массиве с Уаскараном над долиной Льянгануко.",
+      "en": "Classic glaciated 6,000 m peak (6,354 m) linked to the Huascarán massif above Llanganuco.",
+      "kk": "Уаскаран массивінің жанындағы Чопикальки шыңы (6 354 м)."
+    }
+  },
+  "osm:node/786964127": {
+    "title": "Ранрапалька",
+    "title_en": "Ranrapalca",
+    "title_kk": "Ранрапалька",
+    "aliases": [
+      "Ранрапалька",
+      "Ranrapalca"
+    ],
+    "eleM": 6162,
+    "eleSource": "IGN Peru / OSM (6 162 м)",
+    "artist": "Ondando",
+    "alt": "Снежная стена Ранрапальки (6 162 м) над долиной Ишинка",
+    "alt_en": "Ranrapalca (6,162 m) dominating the Ishinca valley",
+    "alt_kk": "Ишинка аңғары үстіндегі Ранрапалька (6 162 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranrapalca.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ranrapalca.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Ranrapalca",
+    "summary": {
+      "ru": "Монументальная вершина над долиной Ишинка (6 162 м), одна из самых выразительных стен вокруг Уараса.",
+      "en": "Massive glaciated peak (6,162 m) towering above Ishinca Valley and clearly visible from Huaraz.",
+      "kk": "Уарас маңындағы Ранрапалька шыңы (6 162 м)."
+    }
+  },
+  "osm:node/775802435": {
+    "title": "Токльяраху",
+    "title_en": "Tocllaraju",
+    "title_kk": "Токльяраху",
+    "aliases": [
+      "Токльяраху",
+      "Tocllaraju"
+    ],
+    "eleM": 6034,
+    "eleSource": "IGN Peru / OSM (6 034 м)",
+    "artist": "Fabien Quétier",
+    "alt": "Ледяной пик Токльяраху (6 034 м) в долине Ишинка",
+    "alt_en": "Tocllaraju (6,034 m) above the Ishinca valley",
+    "alt_kk": "Токльяраху шыңы (6 034 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tocllaraju%202010.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tocllaraju%202010.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tocllaraju",
+    "summary": {
+      "ru": "Один из самых популярных шеститысячников Анд (6 034 м), поднимающийся над базовым лагерем Ишинка.",
+      "en": "One of the most popular 6,000 m climbs in the Andes (6,034 m), approached from Refugio Ishinca.",
+      "kk": "Анд тауларындағы танымал Токльяраху шыңы (6 034 м)."
+    }
+  },
+  "osm:node/778174863": {
+    "title": "Писко",
+    "title_en": "Nevado Pisco",
+    "title_kk": "Писко шыңы",
+    "aliases": [
+      "Писко",
+      "Pisco"
+    ],
+    "eleM": 5752,
+    "eleSource": "IGN Peru / OSM (5 752 м)",
+    "artist": "sergejf",
+    "alt": "Панорамная вершина Писко (5 752 м) над долиной Льянгануко",
+    "alt_en": "Pisco and Chacraraju reflection at Yanapaccha base camp",
+    "alt_kk": "Писко шыңы (5 752 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pisco%20and%20Chacraraju%20reflection%20at%20Yanapaccha%20base%20camp%20%286020836415%29.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Pisco%20and%20Chacraraju%20reflection%20at%20Yanapaccha%20base%20camp%20%286020836415%29.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Pisco_(mountain)",
+    "summary": {
+      "ru": "Знаменитая акклиматизационная вершина (5 752 м) с лучшей круговой панорамой на Уаскаран, Уандой и Чакрараху.",
+      "en": "Classic acclimatization summit (5,752 m) offering 360° views of Huascarán, Huandoy, and Chacraraju.",
+      "kk": "Уаскаран мен Уандойға панорама ашылатын Писко шыңы (5 752 м)."
+    }
+  },
+  "osm:node/4349729782": {
+    "title": "Таульираху",
+    "title_en": "Taulliraju",
+    "title_kk": "Таульираху",
+    "aliases": [
+      "Таульираху",
+      "Taulliraju"
+    ],
+    "eleM": 5830,
+    "eleSource": "IGN Peru / OSM (5 830 м)",
+    "artist": "Florian Ederer",
+    "alt": "Остроконечная вершина Таульираху (5 830 м) над перевалом Пунта-Уньон",
+    "alt_en": "Sharp icy spire of Taulliraju (5,830 m) above Punta Unión",
+    "alt_kk": "Пунта-Уньон үстіндегі Таульираху шыңы (5 830 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taulliraju.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Taulliraju.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Taulliraju",
+    "summary": {
+      "ru": "Величественная ледяная башня (5 830 м), возвышающаяся над перевалом Пунта-Уньон на классическом треке Санта-Крус.",
+      "en": "Dramatic glaciated spire (5,830 m) dominating the Punta Unión pass on the Santa Cruz Trek.",
+      "kk": "Санта-Крус маршрутындағы Таульираху шыңы (5 830 м)."
+    }
+  },
+  "osm:way/136511077": {
+    "title": "Лагуна Чуруп",
+    "title_en": "Laguna Churup",
+    "title_kk": "Чуруп көлі",
+    "aliases": [
+      "Чуруп",
+      "Laguna Churup"
+    ],
+    "eleM": 4450,
+    "eleSource": "OSM (4 450 м)",
+    "artist": "Huandy Laguna Ibarra",
+    "alt": "Высокогорное озеро Лагуна Чуруп (4 450 м) недалеко от Уараса",
+    "alt_en": "Laguna Churup viewed from the trail to Churupita",
+    "alt_kk": "Уарас маңындағы Лагуна Чуруп көлі (4 450 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laguna%20Churup%2C%20vista%20desde%20la%20ruta%20a%20Churupita.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Laguna%20Churup%2C%20vista%20desde%20la%20ruta%20a%20Churupita.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://es.wikipedia.org/wiki/Laguna_Churup",
+    "summary": {
+      "ru": "Популярное акклиматизационное озеро (4 450 м) в окрестностях Уараса под стенами Невадо-Чуруп.",
+      "en": "Popular acclimatization lake (4,450 m) above Huaraz framed by the rocky walls of Nevado Churup.",
+      "kk": "Уарас қаласына жақын орналасқан Чуруп тау көлі (4 450 м)."
+    }
+  }
+}

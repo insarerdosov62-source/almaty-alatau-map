@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "gongga-shan",
-  "build": "90",
+  "build": "104",
   "generated": "2026-12-31T04:43:38.628360Z",
   "bounds": {
     "west": 101.58,

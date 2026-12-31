@@ -1200,6 +1200,167 @@
           29.74
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:mont-blanc",
+        "kind": "region",
+        "regionId": "mont-blanc",
+        "status": "ready",
+        "countries": "fr,it,ch",
+        "name_ru": "Монблан и Шамони",
+        "name_en": "Mont Blanc & Chamonix",
+        "name_kk": "Монблан және Шамони",
+        "area_km2": 4494,
+        "offline_mb": 61,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9,
+          45.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:matterhorn-zermatt",
+        "kind": "region",
+        "regionId": "matterhorn-zermatt",
+        "status": "ready",
+        "countries": "ch,it",
+        "name_ru": "Маттерхорн, Церматт и Монте-Роза",
+        "name_en": "Matterhorn, Zermatt & Monte Rosa",
+        "name_kk": "Маттерхорн, Церматт және Монте-Роза",
+        "area_km2": 4086,
+        "offline_mb": 60,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.77,
+          45.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:dolomites",
+        "kind": "region",
+        "regionId": "dolomites",
+        "status": "ready",
+        "countries": "it",
+        "name_ru": "Доломитовые Альпы",
+        "name_en": "Dolomites",
+        "name_kk": "Доломит Альпілері",
+        "area_km2": 4288,
+        "offline_mb": 63,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.97,
+          46.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:yosemite",
+        "kind": "region",
+        "regionId": "yosemite",
+        "status": "ready",
+        "countries": "us",
+        "name_ru": "Йосемити и Хай-Сьерра",
+        "name_en": "Yosemite & High Sierra",
+        "name_kk": "Йосемити және Хай-Сьерра",
+        "area_km2": 4379,
+        "offline_mb": 28,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.46,
+          37.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:mount-rainier",
+        "kind": "region",
+        "regionId": "mount-rainier",
+        "status": "ready",
+        "countries": "us",
+        "name_ru": "Маунт-Рейнир и Каскадные горы",
+        "name_en": "Mount Rainier & Cascade Range",
+        "name_kk": "Маунт-Рейнир және Каскад таулары",
+        "area_km2": 4512,
+        "offline_mb": 29,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.76,
+          46.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:fitz-roy",
+        "kind": "region",
+        "regionId": "fitz-roy",
+        "status": "ready",
+        "countries": "ar,cl",
+        "name_ru": "Фицрой, Серро-Торре и Эль-Чалтен",
+        "name_en": "Fitz Roy, Cerro Torre & El Chaltén",
+        "name_kk": "Фицрой, Серро-Торре және Эль-Чалтен",
+        "area_km2": 4602,
+        "offline_mb": 20,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1,
+          -49.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "region:cordillera-blanca",
+        "kind": "region",
+        "regionId": "cordillera-blanca",
+        "status": "ready",
+        "countries": "pe",
+        "name_ru": "Кордильера-Бланка и Уаскаран",
+        "name_en": "Cordillera Blanca & Huascarán",
+        "name_kk": "Кордильера-Бланка және Уаскаран",
+        "area_km2": 4745,
+        "offline_mb": 25,
+        "rank": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.57,
+          -9.2
+        ]
+      }
     }
   ]
 }

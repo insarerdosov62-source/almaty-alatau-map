@@ -1,0 +1,30 @@
+{
+  "file": "terraform/satellite-4k.webp",
+  "regionId": "mont-blanc",
+  "width": 4096,
+  "height": 3272,
+  "crs": "EPSG:4326",
+  "bounds_edges": {
+    "west": 6.45,
+    "east": 7.35,
+    "south": 45.58,
+    "north": 46.16
+  },
+  "orientation": "north-up, west at left",
+  "source": "Copernicus Sentinel-2 MSI Level-2A, red B04 / green B03 / blue B02 surface reflectance",
+  "item_id": "S2A_31TGL_20260724_0_L2A+S2A_32TLR_20260724_1_L2A+S2A_31TGM_20260724_0_L2A+S2A_32TLS_20260724_1_L2A",
+  "time_utc": "2026-07-24T10:38:39.649000Z",
+  "sun_azimuth_deg": 148.065610374447,
+  "sun_elevation_deg": 61.212037483414804,
+  "full_tile_cloud_percent": 0.001072,
+  "attribution": "Contains modified Copernicus Sentinel data",
+  "license": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+  "item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_31TGL_20260724_0_L2A",
+  "assets": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/31/T/GL/2026/7/S2A_31TGL_20260724_0_L2A/B04.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/31/T/GL/2026/7/S2A_31TGL_20260724_0_L2A/B03.tif",
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/31/T/GL/2026/7/S2A_31TGL_20260724_0_L2A/B02.tif"
+  },
+  "sha256": "e2feb5aa350a8343d59dc23349404f2854a6eb655cb9ba9629c3870fd3660ad1",
+  "bytes": 4339086
+}

@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "57aac55506b113a8d560b0b45ad33e26615951e53afb05de5635f341d81bdab5"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-1e285ab9ab5f",
+  "regionId": "yosemite",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

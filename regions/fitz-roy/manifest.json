@@ -1,0 +1,264 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "fitz-roy",
+  "build": "104",
+  "generated": "2026-12-31T14:43:21.516484Z",
+  "bounds": {
+    "west": -73.56,
+    "east": -72.64,
+    "south": -49.58,
+    "north": -48.96
+  },
+  "base": 250,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 3313,
+    "ny1s": 2233,
+    "offsetM": 0,
+    "scaleM": 0.1
+  },
+  "totalBytes": 20818848,
+  "files": [
+    {
+      "path": "regions/fitz-roy/data/cartographia/current.json",
+      "bytes": 256,
+      "sha256": "d7c70d2b2947e73ff78f55765ef36007dd9c7a7e1d6bd023089f94346fad2e39",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/base.pmtiles",
+      "bytes": 2338135,
+      "sha256": "7f8226f90fbee30dcb274f63ef542260c5f695ff75c981394d85cd3e7e94127d",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/catalog.json",
+      "bytes": 109578,
+      "sha256": "d5f2ba3af20b99dd4f1de46677c88a2ec958d9ae0929908ee1037922fc05384f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/current.json",
+      "bytes": 256,
+      "sha256": "d7c70d2b2947e73ff78f55765ef36007dd9c7a7e1d6bd023089f94346fad2e39",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/inventory.json",
+      "bytes": 3822,
+      "sha256": "6755d2b99ad0efc4eda7afb2a4d70def2c1078bd81c7a4f4c28ac2c4f310c1fd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/manifest.json",
+      "bytes": 2354,
+      "sha256": "5ff497c3a42dd154dd8c34fd13fb3f3e3778f3f8cd92f8fd8ed6cae39ab317c7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/provenance.json",
+      "bytes": 2090,
+      "sha256": "9f3a6775833e8cb76d1c3311e6c16f4426f7680e495445983ec1811d458b0126",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/cartographia/packs/mf-ceb2ba665b15/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/current.json",
+      "bytes": 263,
+      "sha256": "99348d275726255b333daa002aba52a2b4e1b22239cc3f48ec384b287a76011a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/current.json",
+      "bytes": 263,
+      "sha256": "99348d275726255b333daa002aba52a2b4e1b22239cc3f48ec384b287a76011a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/graph.pf1",
+      "bytes": 193471,
+      "sha256": "c39395cd94c0cf71f06b715c5d583787f55ec85cf9dbb61e34c8374dcf7637a9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/manifest.json",
+      "bytes": 1482,
+      "sha256": "83eede05563f939ad8c39dcc744a8c8589651763d5df4490b6da91857c54d5ed",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/provenance.json",
+      "bytes": 1450,
+      "sha256": "73c8bd6d4e20bbc1ae3581e7de72db59ee64f57c6e080d08111d797a275f34a7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/routes-geom.pf1",
+      "bytes": 307834,
+      "sha256": "9ab2b9377fb6d73ab929bc5df7fc7b97781e1e490e214fba0ac8b7379b5d98c0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/routes-index.json",
+      "bytes": 63389,
+      "sha256": "d94093e475ddfaefaea441a682b4d1a9f93b645862585a883e7a86d8431c1ff9",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/routes-ways.json",
+      "bytes": 66416,
+      "sha256": "3dcc5090c068d7f89f7072ecae4703dd79d263c9801ef180d426a5371db1611f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/pathfinder/packs/pf-0a491f2da428/trailheads.json",
+      "bytes": 2561,
+      "sha256": "fd2013486c3fc81a9a894d28b6f35419d8140faea370f210e3ba8c073515c9cf",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 297,
+      "sha256": "fd00b5dc6b67e3907464a759146a6fa91b8f855b1501c0c42dfe58b76a6d5926",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/data/summit-tracks.json",
+      "bytes": 127466,
+      "sha256": "a0c03c3ee5b501546204987ebfe3df091dcedd5b199f92a2cbcfc81f0e80bafd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/dem-source.json",
+      "bytes": 1663,
+      "sha256": "831918572022580917741443d5823a32e577984dd8a76b7968eea45d5f11e18e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/heights.bin",
+      "bytes": 2626050,
+      "sha256": "688c81e09ebbdf125419ceba2a48c299a69af7307b79d3673835895162c110ef",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fitz-roy/peaks/credits.json",
+      "bytes": 18099,
+      "sha256": "84a2b41a1b5ed74e9e31cfa56102882cb040657f677c83fde1ba64dc37469ec4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/satellite-source.json",
+      "bytes": 1347,
+      "sha256": "03fe0fe2d437662570b4d8877e55b928836eb800c8772ba6202270156f01647d",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/ATTRIBUTION.txt",
+      "bytes": 925,
+      "sha256": "ac5e47afe8e77456ef288717c272f31a44dd4a946fdd90ba3c86d8c0fdfcc7e1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/ao-shadow.png",
+      "bytes": 4364270,
+      "sha256": "ed19a3aa9df0efb03d956215b4e5f882e802d1bec924208a9013e9eb0b209013",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/biome-atlas.webp",
+      "bytes": 666780,
+      "sha256": "4eef4b5a80c8016d21d0aabe82fe616b518e734ee01ed568ba0b28613c985069",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/heights-1arcsec.bin.gz",
+      "bytes": 7099494,
+      "sha256": "6458f5bc8bab5ce1eccdfc1ea35fdf0b0e36aeb04dcdb92a7c1c7187fc96f0da",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/horizon-east-15km.bin.gz",
+      "bytes": 89356,
+      "sha256": "36269c70d4b1c19d1bbc75db9c94b8ceb1db90bf8f7e65441448fd7638c8723d",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/provenance.json",
+      "bytes": 4438,
+      "sha256": "9409cc526e6e5c21f24f9bbef112bd238ffa0683af93f68915e36e6ed54233d8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/satellite-4k.webp",
+      "bytes": 2241410,
+      "sha256": "1bcaba00605bdbffc7e57293bfee10b50daf3d54ca42c45a9b8f2724954dc3dd",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fitz-roy/terraform/surface-masks.png",
+      "bytes": 239026,
+      "sha256": "b08ceeb9014d6546ecf9c266bed5116105e239d2f55fdd7da1a0fb2af01acd63",
+      "mime": "image/png"
+    }
+  ]
+}

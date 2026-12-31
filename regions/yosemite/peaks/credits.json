@@ -1,0 +1,317 @@
+{
+  "osm:node/4338669222": {
+    "title": "Хаф-Доум",
+    "title_en": "Half Dome",
+    "title_kk": "Хаф-Доум",
+    "aliases": [
+      "Хаф-Доум",
+      "Half Dome"
+    ],
+    "eleM": 2695,
+    "eleSource": "USGS / OSM (2 695 м)",
+    "artist": "Diliff",
+    "alt": "Гранитный купол Хаф-Доум (2 695 м) с точки Глейшер-Пойнт",
+    "alt_en": "Half Dome (2,695 m) granite monolith viewed from Glacier Point",
+    "alt_kk": "Глейшер-Пойнттен көрінген Хаф-Доум (2 695 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Half%20Dome%20from%20Glacier%20Point%2C%20Yosemite%20NP%20-%20Diliff.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Half%20Dome%20from%20Glacier%20Point%2C%20Yosemite%20NP%20-%20Diliff.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Half_Dome",
+    "summary": {
+      "ru": "Культовый гранитный купол (2 695 м) в восточной оконечности долины Йосемити со знаменитой отвесной северо-западной стеной и тросовым маршрутом.",
+      "en": "Iconic granite crest (2,695 m) at the eastern end of Yosemite Valley with its sheer northwest face and famous cables route.",
+      "kk": "Йосемити аңғарындағы әйгілі Хаф-Доум гранит шыңы (2 695 м)."
+    }
+  },
+  "osm:node/6256710614": {
+    "title": "Эль-Капитан",
+    "title_en": "El Capitan",
+    "title_kk": "Эль-Капитан",
+    "aliases": [
+      "Эль-Капитан",
+      "El Capitan"
+    ],
+    "eleM": 2307,
+    "eleSource": "USGS / OSM (2 307 м)",
+    "artist": "Charles Roscoe Savage",
+    "alt": "Отвесная гранитная стена Эль-Капитан (2 307 м) в долине Йосемити",
+    "alt_en": "El Capitan (2,307 m) vertical granite monolith in Yosemite Valley",
+    "alt_kk": "Йосемити аңғарындағы Эль-Капитан қабырғасы (2 307 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Capitan%2C%20Yosemite%20Valley%2C%20California.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:El%20Capitan%2C%20Yosemite%20Valley%2C%20California.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/El_Capitan",
+    "summary": {
+      "ru": "900-метровый вертикальный гранитный монолит (2 307 м) на северной стороне долины Йосемити — мировая столица биг-волл альпинизма.",
+      "en": "900 m vertical granite monolith (2,307 m) rising from the north side of Yosemite Valley, the world capital of big-wall climbing.",
+      "kk": "Биіктігі 900 м тік Эль-Капитан гранит монолиті (2 307 м)."
+    }
+  },
+  "osm:node/331507160": {
+    "title": "Глейшер-Пойнт",
+    "title_en": "Glacier Point",
+    "title_kk": "Глейшер-Пойнт",
+    "aliases": [
+      "Глейшер-Пойнт",
+      "Glacier Point"
+    ],
+    "eleM": 2199,
+    "eleSource": "USGS / OSM (2 199 м)",
+    "artist": "Diliff",
+    "alt": "Закат над долиной Йосемити со смотровой площадки Глейшер-Пойнт",
+    "alt_en": "Glacier Point overlook (2,199 m) at sunset above Yosemite Valley",
+    "alt_kk": "Глейшер-Пойнт шолу алаңындағы күн батуы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glacier%20Point%20at%20Sunset%2C%20Yosemite%20NP%2C%20CA%2C%20US%20-%20Diliff.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Glacier%20Point%20at%20Sunset%2C%20Yosemite%20NP%2C%20CA%2C%20US%20-%20Diliff.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Glacier_Point",
+    "summary": {
+      "ru": "Панорамная площадка (2 199 м) на южном борту долины Йосемити с видом на Хаф-Доум, водопады Йосемити, Вернал и Невада.",
+      "en": "Panoramic overlook (2,199 m) on the south rim of Yosemite Valley facing Half Dome, Yosemite Falls, Vernal Fall, and Nevada Fall.",
+      "kk": "Йосемити аңғары үстіндегі 2 199 м биіктіктегі әйгілі шолу алаңы."
+    }
+  },
+  "osm:node/2389658224": {
+    "title": "Водопад Аппер-Йосемити-Фолл",
+    "title_en": "Upper Yosemite Fall",
+    "title_kk": "Йосемити сарқырамасы",
+    "aliases": [
+      "Водопады Йосемити",
+      "Yosemite Falls",
+      "Upper Yosemite Fall"
+    ],
+    "eleM": 1995,
+    "eleSource": "USGS / OSM",
+    "artist": "chensiyuan",
+    "alt": "Зимний водопад Йосемити в одноимённой долине",
+    "alt_en": "Yosemite Falls plunging down the north wall of Yosemite Valley",
+    "alt_kk": "Йосемити аңғарындағы сарқырама",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yosemite%20falls%20winter%202010.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite%20falls%20winter%202010.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Yosemite_Falls",
+    "summary": {
+      "ru": "Один из высочайших водопадов Северной Америки (суммарно 739 м), обрушивающийся с северной стены долины Йосемити.",
+      "en": "One of North America's tallest waterfalls (739 m combined drop), plunging down the granite north wall of Yosemite Valley.",
+      "kk": "Солтүстік Америкадағы ең биік сарқырамалардың бірі (739 м)."
+    }
+  },
+  "osm:node/358796073": {
+    "title": "Клаудс-Рест",
+    "title_en": "Clouds Rest",
+    "title_kk": "Клаудс-Рест",
+    "aliases": [
+      "Клаудс-Рест",
+      "Clouds Rest"
+    ],
+    "eleM": 3026,
+    "eleSource": "USGS / OSM (3 026 м)",
+    "artist": "Jimmy Harris from Melbourne, Australia",
+    "alt": "Узкий гранитный гребень Клаудс-Рест (3 026 м) с видом на Хаф-Доум",
+    "alt_en": "Narrow granite ridge of Clouds Rest (3,026 m) overlooking Half Dome",
+    "alt_kk": "Хаф-Доумға қараған Клаудс-Рест жотасы (3 026 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clouds%20Rest%20with%20Half%20Dome%20in%20the%20background.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Clouds%20Rest%20with%20Half%20Dome%20in%20the%20background.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Clouds_Rest",
+    "summary": {
+      "ru": "Эффектная вершина-гребень (3 026 м) между озером Тенайя и долиной Йосемити, на 330 м выше Хаф-Доума.",
+      "en": "Dramatic granite knife-edge ridge (3,026 m) between Tenaya Lake and Yosemite Valley, towering 330 m above Half Dome.",
+      "kk": "Хаф-Доумнан 330 м биік Клаудс-Рест гранит жотасы (3 026 м)."
+    }
+  },
+  "osm:way/29707987": {
+    "title": "Озеро Тенайя",
+    "title_en": "Tenaya Lake",
+    "title_kk": "Тенайя көлі",
+    "aliases": [
+      "Озеро Тенайя",
+      "Тенайя",
+      "Tenaya Lake"
+    ],
+    "eleM": 2484,
+    "eleSource": "USGS / Wikipedia (2 484 м)",
+    "artist": "Moppet65535 (talk · contribs)",
+    "alt": "Альпийское озеро Тенайя (2 484 м) вдоль дороги Тиога-Роуд",
+    "alt_en": "Glacial waters of Tenaya Lake (2,484 m) along Tioga Road",
+    "alt_kk": "Тиога жолы бойындағы Тенайя көлі (2 484 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenaya%20lake%203.jpeg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenaya%20lake%203.jpeg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Tenaya_Lake",
+    "summary": {
+      "ru": "Крупнейшее естественное озеро высокогорного Йосемити (2 484 м), окружённое полированными ледником гранитными куполами.",
+      "en": "Largest natural lake in Yosemite's high country (2,484 m), rimmed by glacially polished granite domes along Tioga Road.",
+      "kk": "Йосемити биік тауларындағы ең ірі табиғи көл — Тенайя (2 484 м)."
+    }
+  },
+  "osm:node/358796058": {
+    "title": "Пик Кафедрал",
+    "title_en": "Cathedral Peak",
+    "title_kk": "Кафедрал шыңы",
+    "aliases": [
+      "Кафедрал-Пик",
+      "Cathedral Peak"
+    ],
+    "eleM": 3326,
+    "eleSource": "USGS / OSM (3 326 м)",
+    "artist": "Frank Kovalchek from Anchorage, Alaska, USA",
+    "alt": "Гранитный шпиль Кафедрал-Пик (3 326 м) над одноимённым озером",
+    "alt_en": "Cathedral Peak (3,326 m) granite spire above Cathedral Lake",
+    "alt_kk": "Кафедрал көлі үстіндегі Кафедрал шыңы (3 326 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cathedral%20Peak%20and%20Lake%20in%20Yosemite.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral%20Peak%20and%20Lake%20in%20Yosemite.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Cathedral_Peak_(California)",
+    "summary": {
+      "ru": "Классический гранитный шпиль (3 326 м) в хребте Кафедрал близ лугов Туолумни, знаменитый своим маршрутом по юго-восточному ребру.",
+      "en": "Classic granite spire (3,326 m) in the Cathedral Range near Tuolumne Meadows, famed for its moderate southeast buttress climb.",
+      "kk": "Туолумни шалғындары маңындағы Кафедрал гранит шыңы (3 326 м)."
+    }
+  },
+  "osm:node/358803166": {
+    "title": "Маунт-Дейна",
+    "title_en": "Mount Dana",
+    "title_kk": "Маунт-Дейна",
+    "aliases": [
+      "Маунт-Дейна",
+      "Mount Dana"
+    ],
+    "eleM": 3981,
+    "eleSource": "USGS / OSM (3 981 м)",
+    "artist": "Jim Bahn",
+    "alt": "Вторая по высоте вершина парка Йосемити — Маунт-Дейна (3 981 м)",
+    "alt_en": "Mount Dana (3,981 m) viewed from the Gaylor Lakes basin",
+    "alt_kk": "Гейлор көлдерінен көрінген Маунт-Дейна (3 981 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dana%20from%20Gaylor.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dana%20from%20Gaylor.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Dana",
+    "summary": {
+      "ru": "Вторая по высоте вершина национального парка Йосемити (3 981 м) прямо над перевалом Тиога и озером Моно.",
+      "en": "Second highest peak in Yosemite National Park (3,981 m), rising directly above Tioga Pass and Mono Lake.",
+      "kk": "Йосемити ұлттық паркінің екінші биік шыңы — Маунт-Дейна (3 981 м)."
+    }
+  },
+  "osm:node/358798681": {
+    "title": "Маунт-Лайелл",
+    "title_en": "Mount Lyell",
+    "title_kk": "Маунт-Лайелл",
+    "aliases": [
+      "Маунт-Лайелл",
+      "Mount Lyell"
+    ],
+    "eleM": 3997,
+    "eleSource": "USGS / OSM (3 997 м)",
+    "artist": "Dcrjsr",
+    "alt": "Высочайшая вершина парка Йосемити — Маунт-Лайелл (3 997 м)",
+    "alt_en": "Mount Lyell (3,997 m), highest peak in Yosemite National Park",
+    "alt_kk": "Йосемити паркінің ең биік шыңы — Маунт-Лайелл (3 997 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt%20Lyell%20from%20Donahue%20shoulder.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt%20Lyell%20from%20Donahue%20shoulder.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Lyell_(California)",
+    "summary": {
+      "ru": "Высочайшая вершина национального парка Йосемити (3 997 м) в Кафедральном хребте с остатками ледника Лайелл.",
+      "en": "Highest point in Yosemite National Park (3,997 m), crowned by the retreating Lyell Glacier above the John Muir Trail.",
+      "kk": "Йосемити ұлттық паркінің ең биік шыңы (3 997 м)."
+    }
+  },
+  "osm:node/358807186": {
+    "title": "Маунт-Риттер",
+    "title_en": "Mount Ritter",
+    "title_kk": "Маунт-Риттер",
+    "aliases": [
+      "Маунт-Риттер",
+      "Mount Ritter"
+    ],
+    "eleM": 4008,
+    "eleSource": "USGS / OSM (4 008 м)",
+    "artist": "Mel",
+    "alt": "Тёмные пики Маунт-Риттер (4 008 м) и Баннер-Пик",
+    "alt_en": "Mount Ritter (4,008 m) and Banner Peak in the Ansel Adams Wilderness",
+    "alt_kk": "Маунт-Риттер (4 008 м) және Баннер-Пик шыңдары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritter%20and%20banner.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Ritter%20and%20banner.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Ritter",
+    "summary": {
+      "ru": "Высшая точка хребта Риттер (4 008 м) в заказнике Ансел-Адамс — самый высокий пик карты Йосемити и Хай-Сьерра.",
+      "en": "Highest summit of the Ritter Range (4,008 m) in the Ansel Adams Wilderness and highest peak in this region.",
+      "kk": "Ансел-Адамс қорығындағы Риттер жотасының ең биік шыңы (4 008 м)."
+    }
+  },
+  "osm:relation/207450": {
+    "title": "Озеро Таузанд-Айленд",
+    "title_en": "Thousand Island Lake",
+    "title_kk": "Таузанд-Айленд көлі",
+    "aliases": [
+      "Таузанд-Айленд",
+      "Thousand Island Lake"
+    ],
+    "eleM": 2997,
+    "eleSource": "USGS / Wikipedia (2 997 м)",
+    "artist": "Dcrjsr (talk · contribs)",
+    "alt": "Высокогорное озеро Таузанд-Айленд и вершина Баннер-Пик",
+    "alt_en": "Thousand Island Lake (2,997 m) reflecting Banner Peak along the JMT",
+    "alt_kk": "Баннер-Пик аясындағы Таузанд-Айленд көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt%20Banner%20and%20Thousand%20Island%20Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mt%20Banner%20and%20Thousand%20Island%20Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Thousand_Island_Lake",
+    "summary": {
+      "ru": "Знаковое высокогорное озеро (2 997 м) с сотнями гранитных островков на тропе Джона Мьюира (JMT) у подножия Баннер-Пик.",
+      "en": "Iconic alpine basin (2,997 m) dotted with granite islets beneath Banner Peak along the John Muir Trail.",
+      "kk": "Джон Мьюир соқпағындағы мың аралды тау көлі (2 997 м)."
+    }
+  },
+  "osm:node/1343514149": {
+    "title": "Перевал Тиога",
+    "title_en": "Tioga Pass",
+    "title_kk": "Тиога асуы",
+    "aliases": [
+      "Перевал Тиога",
+      "Тиога",
+      "Tioga Pass"
+    ],
+    "eleM": 3031,
+    "eleSource": "USGS / OSM (3 031 м)",
+    "artist": "Oliver Ratzesberger",
+    "alt": "Высокогорный перевал Тиога (3 031 м) — восточные ворота Йосемити",
+    "alt_en": "Tioga Pass (3,031 m), the eastern gateway over the Sierra Crest",
+    "alt_kk": "Йосемитидің шығыс қақпасы — Тиога асуы (3 031 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tioga%20Pass.png?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tioga%20Pass.png",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tioga_Pass",
+    "summary": {
+      "ru": "Самый высокий автомобильный перевал Калифорнии (3 031 м), соединяющий луга Туолумни с восточным склоном Сьерры и озером Моно.",
+      "en": "Highest highway pass in California (3,031 m), linking Tuolumne Meadows with the eastern Sierra and Mono Basin.",
+      "kk": "Калифорниядағы ең биік автокөлік асуы — Тиога (3 031 м)."
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "everest-khumbu",
-  "build": "90",
+  "build": "104",
   "generated": "2026-12-29T13:26:24.540Z",
   "bounds": {
     "west": 86.58,

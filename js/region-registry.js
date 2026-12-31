@@ -37,9 +37,9 @@
     return Object.freeze({
       enabled: true,
       urlTemplate: DEFAULT_TILE_TEMPLATE,
-      minZoom: 12,
+      minZoom: 11,
       maxZoom: 17,
-      maxTiles: 256,
+      maxTiles: 384,
       attribution: "Tiles © Esri — World Imagery, Maxar, Earthstar Geographics",
       attributionUrl: "https://www.esri.com/",
       ...(overrides || {}),
@@ -59,6 +59,13 @@
     in: Object.freeze({ code: "in", flag: "🇮🇳", ru: "Индия", en: "India", kk: "Үндістан" }),
     jp: Object.freeze({ code: "jp", flag: "🇯🇵", ru: "Япония", en: "Japan", kk: "Жапония" }),
     ir: Object.freeze({ code: "ir", flag: "🇮🇷", ru: "Иран", en: "Iran", kk: "Иран" }),
+    fr: Object.freeze({ code: "fr", flag: "🇫🇷", ru: "Франция", en: "France", kk: "Франция" }),
+    it: Object.freeze({ code: "it", flag: "🇮🇹", ru: "Италия", en: "Italy", kk: "Италия" }),
+    ch: Object.freeze({ code: "ch", flag: "🇨🇭", ru: "Швейцария", en: "Switzerland", kk: "Швейцария" }),
+    us: Object.freeze({ code: "us", flag: "🇺🇸", ru: "США", en: "United States", kk: "АҚШ" }),
+    ar: Object.freeze({ code: "ar", flag: "🇦🇷", ru: "Аргентина", en: "Argentina", kk: "Аргентина" }),
+    cl: Object.freeze({ code: "cl", flag: "🇨🇱", ru: "Чили", en: "Chile", kk: "Чили" }),
+    pe: Object.freeze({ code: "pe", flag: "🇵🇪", ru: "Перу", en: "Peru", kk: "Перу" }),
   });
 
   function countryCodeToFlag(code) {
@@ -2110,6 +2117,717 @@
         }),
       }),
       paths: makePlaceholderPaths("gongga-shan"),
+    }),
+    "mont-blanc": Object.freeze({
+      id: "mont-blanc",
+      country: Object.freeze(["fr", "it", "ch"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 6.45,
+        east: 7.35,
+        south: 45.58,
+        north: 46.16,
+      }),
+      base: 360,
+      maxElevation: 4806,
+      areaKm2: 4494,
+      estimatedOfflineMb: 61,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2161,
+        ny1s: 1393,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 7.35,
+        east: 7.53,
+        south: 45.58,
+        north: 46.16,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([6.6, 6.9, 7.2]),
+        lat: Object.freeze([45.72, 45.87, 46.02]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/281399025",
+          badge: Object.freeze({
+            ru: "Монблан · 4 806 м",
+            en: "Mont Blanc · 4,806 m",
+            kk: "Монблан · 4 806 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/167075493",
+          badge: Object.freeze({
+            ru: "Эгюий-дю-Миди · 3 842 м",
+            en: "Aiguille du Midi · 3,842 m",
+            kk: "Эгюий-дю-Миди · 3 842 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/26863024",
+          badge: Object.freeze({
+            ru: "Гранд-Жорас · 4 208 м",
+            en: "Grandes Jorasses · 4,208 m",
+            kk: "Гранд-Жорас · 4 208 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/107981",
+          badge: Object.freeze({
+            ru: "Озеро Лак-Блан · 2 352 м",
+            en: "Lac Blanc · 2,352 m",
+            kk: "Лак-Блан көлі · 2 352 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Монблан и Шамони",
+          range: "Западные Альпы · Тур дю Монблан · Гран-Комбен",
+          locationLabel: "Франция / Италия / Швейцария",
+          description:
+            "Высочайший массив Западной Европы — Монблан (4 806 м), Шамони, Эгюий-дю-Миди (3 842 м), ледник Мер-де-Глас, Гранд-Жорас (4 208 м), Эгюий-Верт (4 122 м), Ле-Дрю, озеро Лак-Блан, Курмайёр, Валь-Вени и Валь-Ферре, полный маршрут Тур дю Монблан (TMB), Ле-Контамин, Лак-де-Розленд, перевал Большой Сен-Бернар, Шампе-Лак, Эмоссон и Гран-Комбен (4 314 м).",
+        }),
+        en: Object.freeze({
+          title: "Mont Blanc & Chamonix",
+          range: "Western Alps · Tour du Mont Blanc · Grand Combin",
+          locationLabel: "France / Italy / Switzerland",
+          description:
+            "Western Europe's highest massif — Mont Blanc (4,806 m), Chamonix-Mont-Blanc, Aiguille du Midi (3,842 m), Mer de Glace, Grandes Jorasses (4,208 m), Aiguille Verte (4,122 m), Les Drus, Lac Blanc, Courmayeur, Val Veny and Val Ferret, full Tour du Mont Blanc (TMB), Les Contamines, Lac de Roselend, Great St Bernard Pass, Champex-Lac, Emosson, and Grand Combin (4,314 m).",
+        }),
+        kk: Object.freeze({
+          title: "Монблан және Шамони",
+          range: "Батыс Альпі · Тур дю Монблан · Гран-Комбен",
+          locationLabel: "Франция / Италия / Швейцария",
+          description:
+            "Батыс Еуропаның ең биік сілемі — Монблан (4 806 м), Шамони, Эгюий-дю-Миди (3 842 м), Мер-де-Глас мұздығы, Гранд-Жорас (4 208 м), Эгюий-Верт (4 122 м), Ле-Дрю, Лак-Блан көлі, Курмайёр, Валь-Вени, Валь-Ферре, толық Тур дю Монблан (TMB), Ле-Контамин, Розленд көлі, Үлкен Сен-Бернар асуы, Шампе-Лак, Эмоссон және Гран-Комбен (4 314 м).",
+        }),
+      }),
+      paths: makePlaceholderPaths("mont-blanc"),
+    }),
+    "matterhorn-zermatt": Object.freeze({
+      id: "matterhorn-zermatt",
+      country: Object.freeze(["ch", "it"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 7.36,
+        east: 8.18,
+        south: 45.7,
+        north: 46.28,
+      }),
+      base: 370,
+      maxElevation: 4634,
+      areaKm2: 4086,
+      estimatedOfflineMb: 60,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2953,
+        ny1s: 2089,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      demPatch: Object.freeze({
+        id: "matterhorn-5m",
+        file: "terraform/dem-patch-matterhorn-5m.bin.gz",
+        bounds: Object.freeze({
+          west: 7.632,
+          east: 7.688,
+          south: 45.952,
+          north: 45.998,
+        }),
+        nx: 867,
+        ny: 1025,
+        offsetM: 0,
+        scaleM: 0.1,
+        source: "swisstopo swissALTI3D (2024, 2 m -> 5 m)",
+      }),
+      horizonEast: Object.freeze({
+        west: 8.18,
+        east: 8.36,
+        south: 45.7,
+        north: 46.28,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([7.5, 7.77, 8.04]),
+        lat: Object.freeze([45.82, 45.99, 46.16]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/26863664",
+          badge: Object.freeze({
+            ru: "Маттерхорн · 4 478 м",
+            en: "Matterhorn · 4,478 m",
+            kk: "Маттерхорн · 4 478 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/414760065",
+          badge: Object.freeze({
+            ru: "Дюфуршпитце · 4 634 м",
+            en: "Dufourspitze · 4,634 m",
+            kk: "Дюфуршпитце · 4 634 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/13135951441",
+          badge: Object.freeze({
+            ru: "Вайсхорн · 4 506 м",
+            en: "Weisshorn · 4,506 m",
+            kk: "Вайсхорн · 4 506 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/8925949718",
+          badge: Object.freeze({
+            ru: "Горнерграт · 3 135 м",
+            en: "Gornergrat · 3,135 m",
+            kk: "Горнерграт · 3 135 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Маттерхорн, Церматт и Монте-Роза",
+          range: "Пеннинские Альпы · Вале · Валле-д'Аоста",
+          locationLabel: "Швейцария / Италия",
+          description:
+            "Корона четырёхтысячников Пеннинских Альп — Маттерхорн / Червино (4 478 м), пик Дюфур / Монте-Роза (4 634 м), Дом (4 545 м), Лискамм (4 527 м), Вайсхорн (4 506 м), Дан-Бланш (4 357 м), Брайтхорн (4 164 м), Церматт, Горнерграт и ледник Горнер, Саас-Фе, Червиния, Грессоней, Аланья, Макуньяга, Валь-д'Аннивье / Циналь, Аролла и плотина Гранд-Диксанс.",
+        }),
+        en: Object.freeze({
+          title: "Matterhorn, Zermatt & Monte Rosa",
+          range: "Pennine Alps · Valais · Aosta / Piedmont",
+          locationLabel: "Switzerland / Italy",
+          description:
+            "Crown of the Pennine Alps — Matterhorn / Cervino (4,478 m), Monte Rosa / Dufourspitze (4,634 m), Dom (4,545 m), Lyskamm (4,527 m), Weisshorn (4,506 m), Dent Blanche (4,357 m), Breithorn (4,164 m), Zermatt, Gornergrat and Gorner Glacier, Saas-Fee, Breuil-Cervinia, Gressoney, Alagna, Macugnaga, Val d'Anniviers / Zinal, Arolla, and Grande Dixence / Lac des Dix.",
+        }),
+        kk: Object.freeze({
+          title: "Маттерхорн, Церматт және Монте-Роза",
+          range: "Пеннин Альпілері · Вале · Аоста",
+          locationLabel: "Швейцария / Италия",
+          description:
+            "Пеннин Альпілерінің төртмыңдық тәжі — Маттерхорн (4 478 м), Дюфуршпитце / Монте-Роза (4 634 м), Дом (4 545 м), Лискамм (4 527 м), Вайсхорн (4 506 м), Дан-Бланш (4 357 м), Брайтхорн (4 164 м), Церматт, Горнерграт, Саас-Фе, Червиния, Грессоней, Аланья, Макуньяга, Циналь, Аролла және Гранд-Диксанс бөгеті.",
+        }),
+      }),
+      paths: Object.freeze({
+        ...makePlaceholderPaths("matterhorn-zermatt"),
+        demPatch: "./regions/matterhorn-zermatt/terraform/dem-patch-matterhorn-5m.bin.gz",
+      }),
+    }),
+    "dolomites": Object.freeze({
+      id: "dolomites",
+      country: Object.freeze(["it"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 11.52,
+        east: 12.42,
+        south: 46.24,
+        north: 46.8,
+      }),
+      base: 411,
+      maxElevation: 3343,
+      areaKm2: 4288,
+      estimatedOfflineMb: 63,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 3241,
+        ny1s: 2017,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 12.42,
+        east: 12.6,
+        south: 46.24,
+        north: 46.8,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([11.68, 11.97, 12.26]),
+        lat: Object.freeze([46.36, 46.52, 46.68]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/534251275",
+          badge: Object.freeze({
+            ru: "Мармолада · 3 343 м",
+            en: "Marmolada · 3,343 m",
+            kk: "Мармолада · 3 343 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/11050889060",
+          badge: Object.freeze({
+            ru: "Тре-Чиме · 2 999 м",
+            en: "Tre Cime · 2,999 m",
+            kk: "Тре-Чиме · 2 999 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/457032496",
+          badge: Object.freeze({
+            ru: "Сечеда · 2 519 м",
+            en: "Seceda · 2,519 m",
+            kk: "Сечеда · 2 519 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/14517899",
+          badge: Object.freeze({
+            ru: "Брайес · 1 496 м",
+            en: "Lago di Braies · 1,496 m",
+            kk: "Брайес көлі · 1 496 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Доломитовые Альпы",
+          range: "Доломиты · Южный Тироль · Венето · Трентино",
+          locationLabel: "Италия",
+          description:
+            "Известняковые башни Доломитовых Альп — Мармолада / Пунта-Пенья (3 343 м), Антелао (3 264 м), Тофана-ди-Меццо (3 244 м), Монте-Чиветта (3 220 м), Пале-ди-Сан-Мартино (3 192 м), Сассолунго (3 181 м), массив Селла / Пиц-Боэ (3 152 м), Тре-Чиме-ди-Лаваредо (2 999 м), Сечеда и Одле, Альпе-ди-Сьюзи, Катиначчо / Розенгартен, Кортина-д'Ампеццо, Валь-Гардена, Альта-Бадия, озёра Брайес, Сорапис, Мизурина, Карецца и маршруты Alta Via 1 и 2.",
+        }),
+        en: Object.freeze({
+          title: "Dolomites",
+          range: "Dolomites · South Tyrol · Veneto · Trentino",
+          locationLabel: "Italy",
+          description:
+            "Pale limestone spires of the Italian Dolomites — Marmolada / Punta Penia (3,343 m), Antelao (3,264 m), Tofana di Mezzo (3,244 m), Monte Civetta (3,220 m), Pale di San Martino (3,192 m), Sassolungo (3,181 m), Sella Group / Piz Boè (3,152 m), Tre Cime di Lavaredo (2,999 m), Seceda & Odle/Geisler, Alpe di Siusi, Catinaccio / Rosengarten, Cortina d'Ampezzo, Val Gardena, Alta Badia, Lakes Braies, Sorapis, Misurina, and Carezza, and Alta Via 1 & 2.",
+        }),
+        kk: Object.freeze({
+          title: "Доломит Альпілері",
+          range: "Доломиттер · Оңтүстік Тироль · Венето",
+          locationLabel: "Италия",
+          description:
+            "Италиядағы Доломит Альпілері — Мармолада / Пунта-Пенья (3 343 м), Антелао (3 264 м), Тофана-ди-Меццо (3 244 м), Монте-Чиветта (3 220 м), Сассолунго (3 181 м), Селла / Пиц-Боэ (3 152 м), Тре-Чиме-ди-Лаваредо (2 999 м), Сечеда, Кортина-д'Ампеццо, Валь-Гардена, Брайес, Сорапис, Мизурина және Карецца көлдері.",
+        }),
+      }),
+      paths: makePlaceholderPaths("dolomites"),
+    }),
+    "yosemite": Object.freeze({
+      id: "yosemite",
+      country: Object.freeze(["us"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: -119.86,
+        east: -119.06,
+        south: 37.48,
+        north: 38.04,
+      }),
+      base: 457,
+      maxElevation: 4008,
+      areaKm2: 4379,
+      estimatedOfflineMb: 28,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 2881,
+        ny1s: 2017,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: -119.06,
+        east: -118.88,
+        south: 37.48,
+        north: 38.04,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([-119.7, -119.46, -119.22]),
+        lat: Object.freeze([37.6, 37.76, 37.92]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/4338669222",
+          badge: Object.freeze({
+            ru: "Хаф-Доум · 2 695 м",
+            en: "Half Dome · 2,695 m",
+            kk: "Хаф-Доум · 2 695 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/6256710614",
+          badge: Object.freeze({
+            ru: "Эль-Капитан · 2 307 м",
+            en: "El Capitan · 2,307 m",
+            kk: "Эль-Капитан · 2 307 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/358798681",
+          badge: Object.freeze({
+            ru: "Маунт-Лайелл · 3 997 м",
+            en: "Mount Lyell · 3,997 m",
+            kk: "Маунт-Лайелл · 3 997 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/358796073",
+          badge: Object.freeze({
+            ru: "Клаудс-Рест · 3 026 м",
+            en: "Clouds Rest · 3,026 m",
+            kk: "Клаудс-Рест · 3 026 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Йосемити и Хай-Сьерра",
+          range: "Сьерра-Невада · Калифорния",
+          locationLabel: "США",
+          description:
+            "Гранитные монолиты долины Йосемити и высокогорной Сьерры — Эль-Капитан (2 307 м), Хаф-Доум (2 695 м), Глейшер-Пойнт, водопады Йосемити, Клаудс-Рест (3 026 м), озеро Тенайя, пик Кафедрал (3 326 м), луга Туолумни, перевал Тиога (3 031 м), Маунт-Дейна (3 981 м), Маунт-Коннесс (3 839 м), Маунт-Лайелл (3 997 м), Маунт-Риттер (4 008 м), Баннер-Пик, озеро Таузанд-Айленд, водохранилище Хетч-Хетчи и роща Марипоса.",
+        }),
+        en: Object.freeze({
+          title: "Yosemite & High Sierra",
+          range: "Sierra Nevada · California",
+          locationLabel: "United States",
+          description:
+            "Granite monoliths of Yosemite Valley and the High Sierra — El Capitan (2,307 m), Half Dome (2,695 m), Glacier Point, Yosemite Falls, Clouds Rest (3,026 m), Tenaya Lake, Cathedral Peak (3,326 m), Tuolumne Meadows, Tioga Pass (3,031 m), Mount Dana (3,981 m), Mount Conness (3,839 m), Mount Lyell (3,997 m), Mount Ritter (4,008 m), Banner Peak, Thousand Island Lake, Hetch Hetchy Reservoir, and Mariposa Grove.",
+        }),
+        kk: Object.freeze({
+          title: "Йосемити және Хай-Сьерра",
+          range: "Сьерра-Невада · Калифорния",
+          locationLabel: "АҚШ",
+          description:
+            "Калифорниядағы Йосемити аңғары мен Сьерра-Невада гранит шыңдары — Эль-Капитан (2 307 м), Хаф-Доум (2 695 м), Глейшер-Пойнт, Йосемити сарқырамалары, Клаудс-Рест (3 026 м), Тенайя көлі, Кафедрал шыңы, Туолумни шалғындары, Тиога асуы, Маунт-Лайелл (3 997 м) және Маунт-Риттер (4 008 м).",
+        }),
+      }),
+      paths: makePlaceholderPaths("yosemite"),
+    }),
+    "mount-rainier": Object.freeze({
+      id: "mount-rainier",
+      country: Object.freeze(["us"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: -122.22,
+        east: -121.3,
+        south: 46.56,
+        north: 47.14,
+      }),
+      base: 39,
+      maxElevation: 4392,
+      areaKm2: 4512,
+      estimatedOfflineMb: 29,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 3313,
+        ny1s: 2089,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: -121.3,
+        east: -121.12,
+        south: 46.56,
+        north: 47.14,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([-122.04, -121.76, -121.48]),
+        lat: Object.freeze([46.68, 46.85, 47.02]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/1744903493",
+          badge: Object.freeze({
+            ru: "Маунт-Рейнир · 4 392 м",
+            en: "Mount Rainier · 4,392 m",
+            kk: "Маунт-Рейнир · 4 392 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1905075018",
+          badge: Object.freeze({
+            ru: "Лагерь Мьюр · 3 072 м",
+            en: "Camp Muir · 3,072 m",
+            kk: "Мьюр лагері · 3 072 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/356549778",
+          badge: Object.freeze({
+            ru: "Литл-Тахома · 3 395 м",
+            en: "Little Tahoma · 3,395 m",
+            kk: "Литл-Тахома · 3 395 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/348178753",
+          badge: Object.freeze({
+            ru: "Пик Толми · 1 810 м",
+            en: "Tolmie Peak · 1,810 m",
+            kk: "Толми шыңы · 1 810 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Маунт-Рейнир и Каскадные горы",
+          range: "Каскадные горы · Вашингтон",
+          locationLabel: "США",
+          description:
+            "Стратовулкан Маунт-Рейнир / Колумбия-Крест (4 392 м), Литл-Тахома (3 395 м), ледники Эммонс, Нискуолли, Тахома и Карбон, лагерь Мьюр (3 072 м), Парадайз, Санрайз, хребет Татуш, озёра Рефлекшн и Мович, пик Толми, Спрей-Парк, Лонгмайр, перевал Чинук, Кристал-Маунтин и полный кольцевой маршрут Wonderland Trail.",
+        }),
+        en: Object.freeze({
+          title: "Mount Rainier & Cascade Range",
+          range: "Cascade Range · Washington",
+          locationLabel: "United States",
+          description:
+            "Glaciated stratovolcano Mount Rainier / Columbia Crest (4,392 m), Little Tahoma Peak (3,395 m), Emmons, Nisqually, Tahoma, and Carbon Glaciers, Camp Muir (3,072 m), Paradise, Sunrise, Skyline Trail, the full 93-mile Wonderland Trail, Tatoosh Range, Reflection Lakes, Mowich Lake, Tolmie Peak, Spray Park, Longmire, Ohanapecosh, Chinook Pass & Naches Peak, Crystal Mountain, Packwood, and Ashford.",
+        }),
+        kk: Object.freeze({
+          title: "Маунт-Рейнир және Каскад таулары",
+          range: "Каскад таулары · Вашингтон",
+          locationLabel: "АҚШ",
+          description:
+            "Вашингтон штатындағы Маунт-Рейнир / Колумбия-Крест (4 392 м) стратовулканы, Литл-Тахома (3 395 м), Эммонс, Нискуолли, Тахома және Карбон мұздықтары, Мьюр лагері (3 072 м), Парадайз, Санрайз, Рефлекшн және Мович көлдері, Толми шыңы, Чинук асуы, Кристал-Маунтин және Wonderland Trail маршруты.",
+        }),
+      }),
+      paths: makePlaceholderPaths("mount-rainier"),
+    }),
+    "fitz-roy": Object.freeze({
+      id: "fitz-roy",
+      country: Object.freeze(["ar", "cl"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: -73.56,
+        east: -72.64,
+        south: -49.58,
+        north: -48.96,
+      }),
+      base: 250,
+      maxElevation: 3623,
+      areaKm2: 4602,
+      estimatedOfflineMb: 20,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 3313,
+        ny1s: 2233,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: -72.64,
+        east: -72.46,
+        south: -49.58,
+        north: -48.96,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([-73.38, -73.1, -72.82]),
+        lat: Object.freeze([-49.46, -49.27, -49.08]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/4121988557",
+          badge: Object.freeze({
+            ru: "Фицрой · 3 405 м",
+            en: "Monte Fitz Roy · 3,405 m",
+            kk: "Фицрой · 3 405 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/672562804",
+          badge: Object.freeze({
+            ru: "Серро-Торре · 3 128 м",
+            en: "Cerro Torre · 3,128 m",
+            kk: "Серро-Торре · 3 128 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/2805129",
+          badge: Object.freeze({
+            ru: "Лагуна Торре · 630 м",
+            en: "Laguna Torre · 630 m",
+            kk: "Торре лагунасы · 630 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/2317960",
+          badge: Object.freeze({
+            ru: "Ледник Вьедма",
+            en: "Glaciar Viedma",
+            kk: "Вьедма мұздығы",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Фицрой, Серро-Торре и Эль-Чалтен",
+          range: "Южная Патагония · Лос-Гласьярес",
+          locationLabel: "Аргентина / Чили",
+          description:
+            "Гранитные башни Патагонии — Серро-Фицрой / Чалтен (3 405 м), Серро-Торре (3 128 м), вулкан Лаутаро (3 623 м), Поинсенот, Сент-Экзюпери, Горра-Бланка, Эль-Чалтен, лагуны Де-лос-Трес, Торре и Капри, маршрут Уэмуль и перевал Пасо-дель-Вьенто, ледник и озеро Вьедма, Лаго-дель-Десьерто, перевал Маркони и Южное Патагонское ледниковое плато.",
+        }),
+        en: Object.freeze({
+          title: "Fitz Roy, Cerro Torre & El Chaltén",
+          range: "Southern Patagonia · Los Glaciares",
+          locationLabel: "Argentina / Chile",
+          description:
+            "Granite spires of Southern Patagonia — Cerro Fitz Roy / Chaltén (3,405 m), Cerro Torre (3,128 m), Volcán Lautaro (3,623 m), Cerro Poincenot, Aguja Saint-Exupéry, Cerro Gorra Blanca (2,907 m), El Chaltén, Laguna de los Tres, Laguna Torre, Laguna Capri, Loma del Pliegue Tumbado, Huemul Circuit & Paso del Viento, Glaciar & Lago Viedma, Lago del Desierto, Paso Marconi, and the Southern Patagonian Ice Field.",
+        }),
+        kk: Object.freeze({
+          title: "Фицрой, Серро-Торре және Эль-Чалтен",
+          range: "Оңтүстік Патагония · Лос-Гласьярес",
+          locationLabel: "Аргентина / Чили",
+          description:
+            "Оңтүстік Патагонияның гранит шыңдары — Серро-Фицрой (3 405 м), Серро-Торре (3 128 м), Лаутаро жанартауы (3 623 м), Поинсенот, Эль-Чалтен, Де-лос-Трес, Торре және Капри лагуналары, Вьедма мұздығы мен көлі, Лаго-дель-Десьерто және Оңтүстік Патагония мұз алаңы.",
+        }),
+      }),
+      paths: makePlaceholderPaths("fitz-roy"),
+    }),
+    "cordillera-blanca": Object.freeze({
+      id: "cordillera-blanca",
+      country: Object.freeze(["pe"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: -77.84,
+        east: -77.3,
+        south: -9.56,
+        north: -8.84,
+      }),
+      base: 1573,
+      maxElevation: 6768,
+      areaKm2: 4745,
+      estimatedOfflineMb: 25,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1945,
+        ny1s: 2593,
+        offsetM: 500,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: -77.3,
+        east: -77.12,
+        south: -9.56,
+        north: -8.84,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([-77.72, -77.57, -77.42]),
+        lat: Object.freeze([-9.42, -9.2, -8.98]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/365119592",
+          badge: Object.freeze({
+            ru: "Уаскаран-Сур · 6 768 м",
+            en: "Huascarán Sur · 6,768 m",
+            kk: "Уаскаран-Сур · 6 768 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/806207718",
+          badge: Object.freeze({
+            ru: "Альпамайо · 5 947 м",
+            en: "Alpamayo · 5,947 m",
+            kk: "Альпамайо · 5 947 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/62219858",
+          badge: Object.freeze({
+            ru: "Лагуна 69 · 4 604 м",
+            en: "Laguna 69 · 4,604 m",
+            kk: "Лагуна 69 · 4 604 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/30357764",
+          badge: Object.freeze({
+            ru: "Лагуна Парон · 4 185 м",
+            en: "Laguna Parón · 4,185 m",
+            kk: "Парон көлі · 4 185 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Кордильера-Бланка и Уаскаран",
+          range: "Кордильера-Бланка · Анкаш",
+          locationLabel: "Перу",
+          description:
+            "Высочайший тропический хребет Земли — Уаскаран-Сур (6 768 м), Уаскаран-Норте (6 655 м), Уандой (6 395 м), Чопикальки (6 354 м), Ранрапалька (6 162 м), Артесонраху (6 025 м), Альпамайо (5 947 м), Писко (5 752 м), лагуны 69, Парон и Льянгануко, трек Санта-Крус и перевал Пунта-Уньон, долина Ишинка, Уарас, Карас и Юнгай.",
+        }),
+        en: Object.freeze({
+          title: "Cordillera Blanca & Huascarán",
+          range: "Cordillera Blanca · Ancash",
+          locationLabel: "Peru",
+          description:
+            "Highest tropical mountain range on Earth — Huascarán Sur (6,768 m), Huascarán Norte (6,655 m), Huandoy (6,395 m), Chopicalqui (6,354 m), Ranrapalca (6,162 m), Quitaraju (6,036 m), Tocllaraju (6,034 m), Artesonraju (6,025 m), Alpamayo (5,947 m), Taulliraju (5,830 m), Pisco (5,752 m), Laguna 69, Laguna Parón, Lagunas de Llanganuco, Santa Cruz Trek & Punta Unión, Ishinca Valley, Huaraz, Caraz, Yungay, and Carhuaz.",
+        }),
+        kk: Object.freeze({
+          title: "Кордильера-Бланка және Уаскаран",
+          range: "Кордильера-Бланка · Анкаш",
+          locationLabel: "Перу",
+          description:
+            "Жер шарындағы ең биік тропиктік тау жотасы — Уаскаран-Сур (6 768 м), Уаскаран-Норте (6 655 м), Уандой (6 395 м), Чопикальки, Артесонраху (6 025 м), Альпамайо (5 947 м), Писко, Лагуна-69, Парон және Льянгануко көлдері, Санта-Крус маршруты және Уарас.",
+        }),
+      }),
+      paths: makePlaceholderPaths("cordillera-blanca"),
     }),
   });
 
