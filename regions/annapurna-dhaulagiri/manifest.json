@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "annapurna-dhaulagiri",
-  "build": "84",
+  "build": "90",
   "generated": "2026-12-29T14:10:03.030Z",
   "bounds": {
     "west": 83.38,

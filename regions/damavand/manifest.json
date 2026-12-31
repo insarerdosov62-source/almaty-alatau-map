@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "damavand",
+  "build": "90",
+  "generated": "2026-12-30T15:10:23.215Z",
+  "bounds": {
+    "west": 51.4,
+    "east": 52.32,
+    "south": 35.72,
+    "north": 36.22
+  },
+  "base": 672,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1657,
+    "ny1s": 901
+  },
+  "totalBytes": 23325607,
+  "files": [
+    {
+      "path": "regions/damavand/data/cartographia/current.json",
+      "bytes": 256,
+      "sha256": "a016529d23a32d1841fe3828d57a08f05dea701a267c4d28ce0f3496eab3dbab",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/base.pmtiles",
+      "bytes": 5443930,
+      "sha256": "b848be4ac4c1b472de9938574f307ad0dd76b9a9543861ac2ce6470ab20c5a12",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/catalog.json",
+      "bytes": 327187,
+      "sha256": "5321b338b079ca65730d43a3016ec64241148448341b01e78e86a1cf11e0816c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/current.json",
+      "bytes": 256,
+      "sha256": "a016529d23a32d1841fe3828d57a08f05dea701a267c4d28ce0f3496eab3dbab",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/inventory.json",
+      "bytes": 5442,
+      "sha256": "e83e2056751baab03d48b673d2734bb26cb02e999e15323dfc0bc8bcf1693b29",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/manifest.json",
+      "bytes": 2350,
+      "sha256": "d421b0181af81dc4aa4bfa4682397f0a8fd36874a467b05794801e4cb724106b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/provenance.json",
+      "bytes": 2087,
+      "sha256": "5cc1e12e6efa1c5c155188b0038da147b2d170f5dac6d2e59066a8a956a09df3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/cartographia/packs/mf-436f498cac2b/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/current.json",
+      "bytes": 265,
+      "sha256": "1b844630310d2b353174003a7de5bbaf72cc2d0396d63642f89014782b237a8f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/current.json",
+      "bytes": 265,
+      "sha256": "1b844630310d2b353174003a7de5bbaf72cc2d0396d63642f89014782b237a8f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/graph.pf1",
+      "bytes": 4703050,
+      "sha256": "8e84fbf13561fd1484fd0b0bb939af033e70f87772c380afca1b46700a95a1aa",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/manifest.json",
+      "bytes": 1489,
+      "sha256": "497c156289b8221af887dfd1c2f81d56da7a3548f20792c61480ade4a5f6d4d1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/provenance.json",
+      "bytes": 1517,
+      "sha256": "0a5504bd9bb60962eef1f1b1376b6cd5728580f6932540bec2b574ba7254d098",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/routes-geom.pf1",
+      "bytes": 1099539,
+      "sha256": "a6fb90a462f975899c6b3ec18488b653682f6474fd7b953e56895ce8f86dab98",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/routes-index.json",
+      "bytes": 197077,
+      "sha256": "03104bcf3a44afb6a06f1ce37260bbbf7b1a5079365e3ea1f52cdf959c6c017c",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/routes-ways.json",
+      "bytes": 157947,
+      "sha256": "f4ff64004572176b8bee073d68aedaee3fdcbed0cad3355f9e74bed510d9b3db",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/pathfinder/packs/pf-a322fa2452a4/trailheads.json",
+      "bytes": 21300,
+      "sha256": "8ad77237cf4a124a892f686a657bd9e75b9025e4e59cde22b226bb79a6682c7e",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 297,
+      "sha256": "9475a1e222f23b3353e431b7db6a40e71ccf4fea604afdb938f915845b25bc97",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/data/summit-tracks.json",
+      "bytes": 402887,
+      "sha256": "89856866c9f3514f4c49fdbd32a96be903096615dbef7aece9536d8c017882c6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/dem-source.json",
+      "bytes": 1642,
+      "sha256": "7d7044b33b70d73bece1abcc9029df93703163d9ece63d2dd099fb99b29e1401",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/heights.bin",
+      "bytes": 2626050,
+      "sha256": "bb36801c26657d23a251ae2aa74f2f8956cca3fa085f7a68c0d65e2ada4dfac9",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/damavand/peaks/credits.json",
+      "bytes": 26260,
+      "sha256": "feaa6b98a3bf92959eb28f0f5283ea5e6a81dbafe707c73a75e2f62a0f0b3689",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/satellite-source.json",
+      "bytes": 1408,
+      "sha256": "21545270e4b174178c0ce61ace46274d54a0bdf3bf9253bdad96d2571c51e254",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/terraform/ATTRIBUTION.txt",
+      "bytes": 1000,
+      "sha256": "db0ba410bf219bce3d378326857e001c28deee9c63d7b63bb2af938e6b0f2a4c",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/damavand/terraform/ao-shadow.png",
+      "bytes": 1455841,
+      "sha256": "1055b47b0ddec8d9f00c19dfb9cf56f1a5c3031c37079708c86afe5f11900238",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/damavand/terraform/biome-atlas.webp",
+      "bytes": 1493816,
+      "sha256": "9779a87a40cf7082ad8e957bd24c961b0e2964d55e1075ded3c07852bbe706c3",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1766114,
+      "sha256": "46219193f3fdcf766472f0e1527196bc3fa87c9b81b0bbd3d8e0d64e29cacacf",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/damavand/terraform/horizon-east-15km.bin.gz",
+      "bytes": 110011,
+      "sha256": "36f773e89bcff4a3d411f37c1f4e3813fdd1ae695fc2403da61e49f42af83952",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/damavand/terraform/provenance.json",
+      "bytes": 4679,
+      "sha256": "81b8901f6f593f3b90ff88b625a018700ae5772f0c91d2589b20ebf68a952d90",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/damavand/terraform/satellite-4k.webp",
+      "bytes": 2728072,
+      "sha256": "6ca4fc6dc4623b5b43a8e231d99e6db95d3fe43bd9903b6c23a2cc3b5a65e564",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/damavand/terraform/surface-masks.png",
+      "bytes": 498966,
+      "sha256": "39e57ea883f48c62f0f44cbd4803785c62707312b61300c92635912f24dee442",
+      "mime": "image/png"
+    }
+  ]
+}

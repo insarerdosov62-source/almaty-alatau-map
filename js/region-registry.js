@@ -37,9 +37,9 @@
     return Object.freeze({
       enabled: true,
       urlTemplate: DEFAULT_TILE_TEMPLATE,
-      minZoom: 13,
+      minZoom: 12,
       maxZoom: 17,
-      maxTiles: 192,
+      maxTiles: 256,
       attribution: "Tiles © Esri — World Imagery, Maxar, Earthstar Geographics",
       attributionUrl: "https://www.esri.com/",
       ...(overrides || {}),
@@ -57,6 +57,8 @@
     pk: Object.freeze({ code: "pk", flag: "🇵🇰", ru: "Пакистан", en: "Pakistan", kk: "Пәкістан" }),
     np: Object.freeze({ code: "np", flag: "🇳🇵", ru: "Непал", en: "Nepal", kk: "Непал" }),
     in: Object.freeze({ code: "in", flag: "🇮🇳", ru: "Индия", en: "India", kk: "Үндістан" }),
+    jp: Object.freeze({ code: "jp", flag: "🇯🇵", ru: "Япония", en: "Japan", kk: "Жапония" }),
+    ir: Object.freeze({ code: "ir", flag: "🇮🇷", ru: "Иран", en: "Iran", kk: "Иран" }),
   });
 
   function countryCodeToFlag(code) {
@@ -1809,6 +1811,305 @@
         }),
       }),
       paths: makePlaceholderPaths("langtang-shishapangma"),
+    }),
+
+    "fuji-hakone": Object.freeze({
+      id: "fuji-hakone",
+      country: Object.freeze(["jp"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 138.44,
+        east: 139.2,
+        south: 35.1,
+        north: 35.66,
+      }),
+      base: 0,
+      maxElevation: 3776,
+      areaKm2: 4290,
+      estimatedOfflineMb: 45,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1521,
+        ny1s: 1121,
+        offsetM: -10,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 139.2,
+        east: 139.38,
+        south: 35.1,
+        north: 35.66,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([138.55, 138.82, 139.09]),
+        lat: Object.freeze([35.2, 35.38, 35.56]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/714354378",
+          badge: Object.freeze({
+            ru: "Фудзи · 3 776 м",
+            en: "Mount Fuji · 3,776 m",
+            kk: "Фудзи · 3 776 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/2313174",
+          badge: Object.freeze({
+            ru: "Озеро Кавагутико",
+            en: "Lake Kawaguchiko",
+            kk: "Кавагутико көлі",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:relation/10349338",
+          badge: Object.freeze({
+            ru: "Озеро Аси · Хаконэ",
+            en: "Lake Ashi · Hakone",
+            kk: "Аси көлі · Хаконэ",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/1654433338",
+          badge: Object.freeze({
+            ru: "Хиругатаке · 1 673 м",
+            en: "Mt. Hirugatake · 1,673 m",
+            kk: "Хиругатаке · 1 673 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Фудзи и Хаконэ",
+          range: "Пять озёр Фудзи · Хаконэ · Тандзава",
+          locationLabel: "Яманаси / Сидзуока / Канагава, Япония",
+          description:
+            "Высочайшая вершина Японии — стратовулкан Фудзи (3 776 м), все пять озёр Фудзи (Кавагутико, Яманакако, Сайко, Сёдзико, Мотосуко), лес Аокигахара, кальдера Хаконэ и озеро Аси, Овакудани, горы Кинтоки, Хоэй и Тандзава (Хиругатаке, 1 673 м).",
+        }),
+        en: Object.freeze({
+          title: "Mount Fuji & Hakone",
+          range: "Fuji Five Lakes · Hakone · Tanzawa",
+          locationLabel: "Yamanashi / Shizuoka / Kanagawa, Japan",
+          description:
+            "Japan's highest peak — Mount Fuji (3,776 m), all Fuji Five Lakes (Kawaguchiko, Yamanakako, Saiko, Shojiko, Motosuko), Aokigahara Forest, Hakone Caldera and Lake Ashi, Owakudani, Mt. Kintoki, Mt. Hoei, and the Tanzawa Mountains (Mt. Hirugatake, 1,673 m).",
+        }),
+        kk: Object.freeze({
+          title: "Фудзи және Хаконэ",
+          range: "Фудзидің бес көлі · Хаконэ · Тандзава",
+          locationLabel: "Яманаси / Сидзуока / Канагава, Жапония",
+          description:
+            "Жапонияның ең биік шыңы — Фудзи жанартауы (3 776 м), Фудзидің бес көлі (Кавагутико, Яманакако, Сайко, Сёдзико, Мотосуко), Аокигахара орманы, Хаконэ кальдерасы мен Аси көлі, Овакудани, Кинтоки, Хоэй және Тандзава таулары (Хиругатаке, 1 673 м).",
+        }),
+      }),
+      paths: makePlaceholderPaths("fuji-hakone"),
+    }),
+
+    damavand: Object.freeze({
+      id: "damavand",
+      country: Object.freeze(["ir"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 51.4,
+        east: 52.32,
+        south: 35.72,
+        north: 36.22,
+      }),
+      base: 672,
+      maxElevation: 5610,
+      areaKm2: 4603,
+      estimatedOfflineMb: 23,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1657,
+        ny1s: 901,
+        offsetM: 0,
+        scaleM: 0.1,
+      }),
+      horizonEast: Object.freeze({
+        west: 52.32,
+        east: 52.5,
+        south: 35.72,
+        north: 36.22,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([51.55, 51.86, 52.17]),
+        lat: Object.freeze([35.82, 35.97, 36.12]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/25944923",
+          badge: Object.freeze({
+            ru: "Демавенд · 5 610 м",
+            en: "Damavand · 5,610 m",
+            kk: "Демавенд · 5 610 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/3337995119",
+          badge: Object.freeze({
+            ru: "Холено · 4 375 м",
+            en: "Kholeno · 4,375 m",
+            kk: "Холено · 4 375 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/27557312",
+          badge: Object.freeze({
+            ru: "Точал · 3 964 м",
+            en: "Tochal · 3,964 m",
+            kk: "Точал · 3 964 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/205608156",
+          badge: Object.freeze({
+            ru: "Водохранилище Лар",
+            en: "Lar Reservoir",
+            kk: "Лар су қоймасы",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Демавенд и Эльбурс",
+          range: "Центральный Эльбурс · Точал · Долина Лар",
+          locationLabel: "Мазендеран / Тегеран, Иран",
+          description:
+            "Высочайший вулкан Азии и высшая точка Ирана — Демавенд (5 610 м) с четырьмя классическими маршрутами (Южный через Баргах-е-Севом, Западный через Симург, Северо-восточный и Северный), нацпарк и водохранилище Лар, пики Холено (4 375 м), Азад-Кух (4 355 м), Точал (3 964 м), долины Дизин, Шемшак, Полур и Рине.",
+        }),
+        en: Object.freeze({
+          title: "Mount Damavand & Alborz",
+          range: "Central Alborz · Tochal · Lar Valley",
+          locationLabel: "Mazandaran / Tehran, Iran",
+          description:
+            "Asia's highest volcano and Iran's tallest peak — Mount Damavand (5,610 m) with all four classic routes (South via Bargah-e Sevom, West via Simorgh, NE, and North), Lar National Park and Lar Reservoir, Mt. Kholeno (4,375 m), Azad Kuh (4,355 m), Tochal (3,964 m), Dizin, Shemshak, Polour, and Rineh.",
+        }),
+        kk: Object.freeze({
+          title: "Демавенд және Эльбурс",
+          range: "Орталық Эльбурс · Точал · Лар алқабы",
+          locationLabel: "Мазендеран / Тегеран, Иран",
+          description:
+            "Азиядағы ең биік жанартау және Иранның ең биік шыңы — Демавенд (5 610 м), төрт классикалық бағыт, Лар ұлттық паркі мен су қоймасы, Холено (4 375 м), Азад-Кух (4 355 м), Точал (3 964 м), Дизин, Шемшак, Полур және Рине.",
+        }),
+      }),
+      paths: makePlaceholderPaths("damavand"),
+    }),
+    "gongga-shan": Object.freeze({
+      id: "gongga-shan",
+      country: Object.freeze(["cn"]),
+      status: "ready",
+      rgiRegion: "none",
+      bounds: Object.freeze({
+        west: 101.58,
+        east: 102.22,
+        south: 29.4,
+        north: 30.08,
+      }),
+      base: 949,
+      maxElevation: 7556,
+      areaKm2: 4672,
+      estimatedOfflineMb: 17,
+      dem: Object.freeze({
+        nx21: 1281,
+        ny21: 1025,
+        nx1s: 1537,
+        ny1s: 1633,
+        offsetM: 500,
+        scaleM: 0.12,
+      }),
+      horizonEast: Object.freeze({
+        west: 102.22,
+        east: 102.4,
+        south: 29.4,
+        north: 30.08,
+        nx: 217,
+        ny: 397,
+      }),
+      weatherGrid: Object.freeze({
+        cols: 9,
+        rows: 7,
+      }),
+      coordTicks: Object.freeze({
+        lon: Object.freeze([101.72, 101.9, 102.08]),
+        lat: Object.freeze([29.55, 29.74, 29.93]),
+      }),
+      featured: Object.freeze([
+        Object.freeze({
+          id: "osm:node/710005654",
+          badge: Object.freeze({
+            ru: "Гунгашань · 7 556 м",
+            en: "Mount Gongga · 7,556 m",
+            kk: "Гунгашань · 7 556 м",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/825252214",
+          badge: Object.freeze({
+            ru: "Ледник Хайлоугоу",
+            en: "Hailuogou Glacier",
+            kk: "Хайлоугоу мұздығы",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:way/531486942",
+          badge: Object.freeze({
+            ru: "Озеро Лэнга Цо",
+            en: "Lengga Cuo",
+            kk: "Лэнга Цо көлі",
+          }),
+        }),
+        Object.freeze({
+          id: "osm:node/5083117687",
+          badge: Object.freeze({
+            ru: "Пик Эдгар · 6 618 м",
+            en: "Mt. Edgar · 6,618 m",
+            kk: "Эдгар шыңы · 6 618 м",
+          }),
+        }),
+      ]),
+      satelliteTiles: makeTileConfig(),
+      meta: Object.freeze({
+        ru: Object.freeze({
+          title: "Гунгашань (Минья Конка)",
+          range: "Хэндуаньшань · Хайлоугоу · Кандин",
+          locationLabel: "Сычуань, Китай",
+          description:
+            "Высочайшая вершина провинции Сычуань и хребта Хэндуаньшань — Гунгашань / Минья Конка (7 556 м), ледник Хайлоугоу и Моси, долина Яньцзыгоу, ущелье реки Дадухэ, пики Чжуншань (6 886 м), Эдгар (6 618 м), Цзяцзы (6 540 м), Гросвенор (6 376 м), Реддомейн (6 112 м), Кандин, перевал Чжэдо (4 298 м), перевал Цзымэй, озеро Лэнга Цо и монастырь Гунга.",
+        }),
+        en: Object.freeze({
+          title: "Gongga Shan (Minya Konka)",
+          range: "Hengduan · Hailuogou · Kangding",
+          locationLabel: "Sichuan, China",
+          description:
+            "Highest peak of Sichuan and the Hengduan Mountains — Mount Gongga / Minya Konka (7,556 m), Hailuogou Glacier and Moxi, Yanzigou Valley, Dadu River Gorge, Zhongshan Peak (6,886 m), Mt. Edgar (6,618 m), Jiazi Peak (6,540 m), Mt. Grosvenor (6,376 m), Reddomaine (6,112 m), Kangding, Zheduo Pass (4,298 m), Zimei Pass, Lengga Cuo, and Gongga Monastery.",
+        }),
+        kk: Object.freeze({
+          title: "Гунгашань (Минья Конка)",
+          range: "Хэндуаньшань · Хайлоугоу · Кандин",
+          locationLabel: "Сычуань, Қытай",
+          description:
+            "Сычуань провинциясы мен Хэндуаньшань жотасының ең биік шыңы — Гунгашань / Минья Конка (7 556 м), Хайлоугоу мұздығы мен Моси, Яньцзыгоу аңғары, Дадухэ шатқалы, Чжуншань (6 886 м), Эдгар (6 618 м), Цзяцзы (6 540 м), Гросвенор (6 376 м), Реддомейн (6 112 м), Кандин, Чжэдо асуы (4 298 м), Цзымэй асуы, Лэнга Цо көлі және Гунга монастыры.",
+        }),
+      }),
+      paths: makePlaceholderPaths("gongga-shan"),
     }),
   });
 

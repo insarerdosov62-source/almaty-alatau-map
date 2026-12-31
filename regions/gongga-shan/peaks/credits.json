@@ -1,0 +1,339 @@
+{
+  "osm:node/710005654": {
+    "title": "Гора Гунгашань (Минья Конка)",
+    "title_en": "Mount Gongga (Minya Konka)",
+    "title_kk": "Гунгашань тауы (Минья Конка)",
+    "aliases": [
+      "Гунгашань",
+      "Минья Конка",
+      "Gongga Shan",
+      "Mount Gongga",
+      "Minya Konka",
+      "贡嘎山"
+    ],
+    "eleM": 7556,
+    "eleSource": "Wikipedia / Peakbagger (7 556 м; на модели Copernicus DEM 7 438 м)",
+    "artist": "xin.tang",
+    "alt": "Ледяная пирамида горы Гунгашань (7 556 м)",
+    "alt_en": "Glaciated pyramid of Mount Gongga (7,556 m)",
+    "alt_kk": "Гунгашань шыңы (7 556 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B4%A1%E5%98%8E.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%B4%A1%E5%98%8E.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Высочайшая вершина провинции Сычуань и хребта Хэндуаньшань (7 556 м). Славится огромным перепадом высот над долиной Дадухэ, ледопадами Хайлоугоу и суровым техническим альпинизмом.",
+      "en": "Highest summit of Sichuan and the Hengduan Mountains (7,556 m), famed for massive relief above the Dadu River Gorge, the Hailuogou icefalls, and severe alpine climbing.",
+      "kk": "Сычуань провинциясы мен Хэндуаньшань жотасының ең биік шыңы (7 556 м)."
+    }
+  },
+  "osm:way/825252214": {
+    "title": "Ледник Хайлоугоу",
+    "title_en": "Hailuogou Glacier",
+    "title_kk": "Хайлоугоу мұздығы",
+    "aliases": [
+      "Хайлоугоу",
+      "Hailuogou",
+      "Hailuogou Glacier",
+      "海螺沟冰川"
+    ],
+    "eleM": 3600,
+    "eleSource": "Wikipedia (язык ледника ~2 850–3 600 м)",
+    "artist": "Oliver Ren",
+    "alt": "Панорама ледника Хайлоугоу на восточном склоне Гунгашань",
+    "alt_en": "Panorama of Hailuogou Glacier on the east flank of Mount Gongga",
+    "alt_kk": "Хайлоугоу мұздығының панорамасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HailuogouGlacierPanorama.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:HailuogouGlacierPanorama.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Hailuogou",
+    "summary": {
+      "ru": "Один из самых низко спускающихся морских ледников мира — спускается прямо в реликтовый хвойный лес на восточной стороне массива Гунгашань над посёлком Моси.",
+      "en": "One of the lowest-elevation temperate glaciers on Earth, plunging into old-growth forest on Mount Gongga's east flank above Moxi Town.",
+      "kk": "Гунгашаньның шығыс беткейінде орман белдеуіне дейін түсетін ірі мұздық."
+    }
+  },
+  "osm:way/878066525": {
+    "title": "Ледник Хайлоугоу № 1",
+    "title_en": "Hailuogou Glacier No. 1",
+    "title_kk": "Хайлоугоу № 1 мұздығы",
+    "aliases": [
+      "Hailuogou No. 1",
+      "Хайлоугоу 1",
+      "海螺沟一号冰川"
+    ],
+    "eleM": 3200,
+    "eleSource": "OSM / Hailuogou Geopark (~2 850–3 600 м)",
+    "artist": "Oded Gilad",
+    "alt": "Ледопад Хайлоугоу № 1 и массив Гунгашань",
+    "alt_en": "Hailuogou Glacier No. 1 beneath Mount Gongga",
+    "alt_kk": "Гунгашань астындағы Хайлоугоу № 1 мұздығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hailuogou%20Glacier%20and%20the%20Gongga%20Mountain.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Hailuogou%20Glacier%20and%20the%20Gongga%20Mountain.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Hailuogou",
+    "summary": {
+      "ru": "Знаменитый нижний язык и гигантский ледопад нацпарка Хайлоугоу, доступный от лагеря № 4 по канатной дороге из Моси.",
+      "en": "Signature lower icefall and glacier tongue inside Hailuogou Glacier Park, accessed from Moxi via Camp 4 cable car.",
+      "kk": "Мосиден аспалы жол арқылы жетуге болатын Хайлоугоу № 1 мұздық тілі."
+    }
+  },
+  "osm:way/531486942": {
+    "title": "Южное озеро Лэнга Цо",
+    "title_en": "South Lengga Tso (Lengga Cuo)",
+    "title_kk": "Оңтүстік Лэнга Цо көлі",
+    "aliases": [
+      "Лэнга Цо",
+      "Lengga Cuo",
+      "Lengga Tso",
+      "冷嘎措"
+    ],
+    "eleM": 4550,
+    "eleSource": "OSM / trekking guides (~4 550 м)",
+    "artist": "LOwens",
+    "alt": "Западная стена Минья Конка со стороны озёр Лэнга Цо",
+    "alt_en": "West face of Minya Konka viewed from the Lengga Cuo side",
+    "alt_kk": "Лэнга Цо жағынан көрінетін Гунгашаньның батыс қабырғасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minya%20Konka%2C%20from%20the%20west..jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Minya%20Konka%2C%20from%20the%20west..jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Легендарное высокогорное зеркальное озеро (~4 550 м) над деревнями Шанмуцзюй и Юйлунси — лучшая точка для отражения западной стены Гунгашань на закате.",
+      "en": "Iconic high-alpine tarn (~4,550 m) above Shangmuju and Yulongxi, famous for mirror reflections of Mount Gongga's immense west wall at sunset.",
+      "kk": "Гунгашаньның батыс қабырғасы бейнеленетін әйгілі биік тау көлі (~4 550 м)."
+    }
+  },
+  "osm:way/531486941": {
+    "title": "Северное озеро Лэнга Цо",
+    "title_en": "North Lengga Tso",
+    "title_kk": "Солтүстік Лэнга Цо көлі",
+    "aliases": [
+      "North Lengga Tso",
+      "Северный Лэнга Цо",
+      "北冷嘎措"
+    ],
+    "eleM": 4520,
+    "eleSource": "OSM / DEM (~4 520 м)",
+    "artist": "rheins",
+    "alt": "Золотой закат над массивом Гунгашань с западного хребта",
+    "alt_en": "Alpenglow on Mount Gongga from the western ridge",
+    "alt_kk": "Батыс жотадан Гунгашаньға түскен алтын шапақ",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%87%91%E8%89%B2%E8%B4%A1%E5%98%8E%20-%20Golden%20Mountains%20-%202012.10%20-%20panoramio.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E8%89%B2%E8%B4%A1%E5%98%8E%20-%20Golden%20Mountains%20-%202012.10%20-%20panoramio.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Верхняя панорамная точка на западном гребне Гунгашань с прямой тропой из долины Юйлунси.",
+      "en": "Upper viewpoint tarn on the western ridge opposite Gongga Shan, linked by trail from Yulongxi Valley.",
+      "kk": "Юйлунси алқабынан соқпақ баратын батыс жотадағы панорамалық көл."
+    }
+  },
+  "osm:node/5083095638": {
+    "title": "Пик Чжуншань",
+    "title_en": "Mount Zhongshan",
+    "title_kk": "Чжуншань шыңы",
+    "aliases": [
+      "Чжуншань",
+      "Zhongshan Peak",
+      "Mount Zhongshan",
+      "中山峰"
+    ],
+    "eleM": 6886,
+    "eleSource": "OSM / Peakbagger (6 886 м)",
+    "artist": "张骐",
+    "alt": "Массив Гунгашань и пик Чжуншань",
+    "alt_en": "Gongga Shan massif and Mount Zhongshan",
+    "alt_kk": "Гунгашань және Чжуншань сілемі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gonggashan.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gonggashan.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Второй по высоте гигант массива Гунгашань (6 886 м), возвышающийся прямо над ледником Хайлоугоу к северо-востоку от главной вершины.",
+      "en": "Second-highest peak of the Gongga massif (6,886 m), towering directly above Hailuogou Glacier northeast of the main summit.",
+      "kk": "Хайлоугоу мұздығының үстіндегі Гунгашань сілемінің екінші биік шыңы (6 886 м)."
+    }
+  },
+  "osm:node/5083117687": {
+    "title": "Пик Эдгар (Эгуннга)",
+    "title_en": "Mount Edgar (E'gongga)",
+    "title_kk": "Эдгар шыңы (Эгуннга)",
+    "aliases": [
+      "Эдгар",
+      "Mount Edgar",
+      "Mt. Edgar",
+      "E'gongga",
+      "爱德嘉峰"
+    ],
+    "eleM": 6618,
+    "eleSource": "OSM (6 618 м)",
+    "artist": "Kogo",
+    "alt": "Северо-западный гребень массива Минья Конка",
+    "alt_en": "Northwest ridge of the Minya Konka massif",
+    "alt_kk": "Минья Конка сілемінің солтүстік-батыс жотасы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minya%20Konka%20Northwest%20Ridge.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Minya%20Konka%20Northwest%20Ridge.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Крупная ледовая вершина (6 618 м) в северной части хребта над долиной Яньцзыгоу, названная в честь миссионера и исследователя Дж. Х. Эдгара.",
+      "en": "Major glaciated peak (6,618 m) in the northern Gongga range above Yanzigou Valley, named after explorer J. H. Edgar.",
+      "kk": "Яньцзыгоу аңғары үстіндегі 6 618 м биіктіктегі мұзды шың."
+    }
+  },
+  "osm:node/5083095632": {
+    "title": "Пик Цзяцзы",
+    "title_en": "Jiazi Peak",
+    "title_kk": "Цзяцзы шыңы",
+    "aliases": [
+      "Цзяцзы",
+      "Jiazi Peak",
+      "Djaze Konka",
+      "嘉子峰"
+    ],
+    "eleM": 6540,
+    "eleSource": "OSM (6 540 м)",
+    "artist": "Kogo",
+    "alt": "Западная цепь вершин массива Минья Конка",
+    "alt_en": "West summit chain of Minya Konka",
+    "alt_kk": "Минья Конканың батыс шыңдар тізбегі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minya%20Konka%20West%20Summit%20Range.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Minya%20Konka%20West%20Summit%20Range.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Остроконечная вершина (6 540 м) рядом с пиком Гросвенор и долиной Жиуцзе в северной части кольца Гунга.",
+      "en": "Dramatic snow spire (6,540 m) beside Mount Grosvenor and Riwuqie Valley on the northern arc of the Gongga Loop.",
+      "kk": "Гунга шеңберінің солтүстігіндегі 6 540 м шың."
+    }
+  },
+  "osm:node/5159195724": {
+    "title": "Перевал Цзымэй (Дзуми)",
+    "title_en": "Zimei Pass (Dzumi Pass)",
+    "title_kk": "Цзымэй асуы (Дзуми)",
+    "aliases": [
+      "Цзымэй",
+      "Zimei Pass",
+      "Dzumi Pass",
+      "子梅垭口"
+    ],
+    "eleM": 4550,
+    "eleSource": "OSM / trekking guides (~4 550 м)",
+    "artist": "Matt Ming",
+    "alt": "Конная тропа на высокогорье массива Гунгашань",
+    "alt_en": "Horse-riding trail high in the Gongga Shan massif",
+    "alt_kk": "Гунгашань жотасындағы биік тау соқпағы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gongga%20-%204800%20m%20-%20horse-riders.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Gongga%20-%204800%20m%20-%20horse-riders.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Знаменитый смотровой перевал (~4 550 м) на классическом маршруте вокруг Гунгашань — открывает ближайший фронтальный вид на западную стену (менее 5 км по прямой).",
+      "en": "Famed viewing pass (~4,550 m) on the classic Gongga Loop offering the closest frontal view of Mount Gongga's west wall.",
+      "kk": "Гунгашань батыс қабырғасына ең жақын панорамалық асу (~4 550 м)."
+    }
+  },
+  "osm:node/634139253": {
+    "title": "Перевал Чжэдо (Гье Ла)",
+    "title_en": "Zheduo Pass (Gye La)",
+    "title_kk": "Чжэдо асуы (Гье Ла)",
+    "aliases": [
+      "Чжэдо",
+      "Zheduo Pass",
+      "Gye La",
+      "折多山口"
+    ],
+    "eleM": 4298,
+    "eleSource": "OSM (4 298 м)",
+    "artist": "NoGhost",
+    "alt": "Вид на Кандин — ворота к перевалу Чжэдо и массиву Гунгашань",
+    "alt_en": "Kangding valley — eastern gateway to Zheduo Pass and Gongga Shan",
+    "alt_kk": "Чжэдо асуына апаратын Кандин алқабы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kangding%20from%20above.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kangding%20from%20above.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kangding",
+    "summary": {
+      "ru": "Культовый перевал (4 298 м) на трассе G318 Сычуань–Тибет над Кандином, исторические ворота из Ханьского Китая в Тибетский Кхам.",
+      "en": "Iconic 4,298 m pass on the G318 Sichuan–Tibet Highway above Kangding, the historic gateway into Tibetan Kham.",
+      "kk": "Кандин үстіндегі Сычуань–Тибет тасжолындағы әйгілі 4 298 м асу."
+    }
+  },
+  "osm:way/877738933": {
+    "title": "Природный парк Хайлоугоу (Моси)",
+    "title_en": "Hailuogou Scenic Area (Moxi)",
+    "title_kk": "Хайлоугоу табиғи паркі (Моси)",
+    "aliases": [
+      "Hailuogou Scenic Area",
+      "Моси",
+      "Moxi",
+      "海螺沟"
+    ],
+    "eleM": 1600,
+    "eleSource": "Wikipedia (Моси ~1 600 м)",
+    "artist": "drnan tu",
+    "alt": "Историческая церковь в посёлке Моси у входа в Хайлоугоу",
+    "alt_en": "Historic Catholic church in Moxi Town at the gate of Hailuogou",
+    "alt_kk": "Хайлоугоу кіреберісіндегі Моси қалашығы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moxi%20Catholic%20Church.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Moxi%20Catholic%20Church.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Hailuogou",
+    "summary": {
+      "ru": "Заповедник ледников, горячих источников и влажных горных лесов на восточном склоне Гунгашань. Ворота парка — посёлок Моси над ущельем Дадухэ.",
+      "en": "Protected glacial forest and hot-springs valley on the east slope of Gongga Shan, entered through Moxi Town above the Dadu Gorge.",
+      "kk": "Дадухэ шатқалы үстіндегі Моси арқылы кіретін мұздық және ыстық бұлақтар паркі."
+    }
+  },
+  "osm:node/4958743923": {
+    "title": "Пик Гросвенор (Жиуцзе)",
+    "title_en": "Mount Grosvenor (Riuche Konka)",
+    "title_kk": "Гросвенор шыңы (Жиуцзе)",
+    "aliases": [
+      "Гросвенор",
+      "Mount Grosvenor",
+      "Riuche Konka",
+      "日乌且峰"
+    ],
+    "eleM": 6376,
+    "eleSource": "OSM (6 376 м)",
+    "artist": "Kogo",
+    "alt": "Монастырь Гунга (Конка Гомпа) на пути к западным склонам массива",
+    "alt_en": "Konka Gompa (Gongga Monastery) on the classic loop trek",
+    "alt_kk": "Гунга монастыры (Конка Гомпа)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konka%20Gompa.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Konka%20Gompa.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "summary": {
+      "ru": "Островерхий ледовый шеститысячник (6 376 м) в северной части массива Гунгашань над одноимённым перевалом Жиуцзе.",
+      "en": "Sharp glaciated peak (6,376 m) crowning the northern Gongga range above the Riwuqie Valley pass.",
+      "kk": "Жиуцзе асуы үстіндегі 6 376 м биіктіктегі мұзды шың."
+    }
+  }
+}

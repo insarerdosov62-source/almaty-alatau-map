@@ -1,0 +1,12 @@
+{
+  "atlasOnly": [],
+  "generatedFrom": {
+    "packManifestSha256": "e5c05afca8030129b3c3a3716cf38fd5b763a249eb24c319a35321f72187411f"
+  },
+  "links": [],
+  "osmDemElevations": {},
+  "packId": "mf-8fb959c34ecd",
+  "regionId": "fuji-hakone",
+  "schema": "alatau-reconciliation/2",
+  "uncertain": []
+}

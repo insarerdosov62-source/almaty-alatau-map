@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "gongga-shan",
+  "build": "90",
+  "generated": "2026-12-31T04:43:38.628360Z",
+  "bounds": {
+    "west": 101.58,
+    "east": 102.22,
+    "south": 29.4,
+    "north": 30.08
+  },
+  "base": 949,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1537,
+    "ny1s": 1633
+  },
+  "totalBytes": 17555370,
+  "files": [
+    {
+      "path": "regions/gongga-shan/data/cartographia/current.json",
+      "bytes": 259,
+      "sha256": "a043f0020fe0c5b1497402b77cd25811342c07da8bdd440ac49a8dd0e3b5e6eb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/base.pmtiles",
+      "bytes": 2066066,
+      "sha256": "3a329aa37e231d9560b715ecf8bb57c25392e0b1a1ad836466ee29722de79dcd",
+      "mime": "application/vnd.pmtiles"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/catalog.json",
+      "bytes": 119953,
+      "sha256": "1319482c20854dff80a5a4da700b6fa1daf5ec4e74eca4e88546a8f464dd9160",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/current.json",
+      "bytes": 259,
+      "sha256": "a043f0020fe0c5b1497402b77cd25811342c07da8bdd440ac49a8dd0e3b5e6eb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/inventory.json",
+      "bytes": 5016,
+      "sha256": "0da51563f32f0ddc188f6dca36f3110f0b40206ee0a86b8be68b3d8af0162a53",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/manifest.json",
+      "bytes": 2355,
+      "sha256": "4b475080a6d978cb62ced4fe045338e9b31f5bd7b4a3581ac985c2c3522d47c2",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/provenance.json",
+      "bytes": 2091,
+      "sha256": "c0955552c4fa27511ab52f812b70d6c99b04e3996296142025624773c336fe8a",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/cartographia/packs/mf-ec453d36db1b/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/current.json",
+      "bytes": 267,
+      "sha256": "38875f9725eba33de7599d56ba62569ad35b747549b9c9c3a897842d928736fa",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/current.json",
+      "bytes": 267,
+      "sha256": "38875f9725eba33de7599d56ba62569ad35b747549b9c9c3a897842d928736fa",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/graph.pf1",
+      "bytes": 495466,
+      "sha256": "7a16c6d6a5466c6e48f5a6045b782ff54c1d4d7a94eeabed3aa04a34de6ff3bf",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/manifest.json",
+      "bytes": 1483,
+      "sha256": "69369c468f8adaf471dcb45cbdf0b123185866ecc2938953cb872735eca68acd",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/provenance.json",
+      "bytes": 1482,
+      "sha256": "9b6d6479f9d58a967a60ed07cd55ee7a9c5168dae54cf252f3bf8b314d253764",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/routes-geom.pf1",
+      "bytes": 624220,
+      "sha256": "2ffe886483d940573d392e975657ea53ae9c84425c262412ad05327a1f9b7d02",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/routes-index.json",
+      "bytes": 61414,
+      "sha256": "023091d25208bbc6e7e963712cf5b5dcd8062cdf4321d780c90e235323bf45d8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/routes-ways.json",
+      "bytes": 61065,
+      "sha256": "4f36f89a855c86655eb50d3177a578b0e6df3cad0c0d134f10e9db9c913e2199",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/pathfinder/packs/pf-6a22cf1e503a/trailheads.json",
+      "bytes": 5687,
+      "sha256": "8d004812e1e8350585a9e54e6a8e092b960f8d3ce410c6d6ea4a96659cbae991",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 300,
+      "sha256": "cdd7e1fb4c92e997823eee0922286e07238bd9a0b7a01ceb98121f5b40af15c6",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/data/summit-tracks.json",
+      "bytes": 130947,
+      "sha256": "4f699126cd7075895b80358d3bd21b9a969767fa8308f7ee9ca467e4d4aae232",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/dem-source.json",
+      "bytes": 1662,
+      "sha256": "340f815677f8cda024ee391e61839bd7b0aee3b636a9ca8d10e85585c901d548",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/heights.bin",
+      "bytes": 2626050,
+      "sha256": "7c32253e911fad2a2d7e0b1bf994427a793330beab1a50f5b866df65c07b8017",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/gongga-shan/peaks/credits.json",
+      "bytes": 19380,
+      "sha256": "fb0684f041cb04e99428691da614c31e431d8babd5a5d821da92a11d7c226ac8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/satellite-source.json",
+      "bytes": 1422,
+      "sha256": "6796f5f0c6fc0be1b0d08ac39f5c7665526108a0142dce8d613d2ece069a1dce",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/ao-shadow.png",
+      "bytes": 2242678,
+      "sha256": "f9c5fef1fc2956b9ad16f542a6a32759ba1b346db039170c769aaa747fd65a41",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/ATTRIBUTION.txt",
+      "bytes": 978,
+      "sha256": "fb7e53fb9ebea55d2051cc68759934f7ea27eb88d2e3d07db4a6eef97a7e699c",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/biome-atlas.webp",
+      "bytes": 1439438,
+      "sha256": "5cb8048ac685bd5c6309350fea7e3343dab9a66615a04f0f2438bee44b7eee2c",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/heights-1arcsec.bin.gz",
+      "bytes": 2842109,
+      "sha256": "3b0328384e83bdf1357fdfb54c208c27f08d907893ca8ba112f78a160453baf8",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/horizon-east-15km.bin.gz",
+      "bytes": 114036,
+      "sha256": "9b7cf61ff088498d46df48872356a8259c2b11cd3f22e6fd0bc14ca59efd9f76",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/provenance.json",
+      "bytes": 5113,
+      "sha256": "aca25af983f10a4a7be9a7eb028934b487c1e8ba372ea385c25875911b2938d1",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/satellite-4k.webp",
+      "bytes": 4237454,
+      "sha256": "54098f2fbfc814bb422aa577bc4bae8a63546a2815e97a380f9a2d08b928d09e",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/gongga-shan/terraform/surface-masks.png",
+      "bytes": 201846,
+      "sha256": "18c4ba42d976ae755fb91cdec0a9d42ceb5e0005a443c6e955db7373eca43ac4",
+      "mime": "image/png"
+    }
+  ]
+}

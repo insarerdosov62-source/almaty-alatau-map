@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const BUILD = "84";
+  const BUILD = "90";
   const WORKER_URL = "./js/vendor/maplibre-gl-csp-worker.js?v=" + BUILD;
   const STYLE_URL = "./data/world/style.json?v=" + BUILD;
   const MAX_LAT = 85.05112878;
@@ -36,10 +36,14 @@
   ];
   const OFM_SOURCE_ID = "openfreemap-planet";
   const OFM_TILEJSON_URL = "https://tiles.openfreemap.org/planet";
+  const HILLSHADE_SOURCE_ID = "world-hillshade";
+  const HILLSHADE_LAYER_ID = "world-hillshade-layer";
+  const HILLSHADE_TILES_URL = "https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}";
   const WMT_SOURCE_ID = "waymarked-hiking";
   const WMT_LAYER_ID = "waymarked-hiking-layer";
   const WMT_TILES_URL = "https://tile.waymarkedtrails.org/hiking/{z}/{x}/{y}.png";
   const OFM_LAYER_IDS = [
+    HILLSHADE_LAYER_ID,
     "ofm-landcover-wood",
     "ofm-landcover-ice",
     "ofm-park",
@@ -283,6 +287,31 @@
         : m.getLayer(ZONE_FILL_ID)
           ? ZONE_FILL_ID
           : undefined;
+      if (!m.getSource(HILLSHADE_SOURCE_ID)) {
+        m.addSource(HILLSHADE_SOURCE_ID, {
+          type: "raster",
+          tiles: [HILLSHADE_TILES_URL],
+          tileSize: 256,
+          minzoom: 3,
+          maxzoom: 13,
+          attribution: "Esri World Hillshade"
+        });
+      }
+      if (!m.getLayer(HILLSHADE_LAYER_ID)) {
+        m.addLayer({
+          id: HILLSHADE_LAYER_ID,
+          type: "raster",
+          source: HILLSHADE_SOURCE_ID,
+          minzoom: 3,
+          paint: {
+            "raster-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.10, 6, 0.22, 10, 0.28, 13, 0.24],
+            "raster-contrast": 0.35,
+            "raster-saturation": -1,
+            "raster-brightness-min": 0.0,
+            "raster-brightness-max": 0.58
+          }
+        }, beforeId);
+      }
       const layers = [
         {
           id: "ofm-landcover-wood",
@@ -571,11 +600,13 @@
     ofmAttached = false;
     clearTileRetries(OFM_SOURCE_ID);
     clearTileRetries(WMT_SOURCE_ID);
+    clearTileRetries(HILLSHADE_SOURCE_ID);
     if (!m) return;
     for (let i = OFM_LAYER_IDS.length - 1; i >= 0; i--) {
       try { if (m.getLayer(OFM_LAYER_IDS[i])) m.removeLayer(OFM_LAYER_IDS[i]); } catch {}
     }
     try { if (m.getSource(WMT_SOURCE_ID)) m.removeSource(WMT_SOURCE_ID); } catch {}
+    try { if (m.getSource(HILLSHADE_SOURCE_ID)) m.removeSource(HILLSHADE_SOURCE_ID); } catch {}
     try { if (m.getSource(OFM_SOURCE_ID)) m.removeSource(OFM_SOURCE_ID); } catch {}
   }
 

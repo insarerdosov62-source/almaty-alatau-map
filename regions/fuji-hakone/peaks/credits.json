@@ -1,0 +1,432 @@
+{
+  "osm:node/714354378": {
+    "title": "Гора Фудзи",
+    "title_en": "Mount Fuji",
+    "title_kk": "Фудзи тауы",
+    "aliases": ["Фудзи", "Фудзияма", "Mount Fuji", "Fuji-san", "富士山"],
+    "eleM": 3776,
+    "eleSource": "Wikipedia (3 776 м; на модели Copernicus DEM 3 765 м)",
+    "artist": "Suicasmo",
+    "alt": "Вид на заснеженный конус Фудзи (3 776 м) из Овакудани",
+    "alt_en": "Snow-capped Mount Fuji (3,776 m) viewed from Owakudani",
+    "alt_kk": "Овакуданиден көрінген Фудзи тауы (3 776 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "summary": {
+      "ru": "Действующий стратовулкан и высочайшая вершина Японии (3 776 м), объект Всемирного наследия ЮНЕСКО. На вершину ведут четыре классические тропы (Ёсида, Субасири, Готэмба, Фудзиномия) и кольцевой маршрут Охатимэгури по кратеру.",
+      "en": "Active stratovolcano and Japan's highest peak (3,776 m), a UNESCO World Heritage site. Four classic summit trails (Yoshida, Subashiri, Gotemba, Fujinomiya) converge on the Ohachimeguri crater rim loop.",
+      "kk": "Жапонияның ең биік шыңы (3 776 м) және ЮНЕСКО Бүкіләлемдік мұра нысаны."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Тропа Ёсида (5-я станция Субару → вершина)",
+        "name_en": "Yoshida Trail (Fuji Subaru Line 5th Stn)",
+        "name_kk": "Ёсида соқпағы (5-бекет → шың)",
+        "detail": "Самый популярный летний маршрут подъёма (июль–сентябрь, ~6.4 км вверх).",
+        "detail_en": "Most popular summer ascent route (July–September, ~6.4 km up).",
+        "detail_kk": "Ең танымал жазғы өрлеу бағыты (шілде–қыркүйек).",
+        "source": "https://en.wikipedia.org/wiki/Mount_Fuji"
+      },
+      {
+        "grade": "1А",
+        "name": "Фудзиномия / Субасири / Готэмба и обход кратера",
+        "name_en": "Fujinomiya, Subashiri, Gotemba & Crater Loop",
+        "name_kk": "Фудзиномия / Субасири / Готэмба",
+        "detail": "Четыре официальные тропы и 2.6-км кольцо Охатимэгури вокруг кратера до пика Кэнгаминэ (3 776 м).",
+        "detail_en": "Four official trails linking to the 2.6 km Ohachimeguri crater loop to Kengamine (3,776 m).",
+        "detail_kk": "Кэнгаминэ шыңына (3 776 м) апаратын төрт ресми соқпақ және кратер айналымы.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Fuji"
+      }
+    ]
+  },
+  "osm:relation/2313174": {
+    "title": "Озеро Кавагутико",
+    "title_en": "Lake Kawaguchiko",
+    "title_kk": "Кавагутико көлі",
+    "aliases": ["Кавагутико", "Lake Kawaguchi", "Lake Kawaguchiko", "河口湖"],
+    "eleM": 830,
+    "eleSource": "Wikipedia (830 м)",
+    "artist": "BehBeh",
+    "alt": "Берег озера Кавагутико на фоне горы Фудзи",
+    "alt_en": "Lake Kawaguchiko shore with Mount Fuji",
+    "alt_kk": "Фудзи аясындағы Кавагутико көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KawaguchiKo.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:KawaguchiKo.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Kawaguchi",
+    "summary": {
+      "ru": "Самое доступное и знаменитое из Пяти озёр Фудзи (~830 м) с классическим отражением вершины в воде.",
+      "en": "The most accessible and iconic of the Fuji Five Lakes (~830 m), famed for its crisp reflections of Mount Fuji.",
+      "kk": "Фудзидің бес көлінің ішіндегі ең танымал әрі қолжетімдісі (~830 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Круговая набережная и видовые тропы",
+        "name_en": "Lakeside Walk & Viewpoints",
+        "name_kk": "Көл жағалауымен серуен",
+        "detail": "Доступные круглогодичные маршруты вдоль северного и восточного берегов.",
+        "detail_en": "Year-round lakeside trails along the north and east shores.",
+        "detail_kk": "Жыл бойы қолжетімді жағалау соқпақтары.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Kawaguchi"
+      }
+    ]
+  },
+  "osm:relation/9440752": {
+    "title": "Озеро Яманакако",
+    "title_en": "Lake Yamanaka",
+    "title_kk": "Яманакако көлі",
+    "aliases": ["Яманакако", "Lake Yamanaka", "山中湖"],
+    "eleM": 980,
+    "eleSource": "Wikipedia (980 м)",
+    "artist": "Alpsdake",
+    "alt": "Гора Фудзи и озеро Яманакако",
+    "alt_en": "Mount Fuji rising above Lake Yamanaka",
+    "alt_kk": "Фудзи мен Яманакако көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji_and_Lake_Yamanaka.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Lake_Yamanaka.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Yamanaka",
+    "summary": {
+      "ru": "Крупнейшее и самое высокогорное из Пяти озёр Фудзи (980 м), популярная точка наблюдения за закатом «Алмазная Фудзи».",
+      "en": "Largest and highest of the Fuji Five Lakes (980 m), famous for Diamond Fuji sunsets.",
+      "kk": "Фудзидің бес көлінің ішіндегі ең ірі әрі ең биік көлі (980 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Тропа на смотровую Панорама-дай",
+        "name_en": "Panorama-dai Overlook Trail",
+        "name_kk": "Панорама-дай шолу соқпағы",
+        "detail": "Короткая прогулка с панорамой на всё озеро и Фудзи.",
+        "detail_en": "Short hike overlooking the entire lake and Mount Fuji.",
+        "detail_kk": "Бүкіл көл мен Фудзиге ашылатын қысқа серуен.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Yamanaka"
+      }
+    ]
+  },
+  "osm:relation/9440754": {
+    "title": "Озеро Мотосуко",
+    "title_en": "Lake Motosu",
+    "title_kk": "Мотосуко көлі",
+    "aliases": ["Мотосуко", "Lake Motosu", "本栖湖"],
+    "eleM": 900,
+    "eleSource": "Wikipedia (900 м, глубина до 121.6 м)",
+    "artist": "Captain76:Nikon D90+TAMRON SP10-24mm",
+    "alt": "Глубоководное озеро Мотосуко на рассвете",
+    "alt_en": "Deep blue Lake Motosu and Mount Fuji",
+    "alt_kk": "Мотосуко көлі және Фудзи",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Motosu03.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Motosu03.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Motosu",
+    "summary": {
+      "ru": "Самое глубокое из Пяти озёр Фудзи (до 121.6 м) — именно этот классический ракурс Фудзи изображён на банкноте в 1 000 иен.",
+      "en": "Deepest of the Fuji Five Lakes (121.6 m), immortalized on the reverse of the ¥1,000 banknote.",
+      "kk": "Фудзидің бес көлінің ең тереңі (121.6 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Тропа к смотровой Наканокура-тогэ",
+        "name_en": "Nakanokura Pass Viewpoint Trail",
+        "name_kk": "Наканокура асуының шолу соқпағы",
+        "detail": "Короткий подъём к знаменитому ракурсу на Фудзи.",
+        "detail_en": "Short climb to the classic ¥1,000-note viewpoint.",
+        "detail_kk": "Фудзидің әйгілі көрініс нүктесіне қысқа өрлеу.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Motosu"
+      }
+    ]
+  },
+  "osm:relation/10349338": {
+    "title": "Озеро Аси (Хаконэ)",
+    "title_en": "Lake Ashi (Hakone)",
+    "title_kk": "Аси көлі (Хаконэ)",
+    "aliases": ["Аси", "Асиноко", "Lake Ashi", "Ashinoko", "芦ノ湖"],
+    "eleM": 723,
+    "eleSource": "Wikipedia (723 м)",
+    "artist": "663highland",
+    "alt": "Кратерное озеро Аси в кальдере Хаконэ",
+    "alt_en": "Crater lake Ashi inside the Hakone caldera",
+    "alt_kk": "Хаконэ кальдерасындағы Аси көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/260505_Moto-Hakone_Hakone_Japan01s3.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:260505_Moto-Hakone_Hakone_Japan01s3.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lake_Ashi",
+    "summary": {
+      "ru": "Живописное кальдерное озеро (723 м) в национальном парке Фудзи-Хаконэ-Идзу, окружённое древними кедровыми аллеями и тропами Хаконэ.",
+      "en": "Scenic caldera lake (723 m) in Fuji-Hakone-Izu National Park framed by cedar avenues and Hakone ridge trails.",
+      "kk": "Фудзи-Хаконэ-Идзу ұлттық паркіндегі кальдералық көл (723 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Старый тракт Токайдо и береговая тропа Асиноко",
+        "name_en": "Old Tokaido Cedar Avenue & Ashinoko Trail",
+        "name_kk": "Асиноко жағалау соқпағы",
+        "detail": "Прогулочные тропы вдоль берега озера с видами на Фудзи и красные тории.",
+        "detail_en": "Lakeside trails with views of Mount Fuji and Hakone Shrine torii.",
+        "detail_kk": "Фудзи көрінісі ашылатын жағалау соқпақтары.",
+        "source": "https://en.wikipedia.org/wiki/Lake_Ashi"
+      }
+    ]
+  },
+  "osm:node/2407810960": {
+    "title": "Овакудани и гора Камияма",
+    "title_en": "Owakudani & Mt. Kamiyama",
+    "title_kk": "Овакудани және Камияма тауы",
+    "aliases": ["Овакудани", "Камияма", "Owakudani", "Ōwakudani", "Kamiyama", "神山"],
+    "eleM": 1438,
+    "eleSource": "Wikipedia (Камияма 1 438 м)",
+    "artist": "Ajay Suresh from New York, NY, USA",
+    "alt": "Фумарольные поля Овакудани в кальдере Хаконэ",
+    "alt_en": "Volcanic fumaroles of Owakudani in Hakone",
+    "alt_kk": "Хаконэдегі Овакудани фумарол алқабы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Owakudani_-_Hakone_(27369344357).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Owakudani_-_Hakone_(27369344357).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/%C5%8Cwakudani",
+    "summary": {
+      "ru": "Активная вулканическая долина Овакудани и высшая точка кальдеры Хаконэ — гора Камияма (1 438 м).",
+      "en": "Active geothermal valley of Owakudani beside Mt. Kamiyama (1,438 m), the highest summit of the Hakone caldera.",
+      "kk": "Белсенді вулканикалық Овакудани аңғары мен Камияма тауы (1 438 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Тропа Овакудани → Камияма → Комагатаке",
+        "name_en": "Owakudani → Mt. Kamiyama → Komagatake",
+        "name_kk": "Овакудани → Камияма → Комагатаке",
+        "detail": "Панорамный маршрут по гребню кальдеры (проверяйте ограничения из-за вулканических газов).",
+        "detail_en": "Scenic caldera-crest trail (check volcanic gas closure advisories).",
+        "detail_kk": "Кальдера жотасымен өтетін панорамалық соқпақ.",
+        "source": "https://en.wikipedia.org/wiki/%C5%8Cwakudani"
+      }
+    ]
+  },
+  "osm:node/2270162192": {
+    "title": "Гора Кинтоки (Асигара)",
+    "title_en": "Mt. Kintoki",
+    "title_kk": "Кинтоки тауы",
+    "aliases": ["Кинтоки", "Kintoki", "Mount Kintoki", "金時山"],
+    "eleM": 1212,
+    "eleSource": "Wikipedia (1 212 м)",
+    "artist": "Adrian Tync",
+    "alt": "Вершина Кинтоки (1 212 м) над кальдерой Хаконэ",
+    "alt_en": "Mount Kintoki (1,212 m) on the Hakone caldera rim",
+    "alt_kk": "Хаконэ жиегіндегі Кинтоки тауы (1 212 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Kintoki_2026.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Kintoki_2026.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Ashigara",
+    "summary": {
+      "ru": "Самая популярная смотровая вершина внешнего гребня Хаконэ (1 212 м) с открытой панорамой на Фудзи и озеро Аси.",
+      "en": "Most popular viewpoint summit on Hakone's outer caldera rim (1,212 m), framing Mount Fuji and Lake Ashi.",
+      "kk": "Фудзи мен Аси көліне ашық панорама сыйлайтын 1 212 м шолу шыңы."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Классическая тропа Кинтоки-дзиндзя → вершина",
+        "name_en": "Kintoki Shrine → Summit Trail",
+        "name_kk": "Кинтоки ғибадатханасы → шың",
+        "detail": "Доступный полудневный поход (~4 км туда-обратно).",
+        "detail_en": "Accessible half-day hike (~4 km round trip).",
+        "detail_kk": "Жартыкүндік қолжетімді соқпақ.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Ashigara"
+      }
+    ]
+  },
+  "osm:node/599156790": {
+    "title": "Гора Хоэй",
+    "title_en": "Mount Hoei",
+    "title_kk": "Хоэй тауы",
+    "aliases": ["Хоэй", "Hoei", "Mount Hoei", "宝永山"],
+    "eleM": 2693,
+    "eleSource": "Wikipedia (2 693 м)",
+    "artist": "Alpsdake",
+    "alt": "Побочный кратер и пик Хоэй (2 693 м) на склоне Фудзи",
+    "alt_en": "Parasitic cone Mount Hoei (2,693 m) on Mount Fuji's southeast flank",
+    "alt_kk": "Фудзи беткейіндегі Хоэй тауы (2 693 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Hoei_from_Jurigi.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Hoei_from_Jurigi.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_H%C5%8Dei",
+    "summary": {
+      "ru": "Крупный побочный кратер и пик (2 693 м) на юго-восточном склоне Фудзи, образовавшийся во время исторического извержения 1707 года.",
+      "en": "Prominent parasitic peak and crater (2,693 m) formed on Mount Fuji's southeast flank during the great 1707 eruption.",
+      "kk": "1707 жылғы атқылау кезінде пайда болған Фудзи беткейіндегі 2 693 м жанартау конусы."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Траверс Фудзиномия (5-я станция) → кратер Хоэй",
+        "name_en": "Fujinomiya 5th Stn → Hoei Crater Loop",
+        "name_kk": "Фудзиномия 5-бекет → Хоэй кратері",
+        "detail": "Отличный однодневный выход без необходимости идти на вершину Фудзи.",
+        "detail_en": "Superb day hike through the dramatic volcanic bowl without summiting Fuji.",
+        "detail_kk": "Фудзи шыңына шықпай-ақ баруға болатын әсерлі біркүндік трек.",
+        "source": "https://en.wikipedia.org/wiki/Mount_H%C5%8Dei"
+      }
+    ]
+  },
+  "osm:node/5661127621": {
+    "title": "Лес Аокигахара (Лавовые пещеры)",
+    "title_en": "Aokigahara Forest (Wind Cave)",
+    "title_kk": "Аокигахара орманы",
+    "aliases": ["Аокигахара", "Дзюкай", "Aokigahara", "Fuji wind cave", "富士風穴"],
+    "eleM": 1000,
+    "eleSource": "Wikipedia (920–1 300 м)",
+    "artist": "Alpsdake",
+    "alt": "Густой лес Аокигахара у подножия Фудзи",
+    "alt_en": "Dense Aokigahara forest at the foot of Mount Fuji",
+    "alt_kk": "Фудзи етегіндегі Аокигахара орманы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aokigahara_and_Misaka_Mountains.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Aokigahara_and_Misaka_Mountains.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Aokigahara",
+    "summary": {
+      "ru": "Уникальный густой лес на застывшей базальтовой лаве извержения 864 года площадью ~30 км², известный ледяными и ветровыми лавовыми пещерами.",
+      "en": "Unique dense forest growing atop hardened basalt lava from the 864 CE eruption (~30 km²), famed for its lava tubes and ice caves.",
+      "kk": "864 жылғы атқылау лавасында өскен ~30 км² аумақты бірегей орман."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Экотропа Токай через лавовые пещеры",
+        "name_en": "Tokai Nature Trail & Lava Caves",
+        "name_kk": "Токай табиғи соқпағы және лава үңгірлері",
+        "detail": "Размеченные тропы между озёрами Сайко, Сёдзико и пещерами Фугаку/Нарусава.",
+        "detail_en": "Well-marked trails connecting Saiko, Shojiko, and the ice/wind caves.",
+        "detail_kk": "Сайко, Сёдзико көлдері мен үңгірлерді жалғайтын белгіленген соқпақтар.",
+        "source": "https://en.wikipedia.org/wiki/Aokigahara"
+      }
+    ]
+  },
+  "osm:node/1654433338": {
+    "title": "Гора Хиругатаке (Тандзава)",
+    "title_en": "Mt. Hirugatake (Tanzawa)",
+    "title_kk": "Хиругатаке тауы (Тандзава)",
+    "aliases": ["Хиругатаке", "Тандзава", "Hirugatake", "Tanzawa", "蛭ヶ岳"],
+    "eleM": 1673,
+    "eleSource": "Wikipedia (1 673 м)",
+    "artist": "Dunkster420",
+    "alt": "Главный хребет гор Тандзава и пик Хиругатаке (1 673 м)",
+    "alt_en": "Main ridge of the Tanzawa Mountains near Mt. Hirugatake",
+    "alt_kk": "Тандзава тауларының бас жотасы (Хиругатаке, 1 673 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanzawa_zoomed_in.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanzawa_zoomed_in.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Tanzawa_Mountains",
+    "summary": {
+      "ru": "Высшая точка префектуры Канагава и хребта Тандзава (1 673 м), популярный гребневой маршрут с видами на Фудзи и залив Сагами.",
+      "en": "Highest peak of Kanagawa Prefecture and the Tanzawa Mountains (1,673 m), prized for sweeping ridge walks facing Mount Fuji.",
+      "kk": "Канагава префектурасы мен Тандзава жотасының ең биік шыңы (1 673 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Главный траверс хребта Тандзава",
+        "name_en": "Tanzawa Main Ridge Traverse",
+        "name_kk": "Тандзава бас жотасының траверсі",
+        "detail": "Длинный гребневой маршрут с крутым набором высоты и горными приютами.",
+        "detail_en": "Sustained ridge trek with mountain huts and steep climbs.",
+        "detail_kk": "Тау паналары бар ұзақ жота маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Tanzawa_Mountains"
+      }
+    ]
+  },
+  "osm:node/3703211251": {
+    "title": "Водопад Сираито",
+    "title_en": "Shiraito Falls",
+    "title_kk": "Сираито сарқырамасы",
+    "aliases": ["Сираито", "Shiraito Falls", "白糸の滝"],
+    "eleM": 460,
+    "eleSource": "Wikipedia (высота 20 м, ширина 150 м)",
+    "artist": "Big Ben in Japan",
+    "alt": "Широкая завеса талых вод водопада Сираито",
+    "alt_en": "Curtain of snowmelt cascades at Shiraito Falls",
+    "alt_kk": "Сираито сарқырамасының су пердесі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shiraito_Falls_(34257542610).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiraito_Falls_(34257542610).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Shiraito_Falls",
+    "summary": {
+      "ru": "Знаменитый водопад шириной 150 м в Фудзиномии, питаемый исключительно подземными талыми водами горы Фудзи (объект ЮНЕСКО).",
+      "en": "Iconic 150 m-wide curtain waterfall in Fujinomiya fed purely by underground Mount Fuji snowmelt (UNESCO site).",
+      "kk": "Фудзидің еріген қар суларымен қоректенетін 150 м енді ЮНЕСКО сарқырамасы."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Оборудованная тропа к водопаду Сираито",
+        "name_en": "Shiraito Falls Viewing Path",
+        "name_kk": "Сираито сарқырамасына соқпақ",
+        "detail": "Короткая благоустроенная прогулка со смотровыми площадками.",
+        "detail_en": "Short accessible walk with multiple viewing terraces.",
+        "detail_kk": "Қолжетімді қысқа серуен.",
+        "source": "https://en.wikipedia.org/wiki/Shiraito_Falls"
+      }
+    ]
+  },
+  "osm:relation/9440753": {
+    "title": "Озеро Сайко",
+    "title_en": "Lake Saiko",
+    "title_kk": "Сайко көлі",
+    "aliases": ["Сайко", "Lake Sai", "Lake Saiko", "西湖"],
+    "eleM": 900,
+    "eleSource": "Wikipedia (900 м)",
+    "artist": "lumoplank",
+    "alt": "Тихое горное озеро Сайко у леса Аокигахара",
+    "alt_en": "Tranquil Lake Saiko beside Aokigahara Forest",
+    "alt_kk": "Аокигахара орманы жанындағы Сайко көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saiko_-_Saiko6828.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Saiko_-_Saiko6828.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "refUrl": "https://en.wikipedia.org/wiki/Saiko_Lake",
+    "summary": {
+      "ru": "Уединённое озеро (900 м) между Кавагутико и Аокигахарой, рядом с восстановленной деревней Ияси-но-Сато и пещерой летучих мышей.",
+      "en": "Quiet lake (900 m) tucked between Lake Kawaguchiko and Aokigahara Forest, home to Iyashi no Sato village and Bat Cave.",
+      "kk": "Кавагутико мен Аокигахара арасындағы тыныш тау көлі (900 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Круговой маршрут и тропа на гору Сёдзи",
+        "name_en": "Lakeside Loop & Koyodai Trail",
+        "name_kk": "Сайко жағалау соқпағы",
+        "detail": "Спокойные лесные тропы вдоль берега и невысоких хребтов Мисака.",
+        "detail_en": "Peaceful forest paths along the shore and Misaka foothills.",
+        "detail_kk": "Жағалау бойындағы тыныш орман соқпақтары.",
+        "source": "https://en.wikipedia.org/wiki/Saiko_Lake"
+      }
+    ]
+  }
+}

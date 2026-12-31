@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "langtang-shishapangma",
-  "build": "84",
+  "build": "90",
   "generated": "2026-12-30T09:34:37.147Z",
   "bounds": {
     "west": 85.2,

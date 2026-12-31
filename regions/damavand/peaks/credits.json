@@ -1,0 +1,432 @@
+{
+  "osm:node/25944923": {
+    "title": "Гора Демавенд",
+    "title_en": "Mount Damavand",
+    "title_kk": "Демавенд тауы",
+    "aliases": ["Демавенд", "Damavand", "Mount Damavand", "دماوند"],
+    "eleM": 5610,
+    "eleSource": "Wikipedia (5 610 м; на модели Copernicus DEM 5 599 м)",
+    "artist": "Safa.daneshvar",
+    "alt": "Южный склон вулкана Демавенд (5 610 м)",
+    "alt_en": "South face of Mount Damavand (5,610 m)",
+    "alt_kk": "Демавенд жанартауының оңтүстік беткейі (5 610 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/981012-Damavand-South-IMG_9861-2.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:981012-Damavand-South-IMG_9861-2.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "summary": {
+      "ru": "Высочайший вулкан Азии и высшая точка Ирана (5 610 м) в Центральном Эльбурсе. Известен четырьмя классическими маршрутами, серными фумаролами у кратера и древней мифологией.",
+      "en": "Asia's highest volcano and Iran's tallest summit (5,610 m) in the Central Alborz, renowned for its four classic routes, yellow sulfur fumaroles, and Persian mythology.",
+      "kk": "Азиядағы ең биік жанартау және Иранның ең биік шыңы (5 610 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Южный маршрут (Гуcфанд-Сара → Баргах-е-Севом)",
+        "name_en": "South Route (Goosfand-Sara → Bargah-e Sevom)",
+        "name_kk": "Оңтүстік бағыт (Баргах-е-Севом)",
+        "detail": "Самый популярный классический подъём без технических верёвок летом.",
+        "detail_en": "Most popular standard route, non-technical in summer.",
+        "detail_kk": "Жазда ең танымал классикалық өрлеу бағыты.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      },
+      {
+        "grade": "2А",
+        "name": "Западный (Симург) / СВ (Тахт-е-Ферейдун) / Северный",
+        "name_en": "West (Simorgh), NE (Takht-e Fereydoun) & North Routes",
+        "name_kk": "Батыс, солтүстік-шығыс және солтүстік бағыттар",
+        "detail": "Более дикие и физически требовательные маршруты со всех сторон конуса.",
+        "detail_en": "Quieter, more demanding routes around all flanks of the volcano.",
+        "detail_kk": "Жанартаудың басқа беткейлеріндегі неғұрлым қиын бағыттар.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      }
+    ]
+  },
+  "osm:way/307642862": {
+    "title": "Приют Баргах-е-Севом",
+    "title_en": "Bargah-e Sevom Camp",
+    "title_kk": "Баргах-е-Севом лагері",
+    "aliases": ["Баргах-е-Севом", "Bargah-e Sevom", "بارگاه سوم"],
+    "eleM": 4250,
+    "eleSource": "Wikipedia / OSM (~4 250 м)",
+    "artist": "Safa.daneshvar",
+    "alt": "Южный гребень Демавенда у лагеря Баргах-е-Севом",
+    "alt_en": "South flank of Mount Damavand near Bargah-e Sevom",
+    "alt_kk": "Баргах-е-Севом маңындағы Демавендтің оңтүстік беткейі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/981012-Damavand-South-IMG_9861-2.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:981012-Damavand-South-IMG_9861-2.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "summary": {
+      "ru": "Главный высотный приют и базовый лагерь (4 250 м) на классическом Южном маршруте к вершине Демавенд.",
+      "en": "Main high camp and mountain hut (4,250 m) on Mount Damavand's classic South Route.",
+      "kk": "Демавендтің оңтүстік бағытындағы басты биік лагерь (4 250 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Гусфанд-Сара → Баргах-е-Севом",
+        "name_en": "Goosfand-Sara → Bargah-e Sevom",
+        "name_kk": "Гусфанд-Сара → Баргах-е-Севом",
+        "detail": "Набор ~1 200 м по широкому каменистому гребню.",
+        "detail_en": "~1,200 m hike up a broad scree ridge.",
+        "detail_kk": "Кең тасты жотамен ~1 200 м көтерілу.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      }
+    ]
+  },
+  "osm:way/205608156": {
+    "title": "Водохранилище и долина Лар",
+    "title_en": "Lar Reservoir & Lar Valley",
+    "title_kk": "Лар су қоймасы мен алқабы",
+    "aliases": ["Лар", "Lar Dam", "Lar Reservoir", "سد لار"],
+    "eleM": 2500,
+    "eleSource": "Wikipedia (~2 500 м)",
+    "artist": "Alireza Javaheri",
+    "alt": "Бирюзовое водохранилище Лар у подножия Демавенда",
+    "alt_en": "Turquoise Lar Lake in Lar National Park",
+    "alt_kk": "Лар ұлттық паркіндегі Лар көлі",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lar_Lake.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Lar_Lake.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Lar_Dam",
+    "summary": {
+      "ru": "Высокогорное водохранилище (~2 500 м) в одноимённом национальном парке Лар к западу от Демавенда, известное маковыми лугами и панорамами.",
+      "en": "High mountain reservoir (~2,500 m) inside Lar National Park west of Damavand, famed for summer wildflower plains.",
+      "kk": "Демавендтің батысындағы Лар ұлттық паркіндегі биік су қоймасы (~2 500 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Трекинг по долине Лар",
+        "name_en": "Lar Plain Valley Walks",
+        "name_kk": "Лар жазығындағы серуендер",
+        "detail": "Открытые альпийские маршруты с видом на западную стену Демавенда.",
+        "detail_en": "Open alpine valley tracks facing Damavand's west flank.",
+        "detail_kk": "Демавендтің батыс қабырғасына қарайтын ашық соқпақтар.",
+        "source": "https://en.wikipedia.org/wiki/Lar_Dam"
+      }
+    ]
+  },
+  "osm:node/27557312": {
+    "title": "Гора Точал",
+    "title_en": "Mount Tochal",
+    "title_kk": "Точал тауы",
+    "aliases": ["Точал", "Tochal", "توچال"],
+    "eleM": 3964,
+    "eleSource": "Wikipedia (3 964 м)",
+    "artist": "Siamax at English Wikipedia",
+    "alt": "Хребет Точал (3 964 м) над Тегераном",
+    "alt_en": "Mount Tochal ridge (3,964 m) towering above Tehran",
+    "alt_kk": "Тегеран үстіндегі Точал жотасы (3 964 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tochal-Tehran.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Tochal-Tehran.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "refUrl": "https://en.wikipedia.org/wiki/Tochal",
+    "summary": {
+      "ru": "Популярная акклиматизационная вершина (3 964 м) прямо над северным Тегераном, обслуживаемая одной из самых длинных канатных дорог мира.",
+      "en": "Classic acclimatization peak (3,964 m) towering directly above northern Tehran, served by a high-altitude gondola.",
+      "kk": "Солтүстік Тегеранның дәл үстіндегі 3 964 м танымал шың."
+    },
+    "climbs": [
+      {
+        "grade": "1А",
+        "name": "Классика через Ширпалу / канатная дорога Точал",
+        "name_en": "Shirpala Trail / Tochal Gondola Ridge",
+        "name_kk": "Ширпала соқпағы / Точал жотасы",
+        "detail": "Популярный однодневный выход и идеальная акклиматизация перед Демавендом.",
+        "detail_en": "Popular day hike and classic acclimatization before Damavand.",
+        "detail_kk": "Демавенд алдындағы ең тиімді акклиматизациялық шың.",
+        "source": "https://en.wikipedia.org/wiki/Tochal"
+      }
+    ]
+  },
+  "osm:node/3094920558": {
+    "title": "Гора Азад-Кух",
+    "title_en": "Azad Kuh",
+    "title_kk": "Азад-Кух тауы",
+    "aliases": ["Азад-Кух", "Azad Kuh", "Azad Kooh", "آزادکوه"],
+    "eleM": 4355,
+    "eleSource": "Wikipedia (4 355 м)",
+    "artist": "Hoomanbahreini",
+    "alt": "Конусообразная вершина Азад-Кух (4 355 м)",
+    "alt_en": "Conical summit of Azad Kuh (4,355 m) in Central Alborz",
+    "alt_kk": "Орталық Эльбурстағы Азад-Кух (4 355 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AzadKuh.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:AzadKuh.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "Public domain",
+    "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+    "refUrl": "https://en.wikipedia.org/wiki/Azad_Kooh",
+    "summary": {
+      "ru": "Одна из высочайших вершин Центрального Эльбурса (4 355 м) с характерным симметричным конусом, поднимающимся над долиной Чалус.",
+      "en": "Prominent 4,355 m cone in the Central Alborz rising dramatically above the Chalous and Kalahak valleys.",
+      "kk": "Орталық Эльбурстағы симметриялы конусты 4 355 м шың."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Трек через Калаак → перевал Чалчоль",
+        "name_en": "Kalahak → Chalchol Pass Route",
+        "name_kk": "Калаак → Чалчоль асуы бағыты",
+        "detail": "Длинный крутой подъём по осыпным гребням без технического лазания летом.",
+        "detail_en": "Long steep scree ascent, non-technical in dry summer.",
+        "detail_kk": "Жазда техникалық өрмелеусіз ұзақ тасты жота маршруты.",
+        "source": "https://en.wikipedia.org/wiki/Azad_Kooh"
+      }
+    ]
+  },
+  "osm:node/3337995119": {
+    "title": "Гора Холено",
+    "title_en": "Kholeno",
+    "title_kk": "Холено тауы",
+    "aliases": ["Холено", "Kholeno", "خلنو"],
+    "eleM": 4375,
+    "eleSource": "Wikipedia (4 375 м)",
+    "artist": "Safa.daneshvar",
+    "alt": "Скально-осыпной гребень горы Холено (4 375 м)",
+    "alt_en": "Ridge of Mount Kholeno (4,375 m) above Lalon Valley",
+    "alt_kk": "Холено тауының жотасы (4 375 м)",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kholeno-11998251Master.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kholeno-11998251Master.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Kholeno",
+    "summary": {
+      "ru": "Высшая точка хребта Саркальчаль и окрестностей Тегерана (4 375 м), популярное высотное восхождение из долины Лалон.",
+      "en": "Highest summit of the Sarkalchal massif near Tehran (4,375 m), a classic climb out of Lalon Valley.",
+      "kk": "Тегеран маңындағы Саркальчаль жотасының ең биік шыңы (4 375 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Лалон → гребень Бурдж → Холено",
+        "name_en": "Lalon → Burj Ridge → Kholeno",
+        "name_kk": "Лалон → Холено жотасы",
+        "detail": "Панорамный маршрут по крутому гребню с элементами простого лазания.",
+        "detail_en": "Scenic ridge ascent with short scrambling steps.",
+        "detail_kk": "Қарапайым жартас элементтері бар панорамалық жота.",
+        "source": "https://en.wikipedia.org/wiki/Kholeno"
+      }
+    ]
+  },
+  "osm:node/6898118211": {
+    "title": "Перевал Дизин",
+    "title_en": "Dizin Pass",
+    "title_kk": "Дизин асуы",
+    "aliases": ["Дизин", "Dizin", "دیزین"],
+    "eleM": 3300,
+    "eleSource": "Wikipedia (курорт 2 650–3 600 м)",
+    "artist": "Emesik",
+    "alt": "Горнолыжная долина Дизин в Центральном Эльбурсе",
+    "alt_en": "Dizin ski resort and alpine slopes in Alborz",
+    "alt_kk": "Орталық Эльбурстағы Дизин аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dizin_Hotel_view.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Dizin_Hotel_view.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Dizin",
+    "summary": {
+      "ru": "Высочайший горнолыжный курорт Ирана и перевал между долинами Шемшак и Чалус (~2 650–3 600 м).",
+      "en": "Iran's premier high-altitude ski area and mountain pass linking Shemshak and Chalous valleys (~2,650–3,600 m).",
+      "kk": "Шемшак пен Чалус аңғарларын жалғайтын Иранның ең биік тау-шаңғы курорты."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Тропы от перевала Дизин",
+        "name_en": "Dizin Pass Ridge Walks",
+        "name_kk": "Дизин асуынан жота соқпақтары",
+        "detail": "Удобные высокогорные стартовые выходы на траверсы Эльбурса.",
+        "detail_en": "Convenient high-elevation starting point for Alborz ridge walks.",
+        "detail_kk": "Эльбурс жоталарына ыңғайлы бастапқы нүкте.",
+        "source": "https://en.wikipedia.org/wiki/Dizin"
+      }
+    ]
+  },
+  "osm:node/4342649989": {
+    "title": "Полур (Федерация альпинизма)",
+    "title_en": "Polour Climbing Center",
+    "title_kk": "Полур (Альпинизм орталығы)",
+    "aliases": ["Полур", "Polour", "Polur", "پلور"],
+    "eleM": 2270,
+    "eleSource": "Wikipedia (~2 270 м)",
+    "artist": "Ninara from Helsinki, Finland",
+    "alt": "Горная дорога Хараз в районе Полура",
+    "alt_en": "Haraz Road winding through the Alborz near Polour",
+    "alt_kk": "Полур маңындағы Хараз тау жолы",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haraz_Road,_Mazandaran,_Iran_(41304171650).jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Haraz_Road,_Mazandaran,_Iran_(41304171650).jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Polur,_Iran",
+    "summary": {
+      "ru": "Главный логистический узел восхождений на Демавенд (2 270 м) на трассе Хараз со штаб-квартирой Федерации альпинизма Ирана.",
+      "en": "Main climbing gateway village (2,270 m) for Mount Damavand on Haraz Road, hosting the Iran Mountaineering Federation camp.",
+      "kk": "Хараз тасжолындағы Демавендке шығудың басты логистикалық орталығы (2 270 м)."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Полур → Гусфанд-Сара (подход)",
+        "name_en": "Polour → Goosfand-Sara Approach",
+        "name_kk": "Полур → Гусфанд-Сара бағыты",
+        "detail": "Джип-дорога или пеший подход к началу Южного маршрута.",
+        "detail_en": "4x4 track and approach trail to the South Route trailhead.",
+        "detail_kk": "Оңтүстік бағытқа апаратын негізгі жол.",
+        "source": "https://en.wikipedia.org/wiki/Polur,_Iran"
+      }
+    ]
+  },
+  "osm:node/5222924563": {
+    "title": "Ледник и долина Яхар",
+    "title_en": "Yakhar Glacier Valley",
+    "title_kk": "Яхар мұздығы",
+    "aliases": ["Яхар", "Yakhar", "دره یخار"],
+    "eleM": 4600,
+    "eleSource": "Wikipedia (крупнейший ледник Ирана)",
+    "artist": "M samadi",
+    "alt": "Ледниковые кулуары и кратер вулкана Демавенд",
+    "alt_en": "High volcanic crater and upper slopes of Damavand",
+    "alt_kk": "Демавендтің жоғарғы беткейлері мен кратері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Damavand_Volcanic_Crater.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Damavand_Volcanic_Crater.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "summary": {
+      "ru": "Крутая северо-восточная ледниковая долина Демавенда с крупнейшим ледником Ирана — Яхар.",
+      "en": "Steep northeast glacial trough of Mount Damavand holding Iran's largest glacier, Yakhar.",
+      "kk": "Демавендтің солтүстік-шығыс беткейіндегі Иранның ең ірі мұздығы."
+    },
+    "climbs": [
+      {
+        "grade": "3А",
+        "name": "Ледово-скальный маршрут Яхар",
+        "name_en": "Yakhar Glacier Technical Route",
+        "name_kk": "Яхар мұздық техникалық бағыты",
+        "detail": "Серьёзный альпинистский маршрут с крутым льдом и камнепадом.",
+        "detail_en": "Serious alpine climb with steep ice and rockfall risk.",
+        "detail_kk": "Тік мұзы бар күрделі альпинистік бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      }
+    ]
+  },
+  "osm:way/278696179": {
+    "title": "Приют Симург (Западный маршрут)",
+    "title_en": "Simorgh Shelter (West Route)",
+    "title_kk": "Симург панасы (Батыс бағыт)",
+    "aliases": ["Симург", "Simorgh", "پناهگاه سیمرغ"],
+    "eleM": 4150,
+    "eleSource": "OSM (~4 150 м)",
+    "artist": "Mehrdad Sarhangi",
+    "alt": "Кратер и серные фумаролы вершины Демавенд",
+    "alt_en": "Sulfur fumaroles and volcanic crater of Mount Damavand",
+    "alt_kk": "Демавендтің күкіртті кратері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Damavand_volcano_crater_-_panoramio.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Damavand_volcano_crater_-_panoramio.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
+    "summary": {
+      "ru": "Высотный приют (~4 150 м) на менее людном и живописном Западном маршруте Демавенда.",
+      "en": "High mountain shelter (~4,150 m) on Mount Damavand's scenic and quieter West Route.",
+      "kk": "Демавендтің батыс бағытындағы биік тау панасы (~4 150 м)."
+    },
+    "climbs": [
+      {
+        "grade": "1Б",
+        "name": "Западный маршрут (Паркинг → Симург → вершина)",
+        "name_en": "West Route via Simorgh Shelter",
+        "name_kk": "Симург арқылы батыс бағыт",
+        "detail": "Панорамный маршрут с видом на долину Лар.",
+        "detail_en": "Scenic ascent overlooking the Lar Valley.",
+        "detail_kk": "Лар алқабына қарайтын панорамалық бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      }
+    ]
+  },
+  "osm:way/278696181": {
+    "title": "Приют Тахт-е-Ферейдун (СВ маршрут)",
+    "title_en": "Takht-e Fereydoun Shelter (NE Route)",
+    "title_kk": "Тахт-е-Ферейдун панасы (СШ бағыт)",
+    "aliases": ["Тахт-е-Ферейдун", "Takht-e Fereydoun", "تخت فریدون"],
+    "eleM": 4380,
+    "eleSource": "OSM (~4 380 м)",
+    "artist": "Koenigf",
+    "alt": "Склоны Центрального Эльбурса на пути к вершинам",
+    "alt_en": "High Alborz terrain near Shemshak and Damavand",
+    "alt_kk": "Орталық Эльбурс беткейлері",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shemshak.jpg?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Shemshak.jpg",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Shemshak",
+    "summary": {
+      "ru": "Каменный приют (~4 380 м) на Северо-восточном маршруте Демавенда со стороны деревни Нандаль.",
+      "en": "Stone shelter (~4,380 m) on Mount Damavand's Northeast Route ascending from Nandal village.",
+      "kk": "Нандаль ауылынан басталатын солтүстік-шығыс бағыттағы пана (~4 380 м)."
+    },
+    "climbs": [
+      {
+        "grade": "2А",
+        "name": "Нандаль → Тахт-е-Ферейдун → вершина",
+        "name_en": "Nandal → Takht-e Fereydoun → Summit",
+        "name_kk": "Нандаль → Тахт-е-Ферейдун → шың",
+        "detail": "Классический СВ маршрут рядом с ледником Яхар.",
+        "detail_en": "Classic NE ascent running beside Yakhar Glacier.",
+        "detail_kk": "Яхар мұздығы жанынан өтетін классикалық СШ бағыт.",
+        "source": "https://en.wikipedia.org/wiki/Mount_Damavand"
+      }
+    ]
+  },
+  "osm:node/5894255097": {
+    "title": "Горячие источники Ашлек / Лариджан",
+    "title_en": "Ab-e Garm / Larijan Hot Springs",
+    "title_kk": "Аб-е Гарм / Лариджан бұлақтары",
+    "aliases": ["Аб-е Гарм", "Лариджан", "Larijan", "Ab-e Garm", "آبگرم"],
+    "eleM": 2100,
+    "eleSource": "Wikipedia (~2 100 м)",
+    "artist": "MRG90",
+    "alt": "Горная долина реки Хараз в районе Лариджан",
+    "alt_en": "Haraz valley landscape near Larijan hot springs",
+    "alt_kk": "Лариджан маңындағы Хараз аңғары",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kandelu_9.JPG?width=960",
+    "source": "https://commons.wikimedia.org/wiki/File:Kandelu_9.JPG",
+    "sourceLabel": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "refUrl": "https://en.wikipedia.org/wiki/Haraz_River",
+    "summary": {
+      "ru": "Термальные серные источники в долине реки Хараз у подножия Демавенда, популярное место отдыха после восхождения.",
+      "en": "Geothermal sulfur springs along the Haraz River valley beneath Damavand, popular for post-climb recovery.",
+      "kk": "Демавенд етегіндегі Хараз өзені аңғарындағы термалды бұлақтар."
+    },
+    "climbs": [
+      {
+        "grade": "н/к",
+        "name": "Подход из долины Хараз",
+        "name_en": "Haraz Valley Thermal Springs Visit",
+        "name_kk": "Хараз аңғарындағы бұлақтар",
+        "detail": "Доступные геотермальные источники у подножия вулкана.",
+        "detail_en": "Accessible geothermal springs at the foot of the volcano.",
+        "detail_kk": "Жанартау етегіндегі қолжетімді термалды бұлақтар.",
+        "source": "https://en.wikipedia.org/wiki/Larijan"
+      }
+    ]
+  }
+}

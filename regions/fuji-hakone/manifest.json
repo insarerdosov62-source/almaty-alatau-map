@@ -1,0 +1,262 @@
+{
+  "schema": "alatau.region.manifest/1",
+  "regionId": "fuji-hakone",
+  "build": "90",
+  "generated": "2026-12-30T13:15:55.482Z",
+  "bounds": {
+    "west": 138.44,
+    "east": 139.2,
+    "south": 35.1,
+    "north": 35.66
+  },
+  "base": 0,
+  "dem": {
+    "nx21": 1281,
+    "ny21": 1025,
+    "nx1s": 1521,
+    "ny1s": 1121
+  },
+  "totalBytes": 46520307,
+  "files": [
+    {
+      "path": "regions/fuji-hakone/data/cartographia/current.json",
+      "bytes": 259,
+      "sha256": "e726efe271836611844b02e3054476e78265a0dac8e87f47af9e0b6bbaff14df",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/ATTRIBUTION.txt",
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/atlas-links.json",
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/base.pmtiles",
+      "bytes": 9950270,
+      "sha256": "c86bb4245295b865746ca0378ae29a15f526b4b6328db619d7dfea9afe4145a0",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/catalog.json",
+      "bytes": 330343,
+      "sha256": "95823c18ecfdb8480bd1b4c4af39b9da8a532ccf55cc7aea041be0ce09d5e0b4",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/current.json",
+      "bytes": 259,
+      "sha256": "e726efe271836611844b02e3054476e78265a0dac8e87f47af9e0b6bbaff14df",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/inventory.json",
+      "bytes": 5559,
+      "sha256": "72f644f599d90e5a9274452f6081aad41fc8f397c34645cf8d4f3642056747cc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/manifest.json",
+      "bytes": 2355,
+      "sha256": "e5c05afca8030129b3c3a3716cf38fd5b763a249eb24c319a35321f72187411f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/provenance.json",
+      "bytes": 2092,
+      "sha256": "70cf83074ba61fb84482f57d87c40fa57c1aaf840fe4817a704856c2112c5cfb",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/cartographia/packs/mf-8fb959c34ecd/style.json",
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/current.json",
+      "bytes": 269,
+      "sha256": "4a82c9ec188671dbe827651aac6175af9fd80dd864deb34c43e407d2735be4b7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/ATTRIBUTION.txt",
+      "bytes": 304,
+      "sha256": "5329437ef6a461cf4dc0d16a66428998b4285de2d8d10bc0a88d435ec1212638",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/LICENSE-ODbL-1.0.txt",
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/current.json",
+      "bytes": 269,
+      "sha256": "4a82c9ec188671dbe827651aac6175af9fd80dd864deb34c43e407d2735be4b7",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/graph.pf1",
+      "bytes": 17668662,
+      "sha256": "6592d0488f143b97cf1cad61153125ec160896a052b70e96e6e5c7d7db777887",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/manifest.json",
+      "bytes": 1491,
+      "sha256": "05879561ee4c03abe07798dfcf6614a886c427af31ba1cb202b0dd17b1ae4b39",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/provenance.json",
+      "bytes": 1402,
+      "sha256": "52c7177e4ab34c9e389f7af335a221114e77e86a013bf4f7017c33a769b957ab",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/routes-geom.pf1",
+      "bytes": 3709063,
+      "sha256": "6ba01e9c17dc94f092a67f2ef74a8092db4c555a0d5bb3b2d1de5a8c554a28b7",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/routes-index.json",
+      "bytes": 447404,
+      "sha256": "8c7b81ba7217f2720f20bca8b70376534ce1730960cef31a11f32a5f2d6275e8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/routes-ways.json",
+      "bytes": 1535010,
+      "sha256": "d7ce82fe182044a9fed3e8ee53f6f310f236841110e7c34355b3161a0a7263e3",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/pathfinder/packs/pf-69b8ac18378a/trailheads.json",
+      "bytes": 7182,
+      "sha256": "15289790d0731db5b0be345e8875275f5925c4a8b5de9e74fbae5d93f0f5ff2f",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/reconciliation/atlas-reconciliation.json",
+      "bytes": 300,
+      "sha256": "8969ed0a994b8e48f9be43b11cd6fa388c5f8702d3c060bb6a97fb2801eded91",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/data/summit-tracks.json",
+      "bytes": 411440,
+      "sha256": "b28bb5785d44ffc84d9c1c889abfe4ac0efabc76237179da265974bbe8f8f206",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/dem-source.json",
+      "bytes": 1382,
+      "sha256": "df94c6270c23dee5127912de25ad04dce465ed172bde02043f2de891cea46309",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/heights.bin",
+      "bytes": 2626050,
+      "sha256": "453c5a8fd8dbee563df44e7c828566fe1760e55e02d67601f6af89da9bac4848",
+      "mime": "application/octet-stream"
+    },
+    {
+      "path": "regions/fuji-hakone/peaks/credits.json",
+      "bytes": 27188,
+      "sha256": "6b41e5803083d4c8dc3c828b44e02cf323392febedfb23590e02c54abdf8bffc",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/satellite-source.json",
+      "bytes": 1390,
+      "sha256": "a4a7abe70d93cec9bb8ff8dfdd82caa0423506d64ba39c5515f04f6bb45f75f8",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/ATTRIBUTION.txt",
+      "bytes": 978,
+      "sha256": "b667a077b3f95bca283129e6f6a0634f1dca100fc31b80a71bbeae8a87adffc0",
+      "mime": "text/plain"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/ao-shadow.png",
+      "bytes": 1544276,
+      "sha256": "68985e391d8896c3502a4ca4c69d9aee7152535fa35c817ac3fa8aa5d74eeff3",
+      "mime": "image/png"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/biome-atlas.webp",
+      "bytes": 1031894,
+      "sha256": "6597a67b9ed02d308d8be5dd5482a76715bd5a0f8611db3a8b1cc19c70067302",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/detail-forest.webp",
+      "bytes": 50382,
+      "sha256": "a1a78462b8317356b55237de59520a145663ea0d58d72defc0203f1dd8041846",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/detail-rock.webp",
+      "bytes": 75854,
+      "sha256": "0b3dae14537d92e77bb034218c8914d9dc863445d3a57a4e79b03df182527288",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/detail-scree.webp",
+      "bytes": 48670,
+      "sha256": "b2a5331942486f51dd35ac14a754cd7f6a376d472a44bbcebaa04552f2fd5cbe",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/detail-snow.webp",
+      "bytes": 14036,
+      "sha256": "43542b2eefd802a159ff0dc2ff844904ae36e5f345b2d57f5934596719da8ed2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/heights-1arcsec.bin.gz",
+      "bytes": 1896347,
+      "sha256": "17d82981085fa580600474a7230f3719f1928598b0541bf8d8bbb72b0fadd0a3",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/horizon-east-15km.bin.gz",
+      "bytes": 69814,
+      "sha256": "38e9a72e686fd1269d4e0047f5c1a8b7ca864d0c57526affbbb50f69627af4a2",
+      "mime": "application/gzip"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/provenance.json",
+      "bytes": 4168,
+      "sha256": "75c517a6732157db1527f75e236d4853550b48dfdf5dc84b0b6406a168362152",
+      "mime": "application/json"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/satellite-4k.webp",
+      "bytes": 4746474,
+      "sha256": "38c705f5202193237721f300828c723da21045851ae5f7a05916b4860166fbfa",
+      "mime": "image/webp"
+    },
+    {
+      "path": "regions/fuji-hakone/terraform/surface-masks.png",
+      "bytes": 252110,
+      "sha256": "5bc815511ee737e414a964a7a04b838e5b2c7082478548997f919752ccdb88a6",
+      "mime": "image/png"
+    }
+  ]
+}

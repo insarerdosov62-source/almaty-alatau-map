@@ -1,0 +1,83 @@
+{
+  "aoiE7": {
+    "eastE7": 1022200000,
+    "northE7": 300800000,
+    "southE7": 294000000,
+    "westE7": 1015800000
+  },
+  "caps": {
+    "basePmtilesMaxBytes": 33554432,
+    "catalogMaxBytes": 1572864,
+    "maxPackageFiles": 12,
+    "maxTileCompressedBytes": 262144,
+    "maxTileRawBytes": 1048576,
+    "metadataMaxBytes": 262144,
+    "totalPackMaxBytes": 41943040,
+    "z15MaxDeviationM": 0.5
+  },
+  "disclaimers": {
+    "completeness": "NOT VERIFIED",
+    "experimental": true,
+    "geodeticTruth": false,
+    "hazardGuidance": false,
+    "navigationGuidance": false,
+    "normativeConformance": "NOT VERIFIED (C2-A, R1-R6 missing)"
+  },
+  "files": {
+    "ATTRIBUTION.txt": {
+      "bytes": 1280,
+      "sha256": "cca086e63e2074f6963160a8082fe2fbecf8b7a5d37ed6b9251468d235521d74"
+    },
+    "LICENSE-ODbL-1.0.txt": {
+      "bytes": 25289,
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1"
+    },
+    "atlas-links.json": {
+      "bytes": 56,
+      "sha256": "82ae5488a54db334bcb570663ea4af56486d6e3a1c61fe8934dd2f219500bac7"
+    },
+    "base.pmtiles": {
+      "bytes": 2066066,
+      "sha256": "3a329aa37e231d9560b715ecf8bb57c25392e0b1a1ad836466ee29722de79dcd"
+    },
+    "catalog.json": {
+      "bytes": 119953,
+      "sha256": "1319482c20854dff80a5a4da700b6fa1daf5ec4e74eca4e88546a8f464dd9160"
+    },
+    "inventory.json": {
+      "bytes": 5016,
+      "sha256": "0da51563f32f0ddc188f6dca36f3110f0b40206ee0a86b8be68b3d8af0162a53"
+    },
+    "provenance.json": {
+      "bytes": 2091,
+      "sha256": "c0955552c4fa27511ab52f812b70d6c99b04e3996296142025624773c336fe8a"
+    },
+    "style.json": {
+      "bytes": 3447,
+      "sha256": "0a140cda970c96b654591e77a4bd2ee2f6ad809e602bbd814645839641805a4b"
+    }
+  },
+  "geometryRole": "derived-render",
+  "packId": "mf-ec453d36db1b",
+  "profile": "mountain-first-restored-v2",
+  "schema": "alatau.cartographia.g4-manifest/1",
+  "sourceCanonicalSha256": "7a6df170d7781891fa9f2642b7cbc869c6920b684fb4877c19d91e964354db78",
+  "territory": "alatau-region-gongga-shan/1",
+  "tiles": {
+    "buffer": 8,
+    "compression": "gzip",
+    "extent": 4096,
+    "format": "pmtiles-v3",
+    "maxZoom": 15,
+    "minZoom": 10,
+    "simplifyToleranceM": {
+      "10": 15.0,
+      "11": 8.0,
+      "12": 4.0,
+      "13": 2.0,
+      "14": 1.0,
+      "15": 0.5
+    },
+    "tileFormat": "mvt"
+  }
+}

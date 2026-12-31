@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=84";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=84";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=84";
+} from "./elevation-service.js?v=90";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=90";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=90";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -18,11 +18,11 @@ export const DEFAULT_TILE_CONFIG = Object.freeze({
   enabled: true,
   urlTemplate:
     "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-  minZoom: 13,
+  minZoom: 12,
   maxZoom: 17,
-  maxTiles: 192,
-  maxInFlight: 12,
-  maxVisibleTiles: 64,
+  maxTiles: 256,
+  maxInFlight: 16,
+  maxVisibleTiles: 96,
   fadeMs: 240,
   errorCooldownMs: 30000,
   tileTimeoutMs: 8000,
@@ -121,19 +121,28 @@ function shouldActivateLod(closestDistKm, camera, dpr, cfg, region) {
   const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
   const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
   const pxPerKm = Math.max(1, ((camera.focalPx || 900) / Math.max(0.5, closestDistKm)) * effDpr);
-  // Keep full-range overview on the seamless summer Sentinel-2 4K texture; activate Clarity tiles once zoomed closer.
+  // Activate Esri tiles earlier across mid-range overview and oblique views while keeping far horizon on Sentinel-2 4K.
   const idealZ = Math.log2(eqKmPerPxZ0 * pxPerKm);
-  return idealZ >= (cfg.minZoom ?? 13) + 0.10;
+  return idealZ >= (cfg.minZoom ?? 12) - 0.25;
 }
 
 const TILE_FS = `#version 300 es
 precision highp float;
 precision highp int;
+precision highp sampler2DArray;
 
+uniform highp sampler2D uHeightMap;
+uniform vec2 uWorldSize;
+uniform vec2 uHeightTexSize;
+uniform float uBaseM;
+uniform int uUseRG8;
 uniform sampler2D uNormalAOShadow;
 uniform sampler2D uTileTex;
 uniform sampler2D uSatelliteTex;
+uniform sampler2DArray uDetailArr;
 uniform int uHasBaseSat;
+uniform int uDetailTier;
+uniform float uExag;
 uniform vec3 uEyePos;
 uniform vec3 uSunDir;
 uniform float uHazeStrength;
@@ -162,12 +171,30 @@ float mercatorY(float latDeg) {
   return (1.0 - log(tan(r) + 1.0 / cos(r)) / 3.14159265) * 0.5;
 }
 
-void main() {
-  if (vSkirt > 0.5) discard;
-  if (vUV.x < uTileUvBounds.x || vUV.x > uTileUvBounds.z ||
-      vUV.y < uTileUvBounds.y || vUV.y > uTileUvBounds.w) {
-    discard;
+float sampleHeightKmFS(vec2 uv) {
+  vec2 cuv = clamp(uv, 0.0, 1.0);
+  vec2 px = cuv * (uHeightTexSize - 1.0);
+  ivec2 i0 = ivec2(clamp(floor(px), vec2(0.0), uHeightTexSize - 2.0));
+  vec2 f = px - vec2(i0);
+  if (uUseRG8 == 0) {
+    float h00 = texelFetch(uHeightMap, i0, 0).r;
+    float h10 = texelFetch(uHeightMap, i0 + ivec2(1, 0), 0).r;
+    float h01 = texelFetch(uHeightMap, i0 + ivec2(0, 1), 0).r;
+    float h11 = texelFetch(uHeightMap, i0 + ivec2(1, 1), 0).r;
+    return mix(mix(h00, h10, f.x), mix(h01, h11, f.x), f.y);
   }
+  vec2 c00 = texelFetch(uHeightMap, i0, 0).rg;
+  vec2 c10 = texelFetch(uHeightMap, i0 + ivec2(1, 0), 0).rg;
+  vec2 c01 = texelFetch(uHeightMap, i0 + ivec2(0, 1), 0).rg;
+  vec2 c11 = texelFetch(uHeightMap, i0 + ivec2(1, 1), 0).rg;
+  float h00 = (c00.r * 65280.0 + c00.g * 255.0) / 65535.0 * 6.5 - 0.5;
+  float h10 = (c10.r * 65280.0 + c10.g * 255.0) / 65535.0 * 6.5 - 0.5;
+  float h01 = (c01.r * 65280.0 + c01.g * 255.0) / 65535.0 * 6.5 - 0.5;
+  float h11 = (c11.r * 65280.0 + c11.g * 255.0) / 65535.0 * 6.5 - 0.5;
+  return mix(mix(h00, h10, f.x), mix(h01, h11, f.x), f.y);
+}
+
+void main() {
   float lon = mix(uRegionGeo.x, uRegionGeo.z, vUV.x);
   float lat = mix(uRegionGeo.w, uRegionGeo.y, vUV.y);
   float tileU = (lon - uTileGeo.x) / max(1e-6, uTileGeo.z - uTileGeo.x);
@@ -175,18 +202,71 @@ void main() {
   float mercBot = mercatorY(uTileGeo.y);
   float tileV = (mercatorY(lat) - mercTop) / max(1e-6, mercBot - mercTop);
   vec2 tUV = clamp(vec2(tileU, tileV), 0.002, 0.998);
+  vec2 dtx = clamp(dFdx(tUV) * 0.75, vec2(-0.015), vec2(0.015));
+  vec2 dty = clamp(dFdy(tUV) * 0.75, vec2(-0.015), vec2(0.015));
+  if (vSkirt > 0.5) discard;
+  if (vUV.x < uTileUvBounds.x || vUV.x > uTileUvBounds.z ||
+      vUV.y < uTileUvBounds.y || vUV.y > uTileUvBounds.w) {
+    discard;
+  }
 
   mediump vec4 naos = texture(uNormalAOShadow, vUV);
   mediump float nx = naos.r * 2.0 - 1.0;
   mediump float nz = naos.g * 2.0 - 1.0;
   mediump float ny = sqrt(max(0.0, 1.0 - nx * nx - nz * nz));
-  mediump vec3 nShade = normalize(vec3(nx, ny, nz));
+  mediump vec3 nPhys = normalize(vec3(nx, ny, nz));
   mediump float ao = naos.b;
+  mediump float shd = naos.a;
+  float sharpFade = (uDetailTier >= 1) ? (1.0 - smoothstep(18.0, 52.0, vOptDistKm)) : 0.0;
+  float closeFade = (uDetailTier >= 1) ? (1.0 - smoothstep(4.5, 22.0, vOptDistKm)) : 0.0;
+  float ultraFade = (uDetailTier >= 2) ? (1.0 - smoothstep(2.0, 10.0, vOptDistKm)) : 0.0;
+  float hPixM = vElevM;
+  bool hasHPix = false;
+  float ridgeCurv = 0.0;
+  if (sharpFade > 0.01) {
+    vec2 duv = 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
+    float hC = sampleHeightKmFS(vUV);
+    hasHPix = true;
+    vec2 dNorm = duv * 1.15;
+    float xL = max(0.0, vUV.x - dNorm.x);
+    float xR = min(1.0, vUV.x + dNorm.x);
+    float yU = max(0.0, vUV.y - dNorm.y);
+    float yD = min(1.0, vUV.y + dNorm.y);
+    float hTL = sampleHeightKmFS(vec2(xL, yU));
+    float hTR = sampleHeightKmFS(vec2(xR, yU));
+    float hBL = sampleHeightKmFS(vec2(xL, yD));
+    float hBR = sampleHeightKmFS(vec2(xR, yD));
+    float spanX = max(1e-5, (xR - xL) * uWorldSize.x);
+    float spanZ = max(1e-5, (yD - yU) * uWorldSize.y);
+    float dHdX = 0.5 * ((hTR + hBR) - (hTL + hBL)) / spanX;
+    float dHdZ = 0.5 * ((hBL + hBR) - (hTL + hTR)) / spanZ;
+    vec3 nSharp = normalize(vec3(-dHdX, 1.0, -dHdZ));
+    nPhys = normalize(mix(nPhys, nSharp, sharpFade * 0.42));
+    float avgDiag = 0.25 * (hTL + hTR + hBL + hBR);
+    float lapM = (hC - avgDiag) * 1000.0;
+    ridgeCurv = clamp(lapM / 18.0, -1.0, 1.0) * sharpFade;
+    hPixM = mix(hC, avgDiag, 0.48) * 1000.0 + uBaseM;
+    vec2 sOff = duv * 0.90;
+    vec2 s0 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x, -sOff.y), 0.0, 1.0)).ba;
+    vec2 s1 = texture(uNormalAOShadow, clamp(vUV + vec2( sOff.x, -sOff.y), 0.0, 1.0)).ba;
+    vec2 s2 = texture(uNormalAOShadow, clamp(vUV + vec2(-sOff.x,  sOff.y), 0.0, 1.0)).ba;
+    vec2 s3 = texture(uNormalAOShadow, clamp(vUV + vec2( sOff.x,  sOff.y), 0.0, 1.0)).ba;
+    vec2 sAvg = vec2(ao, shd) * 0.36 + (s0 + s1 + s2 + s3) * 0.16;
+    ao = mix(ao, sAvg.x, sharpFade * 0.65);
+    shd = mix(shd, sAvg.y, sharpFade * 0.85);
+  }
+  mediump vec3 nShade = uExag > 1.01 ? normalize(vec3(nPhys.x * uExag, nPhys.y, nPhys.z * uExag)) : nPhys;
+  mediump float castShadow = mix(1.0, 0.62 + 0.38 * shd, 0.65);
 
   mediump vec3 tileLin = texture(uTileTex, tUV).rgb;
-  // Subtle micro-contrast sharpening on high-res tiles (crisper trees, boulders, trails without haloing)
-  mediump vec3 tileBlur = textureLod(uTileTex, tUV, 1.15).rgb;
-  mediump vec3 sharpLin = max(vec3(0.0), tileLin + (tileLin - tileBlur) * 0.24);
+  // Oblique-safe screen-space unsharp mask (stays on the active anisotropic mip level at any tilt/distance)
+  mediump vec3 tileBlur = 0.25 * (
+    texture(uTileTex, clamp(tUV + dtx, 0.002, 0.998)).rgb +
+    texture(uTileTex, clamp(tUV - dtx, 0.002, 0.998)).rgb +
+    texture(uTileTex, clamp(tUV + dty, 0.002, 0.998)).rgb +
+    texture(uTileTex, clamp(tUV - dty, 0.002, 0.998)).rgb
+  );
+  mediump vec3 sharpLin = max(vec3(0.0), tileLin + (tileLin - tileBlur) * 0.30);
   mediump vec3 albedoLin = sharpLin;
   if (uHasBaseSat == 1) {
     // Harmonize coarse seasonal tint & exposure toward the seamless summer Sentinel-2 base while keeping 100% of z=13..17 detail
@@ -202,36 +282,74 @@ void main() {
     mediump float snowGuard = 1.0 - smoothstep(0.50, 0.88, max(tileLum, baseLowLum)) * 0.45;
     albedoLin = mix(sharpLin, harmLin, 0.78 * snowGuard);
   }
+  // Angle-proof biplanar micro-detail on steep faces & close-up peaks (fixes vertical satellite UV stretching)
+  if (closeFade > 0.01) {
+    mediump float wallW = 1.0 - smoothstep(0.45, 0.78, nPhys.y);
+    mediump float albLum = dot(albedoLin, vec3(0.2126, 0.7152, 0.0722));
+    mediump float snowLike = smoothstep(0.32, 0.65, albLum);
+    mediump float detLayer = snowLike > 0.5 ? 2.0 : 0.0;
+    float invExag = 1.0 / max(uExag, 1.0);
+    vec2 wallUV = abs(nPhys.x) > abs(nPhys.z)
+      ? vec2(vWorldPos.z, vWorldPos.y * invExag)
+      : vec2(vWorldPos.x, vWorldPos.y * invExag);
+    mediump vec3 dTop = texture(uDetailArr, vec3(vWorldPos.xz * 10.0, detLayer)).rgb;
+    mediump vec3 dDet = dTop;
+    if (wallW > 0.02) {
+      mediump vec3 dWall = texture(uDetailArr, vec3(wallUV * 10.0, detLayer)).rgb;
+      dDet = mix(dTop, dWall, wallW);
+    }
+    if (ultraFade > 0.01) {
+      vec2 hiUV = mix(vWorldPos.xz, wallUV, wallW);
+      mediump vec3 dHi = texture(uDetailArr, vec3(hiUV * 28.0, detLayer)).rgb;
+      dDet = mix(dDet, dHi, ultraFade * 0.42);
+    }
+    mediump float rockStrength = closeFade * (0.36 + 0.64 * wallW);
+    mediump float modContrast = mix(0.72 + 0.56 * dDet.r, 0.90 + 0.20 * dDet.r, snowLike);
+    albedoLin *= mix(1.0, modContrast, rockStrength * 0.70);
+    mediump float nAmp = mix(0.68, 0.26, snowLike) * rockStrength;
+    mediump vec2 dN = (dDet.gb * 2.0 - 1.0) * nAmp;
+    mediump vec3 nWallPerturb = abs(nPhys.x) > abs(nPhys.z)
+      ? vec3(0.0, dN.y, dN.x)
+      : vec3(dN.x, dN.y, 0.0);
+    nShade = normalize(nShade + mix(vec3(dN.x, 0.0, dN.y), nWallPerturb, wallW));
+  }
+  mediump float curvGain = ridgeCurv >= 0.0 ? ridgeCurv * 0.14 : ridgeCurv * 0.20;
+  albedoLin *= clamp(1.0 + curvGain, 0.76, 1.18);
+  ao = clamp(ao * (1.0 + min(0.0, ridgeCurv) * 0.24), 0.24, 1.0);
+
   const mediump vec3 kBaseDir = normalize(vec3(-0.55, 0.68, -0.48));
   mediump float baseNdl = clamp(dot(nShade, kBaseDir) * 0.5 + 0.5, 0.0, 1.0);
   mediump float baseHemi = 0.5 + 0.5 * nShade.y;
   mediump float baseHill = mix(0.26, 1.18, baseNdl) * mix(0.70, 1.06, baseHemi);
-  mediump float baseAo = mix(1.0, ao, 0.20);
-  mediump vec3 litLin = albedoLin * mix(1.0, baseHill * baseAo, 0.22) * 1.05;
+  mediump float baseAo = mix(1.0, ao, 0.28);
+  mediump vec3 litLin = albedoLin * mix(1.0, baseHill * baseAo, 0.30) * 1.05;
 
   if (uLightingEnhanced == 1) {
     mediump vec3 sunDir = uSunDir;
+    mediump vec3 crossDir = normalize(vec3(-sunDir.x * 0.75 + 0.25, 0.62, -sunDir.z * 0.75 - 0.25));
     mediump float ndl = max(0.0, dot(nShade, sunDir));
-    mediump float wrapNdl = max(0.0, (dot(nShade, sunDir) + 0.12) / 1.12);
-    mediump float direct = mix(ndl, wrapNdl, 0.22);
-    mediump vec3 sunCol = mix(vec3(1.14, 1.04, 0.86), vec3(1.24, 0.92, 0.58), uWarmth);
-    mediump vec3 skyCol = vec3(0.14, 0.22, 0.36);
-    mediump vec3 bounceCol = vec3(0.04, 0.05, 0.05);
-    mediump float aoSoft = 0.34 + 0.66 * ao;
-    mediump float shadowFill = (1.0 - clamp(direct * 2.2, 0.0, 1.0)) * aoSoft;
-    mediump vec3 enhIrradiance = sunCol * direct * 1.18
-      + skyCol * ao * baseHemi * 0.48
-      + bounceCol * (1.0 - baseHemi) * ao * 0.28
-      + vec3(0.036, 0.044, 0.052) * shadowFill;
+    mediump float wrapNdl = max(0.0, (dot(nShade, sunDir) + 0.16) / 1.16);
+    mediump float direct = mix(ndl, wrapNdl, 0.18) * castShadow;
+    mediump float crossNdl = max(0.0, dot(nShade, crossDir));
+    mediump vec3 sunCol = mix(vec3(1.16, 1.08, 0.94), vec3(1.26, 0.96, 0.64), uWarmth);
+    mediump vec3 skyCol = vec3(0.28, 0.35, 0.46);
+    mediump vec3 bounceCol = vec3(0.10, 0.10, 0.09);
+    mediump float aoSoft = 0.42 + 0.58 * ao;
+    mediump float shadowFill = (1.0 - clamp(direct * 1.5, 0.0, 1.0)) * aoSoft;
+    mediump vec3 enhIrradiance = sunCol * direct * 0.98
+      + vec3(0.32, 0.38, 0.48) * crossNdl * 0.56 * aoSoft
+      + skyCol * aoSoft * baseHemi * 0.48
+      + bounceCol * (1.0 - baseHemi) * aoSoft * 0.28
+      + vec3(0.10, 0.11, 0.13) * shadowFill;
     litLin = mix(litLin, albedoLin * enhIrradiance, 0.30);
     if (uHazeStrength > 0.01) {
-      mediump float fogStart = (uIsTabletop == 1) ? 14.0 : mix(12.0, 7.5, uSkyBlend);
+      mediump float fogStart = (uIsTabletop == 1) ? 20.0 : mix(18.0, 12.0, uSkyBlend);
       mediump float dEff = max(0.0, vOptDistKm - fogStart);
       if (dEff > 0.01) {
         mediump float hScale = exp(-max(0.0, vElevM - 700.0) / 2600.0);
-        mediump float dens = (uAtmosTier >= 2 ? 0.0115 * (0.35 + 0.65 * hScale) : 0.0085) * uHazeStrength;
-        mediump float maxFog = (uIsTabletop == 1) ? 0.06 : mix(0.14, 0.44, uSkyBlend);
-        mediump float panoMix = (uIsTabletop == 1) ? 0.08 : mix(0.10, 0.85, smoothstep(0.05, 0.85, uSkyBlend));
+        mediump float dens = (uAtmosTier >= 2 ? 0.0092 * (0.35 + 0.65 * hScale) : 0.0068) * uHazeStrength;
+        mediump float maxFog = (uIsTabletop == 1) ? 0.04 : mix(0.09, 0.34, uSkyBlend);
+        mediump float panoMix = (uIsTabletop == 1) ? 0.06 : mix(0.08, 0.78, smoothstep(0.05, 0.85, uSkyBlend));
         mediump float fogAmt = min(1.0 - exp(-dEff * dens), maxFog) * panoMix;
         mediump vec3 hazeLin = mix(vec3(0.22, 0.34, 0.54), vec3(0.36, 0.42, 0.52), uWarmth);
         if (vOptDistKm > 10.0 && uWarmth > 0.001) {
@@ -247,14 +365,39 @@ void main() {
     }
   }
 
-  mediump vec3 mapped = clamp((litLin * 0.94 * (2.51 * litLin * 0.94 + 0.03)) / (litLin * 0.94 * (2.43 * litLin * 0.94 + 0.59) + 0.14), 0.0, 1.0);
+  mediump vec3 mapped = clamp((litLin * 1.12 * (2.51 * litLin * 1.12 + 0.03)) / (litLin * 1.12 * (2.43 * litLin * 1.12 + 0.59) + 0.14), 0.0, 1.0);
   mediump vec3 sq = sqrt(mapped);
-  mediump vec3 srgbOut = sq * 0.85 + sqrt(sq) * 0.15;
+  mediump vec3 srgbOut = sq * 0.92 + sqrt(sq) * 0.08;
   if (uContours > 0.01) {
-    float band = abs(fract((vElevM * 0.001) * 5.0 + 0.5) - 0.5);
-    float w = clamp(fwidth(vElevM * 0.001) * 4.0, 0.016, 0.22);
-    mediump float line = 1.0 - smoothstep(0.0, w, band);
-    srgbOut = mix(srgbOut, vec3(0.12, 0.18, 0.14), line * 0.55 * uContours);
+    float cElevM = hPixM;
+    if (!hasHPix) {
+      vec2 duv = 1.0 / max(vec2(1.0), uHeightTexSize - 1.0);
+      float hC = sampleHeightKmFS(vUV);
+      vec2 dNorm = duv * 1.15;
+      float xL = max(0.0, vUV.x - dNorm.x);
+      float xR = min(1.0, vUV.x + dNorm.x);
+      float yU = max(0.0, vUV.y - dNorm.y);
+      float yD = min(1.0, vUV.y + dNorm.y);
+      float avgDiag = 0.25 * (
+        sampleHeightKmFS(vec2(xL, yU)) +
+        sampleHeightKmFS(vec2(xR, yU)) +
+        sampleHeightKmFS(vec2(xL, yD)) +
+        sampleHeightKmFS(vec2(xR, yD))
+      );
+      cElevM = mix(hC, avgDiag, 0.48) * 1000.0 + uBaseM;
+    }
+    float fwM = max(fwidth(cElevM), 0.05);
+    float majorDist = abs(fract(cElevM / 100.0 + 0.5) - 0.5) * 100.0;
+    float majorFade = 1.0 - smoothstep(28.0, 56.0, fwM);
+    mediump float majorLine = (1.0 - smoothstep(fwM * 0.25, fwM * 0.85, majorDist)) * majorFade;
+    float minorDist = abs(fract(cElevM / 20.0 + 0.5) - 0.5) * 20.0;
+    float minorFade = 1.0 - smoothstep(5.0, 11.5, fwM);
+    mediump float minorLine = (1.0 - smoothstep(fwM * 0.18, fwM * 0.62, minorDist)) * minorFade;
+    float fineDist = abs(fract(cElevM / 10.0 + 0.5) - 0.5) * 10.0;
+    float fineFade = 1.0 - smoothstep(1.4, 3.4, fwM);
+    mediump float fineLine = (1.0 - smoothstep(fwM * 0.14, fwM * 0.50, fineDist)) * fineFade;
+    mediump float contourAlpha = clamp(max(majorLine * 0.44, max(minorLine * 0.22, fineLine * 0.10)), 0.0, 0.48) * uContours;
+    srgbOut = mix(srgbOut, vec3(0.30, 0.25, 0.21), contourAlpha);
   }
   outColor = vec4(srgbOut, uAlpha);
 }
@@ -292,7 +435,9 @@ export class SatelliteTileLayer {
       "uNormalAOShadow",
       "uTileTex",
       "uSatelliteTex",
+      "uDetailArr",
       "uHasBaseSat",
+      "uDetailTier",
       "uSunDir",
       "uHazeStrength",
       "uSkyBlend",
@@ -657,14 +802,23 @@ export class SatelliteTileLayer {
     return Math.hypot(cx - ex, cy - ey, cz - ez);
   }
 
-  _collectLodTiles(camera, terrainCore, dpr) {
-    const minZ = this.config.minZoom ?? 13;
+  _collectLodTiles(camera, terrainCore, dpr, profile = null) {
+    const minZ = this.config.minZoom ?? 12;
     const maxZ = this.config.maxZoom ?? 17;
-    const maxVisible = this.config.maxVisibleTiles || 64;
+    const maxVisible = this.config.maxVisibleTiles || 96;
     const midLat = ((REGION.north + REGION.south) * 0.5 * Math.PI) / 180;
     const eqKmPerPxZ0 = 156.54303392 * Math.cos(midLat);
     const effDpr = clamp(Number(dpr) || 1, 1, 2.0);
     const isRealistic = camera.cameraProjection === "realistic";
+    const pitch = camera.orbitState?.pitch ?? 1.0;
+    const obliqueT = isRealistic ? clamp((0.85 - pitch) / 0.55, 0.0, 1.0) : 0.0;
+    const tierId = profile?.id || "balanced";
+    const lodBias =
+      tierId === "eco"
+        ? 0.0
+        : tierId === "high"
+          ? 0.20 + obliqueT * 0.25
+          : 0.10 + obliqueT * 0.18;
     const xMin = lonToTileX(REGION.west, minZ);
     const xMax = lonToTileX(REGION.east, minZ);
     const yMin = latToTileY(REGION.north, minZ);
@@ -688,15 +842,14 @@ export class SatelliteTileLayer {
       const cssPxPerKm = isRealistic
         ? (camera.focalPx || 900) / Math.max(0.5, distKm)
         : camera.orthoScalePxPerKm || camera.scale || 20;
-      return Math.log2(eqKmPerPxZ0 * Math.max(1, cssPxPerKm * effDpr));
+      return Math.log2(eqKmPerPxZ0 * Math.max(1, cssPxPerKm * effDpr)) + lodBias;
     };
 
-    // Keep only roots that actually benefit from Esri detail so distant ridges stay on the
-    // seamless Sentinel-2 base instead of starving close oblique tiles at z=13.
+    // Keep roots that benefit from Esri detail across mid-range & oblique views.
     const qualRoots = [];
     for (const r of roots) {
       const idealZ = idealZAt(r.distKm);
-      if (idealZ >= minZ - 0.15) {
+      if (idealZ >= minZ - 0.25) {
         qualRoots.push({
           key: `${r.z}/${r.x}/${r.y}`,
           z: r.z,
@@ -709,12 +862,12 @@ export class SatelliteTileLayer {
     }
     if (qualRoots.length === 0) return [];
 
-    // Sort closest-first and reserve budget so near tiles can refine up to z=15..17.
+    // Sort closest-first and reserve budget so near & mid-range oblique tiles refine up to z=15..17.
     qualRoots.sort((a, b) => a.distKm - b.distKm);
-    const maxInitialRoots = Math.max(12, Math.floor(maxVisible * 0.45));
+    const maxInitialRoots = Math.max(18, Math.floor(maxVisible * 0.55));
     const leaves = qualRoots.slice(0, maxInitialRoots);
 
-    const SPLIT_THRESHOLD = 0.32;
+    const SPLIT_THRESHOLD = 0.10;
     while (leaves.length < maxVisible) {
       let bestIdx = -1;
       let bestDeficit = SPLIT_THRESHOLD;
@@ -774,7 +927,7 @@ export class SatelliteTileLayer {
     }
 
     const dpr = typeof window !== "undefined" ? window.devicePixelRatio || 1 : 1;
-    const wanted = this._collectLodTiles(camera, terrainCore, Math.min(dpr, 2.0));
+    const wanted = this._collectLodTiles(camera, terrainCore, Math.min(dpr, 2.0), profile);
     if (wanted.length === 0) {
       this.abortStale(null);
       this.lastDrawCount = 0;
@@ -841,6 +994,16 @@ export class SatelliteTileLayer {
     gl.bindTexture(gl.TEXTURE_2D, materials.satTex || null);
     gl.uniform1i(this.u.uSatelliteTex, 3);
     gl.uniform1i(this.u.uHasBaseSat, hasBaseSat ? 1 : 0);
+    const hasDetailArr = Boolean(materials.detailArrTex);
+    if (hasDetailArr) {
+      gl.activeTexture(gl.TEXTURE4);
+      gl.bindTexture(gl.TEXTURE_2D_ARRAY, materials.detailArrTex);
+    }
+    gl.uniform1i(this.u.uDetailArr, 4);
+    const effDetailTier = hasDetailArr
+      ? (state.moving ? Math.min(profile?.detailTier ?? 2, 1) : (profile?.detailTier ?? 2))
+      : 0;
+    gl.uniform1i(this.u.uDetailTier, effDetailTier);
 
     gl.uniformMatrix4fv(this.u.uViewProj, false, camera.viewProj);
     gl.uniform2f(this.u.uWorldSize, WIDTH, DEPTH);
