@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "pamir-central",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-28T19:37:00.107Z",
   "bounds": {
     "west": 71.75,
@@ -16,7 +16,7 @@
     "nx1s": 1201,
     "ny1s": 961
   },
-  "totalBytes": 10862580,
+  "totalBytes": 10862659,
   "files": [
     {
       "path": "regions/pamir-central/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/pamir-central/terraform/ao-shadow.png",
-      "bytes": 959380,
-      "sha256": "edceeb68b9392d36f596fe17d5d08709c330e460da2173ef6061eb64e8a695a4",
+      "bytes": 958414,
+      "sha256": "4105c4146ec1548bbf3f465659d02a3649a5a4d0ff34e942832b356b6c665e61",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/pamir-central/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1342574,
-      "sha256": "19b3881b51cff5c9397fd739214e4db7df72b3b69d3fcd2089aa01bc17da4277",
+      "bytes": 1343619,
+      "sha256": "80347ba453be476025328401ed2285bcc28e2aa99b27b2b8d6709a7a75fc5548",
       "mime": "application/gzip"
     },
     {

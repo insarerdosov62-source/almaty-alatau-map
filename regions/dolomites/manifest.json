@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "dolomites",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T11:46:55.898654Z",
   "bounds": {
     "west": 11.52,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 65713060,
+  "totalBytes": 65707438,
   "files": [
     {
       "path": "regions/dolomites/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/dolomites/terraform/ao-shadow.png",
-      "bytes": 5352366,
-      "sha256": "12886903c15471ccc53555d30a493397185e4dfd02d9805d1d9c82487b3dd3ff",
+      "bytes": 5342630,
+      "sha256": "ea06f49b449d1564262445a5c32435812246bc459483cc6d2fdd8342b1cf811c",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/dolomites/terraform/heights-1arcsec.bin.gz",
-      "bytes": 7162768,
-      "sha256": "4ad17005e9a0a7936cf36ce0c50b925ed2dbd5eec38c56f13a14fff518475e8f",
+      "bytes": 7166882,
+      "sha256": "3b1c578b76629de94c26c4a2bcb7fd8fde58de130305f5f56c8e77f307f28e64",
       "mime": "application/gzip"
     },
     {

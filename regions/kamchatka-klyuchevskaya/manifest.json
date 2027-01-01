@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "kamchatka-klyuchevskaya",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T09:55:08.806Z",
   "bounds": {
     "west": 160,
@@ -16,7 +16,7 @@
     "nx1s": 2281,
     "ny1s": 1681
   },
-  "totalBytes": 16431305,
+  "totalBytes": 16433241,
   "files": [
     {
       "path": "regions/kamchatka-klyuchevskaya/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/kamchatka-klyuchevskaya/terraform/ao-shadow.png",
-      "bytes": 2439545,
-      "sha256": "01767c5fc577b763f4a55a7d0aad68ea4d60b07df6d4e6ef7ac144817f8015b7",
+      "bytes": 2441136,
+      "sha256": "51a4fcafef10b7c640de67aadffb6fb862cad5d64926cd3f43fb60b3d13b1c91",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/kamchatka-klyuchevskaya/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3841496,
-      "sha256": "e56b938b807a1cbc35c3be021e156fbc81b3eff9f65c20e1ff653998eddcfac0",
+      "bytes": 3841841,
+      "sha256": "fa49d474120540d5a88c8c5e08c13f83ca9152f33feb2ab21b7fde224742eea6",
       "mime": "application/gzip"
     },
     {

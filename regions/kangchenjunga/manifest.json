@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "kangchenjunga",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T15:48:22.418Z",
   "bounds": {
     "west": 87.84,
@@ -16,7 +16,7 @@
     "nx1s": 1441,
     "ny1s": 1201
   },
-  "totalBytes": 13516144,
+  "totalBytes": 13515069,
   "files": [
     {
       "path": "regions/kangchenjunga/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/kangchenjunga/terraform/ao-shadow.png",
-      "bytes": 1492183,
-      "sha256": "e370ac27cc20eb62ce2e2d9d4997ebe9432f19ad304815e337f84b551e21861d",
+      "bytes": 1490780,
+      "sha256": "62cf2b07d637ed25d847d6b49fe608ba0f80724160d33c0c6701dcbc49983e7b",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/kangchenjunga/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1951098,
-      "sha256": "50a3eca0c0538bedf3d5604bc4131d53414b473abc89a81c7762ca9090d8ec19",
+      "bytes": 1951426,
+      "sha256": "22bce57659639c62303022ccbe23a14199210befdcb8a1b9cfe09e42895c86e4",
       "mime": "application/gzip"
     },
     {

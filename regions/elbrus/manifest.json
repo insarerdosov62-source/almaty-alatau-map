@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "elbrus",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T06:56:34.441Z",
   "bounds": {
     "west": 42.15,
@@ -16,7 +16,7 @@
     "nx1s": 1801,
     "ny1s": 1057
   },
-  "totalBytes": 18810092,
+  "totalBytes": 18816124,
   "files": [
     {
       "path": "regions/elbrus/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/elbrus/terraform/ao-shadow.png",
-      "bytes": 1610654,
-      "sha256": "16f1dcc9c6345dc12f8b7518e473847a35c398b3105ab2e27afb7d21e859fa5c",
+      "bytes": 1612124,
+      "sha256": "78d03d9469acd959e2bc408e53024b622f736df1a5cbd32f1141a39cf3531127",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/elbrus/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2137865,
-      "sha256": "76cf9ac82da26338baff3bae65f4f9c9004cd201c9249fa407da0d0ae44cd690",
+      "bytes": 2142427,
+      "sha256": "d76551f8615053949890b8e23ab5e94fba6a5bb572773f0885e76162dc7cf410",
       "mime": "application/gzip"
     },
     {

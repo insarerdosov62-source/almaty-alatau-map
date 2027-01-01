@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "yosemite",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T13:10:05.720459Z",
   "bounds": {
     "west": -119.86,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 29363027,
+  "totalBytes": 29365857,
   "files": [
     {
       "path": "regions/yosemite/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/yosemite/terraform/ao-shadow.png",
-      "bytes": 4353024,
-      "sha256": "dde8f469a4fc0b25c7c209608a5449e0be93463f87e5c8431885b93946a412f1",
+      "bytes": 4354935,
+      "sha256": "7169785647fe42329981ff27865a7b8fd8e53d1fd0e74501cec8871236f1497f",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/yosemite/terraform/heights-1arcsec.bin.gz",
-      "bytes": 6224972,
-      "sha256": "f581e1660c9928cc72a8a235c45782ba3e7ec91c71c82843b80dbc7059e65c1c",
+      "bytes": 6225891,
+      "sha256": "1d2396dbd3119efc8f54072e482245181760e0b428c67383daee92427ad3fce1",
       "mime": "application/gzip"
     },
     {

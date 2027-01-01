@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "karakoram-k2",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T06:15:58.560Z",
   "bounds": {
     "west": 76,
@@ -16,7 +16,7 @@
     "nx1s": 2041,
     "ny1s": 1321
   },
-  "totalBytes": 13790858,
+  "totalBytes": 13790014,
   "files": [
     {
       "path": "regions/karakoram-k2/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/karakoram-k2/terraform/ao-shadow.png",
-      "bytes": 2280996,
-      "sha256": "e0139dc0ba78fb3673227cf9f62888fbc629c7d239ccf82de278b1d75482e4ef",
+      "bytes": 2280077,
+      "sha256": "da64d28a1960560cfcf295a118d52056e82ae3d803269f078cea941094e89fa3",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/karakoram-k2/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3116582,
-      "sha256": "40434bd7fc8d7a6971db4c2db970cce63525dccacad2b21f8d0d09a12029fce5",
+      "bytes": 3116657,
+      "sha256": "5991899ede3761d6bba20f79e2995da3934537734996cfb23a21eab7be7613db",
       "mime": "application/gzip"
     },
     {

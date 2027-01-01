@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "nanga-parbat",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T16:03:38.290Z",
   "bounds": {
     "west": 74.22,
@@ -16,7 +16,7 @@
     "nx1s": 1601,
     "ny1s": 1201
   },
-  "totalBytes": 15306868,
+  "totalBytes": 15306792,
   "files": [
     {
       "path": "regions/nanga-parbat/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/nanga-parbat/terraform/ao-shadow.png",
-      "bytes": 1754008,
-      "sha256": "ce510fee7c9dd02d7afe42d8a71ae4f0792a64b63fc128e7abe73c0387d286b8",
+      "bytes": 1753882,
+      "sha256": "b0204ee7f1dbb271ea4dd2954b3beb2258b177ca6595ebb3af1de61b1dae62bc",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/nanga-parbat/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2210083,
-      "sha256": "02266749d2b25e2575c850cce5afbfbeff7657b4410bd07e67cdb5876faeba28",
+      "bytes": 2210133,
+      "sha256": "3d1b2d80c520ecc582571b80bbe0715d6821157d1a7ec570b70d27cc396387e5",
       "mime": "application/gzip"
     },
     {

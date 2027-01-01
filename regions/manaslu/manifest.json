@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "manaslu",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-30T07:59:52.634Z",
   "bounds": {
     "west": 84.22,
@@ -16,7 +16,7 @@
     "nx1s": 1641,
     "ny1s": 1041
   },
-  "totalBytes": 17283815,
+  "totalBytes": 17283569,
   "files": [
     {
       "path": "regions/manaslu/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/manaslu/terraform/ao-shadow.png",
-      "bytes": 1568047,
-      "sha256": "87c9a056838d8be2d121ec3ee70cfc49c748c1c669fce7b146769e5bd48f8b0c",
+      "bytes": 1567477,
+      "sha256": "c057df5e7b6554ea4599f4e545c394fd0b20fb277222fe2d51fda528a02cf582",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/manaslu/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2000313,
-      "sha256": "93e77238d0968077f56a254a2cbd6b67f1dd7e350618cdaf3b5ded7794e9bc1b",
+      "bytes": 2000637,
+      "sha256": "494e59d61626b12f1652ed2b19fa58633381c3a7235d74e72ee40b8e5251c61c",
       "mime": "application/gzip"
     },
     {

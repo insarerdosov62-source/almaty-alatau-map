@@ -1,4 +1,4 @@
-import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=104";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=104";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=104";const TERRAIN_PBR_FS=`#version 300 es
+import{REGION,WIDTH,DEPTH,FLOOR,EARTH_CURV_K}from"./elevation-service.js?v=109";import{PATCH_N,TERRAIN_COMMON_VS,createProgram}from"./terrain-core.js?v=109";import{computeAtmosphereParams}from"./sky-atmosphere.js?v=109";const TERRAIN_PBR_FS=`#version 300 es
 precision highp float;
 precision highp int;
 precision highp sampler2DArray;
@@ -298,25 +298,72 @@ mediump vec3 albedoSrgb = cForest * treeW + cGrass * grassW + cScree * screeW + 
 float curvGain = (ridgeCurv >= 0.0 ? ridgeCurv * 0.26 : ridgeCurv * 0.30) * (1.0 - waterMask);
 albedoSrgb = clamp(albedoSrgb * (1.0 + curvGain), 0.0, 1.0);
 ao = clamp(ao * (1.0 + min(0.0, ridgeCurv) * 0.32 * (1.0 - waterMask)), 0.20, 1.0);
+// High-pass satellite micro-normals & cavity AO (4K Sentinel-2, slope/mask gated)
+if (uHasSat == 1 && uDetailTier >= 1 && mesoFade > 0.01) {
+  mediump float satSlopeG = smoothstep(0.92, 0.54, nPhys.y);
+  mediump float satSheerT = 1.0 - smoothstep(0.32, 0.08, nPhys.y) * 0.52;
+  mediump float satSurfG = clamp(rockW + screeW * 0.85 + snowRaw * 0.52, 0.0, 1.0) * (1.0 - waterMask) * (1.0 - urbanW * 0.85) * (1.0 - (treeW + grassW * 0.65) * 0.78);
+  mediump float satMicroW = satSlopeG * satSheerT * satSurfG * mesoFade;
+  if (satMicroW > 0.01) {
+    const vec2 kSatStep = vec2(1.0 / 4096.0, 1.0 / 3272.0);
+    mediump vec3 kLum = vec3(0.2126, 0.7152, 0.0722);
+    mediump float lC = dot(texture(uSatelliteTex, vUV).rgb, kLum);
+    mediump float lL = dot(texture(uSatelliteTex, clamp(vUV + vec2(-kSatStep.x, 0.0), 0.0, 1.0)).rgb, kLum);
+    mediump float lR = dot(texture(uSatelliteTex, clamp(vUV + vec2( kSatStep.x, 0.0), 0.0, 1.0)).rgb, kLum);
+    mediump float lU = dot(texture(uSatelliteTex, clamp(vUV + vec2(0.0, -kSatStep.y), 0.0, 1.0)).rgb, kLum);
+    mediump float lD = dot(texture(uSatelliteTex, clamp(vUV + vec2(0.0,  kSatStep.y), 0.0, 1.0)).rgb, kLum);
+    mediump float lBlur = dot(textureLod(uSatelliteTex, vUV, 2.5).rgb, kLum);
+    mediump float hp = clamp(lC - lBlur, -0.35, 0.35);
+    mediump vec2 satGrad = clamp(vec2(lR - lL, lD - lU) * 3.8, vec2(-0.55), vec2(0.55)) * satMicroW;
+    nPerturb += vec3(-satGrad.x, 0.0, -satGrad.y);
+    mediump float cav = clamp(hp * 1.45, -0.26, 0.20) * satMicroW;
+    albedoSrgb = clamp(albedoSrgb * (1.0 + cav), 0.0, 1.0);
+    ao = clamp(ao * (1.0 + min(0.0, hp) * 0.55 * satMicroW), 0.16, 1.0);
+    baseAoStrength = max(baseAoStrength, mix(0.56, 0.76, satMicroW));
+  }
+}
 albedoLin = albedoSrgb * albedoSrgb;
 nShade = normalize(nShade + nPerturb);
 baseShadeStrength = 0.94;
-baseAoStrength = 0.56;
+baseAoStrength = max(baseAoStrength, 0.56);
 } else if (uSurfaceMode == 1) {
 mediump vec3 satLin = texture(uSatelliteTex, vUV).rgb;
 mediump vec3 msk = texture(uMasks, vUV).rgb;
+mediump vec3 bio = texture(uBiomeAtlas, vUV).rgb;
 waterMask = msk.r * smoothstep(0.88, 0.96, nPhys.y);
+mediump float satMicroW = 0.0;
 if (uDetailTier >= 1 && closeFade > 0.02) {
 mediump vec3 dr = sampleRockBiplanar(vWorldPos, nPhys, closeFade);
-mediump vec2 dN = (dr.gb * 2.0 - 1.0) * 0.42 * closeFade;
+mediump vec2 dN = (dr.gb * 2.0 - 1.0) * 0.36 * closeFade;
 nShade = normalize(nShade + vec3(dN.x, 0.0, dN.y));
-satLin *= mix(1.0, 0.84 + 0.32 * dr.r, closeFade * 0.58);
+satLin *= mix(1.0, 0.86 + 0.28 * dr.r, closeFade * 0.48);
+}
+if (uHasSat == 1 && uDetailTier >= 1 && mesoFade > 0.01) {
+  mediump float satSlopeG = smoothstep(0.92, 0.54, nPhys.y);
+  mediump float satSheerT = 1.0 - smoothstep(0.32, 0.08, nPhys.y) * 0.52;
+  mediump float satSurfG = clamp(msk.b + bio.b * 0.55 + (1.0 - smoothstep(0.75, 0.90, nPhys.y)) * 0.55, 0.0, 1.0) * (1.0 - waterMask) * (1.0 - msk.g * 0.85) * (1.0 - (bio.r + bio.g * 0.65) * 0.78);
+  satMicroW = satSlopeG * satSheerT * satSurfG * mesoFade;
+  if (satMicroW > 0.01) {
+    const vec2 kSatStep = vec2(1.0 / 4096.0, 1.0 / 3272.0);
+    mediump vec3 kLum = vec3(0.2126, 0.7152, 0.0722);
+    mediump float lC = dot(satLin, kLum);
+    mediump float lL = dot(texture(uSatelliteTex, clamp(vUV + vec2(-kSatStep.x, 0.0), 0.0, 1.0)).rgb, kLum);
+    mediump float lR = dot(texture(uSatelliteTex, clamp(vUV + vec2( kSatStep.x, 0.0), 0.0, 1.0)).rgb, kLum);
+    mediump float lU = dot(texture(uSatelliteTex, clamp(vUV + vec2(0.0, -kSatStep.y), 0.0, 1.0)).rgb, kLum);
+    mediump float lD = dot(texture(uSatelliteTex, clamp(vUV + vec2(0.0,  kSatStep.y), 0.0, 1.0)).rgb, kLum);
+    mediump float lBlur = dot(textureLod(uSatelliteTex, vUV, 2.5).rgb, kLum);
+    mediump float hp = clamp(lC - lBlur, -0.35, 0.35);
+    mediump vec2 satGrad = clamp(vec2(lR - lL, lD - lU) * 3.0, vec2(-0.46), vec2(0.46)) * satMicroW;
+    nShade = normalize(nShade + vec3(-satGrad.x, 0.0, -satGrad.y));
+    satLin *= clamp(1.0 + clamp(hp * 0.90, -0.18, 0.16) * satMicroW, 0.78, 1.18);
+    ao = clamp(ao * (1.0 + min(0.0, hp) * 0.45 * satMicroW), 0.20, 1.0);
+  }
 }
 satLin *= 1.0 + ridgeCurv * 0.12 * (1.0 - waterMask);
 albedoLin = satLin;
 castShadow = 1.0;
-baseShadeStrength = 0.26;
-baseAoStrength = 0.26;
+baseShadeStrength = mix(0.26, 0.50, satMicroW);
+baseAoStrength = mix(0.26, 0.52, satMicroW);
 satModeWeight = 1.0;
 } else if (uSurfaceMode == 2) {
 mediump float ridgeTint = 0.5 + 0.5 * nShade.y;

@@ -1,5 +1,5 @@
 {
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-23T17:56:49.942Z",
   "files": [
     {
@@ -412,8 +412,8 @@
     },
     {
       "path": "assets/terraform/ao-shadow.png",
-      "bytes": 3135755,
-      "sha256": "75a12989afdfdb287e19af596ddca0df99b71cd253290b6b6801e551920b9939",
+      "bytes": 3144249,
+      "sha256": "784dc5c3618697b33e832f3fb931d4294ce0a06277a66ac867a4512faf7b938e",
       "mime": "image/png"
     },
     {
@@ -454,8 +454,8 @@
     },
     {
       "path": "assets/terraform/heights-1arcsec.bin.gz",
-      "bytes": 4208799,
-      "sha256": "f63af6d6997aa611ad4716cca1a5726e59506a31cd91827cae589dae369fe410",
+      "bytes": 4215585,
+      "sha256": "027e0d444a9c0aa1a196d70f123e81258e62f06cf0d8fa2018b0fee9215798bd",
       "mime": "application/gzip"
     },
     {

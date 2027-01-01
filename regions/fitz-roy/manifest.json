@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "fitz-roy",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T14:43:21.516484Z",
   "bounds": {
     "west": -73.56,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 20818848,
+  "totalBytes": 20824660,
   "files": [
     {
       "path": "regions/fitz-roy/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/fitz-roy/terraform/ao-shadow.png",
-      "bytes": 4364270,
-      "sha256": "ed19a3aa9df0efb03d956215b4e5f882e802d1bec924208a9013e9eb0b209013",
+      "bytes": 4368333,
+      "sha256": "2f54a89e5b5a9d6369c127ef7dbb7bec9657a320d70cd4308a37a82c8acbaaf4",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/fitz-roy/terraform/heights-1arcsec.bin.gz",
-      "bytes": 7099494,
-      "sha256": "6458f5bc8bab5ce1eccdfc1ea35fdf0b0e36aeb04dcdb92a7c1c7187fc96f0da",
+      "bytes": 7101243,
+      "sha256": "e59f85eb391450935fdbb6d392b2b00148092c48ae6ec002dc4b3f6fd55f3913",
       "mime": "application/gzip"
     },
     {

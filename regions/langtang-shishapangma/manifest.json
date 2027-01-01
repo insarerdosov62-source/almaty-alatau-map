@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "langtang-shishapangma",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-30T09:34:37.147Z",
   "bounds": {
     "west": 85.2,
@@ -16,7 +16,7 @@
     "nx1s": 1641,
     "ny1s": 1041
   },
-  "totalBytes": 16664164,
+  "totalBytes": 16663806,
   "files": [
     {
       "path": "regions/langtang-shishapangma/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/langtang-shishapangma/terraform/ao-shadow.png",
-      "bytes": 1548946,
-      "sha256": "0bad9998655d132578eb0964bc79f3ccc2e5d8e15f21b57fb5924bbbd5504015",
+      "bytes": 1548191,
+      "sha256": "ad976276b2379ee5f5fecc73e98d2e652283c99d776a2c75fada121d99b7d87f",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/langtang-shishapangma/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1989159,
-      "sha256": "1b37ac071649c3f3de4b52efb51c38483c3be546a8d00e3c4447babce23e759b",
+      "bytes": 1989556,
+      "sha256": "c4a980fc613c48a415e1ae89cdde3893ef3eaf33ee4c8ed1ee88aaf00b0b2fce",
       "mime": "application/gzip"
     },
     {

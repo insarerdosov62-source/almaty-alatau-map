@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "fann-mountains",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T05:53:42.772Z",
   "bounds": {
     "west": 67.75,
@@ -16,7 +16,7 @@
     "nx1s": 1921,
     "ny1s": 1129
   },
-  "totalBytes": 18210444,
+  "totalBytes": 18218186,
   "files": [
     {
       "path": "regions/fann-mountains/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/fann-mountains/terraform/ao-shadow.png",
-      "bytes": 1973668,
-      "sha256": "236e56da7d7db531f6c99fcc54565a8f2607fdcca72e5cd9ffc95627daec953d",
+      "bytes": 1977693,
+      "sha256": "62a014aa2aae048263b99c3de7c5e168a4eb7ed5997688e7b4267cf381740fc9",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/fann-mountains/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2489048,
-      "sha256": "56b56690f3fc0b5efe637a0b0bc15452c77d9bf28bc2c810210ced93e1f2d8aa",
+      "bytes": 2492765,
+      "sha256": "0cbbe95a9f62526f1db7f10771bbb147d1e013e4eb9b19bb205a4ce0850b6b47",
       "mime": "application/gzip"
     },
     {

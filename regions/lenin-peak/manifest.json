@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "lenin-peak",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-28T19:37:00.092Z",
   "bounds": {
     "west": 72.4,
@@ -16,7 +16,7 @@
     "nx1s": 2521,
     "ny1s": 1633
   },
-  "totalBytes": 18570840,
+  "totalBytes": 18583818,
   "files": [
     {
       "path": "regions/lenin-peak/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/lenin-peak/terraform/ao-shadow.png",
-      "bytes": 2970539,
-      "sha256": "5758ed7c72112ca100b69019cd88c3ed5f9d970eeea5184c09088551e085060b",
+      "bytes": 2978847,
+      "sha256": "10b6a9b2fb2ac1581cb8f9d8f6c42eb07456f2c466c6527fa92426753a4af97a",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/lenin-peak/terraform/heights-1arcsec.bin.gz",
-      "bytes": 4368131,
-      "sha256": "fc943df14ac5dccbac8d08d5ed5c5bc6e8a7ddd007db09fcf4888426ef3fffcd",
+      "bytes": 4372801,
+      "sha256": "7a838f4a3b109781b5cf4b3e95409dfbaf40c3d77dc4f8f948b2a3b550da1dc4",
       "mime": "application/gzip"
     },
     {

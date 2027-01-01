@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "mount-rainier",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T14:01:02.974744Z",
   "bounds": {
     "west": -122.22,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 30887577,
+  "totalBytes": 30888026,
   "files": [
     {
       "path": "regions/mount-rainier/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/mount-rainier/terraform/ao-shadow.png",
-      "bytes": 5486887,
-      "sha256": "bac9b3c26f06b4b5993bafb8f16636b99dc2ec65cf032064204d7a5791c8e75c",
+      "bytes": 5486659,
+      "sha256": "49dae81066fdf427e82f270fa682a0da073604981b539e7630c3043a96313269",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/mount-rainier/terraform/heights-1arcsec.bin.gz",
-      "bytes": 7495687,
-      "sha256": "9ae229d224fe5c4a6f1f3f0cac8a46d2aeca3bab29c7583608b89d1d0a8b8a28",
+      "bytes": 7496364,
+      "sha256": "04b9f051137e3db675ed149f215edbefa1f3f14f31fa88bcf6344a00b217a38c",
       "mime": "application/gzip"
     },
     {

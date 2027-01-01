@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "jungar-main",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-24T14:43:40.479Z",
   "bounds": {
     "west": 78.9,
@@ -16,7 +16,7 @@
     "nx1s": 2791,
     "ny1s": 1321
   },
-  "totalBytes": 19844595,
+  "totalBytes": 19845170,
   "files": [
     {
       "path": "regions/jungar-main/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/jungar-main/terraform/ao-shadow.png",
-      "bytes": 3182681,
-      "sha256": "b743822e7f36bfd2be242f49e800ed52d685ded174fa7a3dae070d49efad49b4",
+      "bytes": 3182834,
+      "sha256": "686689d8c87b75ebbea9c961e5e57360cf32b125f999d9c69365075f6ef9e199",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/jungar-main/terraform/heights-1arcsec.bin.gz",
-      "bytes": 4261579,
-      "sha256": "556e2a1ed7962c142c0e278750c30d54498b06d38eb74f6b247186491bfdae9b",
+      "bytes": 4262001,
+      "sha256": "779fbc6e0c64a526cf720b4f6e0135cabc39fbc4b8ee714fd4d6ae62098cf155",
       "mime": "application/gzip"
     },
     {

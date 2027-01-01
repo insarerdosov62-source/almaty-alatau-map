@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "altai-belukha",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T08:38:54.564Z",
   "bounds": {
     "west": 86.1,
@@ -16,7 +16,7 @@
     "nx1s": 2041,
     "ny1s": 1633
   },
-  "totalBytes": 22453162,
+  "totalBytes": 22465337,
   "files": [
     {
       "path": "regions/altai-belukha/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/altai-belukha/terraform/ao-shadow.png",
-      "bytes": 2546866,
-      "sha256": "7a2a5e2b3863ca0a73e3b5efa367524b1a7296bf52431ef7648c83258218379e",
+      "bytes": 2554811,
+      "sha256": "b9bbc0f8112b56b1c44b438e1b8b5c412ac637ffab23405d2c756cc9a773d7ba",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/altai-belukha/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3645328,
-      "sha256": "f133b5c7776d1411809e28a3d4266fe7156fb62dfbc4a90883896e059c48fdc5",
+      "bytes": 3649558,
+      "sha256": "702ba7bd6a24a6705d7dd0e16aaf8a31db6a5285b4f4d451bfbf0391beee2f5b",
       "mime": "application/gzip"
     },
     {

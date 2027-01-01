@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "chimgan",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T10:40:09.496Z",
   "bounds": {
     "west": 69.8,
@@ -16,7 +16,7 @@
     "nx1s": 1561,
     "ny1s": 1513
   },
-  "totalBytes": 19727055,
+  "totalBytes": 19740055,
   "files": [
     {
       "path": "regions/chimgan/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/chimgan/terraform/ao-shadow.png",
-      "bytes": 2107059,
-      "sha256": "1ccf8ed26b9381592a0cd68cbe6d2e238ac6473fcb99a8207da9a84f8c3e5309",
+      "bytes": 2114865,
+      "sha256": "b2b73241cda836340d542075bfde4a30742ec9bbaab1d7b6c45e1348dd717ca1",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/chimgan/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2654047,
-      "sha256": "2a0f5695c6a39eede8dd5389c5be8b2d15eb5b95438f58bd0c37a34504f25683",
+      "bytes": 2659241,
+      "sha256": "930ebd25743f7c62fc86a391e52082415dec64987bab4c2f0446830e792142e9",
       "mime": "application/gzip"
     },
     {

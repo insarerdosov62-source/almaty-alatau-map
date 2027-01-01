@@ -6,9 +6,9 @@ import {
   EARTH_CURV_K,
   clamp,
   getActiveRegion,
-} from "./elevation-service.js?v=104";
-import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=104";
-import { computeAtmosphereParams } from "./sky-atmosphere.js?v=104";
+} from "./elevation-service.js?v=109";
+import { PATCH_N, TERRAIN_COMMON_VS, createProgram } from "./terrain-core.js?v=109";
+import { computeAtmosphereParams } from "./sky-atmosphere.js?v=109";
 
 const MAX_MERC_LAT = 85.05112878;
 const MAX_MATCH_INSTANCES = 1024;
@@ -343,12 +343,36 @@ void main() {
   albedoLin *= clamp(1.0 + curvGain, 0.76, 1.18);
   ao = clamp(ao * (1.0 + min(0.0, ridgeCurv) * 0.24), 0.24, 1.0);
 
+  // High-pass HD tile micro-normals & cavity AO (slope & rock/ice gated, tapered on sheer walls)
+  mediump float hdMicroW = 0.0;
+  if (uDetailTier >= 1 && sharpFade > 0.01) {
+    mediump float hdSlopeG = smoothstep(0.92, 0.54, nPhys.y);
+    mediump float hdSheerT = 1.0 - sheerWall * 0.58;
+    mediump float hdGreenCut = 1.0 - clamp((albedoLin.g - max(albedoLin.r, albedoLin.b)) * 4.5, 0.0, 0.85);
+    hdMicroW = hdSlopeG * hdSheerT * hdGreenCut * sharpFade;
+    if (hdMicroW > 0.01) {
+      const vec2 kTileStep = vec2(1.0 / 256.0);
+      mediump vec3 kLum = vec3(0.2126, 0.7152, 0.0722);
+      mediump float lC = dot(sharpLin, kLum);
+      mediump float lL = dot(texture(uTileTex, clamp(tUV + vec2(-kTileStep.x, 0.0), 0.002, 0.998)).rgb, kLum);
+      mediump float lR = dot(texture(uTileTex, clamp(tUV + vec2( kTileStep.x, 0.0), 0.002, 0.998)).rgb, kLum);
+      mediump float lU = dot(texture(uTileTex, clamp(tUV + vec2(0.0, -kTileStep.y), 0.002, 0.998)).rgb, kLum);
+      mediump float lD = dot(texture(uTileTex, clamp(tUV + vec2(0.0,  kTileStep.y), 0.002, 0.998)).rgb, kLum);
+      mediump float lBlur = dot(textureLod(uTileTex, tUV, 2.2).rgb, kLum);
+      mediump float hp = clamp(lC - lBlur, -0.35, 0.35);
+      mediump vec2 hdGrad = clamp(vec2(lR - lL, lD - lU) * 2.8, vec2(-0.42), vec2(0.42)) * hdMicroW;
+      nShade = normalize(nShade + vec3(-hdGrad.x, 0.0, -hdGrad.y));
+      albedoLin *= clamp(1.0 + clamp(hp * 0.75, -0.16, 0.14) * hdMicroW, 0.80, 1.16);
+      ao = clamp(ao * (1.0 + min(0.0, hp) * 0.42 * hdMicroW), 0.20, 1.0);
+    }
+  }
+
   const mediump vec3 kBaseDir = normalize(vec3(-0.55, 0.68, -0.48));
   mediump float baseNdl = clamp(dot(nShade, kBaseDir) * 0.5 + 0.5, 0.0, 1.0);
   mediump float baseHemi = 0.5 + 0.5 * nShade.y;
   mediump float baseHill = mix(0.26, 1.18, baseNdl) * mix(0.70, 1.06, baseHemi);
-  mediump float baseAo = mix(1.0, ao, 0.28);
-  mediump vec3 litLin = albedoLin * mix(1.0, baseHill * baseAo, 0.30) * 1.05;
+  mediump float baseAo = mix(1.0, ao, mix(0.28, 0.52, hdMicroW));
+  mediump vec3 litLin = albedoLin * mix(1.0, baseHill * baseAo, mix(0.30, 0.54, hdMicroW)) * 1.05;
 
   if (uLightingEnhanced == 1) {
     mediump vec3 sunDir = uSunDir;

@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "mont-blanc",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T06:04:30.684463Z",
   "bounds": {
     "west": 6.45,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 63779638,
+  "totalBytes": 63789226,
   "files": [
     {
       "path": "regions/mont-blanc/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/mont-blanc/terraform/ao-shadow.png",
-      "bytes": 2543046,
-      "sha256": "82af2aaf0e8c0880349ccf8a29b150fe59c14a0ab6a8ed37d1df71532f1ebe38",
+      "bytes": 2545904,
+      "sha256": "9ad459b1e622f81659738742a553ed56dfe5075751f7bf9355c7ba9aa3044ba4",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/mont-blanc/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3380335,
-      "sha256": "9d90cb32d0e5e9530faadc211979da6b7de85b0b21a6d8117a24088e127dd6fe",
+      "bytes": 3387065,
+      "sha256": "ff96ac5c6814e2ebf53b9354884815ab80cd31f095c436f42662b90ec1d4c95a",
       "mime": "application/gzip"
     },
     {

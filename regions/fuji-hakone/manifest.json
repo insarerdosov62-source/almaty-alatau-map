@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "fuji-hakone",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-30T13:15:55.482Z",
   "bounds": {
     "west": 138.44,
@@ -16,7 +16,7 @@
     "nx1s": 1521,
     "ny1s": 1121
   },
-  "totalBytes": 46520307,
+  "totalBytes": 46520762,
   "files": [
     {
       "path": "regions/fuji-hakone/data/cartographia/current.json",
@@ -194,8 +194,8 @@
     },
     {
       "path": "regions/fuji-hakone/terraform/ao-shadow.png",
-      "bytes": 1544276,
-      "sha256": "68985e391d8896c3502a4ca4c69d9aee7152535fa35c817ac3fa8aa5d74eeff3",
+      "bytes": 1544479,
+      "sha256": "5a543cb278c170c06608a0b13265b0c82779d9762df48999c966361ad3c398f3",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/fuji-hakone/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1896347,
-      "sha256": "17d82981085fa580600474a7230f3719f1928598b0541bf8d8bbb72b0fadd0a3",
+      "bytes": 1896599,
+      "sha256": "c7d9440f40b6422c384a5facf52835d19a7e5292004a736e13d02c1ead0bc9bf",
       "mime": "application/gzip"
     },
     {

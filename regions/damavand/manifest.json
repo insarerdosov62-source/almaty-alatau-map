@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "damavand",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-30T15:10:23.215Z",
   "bounds": {
     "west": 51.4,
@@ -16,7 +16,7 @@
     "nx1s": 1657,
     "ny1s": 901
   },
-  "totalBytes": 23325607,
+  "totalBytes": 23326063,
   "files": [
     {
       "path": "regions/damavand/data/cartographia/current.json",
@@ -194,8 +194,8 @@
     },
     {
       "path": "regions/damavand/terraform/ao-shadow.png",
-      "bytes": 1455841,
-      "sha256": "1055b47b0ddec8d9f00c19dfb9cf56f1a5c3031c37079708c86afe5f11900238",
+      "bytes": 1455998,
+      "sha256": "af3ff366f56b640271617b253a6d46bb69d6486f66ced7f3843e1f61f49c1796",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/damavand/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1766114,
-      "sha256": "46219193f3fdcf766472f0e1527196bc3fa87c9b81b0bbd3d8e0d64e29cacacf",
+      "bytes": 1766413,
+      "sha256": "7f13c16927f3e1914336ffd239527ed5fda50e20698e727ce2fa4fcc7af797fb",
       "mime": "application/octet-stream"
     },
     {

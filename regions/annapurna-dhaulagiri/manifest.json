@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "annapurna-dhaulagiri",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T14:10:03.030Z",
   "bounds": {
     "west": 83.38,
@@ -16,7 +16,7 @@
     "nx1s": 1601,
     "ny1s": 1001
   },
-  "totalBytes": 18762485,
+  "totalBytes": 18762318,
   "files": [
     {
       "path": "regions/annapurna-dhaulagiri/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/annapurna-dhaulagiri/terraform/ao-shadow.png",
-      "bytes": 1490829,
-      "sha256": "4d3c89a3739b85f5e49b8a1fa49d73bef15086c30f46514735c7699b3e56d319",
+      "bytes": 1490284,
+      "sha256": "0d018f1f92edb937c5a88984a0ac7e7bc47bcc79f48e7a0cc1c860bf58fe05fe",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/annapurna-dhaulagiri/terraform/heights-1arcsec.bin.gz",
-      "bytes": 1877255,
-      "sha256": "be2222375922a9bfc46f4c371ed5781b653ff374c69065182dbf01397ae98be6",
+      "bytes": 1877633,
+      "sha256": "62b38655a8b09ae53a6e4de9669dc60ad45c3f7c0e6e86cfeba69d2514caa275",
       "mime": "application/gzip"
     },
     {

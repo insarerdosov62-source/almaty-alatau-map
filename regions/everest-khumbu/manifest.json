@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "everest-khumbu",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-29T13:26:24.540Z",
   "bounds": {
     "west": 86.58,
@@ -16,7 +16,7 @@
     "nx1s": 1441,
     "ny1s": 1249
   },
-  "totalBytes": 14650551,
+  "totalBytes": 14650228,
   "files": [
     {
       "path": "regions/everest-khumbu/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/everest-khumbu/terraform/ao-shadow.png",
-      "bytes": 1557508,
-      "sha256": "44bda31543550d12021a7a201364304e4e7c8416e83bfc3a097470fe13e355ec",
+      "bytes": 1555884,
+      "sha256": "ed789b6554b38f608cea8c51ef8edd2ba9fe9421cf5765e1dd232468055f1145",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/everest-khumbu/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2038763,
-      "sha256": "7fd07869201a3301dda43baecc308433c0b6ddb079c8ba054c309cff6a526a70",
+      "bytes": 2040064,
+      "sha256": "a832d239cd6ceebf7dcfd65ba719f014040c4b0432dae5376dd8b3e828006941",
       "mime": "application/gzip"
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "matterhorn-zermatt",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T08:22:23.295256Z",
   "bounds": {
     "west": 7.36,
@@ -18,7 +18,7 @@
     "offsetM": 0,
     "scaleM": 0.1
   },
-  "totalBytes": 62618226,
+  "totalBytes": 62619551,
   "files": [
     {
       "path": "regions/matterhorn-zermatt/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/matterhorn-zermatt/terraform/ao-shadow.png",
-      "bytes": 4859883,
-      "sha256": "b85381deffd7371a7c839a0456cb9230673dcfbb69e793ad47ea2c1db479e033",
+      "bytes": 4854281,
+      "sha256": "4f237c365bce974de6e1bdc7dc3c5a5aa9c297daf154c2788a18835e9b5a1370",
       "mime": "image/png"
     },
     {
@@ -238,8 +238,8 @@
     },
     {
       "path": "regions/matterhorn-zermatt/terraform/heights-1arcsec.bin.gz",
-      "bytes": 6677231,
-      "sha256": "4a9b6225daeffb3f040d3763532921796d8bdd484bb6af0eacd2884ff5f227de",
+      "bytes": 6684158,
+      "sha256": "a4aa32f2035e257b75795855375ecffd5e10a2ae8508c224c7831057f8addf3f",
       "mime": "application/gzip"
     },
     {

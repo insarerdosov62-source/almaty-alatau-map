@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "ala-archa",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-27T18:02:20.033Z",
   "bounds": {
     "west": 74.05,
@@ -16,7 +16,7 @@
     "nx1s": 2401,
     "ny1s": 1633
   },
-  "totalBytes": 27334370,
+  "totalBytes": 27345270,
   "files": [
     {
       "path": "regions/ala-archa/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/ala-archa/terraform/ao-shadow.png",
-      "bytes": 2881517,
-      "sha256": "bfd502dd7e3e28c5ac9ba65003dbca25d5192c603a5846e33707384f1431aa1f",
+      "bytes": 2887217,
+      "sha256": "3edbf7ba4bbd8c2f69f1b2bd65268954d738b2f58eeea938567f0f2965c3bee9",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/ala-archa/terraform/heights-1arcsec.bin.gz",
-      "bytes": 4075146,
-      "sha256": "a3407fcf87df17c8e1ae7e73c340facf09cdb548f8ea581d827876fb489a8e06",
+      "bytes": 4080346,
+      "sha256": "ea2eb393121daf6309698c3f800ead72ad74c82d3679c1d7ebbc3b282cdda312",
       "mime": "application/gzip"
     },
     {

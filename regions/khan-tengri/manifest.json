@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "khan-tengri",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-24T09:59:54.270Z",
   "bounds": {
     "west": 79.6,
@@ -16,7 +16,7 @@
     "nx1s": 2401,
     "ny1s": 1321
   },
-  "totalBytes": 18795190,
+  "totalBytes": 18799092,
   "files": [
     {
       "path": "regions/khan-tengri/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/khan-tengri/terraform/ao-shadow.png",
-      "bytes": 2581370,
-      "sha256": "9db683ff247ea4cb79fe8b71aec7c28382ab1c6c6038d87ba3af6562b1200c33",
+      "bytes": 2581956,
+      "sha256": "65e986ba82fcca942c6e955ade8e7498992f261cb61169799e4919c707d6a38e",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/khan-tengri/terraform/heights-1arcsec.bin.gz",
-      "bytes": 3635248,
-      "sha256": "165c1c1c39b7b4b5c1ff84873acb46a9d4cf7b55eafccb2f9aaef97094fac27b",
+      "bytes": 3638564,
+      "sha256": "434b9853f234e3429b4e24a8d7f9b596250bdb04eedb8ff70e4c90cee6dece9e",
       "mime": "application/gzip"
     },
     {

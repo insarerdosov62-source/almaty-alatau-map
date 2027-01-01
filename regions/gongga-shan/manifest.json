@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "gongga-shan",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T04:43:38.628360Z",
   "bounds": {
     "west": 101.58,
@@ -16,7 +16,7 @@
     "nx1s": 1537,
     "ny1s": 1633
   },
-  "totalBytes": 17555370,
+  "totalBytes": 17555494,
   "files": [
     {
       "path": "regions/gongga-shan/data/cartographia/current.json",
@@ -188,8 +188,8 @@
     },
     {
       "path": "regions/gongga-shan/terraform/ao-shadow.png",
-      "bytes": 2242678,
-      "sha256": "f9c5fef1fc2956b9ad16f542a6a32759ba1b346db039170c769aaa747fd65a41",
+      "bytes": 2242255,
+      "sha256": "300f880cbc8e1f83dc62d47618285209bc19f3213fe4e5b0343dac05b2528e41",
       "mime": "image/png"
     },
     {
@@ -230,8 +230,8 @@
     },
     {
       "path": "regions/gongga-shan/terraform/heights-1arcsec.bin.gz",
-      "bytes": 2842109,
-      "sha256": "3b0328384e83bdf1357fdfb54c208c27f08d907893ca8ba112f78a160453baf8",
+      "bytes": 2842656,
+      "sha256": "6a75442dd80f41e1fec906c345f4b5c97d537aefa953f5408033e03ac1ce69a8",
       "mime": "application/gzip"
     },
     {

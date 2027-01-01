@@ -1,7 +1,7 @@
 {
   "schema": "alatau.region.manifest/1",
   "regionId": "cordillera-blanca",
-  "build": "104",
+  "build": "109",
   "generated": "2026-12-31T15:32:56.645723Z",
   "bounds": {
     "west": -77.84,
@@ -18,7 +18,7 @@
     "offsetM": 500,
     "scaleM": 0.1
   },
-  "totalBytes": 25730599,
+  "totalBytes": 25730676,
   "files": [
     {
       "path": "regions/cordillera-blanca/data/cartographia/current.json",
@@ -196,8 +196,8 @@
     },
     {
       "path": "regions/cordillera-blanca/terraform/ao-shadow.png",
-      "bytes": 4193572,
-      "sha256": "4a1671397c799b2c427767f9e2cd7c466a7b2e955d258c15f432b9a2f87cec40",
+      "bytes": 4193150,
+      "sha256": "7886f8fe80f7c9365f229d5e437798bde6bf87f73353b63482e17141aabe5249",
       "mime": "image/png"
     },
     {
@@ -232,8 +232,8 @@
     },
     {
       "path": "regions/cordillera-blanca/terraform/heights-1arcsec.bin.gz",
-      "bytes": 5572281,
-      "sha256": "16a0441c382c0070e6a108dbb69600b086bc3bfc728502711e9e0741a4c320cb",
+      "bytes": 5572780,
+      "sha256": "491114f60c9eb8f60aae1599a31b973cf46f229ed33c57461249e44e24d20828",
       "mime": "application/gzip"
     },
     {
